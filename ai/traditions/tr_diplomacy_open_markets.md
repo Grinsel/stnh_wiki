@@ -1,0 +1,96 @@
+# Trade Agreements
+
+- **Type:** Tradition
+- **ID:** `tr_diplomacy_open_markets`
+- **Listed in:** [Traditions > Diplomacy Traditions](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_diplomacy_open_markets](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_diplomacy_open_markets)
+
+## Properties
+
+- **Tree:** Diplomacy Traditions (`diplomacy`)
+- **Role:** Tradition (`node`)
+- **Position:** level 1 of 2
+- **File:** `STH_traditions.txt`
+- **Icon:** `tr_diplomacy_open_markets`
+
+## Description
+
+Empire Trade increased by +10%
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - +5% Trade Value
+
+## Tradition swaps
+
+Replacement versions of this tradition for empires matching the trigger:
+
+- Name: The Chosen
+- **Trigger:**
+  - Xenophobe Country Traditions: **yes**
+- **Modifier:**
+  - **Modifier:**
+    - +10 Stability
+- Name: Operational Proxies
+- **Trigger:**
+  - Has authority type **Machine Intelligence**
+- **Modifier:**
+  - **Modifier:**
+    - -10 Crime
+- Name: A Contract is a Contract
+- **Trigger:**
+  - Country flag *"ferengi_alliance"* is set
+- **Modifier:**
+  - **Modifier:**
+    - -0.2 Trade Fee
+
+## Tradition tree: Diplomacy Traditions
+
+No predecessor inside the tree (first row).
+
+Leads to (arrows out of this tradition):
+
+- [Secure Shipping](tr_diplomacy_secure_shipping.md) (`tr_diplomacy_secure_shipping`)
+
+The whole tree:
+
+- Adoption bonus: [Diplomacy Traditions](tr_diplomacy_adopt.md) (`tr_diplomacy_adopt`)
+- Level 1: [Trade Agreements](tr_diplomacy_open_markets.md) (`tr_diplomacy_open_markets`)
+- Level 1: [Bureau of Interplanetary Treaties](tr_diplomacy_the_federation.md) (`tr_diplomacy_the_federation`)
+- Level 2: [Secure Shipping](tr_diplomacy_secure_shipping.md) (`tr_diplomacy_secure_shipping`) - after Trade Agreements
+- Level 2: [Entente Coordination](tr_diplomacy_entente_coordination.md) (`tr_diplomacy_entente_coordination`) - after Bureau of Interplanetary Treaties
+- Level 2: [Tourism](tr_diplomacy_insider_trading.md) (`tr_diplomacy_insider_trading`) - after Bureau of Interplanetary Treaties
+- Completion bonus: [Diplomacy Traditions Finished](tr_diplomacy_finish.md) (`tr_diplomacy_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 1000`
+
+## Mentioned in this entry (2)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Authorities (1)
+
+- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: tradition swaps
+
+### Traditions (1)
+
+- [Operational Proxies](tr_versatility_operational_proxies.md) (`tr_versatility_operational_proxies`) - in: tradition swaps
+
+## Referenced by (1)
+
+Governance entries (governments, civics, authorities, policies, edicts, councilors, traditions, ascension perks) whose data mention this entry:
+
+### Traditions (1)
+
+- [Secure Shipping](tr_diplomacy_secure_shipping.md) (`tr_diplomacy_secure_shipping`) - in: requirements
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

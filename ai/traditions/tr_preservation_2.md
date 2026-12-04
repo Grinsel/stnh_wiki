@@ -1,0 +1,61 @@
+# Taming the Land
+
+- **Type:** Tradition
+- **ID:** `tr_preservation_2`
+- **Listed in:** [Traditions > Tr Preservation Adopt](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_preservation_2](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_preservation_2)
+
+## Properties
+
+- **Tree:** Tr Preservation Adopt (`preservation`)
+- **Role:** Tradition (`node`)
+- **Position:** level 2 of 2
+- **File:** `STH_traditions.txt`
+- **Icon:** `tr_preservation_2`
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - +10 Leader Lifespan
+
+## Requirements
+
+Conditions to adopt this tradition (possible):
+
+- Has adopted tradition **Environmental Diversification**
+
+## Tradition tree: Tr Preservation Adopt
+
+Unlocks after (arrows into this tradition):
+
+- [Environmental Diversification](tr_preservation_1.md) (`tr_preservation_1`)
+
+The whole tree:
+
+- Adoption bonus: [Tr Preservation Adopt](tr_preservation_adopt.md) (`tr_preservation_adopt`)
+- Level 1: [Environmental Diversification](tr_preservation_1.md) (`tr_preservation_1`)
+- Level 1: [Dynamic Ecomorphism](tr_preservation_3.md) (`tr_preservation_3`)
+- Level 2: [Taming the Land](tr_preservation_2.md) (`tr_preservation_2`) - after Environmental Diversification
+- Level 2: [Survival of the Fittest](tr_preservation_4.md) (`tr_preservation_4`) - after Dynamic Ecomorphism
+- Level 2: [Adaptive Ecology](tr_preservation_5.md) (`tr_preservation_5`) - after Dynamic Ecomorphism
+- Completion bonus: [Preservation Traditions Finished](tr_preservation_finish.md) (`tr_preservation_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 5000`
+
+## Mentioned in this entry (1)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Traditions (1)
+
+- [Environmental Diversification](tr_preservation_1.md) (`tr_preservation_1`) - in: requirements
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

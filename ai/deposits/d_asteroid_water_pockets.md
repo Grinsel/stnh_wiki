@@ -1,0 +1,49 @@
+# Heavy Water Pockets
+
+- **Type:** Deposit
+- **ID:** `d_asteroid_water_pockets`
+- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_asteroid_water_pockets](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_asteroid_water_pockets)
+
+## Info
+
+- **Category:** `deposit_cat_rare`
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_asteroid_water_pockets`
+- **File:** `sth_deposits.txt`
+
+## Description
+
+Sealed under the surface of this asteroid are rich deposits of deuterium.
+
+## Resource links
+
+How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Modifies resources (1):**
+  - +10% Output of [Energy Credits](../resources/energy.md) (`energy`) (`planet_jobs_energy_produces_mult`, planet modifier)
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +10% Energy from Jobs
+
+## Potential
+
+Conditions for the deposit to be possible on a planet (`potential`):
+
+- Planet class is **Hunter's Lodge**
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0.05
+- **Blocked** if
+  - **The star system:**
+    - Star flag *"empire_home_system"* is set
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

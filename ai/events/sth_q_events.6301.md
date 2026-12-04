@@ -1,0 +1,113 @@
+# Toiling the day away
+
+- **Type:** Event
+- **ID:** `sth_q_events.6301`
+- **Listed in:** [Events > sth_q_events](groups/sth-q-events.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_q_events&selectedEvent=sth_q_events.6301](https://www.stnewhorizons.org/events.html?namespace=sth_q_events&selectedEvent=sth_q_events.6301)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `sth_q_events` (faction: q, category: misc, 42 events)
+- **Title:** Toiling the day away (text key `sth_q_events.6301.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** Yes
+- **Picture:** `q_room` ([image](https://www.stnewhorizons.org/pictures/q_room.webp))
+- **Source file:** `STH_q.txt`
+
+## Description
+
+Ah there is nothing better than toiling the day away... who am I kidding, we Q have no use for such chores. However the Undine have a great benefit from sending out their Undine Gatherers out into Fluidic Space and beyond to generate resources. What better way to use your excess pops?! Simply build the Undine Toiler Outpost on one of your bio-worlds and you will have an abundance of Gatherer drones from your pool of simple drones. Voila!
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Is Undine Empire: **yes**
+- Has Active Tradition: The Might of the Vanguard
+- Show Qtips: **yes**
+- **None of these:**
+  - Country flag *"UndineToil"* is set
+
+## Options (2)
+
+1. Understood.
+2. Go away, Q!
+
+## Option 1 of 2: Understood.
+
+Button text key: `sth_understood`
+
+### Effects
+
+- ***Behind the scenes:***
+  - Set country flag *"UndineToil"*
+
+### Flags set
+
+`UndineToil`
+
+## Option 2 of 2: Go away, Q!
+
+Button text key: `sth_go_away_q`
+
+**Tooltip:** *Q disappears. Forever!* (key `no_q_tutorial`)
+
+### Effects
+
+- ***Behind the scenes:***
+  - Trigger event [sth_q_events.11](sth_q_events.11.md)
+
+### Triggers events
+
+- [Oh, come now...](sth_q_events.11.md) (`sth_q_events.11`)
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_bi_yearly_pulse_country`
+
+## Triggers (1)
+
+Events this event fires:
+
+- [Oh, come now...](sth_q_events.11.md) (`sth_q_events.11`) - from option 2
+
+## Event Chain
+
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 21.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_tng.6`](STH_tng.6.md)
+- depth 1: [`STH_tng.1`](STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- depth 10: [An invitation to join the peace summit at Babel One](STH_babel.11.md) (`STH_babel.11`)
+- depth 11: [`STH_babel.30`](STH_babel.30.md)
+- depth 12: [`STH_babel.31`](STH_babel.31.md)
+- depth 13: [`STH_babel.32`](STH_babel.32.md)
+- depth 14: [The Coalition of Planets Formed](STH_babel.13.md) (`STH_babel.13`)
+- depth 15: [The United Federation of Planets](theFederation.1.md) (`theFederation.1`)
+- depth 16: [`theFederation.1004`](theFederation.1004.md)
+- depth 17: [The United Federation of Planets](theFederation.10.md) (`theFederation.10`)
+- depth 18: [The United Federation of Planets](theFederation.6.md) (`theFederation.6`)
+- depth 19: [Federation? Whoop-ti-doo!](sth_q_events.6000.md) (`sth_q_events.6000`)
+- depth 20: [Oh, come now...](sth_q_events.11.md) (`sth_q_events.11`)
+- depth 21: [Toiling the day away](sth_q_events.6301.md) (`sth_q_events.6301`) <- **this event**
+
+## Flags set by this event
+
+`UndineToil`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

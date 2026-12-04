@@ -1,0 +1,67 @@
+# Type-8 Reactive Kelindide Sheeting
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_B_7_H`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_7_H](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_7_H)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_b_7` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 8
+
+Blast plates under the kelindide sheeting allow for reactive armour improving the armour rating of the ship.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Kelindide Reactive Armour Layers](../tech/tech_engineering_13090.md) (`tech_engineering_13090`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +132 Alloys
+  - +40 Magnesite
+- **Upkeep:**
+  - +1.32 Alloys
+
+## Modifiers
+
+- **Modifier:**
+  - +1540 Armor
+
+## Upgrade path
+
+- **Upgrades to:** [Type-8 Heavy Kelindide-Tetraburnium Hull](REQUIRED_HULL_B_8_H.md) (`REQUIRED_HULL_B_8_H`)
+- **Upgraded from:** [Type-8 Dispersive Kelindide Sheeting](REQUIRED_HULL_B_6_H.md) (`REQUIRED_HULL_B_6_H`)
+- **Upgrade path from here:** Type-8 Reactive Kelindide Sheeting -> [Type-8 Heavy Kelindide-Tetraburnium Hull](REQUIRED_HULL_B_8_H.md) (`REQUIRED_HULL_B_8_H`) -> [Type-8 Heavy Tetraburnium-Victurium Hull](REQUIRED_HULL_B_9_H.md) (`REQUIRED_HULL_B_9_H`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

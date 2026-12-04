@@ -1,0 +1,289 @@
+# STH_klingon_mechanics.1501
+
+- **Type:** Event
+- **ID:** `STH_klingon_mechanics.1501`
+- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1501](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1501)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_klingon_mechanics` (faction: klingon, category: misc, 58 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_klingon_mechanics.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Country flag *"klingon_empire"* is set
+- **Any one of:**
+  - Last Increased Tech: Borghel-Class Bird-of-Prey
+  - Last Increased Tech: Raptor Blueprints
+  - Last Increased Tech: Raider Blueprints
+  - Last Increased Tech: Advanced Battlecruiser Prototype
+  - Last Increased Tech: Advanced B-Series Bird-of-Prey
+  - Last Increased Tech: Battlecruiser Blueprints
+  - Last Increased Tech: The Vor'Cha Project
+  - Last Increased Tech: The Negh'Var Project
+  - Last Increased Tech: Main-Stage Flux-Chiller
+  - Last Increased Tech: High-Frequency Warp Field Rotation
+  - Last Increased Tech: Dicyclic Warp Field Rotation
+  - Last Increased Tech: Tricyclic Input Manifold
+  - Last Increased Tech: Isodynamic Warp Drive Design
+  - Last Increased Tech: Coaxial Exploration Warp Core
+  - Last Increased Tech: Dedicated Dilithium Crystal Circuit
+  - Last Increased Tech: Graf S-2 Matrix Restoration Coil
+  - Last Increased Tech: Theta Matrix Compositor
+  - Last Increased Tech: Bi-Polar Flow Junction Array
+  - Last Increased Tech: Hyper-Injection Warp Core
+  - Last Increased Tech: Coaxial Combat Warp Core
+  - Last Increased Tech: Trellium Shielding
+  - Last Increased Tech: Structural Integrity Field
+  - Last Increased Tech: Ablative Armor
+  - Last Increased Tech: Ablative Generator
+  - Last Increased Tech: Radial Force Compensator
+  - Last Increased Tech: Interphased Shielding Grid
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Raptor Blueprints
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Raptor Blueprints
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Raider Blueprints
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Raider Blueprints
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Advanced Battlecruiser Prototype
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Advanced Battlecruiser Prototype
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Advanced B-Series Bird-of-Prey
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Advanced B-Series Bird-of-Prey
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Battlecruiser Blueprints
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Battlecruiser Blueprints
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: The Vor'Cha Project
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: The Vor'Cha Project
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: The Negh'Var Project
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: The Negh'Var Project
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Main-Stage Flux-Chiller
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Main-Stage Flux-Chiller
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: High-Frequency Warp Field Rotation
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: High-Frequency Warp Field Rotation
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Dicyclic Warp Field Rotation
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Dicyclic Warp Field Rotation
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Tricyclic Input Manifold
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Tricyclic Input Manifold
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Isodynamic Warp Drive Design
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Isodynamic Warp Drive Design
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Coaxial Exploration Warp Core
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Coaxial Exploration Warp Core
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Dedicated Dilithium Crystal Circuit
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Dedicated Dilithium Crystal Circuit
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Graf S-2 Matrix Restoration Coil
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Graf S-2 Matrix Restoration Coil
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Theta Matrix Compositor
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Theta Matrix Compositor
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Bi-Polar Flow Junction Array
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Bi-Polar Flow Junction Array
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Hyper-Injection Warp Core
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Hyper-Injection Warp Core
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Coaxial Combat Warp Core
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Coaxial Combat Warp Core
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Trellium Shielding
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Trellium Shielding
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Structural Integrity Field
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Structural Integrity Field
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Ablative Armor
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Ablative Armor
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Ablative Generator
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Ablative Generator
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Radial Force Compensator
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Radial Force Compensator
+- **Otherwise, if:**
+  - Country flag *"klingon_empire"* is set
+  - Last Increased Tech: Interphased Shielding Grid
+- **Then do:**
+  - **For every country:**
+    - **Where:**
+      - Country type is **Great House**
+    - **Give Technology:**
+      - Tech: Interphased Shielding Grid
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_tech_increased`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

@@ -1,0 +1,69 @@
+# Type-16 Neural Gel Computer
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_M`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_M](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_M)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_standard_skirmisher_6` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 8
+
+Theoretical Peak Performance: 1375 Sextillion calculations per second
+
+A new type of computer component designed from bio-neural gel packs help store more information and operate at faster speeds than our previous isolinear computers designs, thereby increasing our tactical simulations to our starship weapon systems by a sizable amount.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -225
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Organic Circuitry](../tech/tech_physics_organic_18.md) (`tech_physics_organic_18`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +299 Alloys
+- **Upkeep:**
+  - +0.66 Alloys
+  - +2.63 Energy Credits
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +9 Accuracy
+  - +19 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-16 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_M.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_M`)
+- **Upgraded from:** [Type-16 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_M.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_M`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

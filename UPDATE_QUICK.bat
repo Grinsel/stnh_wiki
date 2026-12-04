@@ -60,7 +60,7 @@ if %RC% equ 0 goto :pipeline_ok
 if %RC% equ 2 (
     echo.
     echo WARNING: pipeline completed with phase errors - committing partial results.
-    set PIPELINE_WARN= (with phase errors)
+    set "PIPELINE_WARN= (with phase errors)"
     goto :pipeline_ok
 )
 goto :pipeline_failed
@@ -72,6 +72,9 @@ echo.
 cd /d "%~dp0"
 
 git add assets/ models/
+rem AI mirror (update/ai/generate_ai_pages.mjs): same commit as its data. Own line,
+rem so a missing path can never keep the site files above from being staged.
+git add ai/ llms.txt robots.txt sitemap.xml
 git diff --cached --quiet
 if %ERRORLEVEL% equ 0 (
     echo No changes to commit.

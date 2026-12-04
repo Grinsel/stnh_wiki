@@ -1,0 +1,44 @@
+# Behemoth Chrysalis
+
+- **Type:** Megastructure
+- **ID:** `behemoth_chrysalis`
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=behemoth_chrysalis](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=behemoth_chrysalis)
+
+## Description
+
+A giant organic vessel bearing a gestating Behemoth.
+
+## Stats
+
+- **Origin:** Vanilla Stellaris definition (hidden on the wiki page unless "Show unused" is on)
+- **Build Time:** 1 days
+- **Entity:** `kaiju_01_egg_entity`
+- **Construction entity:** `kaiju_01_egg_entity`
+- **Upgrade From:** none in the data
+- **Portrait:** `GFX_megastructure_behemoth_egg_background`
+- **File:** `21_behemoth_egg.txt`
+
+## Prerequisites
+
+No technology prerequisites in the data.
+
+## Resources (cost, upkeep, production)
+
+- Category: Megastructures
+- **Cost:**
+  - +0 Food
+
+## Potential (when it appears as an option)
+
+- *Never*
+
+## Possible (conditions to build)
+
+- **Hidden Trigger:**
+  - starbase exists
+- Is Inside Border: From
+
+---
+
+[Megastructures index](index.md) | [All areas](../index.md)

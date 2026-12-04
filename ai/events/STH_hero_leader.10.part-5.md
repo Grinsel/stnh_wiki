@@ -1,0 +1,385 @@
+# STH_hero_leader.10 (part 5 of 5)
+
+Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+
+## Immediate Effects (continued)
+
+- **If the following is true:**
+  - Years passed: at least 195
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"nakamura_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Tujiro Nakamura
+    - Gender: Male
+    - +26 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Cautious
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Set leader flag *"nakamura"*
+      - Set leader flag *"sthero"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharNakamura
+  - Set country flag *"nakamura_spawned"*
+  - *Log: "Nakamura Spawned"*
+- **If the following is true:**
+  - Years passed: at least 203
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"erikpressman_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Erik Pressman
+    - Gender: Male
+    - +32 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Aggressive
+      - Trait: Glory Seeker
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Set leader flag *"erik_pressman"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharPressman
+  - Set country flag *"erikpressman_spawned"*
+  - *Log: "Pressman Spawned"*
+- **If the following is true:**
+  - Years passed: at least 199
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"matthewdougherty_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:HumanSpecies
+    - Name: Matthew Dougherty
+    - Gender: Male
+    - +28 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Army Veteran
+      - Trait: Unifier
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Set leader flag *"dougherty"*
+      - Set leader flag *"sthero"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharDougherty
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2306
+  - Set country flag *"matthewdougherty_spawned"*
+  - *Log: "Dougherty Spawned"*
+- **If the following is true:**
+  - Years passed: at least 225
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"chrisRios_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Cristobal Rios
+    - Gender: Male
+    - +22 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Custom Catch Phrase: No. I'm from Chile. I just... I work in outer space.
+    - Custom Description: Rios was born in Chile on Earth. His mother taught at Starfleet Academy. When he was about eight years old, Rios snuck into a flight simulator there and scored higher than any cadet in history.
+    - **Traits:**
+      - Trait: Carefree
+      - Trait: Aggressive
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"chrisRios"*
+      - Change Leader Portrait: Cris Rios
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Starfleet Commander
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2355
+  - Set country flag *"chrisRios_spawned"*
+  - *Log: "Rios Spawned"*
+- **If the following is true:**
+  - Years passed: 242
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"rutherford_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:HumanSpecies
+    - Name: Samanthan Rutherford
+    - Gender: Male
+    - +28 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Engineer
+      - Trait: Cybernetically Enhanced
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"rutherford"*
+      - Change Leader Portrait: Sam Rutherford
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Starfleet Recruit
+  - Set country flag *"rutherford_spawned"*
+  - *Log: "Rutherford Spawned"*
+- **If the following is true:**
+  - Years passed: 227
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"anton_chekov_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:HumanSpecies
+    - Name: Anton Chekov
+    - Gender: Male
+    - +33 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Unifier
+      - Trait: Shipwright
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"anton_chekov"*
+      - Change Leader Portrait: CharAChekov
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Ambassador
+  - Set country flag *"anton_chekov_spawned"*
+  - *Log: "Anton Chekov Spawned"*
+- **If the following is true:**
+  - Years passed: 233
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "trillSpecies" exists
+  - Country flag *"sth_hero_has_tri_pops"* is set
+  - **Not:** Country flag *"doctor_ohk_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:TrillSpecies
+    - Name: Tiff Ohk
+    - Gender: Female
+    - +27 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:TrillPlanet
+    - **Traits:**
+      - Trait: Medical Consultant
+      - Trait: Joined Trill
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"drOhk"*
+      - Change Leader Portrait: CharDrOhk
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Medical Intern
+  - Set country flag *"doctor_ohk_spawned"*
+  - *Log: "Tiff Ohk Spawned"*
+- **If the following is true:**
+  - Years passed: 237
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **For any owned leader where:**
+    - Leader flag *"laforge"* is set
+  - **Not:** Country flag *"sidney_la_forge_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Sidney La Forge
+    - Gender: Female
+    - +22 Set Age
+    - +1 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Squadron Leader
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"sidneylaforge"*
+      - Change Leader Portrait: CharSLaForge
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Starfleet Recruit
+  - Set country flag *"sidney_la_forge_spawned"*
+  - *Log: "Sidney La Forge Spawned"*
+- **If the following is true:**
+  - Years passed: 238
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **For any owned leader where:**
+    - Leader flag *"laforge"* is set
+  - **Not:** Country flag *"alandra_la_forge_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:HumanSpecies
+    - Name: Alandra La Forge
+    - Gender: Female
+    - +25 Set Age
+    - +1 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Engineer
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"alandralaforge"*
+      - Change Leader Portrait: CharALaForge
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Starfleet Recruit
+  - Set country flag *"alandra_la_forge_spawned"*
+  - *Log: "Alandra La Forge Spawned"*
+- **If the following is true:**
+  - Years passed: 244
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **For any owned leader where:**
+    - Leader flag *"jeanlucPicard"* is set
+  - **For any owned leader where:**
+    - Leader flag *"drcrusher"* is set
+  - **Not:** Country flag *"jack_crusher_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:HumanSpecies
+    - Name: Jack Crusher
+    - Gender: Male
+    - +26 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Wizkid
+      - Trait: Squadron Leader
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"jack_crusher"*
+      - Change Leader Portrait: CharJCrusher
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Starfleet Recruit
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2381
+  - Set country flag *"jack_crusher_spawned"*
+  - *Log: "Jack Crusher Spawned"*
+- **If the following is true:**
+  - Years passed: at least 218
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"grinsel_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Grinsel
+    - Gender: Male
+    - +39 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Army Logistician
+      - Trait: Inspiring
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"grinsel"*
+      - Change Leader Portrait: Grinsel
+      - Set leader flag *"fixPortrait"*
+      - Change Background Job: Starfleet Captain
+  - Set country flag *"grinsel_spawned"*
+  - *Log: "Grinsel Spawned"*
+- **If the following is true:**
+  - Years passed: at least 220
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"russ_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:HumanSpecies
+    - Name: Russ
+    - Gender: Male
+    - +38 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Retired Fleet Officer
+      - Trait: Army Veteran
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"russ"*
+      - Change Leader Portrait: Russ
+      - Set leader flag *"fixPortrait"*
+      - Change Background Job: Starfleet Admiral
+  - Set country flag *"russ_spawned"*
+  - *Log: "Russ Spawned"*
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`STH_hero_leader.1`](STH_hero_leader.1.md) - via its own effects (not a specific option)
+
+## Triggers (9)
+
+Events this event fires:
+
+- [Mysterious Signal Detected](STH_cause_effect.102.md) (`STH_cause_effect.102`) - from the event's own effects (not a specific option)
+- [Career decision to be made](STH_hero_leader.20.md) (`STH_hero_leader.20`) - from the event's own effects (not a specific option)
+- [Career decision to be made](STH_hero_leader.21.md) (`STH_hero_leader.21`) - from the event's own effects (not a specific option)
+- [Career decision to be made](STH_hero_leader.22.md) (`STH_hero_leader.22`) - from the event's own effects (not a specific option)
+- [Career decision to be made](STH_hero_leader.23.md) (`STH_hero_leader.23`) - from the event's own effects (not a specific option)
+- [Career decision to be made](STH_hero_leader.25.md) (`STH_hero_leader.25`) - from the event's own effects (not a specific option)
+- [A new role for a decorated Military Hero](STH_hero_leader.43.md) (`STH_hero_leader.43`) - from the event's own effects (not a specific option)
+- [Robert April](STH_hero_leader.47.md) (`STH_hero_leader.47`) - from the event's own effects (not a specific option)
+- [Android Research](STH_hero_mission.30.md) (`STH_hero_mission.30`) - from the event's own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 1.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader.10`](STH_hero_leader.10.md) <- **this event**
+
+## Flags set by this event
+
+`admiralBlack`, `alandra_la_forge_spawned`, `alandralaforge`, `AlonzoFreeman`, `AlonzoFreeman_spawned`, `amanijoula`, `amanijoula_spawned`, `anton_chekov`, `anton_chekov_spawned`, `april`, `april_spawned`, `arex_spawned`, `ariksoong`, `ariksoong_spawned`, `ash_tyler_s31`, `ash_tyler_s31_recruited`, `augmented`, `bacco`, `bacco_spawned`, `balthazar_edison_spawned`, `barclay`, `barclay_spawned`, `bareilantos`, `bareilantos_spawned`, `beckettmariner`, `beckettmariner_spawned`, `benjaminsisko`, `benjaminsisko_spawned`, `bradboimler`, `bradboimler_spawned`, `brettanderson`, `brettanderson_spawned`, `carolfreeman`, `carolfreeman_spawned`, `carolmarcus`, `carolmarcus_spawned`, `cartwright`, `cartwright_spawned`, `chell`, `chell_spawned`, `chrisRios`, `chrisRios_spawned`, `crime_family_known`, `cyl`, `d_troi_spawned`, `danielgreaves`, `darzenodan`, `darzenodan_spawned`, `dax`, `daystrom`, `daystrom_spawned`, `deannatroi`, `decker`, `decker_spawned`, `demora_sulu`, `demora_sulu_spawned`, `disco_po`, `disco_po_spawned`, `doctor_ohk_spawned`, `dougherty`, `drcrusher`, `drcrusher_spawned`, `drMbenga`, `drMbenga_spawned`, `drmccoy`, `drmccoy_spawned`, `drOhk`, `drPulaski`, `drPulaski_spawned`, `edwardjellico`, `elbrun_spawned`, `elizabethshelby`, `elizabethshelby_spawned`, `emonydax`, `emonydax_spawned`, `erik_pressman`, `erikahernandez`, `erikahernandez_spawned`, `erikpressman_spawned`, `fixPortrait`, `galen`, `galen_spawned`, `gard`, `gardner_spawned`, `garrett_spawned`, `garth`, `garth_spawned`, `georgiou_spawned`, `gregoryblack_spawned`, `grinsel`, `grinsel_spawned`, `guinan`, `guinan_spawned`, `harris_31`, `harris_31_spawned`, `hemmer`, `hemmer_spawned`, `hoshiSato`, `hoya`, `hoya_spawned`, `hughculber`, `hughculber_spawned`, `icheb`, `icheb_spawned`, `ishka`, `ishka_spawned`, `jack_crusher`, `jack_crusher_spawned`, `jara_rydek`, `jara_rydek_spawned`, `jaresh-inyo`, `jaresh_inyo_spawned`, `jellico_spawned`, `jettreno`, `jettreno_spawned`, `johnharriman`, `johnharriman_spawned`, `julianbashir`, `julianbashir_spawned`, `kahn`, `kaiopaka`, `kaiopaka_spawned`, `kaiwinn`, `kaiwinn_spawned`, `kashatal`, `kashatal_spawned`, `katrinacornwell`, `katrinacornwell_spawned`, `kayshon`, `kayshon_spawned`, `kehleyr`, `kehleyr_spawned`, `kiranerys`, `kiranerys_spawned`, `kirk_spawned`, `klimdokachin`, `klimdokachin_spawned`, `l_troi_spawned`, `laforge`, `laforge_spawned`, `leader_boost`, `leahbrahms`, `leahbrahms_spawned`, `leladax`, `leladax_spawned`, `leyton`, `leyton_spawned`, `lhstyles`, `liamshaw`, `liamShaw_spawned`, `linus`, `linus_spawned`, `lt_arex`, `lwaxanatroi`, `majorhayes`, `majorhayes_spawned`, `malcolmReed`, `mariebatel`, `mariebatel_spawned`, `marouk`, `marouk_spawned`, `matthewdougherty_spawned`, `mayweather_spawned`, `mendon`, `mendon_spawned`, `migleemo`, `migleemo_spawned`, `milesobrien`, `milesobrien_spawned`, `minzife`, `minzife_spawned`, `mirrorlorca`, `mirrorlorca_recruited`, `mordock`, `mordock_spawned`, `morgan_bateson`, `morgan_bateson_spawned`, `nakamura`, `nakamura_spawned`, `nathanSamuels`, `nechayev`, `nechayev_spawned`, `nilanikahn`, `nilanikahn_spawned`, `nog`, `nog_spawned`, `nooniensoong`, `nooniensoong_spawned`, `nyotauhura`, `nyotauhura_spawned`, `odan`, `orion88`, `orion88_spawned`, `orionegard`, `orionegard_spawned`, `owenparis`, `owenparis_spawned`, `paulstahmets`, `paulstahmets_spawned`, `picard_spawned`, `pike_spawned`, `quark`, `quark_spawned`, `Ra-ghoratreii`, `ra_ghoratreii_spawned`, `reed_spawned`, `riker_spawned`, `rikerdad`, `rikerdad_spawned`, `rixx`, `rixx_spawned`, `robertwesley`, `robertwesley_spawned`, `rom`, `rom_spawned`, `ross_spawned`, `rudolphransom`, `rudolphransom_spawned`, `russ`, `russ_spawned`, `rutherford`, `rutherford_spawned`, `saavik`, `saavik_spawned`, `samuels_spawned`, `sarek`, `sarek_spawned`, `sato_spawned`, `scientist`, `scotty`, `scotty_spawned`, `selencyl`, `shaggo`, `shaggo_spawned`, `shakaaredon`, `shakaaredon_spawned`, `shibolenemress`, `shibolenemress_spawned`, `shras`, `shras_spawned`, `shukar`, `shukar_spawned`, `sidney_la_forge_spawned`, `sidneylaforge`, `sirnakolrami_spawned`, `solok`, `solok_spawned`, `soniagomez`, `soniagomez_spawned`, `spock`, `spock_spawned`, `stengineer`, `sthero`, `sthero1`, `stnh_hero_leader`, `styles_spawned`, `sulu`, `sulu_spawned`, `sylviatilly`, `sylviatilly_spawned`, `tal`, `tamelbrun`, `tellargav`, `tellargav_spawned`, `tellargorch`, `tellargorch_spawned`, `tellargral`, `tendi`, `tendi_spawned`, `terral`, `terral_spawned`, `thelin`, `thelin_spawned`, `tobindax`, `tobindax_spawned`, `tpol`, `tpol_spawned`, `tpring`, `tpring_spawned`, `travis_mayweather`, `trip_spawned`, `tripTucker`, `tristanadams`, `tristanadams_spawned`, `tuvok`, `tuvok_spawned`, `vendome`, `vendome_spawned`, `williamGardner`, `williamross`, `willriker`, `zek`, `zek_spawned`, `zimmerman`, `zimmerman_spawned`, `zoom`, `zoom_spawned`
+
+Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

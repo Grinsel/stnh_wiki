@@ -1,0 +1,60 @@
+# Broken Mirror
+
+- **Type:** Event
+- **ID:** `STH_mirror_invasion.23`
+- **Listed in:** [Events > STH_mirror_invasion](groups/sth-mirror-invasion.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.23](https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.23)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_mirror_invasion` (faction: mirror, category: misc, 44 events)
+- **Title:** Broken Mirror (text key `STH_mirror_invasion.23.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_MirrorUniverse4` ([image](https://www.stnewhorizons.org/pictures/mirrorCrisis4.webp))
+- **Source file:** `STH_mirror_invasion_events.txt`
+
+## Description
+
+Reports from our agents in the \[mirror_universe_war_joiner_hostile.GetName\] government have indicated that they have joined the Terran Empire in their war against us.
+
+## Options (1)
+
+1. This is a disaster!
+
+## Option 1 of 1: This is a disaster!
+
+Button text key: `STH_mirror_invasion.23.a`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Broken Mirror](STH_mirror_invasion.22.md) (`STH_mirror_invasion.22`) - via option 3 "An opportunity too good to pass!"
+
+## Event Chain
+
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 13.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_tng.6`](STH_tng.6.md)
+- depth 1: [`STH_tng.1`](STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](STH_tng.11.md)
+- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
+- depth 9: [Unusual Radiation Surge](STH_mirror_invasion.1000.md) (`STH_mirror_invasion.1000`)
+- depth 10: [Broken Mirror](STH_mirror_invasion.20.md) (`STH_mirror_invasion.20`)
+- depth 11: [Broken Mirror](STH_mirror_invasion.21.md) (`STH_mirror_invasion.21`)
+- depth 12: [Broken Mirror](STH_mirror_invasion.22.md) (`STH_mirror_invasion.22`)
+- depth 13: [Broken Mirror](STH_mirror_invasion.23.md) (`STH_mirror_invasion.23`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

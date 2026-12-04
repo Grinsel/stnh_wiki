@@ -1,0 +1,40 @@
+# Mutant Landfill
+
+- **Type:** Deposit
+- **ID:** `d_mutant_landfill`
+- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_mutant_landfill](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_mutant_landfill)
+
+## Info
+
+- **Category:** `deposit_cat_rare`
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_organic_landfill`
+- **File:** `02_event_planetary_deposits.txt`
+
+## Description
+
+A putrid mass of dead mutated horrors. Their volatile organic matter has twisted together to form a structure of sorts.
+
+## Resource links
+
+How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Modifies resources (1):**
+  - +20% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +20% Society Research from Jobs
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

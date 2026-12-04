@@ -1,0 +1,45 @@
+# STH_fix.286
+
+- **Type:** Event
+- **ID:** `STH_fix.286`
+- **Listed in:** [Events > STH_fix](groups/sth-fix.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.286](https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.286)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_fix` (faction: generic, category: misc, 241 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_fixes.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Is player-controlled
+- **Not:** Global flag *"sth_fix_plasma_weapons_cache"* is set
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Set global flag *"sth_fix_plasma_weapons_cache"*
+- **For every country:**
+  - Stnh Refresh Plasma Weapons Cache: **yes**
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_monthly_pulse_country`
+
+## Flags set by this event
+
+`sth_fix_plasma_weapons_cache`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

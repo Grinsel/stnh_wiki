@@ -1,0 +1,81 @@
+# Escape!
+
+- **Type:** Event
+- **ID:** `STH_relic_hunters.757`
+- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.757](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.757)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_relic_hunters` (faction: generic, category: misc, 146 events)
+- **Title:** Escape! (text key `STH_relic_hunters.steal_event.title_escape`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `GFX_evt_ship_travel` ([image](https://www.stnewhorizons.org/pictures/ship_travel.webp))
+- **Source file:** `STH_relic_hunters_mechanics.txt`
+
+## Description
+
+\[Root.GetTeamDescription\] \[Root.GetTeamShip\] \[Root.GetTeamSupplies\]
+
+After evading or destroying the pursuit ships, and disabling all known trackers, the team breathes a sigh of relief after slipping through the border.
+
+## Options (1)
+
+1. Onwards!
+
+## Option 1 of 1: Onwards!
+
+Button text key: `STH_relic_hunters.steal_event.onwards`
+
+### Effects
+
+- Set country flag *"STH_relic_hunters_team_detected"*
+- Trigger event [STH_relic_hunters.759](STH_relic_hunters.759.md) after 31 days
+
+### Triggers events
+
+- [A Successful Heist!](STH_relic_hunters.759.md) (`STH_relic_hunters.759`)
+
+### Flags set
+
+`STH_relic_hunters_team_detected`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [They are tracking us!](STH_relic_hunters.753.md) (`STH_relic_hunters.753`) - via option 1 "Hopefully they can escape their pursuers..."
+
+## Triggers (1)
+
+Events this event fires:
+
+- [A Successful Heist!](STH_relic_hunters.759.md) (`STH_relic_hunters.759`) - from option 1
+
+## Event Chain
+
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 9.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
+- depth 5: [Failure!](STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
+- depth 6: [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- depth 7: [Failure!](STH_relic_hunters.758.md) (`STH_relic_hunters.758`)
+- depth 8: [They are tracking us!](STH_relic_hunters.753.md) (`STH_relic_hunters.753`)
+- depth 9: [Escape!](STH_relic_hunters.757.md) (`STH_relic_hunters.757`) <- **this event**
+
+## Flags set by this event
+
+`STH_relic_hunters_team_detected`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

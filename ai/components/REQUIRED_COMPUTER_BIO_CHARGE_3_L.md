@@ -1,0 +1,70 @@
+# Type-14 Energised Neural Core III
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_BIO_CHARGE_3_L`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BIO_CHARGE_3_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BIO_CHARGE_3_L)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_bio_charge_3` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 3
+
+A improved powered neural core that provides a central processing point for controls that interface with nearby biosystems.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -105
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Organic Computational Node](../tech/tech_physics_11037.md) (`tech_physics_11037`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +555 Food
+- **Upkeep:**
+  - +2.33 Food
+
+## Modifiers
+
+- **Modifier:**
+  - +5% Weapon Damage
+  - +15% Ship Speed
+- **Ship Modifier:**
+  - +5 Accuracy
+  - +10 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-14 High Frequency Neural Core IV](REQUIRED_COMPUTER_BIO_CHARGE_4_L.md) (`REQUIRED_COMPUTER_BIO_CHARGE_4_L`)
+- **Upgraded from:** [Type-14 Energised Neural Core II](REQUIRED_COMPUTER_BIO_CHARGE_2_L.md) (`REQUIRED_COMPUTER_BIO_CHARGE_2_L`)
+- **Upgrade path from here:** Type-14 Energised Neural Core III -> [Type-14 High Frequency Neural Core IV](REQUIRED_COMPUTER_BIO_CHARGE_4_L.md) (`REQUIRED_COMPUTER_BIO_CHARGE_4_L`) -> [Type-14 Linked Neural Core V](REQUIRED_COMPUTER_BIO_CHARGE_5_L.md) (`REQUIRED_COMPUTER_BIO_CHARGE_5_L`) -> [Type-14 Intergrated Neural Core VI](REQUIRED_COMPUTER_BIO_CHARGE_6_L.md) (`REQUIRED_COMPUTER_BIO_CHARGE_6_L`) -> [Type-14 Intergrated Neural Core VII](REQUIRED_COMPUTER_BIO_CHARGE_7_L.md) (`REQUIRED_COMPUTER_BIO_CHARGE_7_L`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

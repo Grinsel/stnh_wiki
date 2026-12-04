@@ -1,0 +1,68 @@
+# Type-20 Full Entangled AI Core VII
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_O`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_O)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_robotic_sniper_7` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 10
+
+Fully enmeshed in the quantum realm, this artificial intelligence reacts in real time to threats or feedback that occur across the ship, able to shunt as and when it is required.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -400
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Full Entanglement Crew AI Network](../tech/tech_physics_11048.md) (`tech_physics_11048`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +267 Alloys
+  - +533 Trained Officers
+- **Upkeep:**
+  - +5.33 Trained Officers
+
+## Modifiers
+
+- **Modifier:**
+  - +48% Weapon Damage
+- **Ship Modifier:**
+  - +12 Accuracy
+  - +12 Tracking
+
+## Upgrade path
+
+- **Upgraded from:** [Type-20 Entangled AI Core VI](REQUIRED_COMPUTER_ROBOTIC_SNIPER_6_O.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_6_O`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

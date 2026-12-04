@@ -1,0 +1,65 @@
+# Type-9 Heavy Tetraburnium-Victurium Hull
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_B_9_I`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_9_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_9_I)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_b_9` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 11
+
+The experimental blend of Tetraburnium-Victurium creates a radically new alloy for the hull and offers increased protection.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Tetraburnium-Victurium Hull](../tech/tech_engineering_victurium_14016.md) (`tech_engineering_victurium_14016`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +108 Alloys
+  - +87 Magnesite
+- **Upkeep:**
+  - +2.16 Alloys
+
+## Modifiers
+
+- **Modifier:**
+  - +2880 Armor
+
+## Upgrade path
+
+- **Upgraded from:** [Type-9 Heavy Kelindide-Tetraburnium Hull](REQUIRED_HULL_B_8_I.md) (`REQUIRED_HULL_B_8_I`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

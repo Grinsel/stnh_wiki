@@ -1,0 +1,299 @@
+# STH_technology.5000
+
+- **Type:** Event
+- **ID:** `STH_technology.5000`
+- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.5000](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.5000)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_technology` (faction: generic, category: misc, 97 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_technology_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Global flag *"STH_canon_mode_on"* is set OR Global flag *"sth_tech_slowdown_on"* is set
+- Is Tng Era: **no**
+- Is AI-controlled
+- Country flag *"romulan_star_empire"* is set OR Country flag *"klingon_empire"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"terran_empire"* is set OR Country flag *"confederacy_of_earth"* is set
+- **Not:** Country flag *"ship_tech_canon_assist_cooldown"* is set
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Country flag *"romulan_star_empire"* is set
+  - **Not:** Country flag *"ship_tech_canon_assist_tos"* is set
+  - Years passed: at least 116
+  - **None of these:**
+    - Has researched **Advanced Starbird Prototype**
+    - Has researched **Advanced Warbird Prototype**
+    - Has researched **Praetor Class Battleship**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Rea Class Bird-of-Prey
+  - **Give Technology:**
+    - Tech: Interceptor Blueprints
+  - **Give Technology:**
+    - Tech: Starbird Blueprints
+  - **Give Technology:**
+    - Tech: Advanced Starbird Prototype
+  - **Give Technology:**
+    - Tech: Advanced Warbird Prototype
+  - **Give Technology:**
+    - Tech: Praetor Class Battleship
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (10 years)
+  - Set country flag *"ship_tech_canon_assist_tos"*
+- **If the following is true:**
+  - Country flag *"romulan_star_empire"* is set
+  - **Not:** Country flag *"ship_tech_canon_assist_tng"* is set
+  - Years passed: at least 211
+  - **None of these:**
+    - Has researched **Heavy Bird-of-Prey Design**
+    - Has researched **Battleship Blueprints**
+    - Has researched **Advanced Romulan Ship Design**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Heavy Bird-of-Prey Design
+  - **Give Technology:**
+    - Tech: Battleship Blueprints
+  - **Give Technology:**
+    - Tech: Advanced Romulan Ship Design
+  - **Give Technology:**
+    - Tech: The D'Deridex Project
+  - Set country flag *"ship_tech_canon_assist_tng"*
+- **If the following is true:**
+  - Country flag *"romulan_star_empire"* is set
+  - **Not:** Country flag *"ship_tech_canon_assist_nem"* is set
+  - Years passed: at least 220
+  - **None of these:**
+    - Has researched **The Sword and the Scimitar**
+    - Has researched **Reman Design Principles Incorporation**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: The Sword and the Scimitar
+  - **Give Technology:**
+    - Tech: Reman Design Principles Incorporation
+  - Set country flag *"ship_tech_canon_assist_nem"*
+- **If the following is true:**
+  - Country flag *"klingon_empire"* is set
+  - **Not:** Country flag *"ship_tech_canon_assist_tos"* is set
+  - Years passed: at least 116
+  - **None of these:**
+    - Has researched **Borghel-Class Bird-of-Prey**
+    - Has researched **Advanced B-Series Bird-of-Prey**
+    - Has researched **Next Generation Rapid Deployment Gunboat**
+    - Has researched **Raptor Blueprints**
+    - Has researched **The D5 Project**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Borghel-Class Bird-of-Prey
+  - **Give Technology:**
+    - Tech: Advanced B-Series Bird-of-Prey
+  - **Give Technology:**
+    - Tech: Next Generation Rapid Deployment Gunboat
+  - **Give Technology:**
+    - Tech: Raptor Blueprints
+  - **Give Technology:**
+    - Tech: The D5 Project
+  - **Give Technology:**
+    - Tech: Raider Blueprints
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (10 years)
+  - Set country flag *"ship_tech_canon_assist_tos"*
+- **If the following is true:**
+  - Country flag *"klingon_empire"* is set
+  - **Not:** Country flag *"ship_tech_canon_assist_tmp"* is set
+  - Years passed: at least 135
+  - **None of these:**
+    - Has researched **Battlecruiser Blueprints**
+    - Has researched **Advanced Battlecruiser Prototype**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Battlecruiser Blueprints
+  - **Give Technology:**
+    - Tech: Advanced Battlecruiser Prototype
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (10 years)
+  - Set country flag *"ship_tech_canon_assist_tmp"*
+- **If the following is true:**
+  - Country flag *"klingon_empire"* is set
+  - **Not:** Country flag *"ship_tech_canon_assist_tng"* is set
+  - Years passed: at least 211
+  - **None of these:**
+    - Has researched **Warship Blueprints**
+    - Has researched **The Vor'Cha Project**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Warship Blueprints
+  - **Give Technology:**
+    - Tech: The Vor'Cha Project
+  - Set country flag *"ship_tech_canon_assist_tng"*
+- **If the following is true:**
+  - Country flag *"klingon_empire"* is set
+  - **Not:** Country flag *"ship_tech_canon_assist_nem"* is set
+  - Years passed: at least 220
+  - **None of these:**
+    - Has researched **The Negh'Var Project**
+    - Has researched **Fist of Kahless**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: The Negh'Var Project
+  - **Give Technology:**
+    - Tech: Fist of Kahless
+  - Set country flag *"ship_tech_canon_assist_nem"*
+- **If the following is true:**
+  - Is Earth Or Ufp Story Empire: **yes**
+  - **Not:** Country flag *"ship_tech_canon_assist_tos"* is set
+  - Years passed: at least 116
+  - **None of these:**
+    - Has researched **Advanced Cruiser Blueprints**
+    - Has researched **Ares Project**
+    - Has researched **Multi-Mission Cruiser Advanced Prototype**
+    - Has researched **Heavy Cruiser Blueprints**
+    - Has researched **Proxima Class Experimental Battleship**
+    - Has researched **Age of Discovery**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Advanced Cruiser Blueprints
+  - **Give Technology:**
+    - Tech: Ares Project
+  - **Give Technology:**
+    - Tech: Multi-Mission Cruiser Advanced Prototype
+  - **Give Technology:**
+    - Tech: Heavy Cruiser Blueprints
+  - **Give Technology:**
+    - Tech: Proxima Class Experimental Battleship
+  - **Give Technology:**
+    - Tech: Age of Discovery
+  - **Give Technology:**
+    - Tech: Light Cruiser Advanced Prototype
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (10 years)
+  - Set country flag *"ship_tech_canon_assist_tos"*
+- **If the following is true:**
+  - Is Earth Or Ufp Story Empire: **yes**
+  - **Not:** Country flag *"ship_tech_canon_assist_tmp"* is set
+  - Years passed: at least 137
+  - **None of these:**
+    - Has researched **Third Generation Starship Technologies**
+    - Has researched **The Grand Experiment**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Battlecruiser Blueprints
+  - **Give Technology:**
+    - Tech: The Grand Experiment
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (10 years)
+  - Set country flag *"ship_tech_canon_assist_tmp"*
+- **If the following is true:**
+  - Is Earth Or Ufp Story Empire: **yes**
+  - **Not:** Country flag *"ship_tech_canon_assist_lost"* is set
+  - Years passed: at least 159
+  - **None of these:**
+    - Has researched **Exploration Cruiser Blueprints**
+    - Has researched **Civilian Ships Retooling**
+    - Has researched **Third Generation Starship Technologies**
+    - Has researched **Krause Inspired Design Aesthetics**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Exploration Cruiser Blueprints
+  - **Give Technology:**
+    - Tech: Civilian Ships Retooling
+  - **Give Technology:**
+    - Tech: Third Generation Starship Technologies
+  - **Give Technology:**
+    - Tech: Krause Inspired Design Aesthetics
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (10 years)
+  - Set country flag *"ship_tech_canon_assist_lost"*
+- **If the following is true:**
+  - Is Earth Or Ufp Story Empire: **yes**
+  - **Not:** Country flag *"ship_tech_canon_assist_tng1"* is set
+  - Years passed: at least 209
+  - **None of these:**
+    - Has researched **The Galaxy Project**
+    - Has researched **Galaxy Project Design Principles**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: The Galaxy Project
+  - **Give Technology:**
+    - Tech: Galaxy Project Design Principles
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (5 years)
+  - Set country flag *"ship_tech_canon_assist_tng1"*
+- **If the following is true:**
+  - Is Earth Or Ufp Story Empire: **yes**
+  - **Not:** Country flag *"ship_tech_canon_assist_tng2"* is set
+  - Years passed: at least 215
+  - **None of these:**
+    - Has researched **The Galaxy Project**
+    - Has researched **Civilian Industries**
+    - Has researched **Heavy Escort Blueprints**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: The Galaxy Project
+  - **Give Technology:**
+    - Tech: Civilian Industries
+  - **Give Technology:**
+    - Tech: Heavy Escort Blueprints
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (5 years)
+  - Set country flag *"ship_tech_canon_assist_tng2"*
+- **If the following is true:**
+  - Is Earth Or Ufp Story Empire: **yes**
+  - **Not:** Country flag *"ship_tech_canon_assist_nem"* is set
+  - Years passed: at least 220
+  - **None of these:**
+    - Has researched **Streamlined Hull Design**
+    - Has researched **Small Starship Retooling Phase**
+    - Has researched **Fist of Kahless**
+    - Has researched **Future-Tech Overhaul**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Streamlined Hull Design
+  - **Give Technology:**
+    - Tech: Small Starship Retooling Phase
+  - **Give Technology:**
+    - Tech: Future-Tech Overhaul
+  - Set country flag *"ship_tech_canon_assist_nem"*
+  - Set country flag *"ship_tech_canon_assist_cooldown"* (5 years)
+- **If the following is true:**
+  - Is Earth Or Ufp Story Empire: **yes**
+  - **Not:** Country flag *"ship_tech_canon_assist_pic"* is set
+  - Years passed: at least 230
+  - **None of these:**
+    - Has researched **Future-Tech Overhaul**
+    - Has researched **Advanced Heavy Escort Prototype**
+    - Has researched **Century Class Advanced Explorer**
+    - Has researched **Future-Tech Overhaul**
+    - Has researched **Long Range Slipstream Prototype**
+    - Has researched **Future-Tech Starship Design**
+- **Then do:**
+  - **Give Technology:**
+    - Tech: Future-Tech Overhaul
+  - **Give Technology:**
+    - Tech: Advanced Heavy Escort Prototype
+  - **Give Technology:**
+    - Tech: Century Class Advanced Explorer
+  - **Give Technology:**
+    - Tech: Long Range Slipstream Prototype
+  - **Give Technology:**
+    - Tech: Future-Tech Starship Design
+  - Set country flag *"ship_tech_canon_assist_pic"*
+  - Set country flag *"ship_tech_canon_assist_cooldown"*
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_five_year_pulse_country`
+
+## Flags set by this event
+
+`ship_tech_canon_assist_cooldown`, `ship_tech_canon_assist_lost`, `ship_tech_canon_assist_nem`, `ship_tech_canon_assist_pic`, `ship_tech_canon_assist_tmp`, `ship_tech_canon_assist_tng`, `ship_tech_canon_assist_tng1`, `ship_tech_canon_assist_tng2`, `ship_tech_canon_assist_tos`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

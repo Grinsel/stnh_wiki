@@ -1,0 +1,49 @@
+# dyson_sphere_3
+
+- **Type:** Megastructure
+- **ID:** `dyson_sphere_3`
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=dyson_sphere_3](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=dyson_sphere_3)
+
+Note: the game's localisation gives this entry the name `%N/C%` (a placeholder or text filled in by the game at runtime), which the interactive wiki shows as is; this page uses the ID as its title.
+
+## Stats
+
+- **Origin:** Vanilla Stellaris definition (hidden on the wiki page unless "Show unused" is on)
+- **Build Time:** 3600 days
+- **Entity:** `dyson_sphere_phase_03_entity`
+- **Construction entity:** `dyson_sphere_part_2_entity`
+- **Upgrade From:** none in the data
+- **Portrait:** `GFX_megastructure_construction_background`
+- **File:** `01_dyson_sphere.txt`
+
+## Prerequisites (1)
+
+Technologies required:
+
+- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+
+## Resources (cost, upkeep, production)
+
+- Category: Megastructures
+- **Cost:**
+  - +10000 Alloys
+- **Produces:**
+  - +2000 Energy Credits
+
+## On Build Complete (what happens when finished)
+
+- **Every System Planet:**
+  - **Where:**
+    - Has active modifier **Terraforming Candidate**
+  - Remove modifier **"Terraforming Candidate"**
+
+## Upgrade chain and stages
+
+The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
+
+- Same series (`dyson_sphere_N`, usually the construction stages in order): [Dyson Sphere Site](dyson_sphere_0.md) (`dyson_sphere_0`) -> [`dyson_sphere_1`](dyson_sphere_1.md) -> [`dyson_sphere_2`](dyson_sphere_2.md) -> **this entry** (`dyson_sphere_3`) -> [`dyson_sphere_4`](dyson_sphere_4.md) -> [`dyson_sphere_5`](dyson_sphere_5.md)
+
+---
+
+[Megastructures index](index.md) | [All areas](../index.md)

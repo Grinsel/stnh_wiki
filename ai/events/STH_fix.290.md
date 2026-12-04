@@ -1,0 +1,34 @@
+# STH_fix.290
+
+- **Type:** Event
+- **ID:** `STH_fix.290`
+- **Listed in:** [Events > STH_fix](groups/sth-fix.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.290](https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.290)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_fix` (faction: generic, category: misc, 241 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_fixes.txt`
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Pick a random owned leader:**
+  - **Where:**
+    - Leader flag *"saavik"* is set
+  - Set leader flag *"scientist"*
+  - Change Leader Class: Legendary Leader
+
+## Flags set by this event
+
+`scientist`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

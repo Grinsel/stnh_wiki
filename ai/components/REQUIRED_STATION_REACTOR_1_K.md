@@ -1,0 +1,64 @@
+# Type-12 Central Fusion Power Core
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_STATION_REACTOR_1_K`
+- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](groups/utility.small.component-set-required-station-reactor.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_1_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_1_K)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_station_reactor`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_station_reactor_1` (frame 1)
+- **File:** `STH_power_components.txt`
+
+## Description
+
+Station Reactor
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Reactor Core Output: 6 Petawatts
+
+Stations need lots of power to be able to function in deep space. With our understanding of fission we have come up with a reactor that is nuclear in nature that will power our stations.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** 3179
+
+## Prerequisites
+
+None (no technology required).
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +399 Alloys
+- **Upkeep:**
+  - +2 Alloys
+  - +7.98 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +50% Weapon Damage
+
+## Upgrade path
+
+- **Upgrades to:** [Type-12 Electrostatic Fusion Power Core](REQUIRED_STATION_REACTOR_2_K.md) (`REQUIRED_STATION_REACTOR_2_K`)
+- **Upgrade path from here:** Type-12 Central Fusion Power Core -> [Type-12 Electrostatic Fusion Power Core](REQUIRED_STATION_REACTOR_2_K.md) (`REQUIRED_STATION_REACTOR_2_K`) -> [Type-12 Carbon Reaction Fusion Power Core](REQUIRED_STATION_REACTOR_3_K.md) (`REQUIRED_STATION_REACTOR_3_K`) -> [Type-12 Deuterium Fusion Power Core](REQUIRED_STATION_REACTOR_4_K.md) (`REQUIRED_STATION_REACTOR_4_K`) -> [Type-12 Fusion Array Power Core](REQUIRED_STATION_REACTOR_5_K.md) (`REQUIRED_STATION_REACTOR_5_K`)
+
+## Same component set
+
+112 other components belong to set `required_station_reactor` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

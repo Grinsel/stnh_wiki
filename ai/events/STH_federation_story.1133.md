@@ -1,0 +1,73 @@
+# Soul of Alar
+
+- **Type:** Event
+- **ID:** `STH_federation_story.1133`
+- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1133](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1133)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_federation_story` (faction: federation, category: story, 217 events)
+- **Title:** Soul of Alar (text key `STH_federation_story.1133.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_skorrJihad6` ([image](https://www.stnewhorizons.org/pictures/skorrJihad6.webp))
+- **Source file:** `STH_federation_story_events.txt`
+
+## Description
+
+\[skorr_jihad_leader.GetName\] opens the control panel and scatters a dozen components of alien design across the dark floor.
+
+'Perhaps a quantum alignment coupler could work to trigger the unlock mechanism,' TChar says.
+
+Ignoring the advice, \[skorr_jihad_leader.GetName\] opens the casing of \[skorr_jihad_leader.GetHerHis\] communicator and uses the phase inducer coil within to bridge several of the panel's components.
+
+In minutes the control panel is reassembled and the room is illuminated by bright green lights. The door opens.
+
+## Options (1)
+
+1. Proceed.
+
+## Option 1 of 1: Proceed.
+
+Button text key: `STH_federation_story.1133.a`
+
+### Effects
+
+- ***Behind the scenes:***
+  - Trigger event [STH_federation_story.1135](STH_federation_story.1135.md)
+
+### Triggers events
+
+- [Soul of Alar](STH_federation_story.1135.md) (`STH_federation_story.1135`)
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Soul of Alar](STH_federation_story.1130.md) (`STH_federation_story.1130`) - via option 3 "Use \[skorr_jihad_leader.GetName\] to open the door."
+
+## Triggers (1)
+
+Events this event fires:
+
+- [Soul of Alar](STH_federation_story.1135.md) (`STH_federation_story.1135`) - from option 1
+
+## Event Chain
+
+Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 5.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`)
+- depth 1: [Soul of Alar](STH_federation_story.1101.md) (`STH_federation_story.1101`)
+- depth 2: [TChar's Jihad](STH_federation_story.1144.md) (`STH_federation_story.1144`)
+- depth 3: [Soul of Alar](STH_federation_story.1134.md) (`STH_federation_story.1134`)
+- depth 4: [Soul of Alar](STH_federation_story.1130.md) (`STH_federation_story.1130`)
+- depth 5: [Soul of Alar](STH_federation_story.1133.md) (`STH_federation_story.1133`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

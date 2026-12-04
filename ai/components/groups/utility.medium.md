@@ -1,0 +1,201 @@
+# Ship components > Utility > Medium
+
+193 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Utility](utility.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Aceton Assimilator](../required_aura_cruiser_aceton_1.md) - `required_aura_cruiser_aceton_1` - Utility, Medium, Tech: 1
+- [Advanced Fusion Reactor](../UTILITY_REACTOR_4_MEDIUM.md) - `UTILITY_REACTOR_4_MEDIUM` - Utility, Medium, Tech: 1
+- [Advanced Suppression Node](../utility_undine_tactical_2.md) - `utility_undine_tactical_2` - Utility, Medium, Tech: 1
+- [Alpha Hunting Party](../required_aura_cruiser_hirogen_marines_3.md) - `required_aura_cruiser_hirogen_marines_3` - Utility, Medium, Tech: 1
+- [Anti-Viral Defences](../required_aura_cruiser_defense.md) - `required_aura_cruiser_defense` - Utility, Medium, Tech: 1
+- [Atomic Disruption Field](../utility_medium_disruptor_3.md) - `utility_medium_disruptor_3` - Utility, Medium, Tech: 1
+- [Battle Bridge](../required_aura_battleship_bridge_1.md) - `required_aura_battleship_bridge_1` - Utility, Medium
+- [Beta Hunting Party](../required_aura_cruiser_hirogen_marines_2.md) - `required_aura_cruiser_hirogen_marines_2` - Utility, Medium, Tech: 1
+- [Boarding Party Detachment](../required_aura_cruiser_marines_1.md) - `required_aura_cruiser_marines_1` - Utility, Medium, Tech: 1
+- [Boarding Party Detachment II](../required_aura_cruiser_marines_2.md) - `required_aura_cruiser_marines_2` - Utility, Medium, Tech: 1
+- [Borg Coherent Cutting Beam](../required_aura_battleship_borg_tractor_3.md) - `required_aura_battleship_borg_tractor_3` - Utility, Medium, Tech: 1
+- [Borg Coherent Cutting Beam](../required_aura_cruiser_borg_tractor_3.md) - `required_aura_cruiser_borg_tractor_3` - Utility, Medium, Tech: 1
+- [Borg Coherent Cutting Beam](../required_aura_destroyer_borg_tractor_3.md) - `required_aura_destroyer_borg_tractor_3` - Utility, Medium, Tech: 1
+- [Borg Cutting Beam](../required_aura_battleship_borg_tractor_2.md) - `required_aura_battleship_borg_tractor_2` - Utility, Medium, Tech: 1
+- [Borg Cutting Beam](../required_aura_cruiser_borg_tractor_2.md) - `required_aura_cruiser_borg_tractor_2` - Utility, Medium, Tech: 1
+- [Borg Cutting Beam](../required_aura_destroyer_borg_tractor_2.md) - `required_aura_destroyer_borg_tractor_2` - Utility, Medium, Tech: 1
+- [Borg Focused Cutting Beam](../required_aura_battleship_borg_tractor_4.md) - `required_aura_battleship_borg_tractor_4` - Utility, Medium, Tech: 1
+- [Borg Focused Cutting Beam](../required_aura_cruiser_borg_tractor_4.md) - `required_aura_cruiser_borg_tractor_4` - Utility, Medium, Tech: 1
+- [Borg Focused Cutting Beam](../required_aura_destroyer_borg_tractor_4.md) - `required_aura_destroyer_borg_tractor_4` - Utility, Medium, Tech: 1
+- [Borg Tractor Beam](../required_aura_battleship_borg_tractor_1.md) - `required_aura_battleship_borg_tractor_1` - Utility, Medium, Tech: 1
+- [Borg Tractor Beam](../required_aura_cruiser_borg_tractor_1.md) - `required_aura_cruiser_borg_tractor_1` - Utility, Medium, Tech: 1
+- [Borg Tractor Beam](../required_aura_destroyer_borg_tractor_1.md) - `required_aura_destroyer_borg_tractor_1` - Utility, Medium, Tech: 1
+- [Breen Energy Dissipator](../required_aura_battleship_breen_1.md) - `required_aura_battleship_breen_1` - Utility, Medium, Tech: 1
+- [Breen Energy Dissipator](../required_aura_cruiser_breen_1.md) - `required_aura_cruiser_breen_1` - Utility, Medium, Tech: 1
+- [Breen Energy Dissipator](../required_aura_destroyer_breen_1.md) - `required_aura_destroyer_breen_1` - Utility, Medium, Tech: 1
+- [Carbon Reaction Fusion Reactor](../UTILITY_REACTOR_3_MEDIUM.md) - `UTILITY_REACTOR_3_MEDIUM` - Utility, Medium, Tech: 1
+- [Chroniton Reactor](../UTILITY_REACTOR_7_MEDIUM.md) - `UTILITY_REACTOR_7_MEDIUM` - Utility, Medium, Tech: 1
+- [Comatizer Mk. III Assimilator](../required_aura_cruiser_aceton_3.md) - `required_aura_cruiser_aceton_3` - Utility, Medium, Tech: 1
+- [Drydock](../STARBASE_AURA_DRYDOCK.md) - `STARBASE_AURA_DRYDOCK` - Utility, Medium
+- [Drydock Repair Facilities](../required_aura_drydock_repair_1.md) - `required_aura_drydock_repair_1` - Utility, Medium
+- [ECM Jammer](../STARBASE_AURA_JAMMER.md) - `STARBASE_AURA_JAMMER` - Utility, Medium
+- [Electronic Countermeasures](../required_aura_cruiser_jammer_1.md) - `required_aura_cruiser_jammer_1` - Utility, Medium
+- [Enhanced Energy Dissipator II](../required_aura_battleship_breen_2.md) - `required_aura_battleship_breen_2` - Utility, Medium, Tech: 1
+- [Enhanced Energy Dissipator II](../required_aura_cruiser_breen_2.md) - `required_aura_cruiser_breen_2` - Utility, Medium, Tech: 1
+- [Enhanced Energy Dissipator II](../required_aura_destroyer_breen_2.md) - `required_aura_destroyer_breen_2` - Utility, Medium, Tech: 1
+- [Enhanced Energy Dissipator III](../required_aura_battleship_breen_3.md) - `required_aura_battleship_breen_3` - Utility, Medium, Tech: 1
+- [Enhanced Energy Dissipator III](../required_aura_cruiser_breen_3.md) - `required_aura_cruiser_breen_3` - Utility, Medium, Tech: 1
+- [Enhanced Energy Dissipator III](../required_aura_destroyer_breen_3.md) - `required_aura_destroyer_breen_3` - Utility, Medium, Tech: 1
+- [Enigmatic Disruption Field](../ENIGMATIC_DISRUPTION_FIELD.md) - `ENIGMATIC_DISRUPTION_FIELD` - Utility, Medium
+- [EPS Conduit](../utility_medium_borg_eps_1.md) - `utility_medium_borg_eps_1` - Utility, Medium, Tech: 1
+- [EPS Conduit](../utility_medium_eps_1.md) - `utility_medium_eps_1` - Utility, Medium, Tech: 1
+- [EPS Manifold](../utility_medium_borg_eps_2.md) - `utility_medium_borg_eps_2` - Utility, Medium, Tech: 1
+- [EPS Manifold](../utility_medium_eps_2.md) - `utility_medium_eps_2` - Utility, Medium, Tech: 1
+- [EPS Matrix](../utility_medium_borg_eps_4.md) - `utility_medium_borg_eps_4` - Utility, Medium, Tech: 1
+- [EPS Matrix](../utility_medium_eps_4.md) - `utility_medium_eps_4` - Utility, Medium, Tech: 1
+- [EPS Relay](../utility_medium_borg_eps_3.md) - `utility_medium_borg_eps_3` - Utility, Medium, Tech: 1
+- [EPS Relay](../utility_medium_eps_3.md) - `utility_medium_eps_3` - Utility, Medium, Tech: 1
+- [Exotic Matter Torpedo](../required_aura_battleship_disrupt.md) - `required_aura_battleship_disrupt` - Utility, Medium, Tech: 1
+- [Extended Shield](../required_aura_battleship_shield_1.md) - `required_aura_battleship_shield_1` - Utility, Medium, Tech: 1
+- [Fast-Rotating Extended Shields](../required_aura_battleship_shield_3.md) - `required_aura_battleship_shield_3` - Utility, Medium, Tech: 1
+- [Field Burst Pattern](../utility_medium_scatter_2.md) - `utility_medium_scatter_2` - Utility, Medium, Tech: 1
+- [Field Repair Depot](../required_aura_battleship_repair_1.md) - `required_aura_battleship_repair_1` - Utility, Medium, Tech: 1
+- [Fleet Battle Bridge](../required_aura_battleship_bridge_2.md) - `required_aura_battleship_bridge_2` - Utility, Medium, Tech: 1
+- [Fluidic Amplification Reactor](../UTILITY_REACTOR_UNDINE_2_MEDIUM.md) - `UTILITY_REACTOR_UNDINE_2_MEDIUM` - Utility, Medium, Tech: 1
+- [Fluidic Bio Reactor](../UTILITY_REACTOR_UNDINE_3_MEDIUM.md) - `UTILITY_REACTOR_UNDINE_3_MEDIUM` - Utility, Medium, Tech: 1
+- [Fluidic Generator](../UTILITY_REACTOR_UNDINE_1_MEDIUM.md) - `UTILITY_REACTOR_UNDINE_1_MEDIUM` - Utility, Medium, Tech: 1
+- [Fusion Reactor](../UTILITY_REACTOR_2_MEDIUM.md) - `UTILITY_REACTOR_2_MEDIUM` - Utility, Medium, Tech: 1
+- [Fusion Reactor Array](../UTILITY_REACTOR_5_MEDIUM.md) - `UTILITY_REACTOR_5_MEDIUM` - Utility, Medium, Tech: 1
+- [Gorn Jammer](../STARBASE_AURA_GORN_JAMMER.md) - `STARBASE_AURA_GORN_JAMMER` - Utility, Medium
+- [Gorn Mk. II Optical Jammer](../required_aura_battleship_gorn_jammer_1.md) - `required_aura_battleship_gorn_jammer_1` - Utility, Medium, Tech: 1
+- [Gorn Mk. II Optical Jammer](../required_aura_cruiser_gorn_jammer_1.md) - `required_aura_cruiser_gorn_jammer_1` - Utility, Medium, Tech: 1
+- [Gorn Mk. II Optical Jammer](../required_aura_destroyer_gorn_jammer_1.md) - `required_aura_destroyer_gorn_jammer_1` - Utility, Medium, Tech: 1
+- [Gorn Mk. III Gravimetric Jammer](../required_aura_battleship_gorn_jammer_2.md) - `required_aura_battleship_gorn_jammer_2` - Utility, Medium, Tech: 1
+- [Gorn Mk. III Gravimetric Jammer](../required_aura_cruiser_gorn_jammer_2.md) - `required_aura_cruiser_gorn_jammer_2` - Utility, Medium, Tech: 1
+- [Gorn Mk. III Gravimetric Jammer](../required_aura_destroyer_gorn_jammer_2.md) - `required_aura_destroyer_gorn_jammer_2` - Utility, Medium, Tech: 1
+- [Gorn Mk. IV Subspace Jammer](../required_aura_battleship_gorn_jammer_3.md) - `required_aura_battleship_gorn_jammer_3` - Utility, Medium, Tech: 1
+- [Gorn Mk. IV Subspace Jammer](../required_aura_cruiser_gorn_jammer_3.md) - `required_aura_cruiser_gorn_jammer_3` - Utility, Medium, Tech: 1
+- [Gorn Mk. IV Subspace Jammer](../required_aura_destroyer_gorn_jammer_3.md) - `required_aura_destroyer_gorn_jammer_3` - Utility, Medium, Tech: 1
+- [Gorn Mk. V Holographic Spoofing Jammer](../required_aura_battleship_gorn_jammer_4.md) - `required_aura_battleship_gorn_jammer_4` - Utility, Medium, Tech: 1
+- [Gorn Mk. V Holographic Spoofing Jammer](../required_aura_cruiser_gorn_jammer_4.md) - `required_aura_cruiser_gorn_jammer_4` - Utility, Medium, Tech: 1
+- [Gorn Mk. V Holographic Spoofing Jammer](../required_aura_destroyer_gorn_jammer_4.md) - `required_aura_destroyer_gorn_jammer_4` - Utility, Medium, Tech: 1
+- [Grappler](../required_aura_destroyer_tractor_1.md) - `required_aura_destroyer_tractor_1` - Utility, Medium
+- [Gravimetric Countermeasures](../required_aura_cruiser_jammer_2.md) - `required_aura_cruiser_jammer_2` - Utility, Medium, Tech: 1
+- [Gravitic Sensors](../SENSOR_2.md) - `SENSOR_2` - Utility, Medium
+- [Hirogen Hunting Party](../required_aura_cruiser_hirogen_marines_1.md) - `required_aura_cruiser_hirogen_marines_1` - Utility, Medium, Tech: 1
+- [Holographic Battle Bridge](../required_aura_battleship_bridge_3.md) - `required_aura_battleship_bridge_3` - Utility, Medium, Tech: 1
+- [Holographic Ship Projector](../required_aura_battleship_holographic.md) - `required_aura_battleship_holographic` - Utility, Medium, Tech: 1
+- [Hyper-Spatial Energy Dissipator](../required_aura_battleship_breen_4.md) - `required_aura_battleship_breen_4` - Utility, Medium, Tech: 1
+- [Hyper-Spatial Energy Dissipator](../required_aura_cruiser_breen_4.md) - `required_aura_cruiser_breen_4` - Utility, Medium, Tech: 1
+- [Hyper-Spatial Energy Dissipator](../required_aura_destroyer_breen_4.md) - `required_aura_destroyer_breen_4` - Utility, Medium, Tech: 1
+- [Inertia Nullifier](../required_aura_destroyer_defense.md) - `required_aura_destroyer_defense` - Utility, Medium, Tech: 1
+- [Inverted Plasmadyne Relay](../utility_medium_plasmadyne_4.md) - `utility_medium_plasmadyne_4` - Utility, Medium, Tech: 1
+- [Isolytic Subspace Weapon](../required_aura_destroyer_inhibitor_2.md) - `required_aura_destroyer_inhibitor_2` - Utility, Medium, Tech: 1
+- [Jem'Hadar Boarding Force](../required_aura_cruiser_dominion_marines_1.md) - `required_aura_cruiser_dominion_marines_1` - Utility, Medium, Tech: 1
+- [Jem'Hadar Boarding Force II](../required_aura_cruiser_dominion_marines_2.md) - `required_aura_cruiser_dominion_marines_2` - Utility, Medium, Tech: 1
+- [Kessok Solar Reactor](../UTILITY_REACTOR_SOLAR_MEDIUM.md) - `UTILITY_REACTOR_SOLAR_MEDIUM` - Utility, Medium, Tech: 1
+- [Loaned Romulan Cloaking Device](../required_aura_loaned_cloak.md) - `required_aura_loaned_cloak` - Utility, Medium, Tech: 1
+- [Main Command Hub](../STARBASE_AURA_COMMAND.md) - `STARBASE_AURA_COMMAND` - Utility, Medium
+- [Main Plasmadyne Relay](../utility_medium_plasmadyne_2.md) - `utility_medium_plasmadyne_2` - Utility, Medium, Tech: 1
+- [Medium Advanced Shields](../MEDIUM_SHIELD_4.md) - `MEDIUM_SHIELD_4` - Utility, Medium
+- [Medium Ceramo-Metal Armor](../MEDIUM_ARMOR_2.md) - `MEDIUM_ARMOR_2` - Utility, Medium
+- [Medium Crystal-Forged Plating](../MEDIUM_CRYSTAL_ARMOR_2.md) - `MEDIUM_CRYSTAL_ARMOR_2` - Utility, Medium
+- [Medium Crystal-Infused Plating](../MEDIUM_CRYSTAL_ARMOR_1.md) - `MEDIUM_CRYSTAL_ARMOR_1` - Utility, Medium
+- [Medium Dark Matter Deflectors](../MEDIUM_DARK_MATTER_DEFLECTOR.md) - `MEDIUM_DARK_MATTER_DEFLECTOR` - Utility, Medium
+- [Medium Deflectors](../MEDIUM_SHIELD_1.md) - `MEDIUM_SHIELD_1` - Utility, Medium
+- [Medium Dragonscale Armor](../MEDIUM_DRAGON_ARMOR.md) - `MEDIUM_DRAGON_ARMOR` - Utility, Medium
+- [Medium Durasteel Armor](../MEDIUM_ARMOR_4.md) - `MEDIUM_ARMOR_4` - Utility, Medium
+- [Medium Hyper Shields](../MEDIUM_SHIELD_5.md) - `MEDIUM_SHIELD_5` - Utility, Medium
+- [Medium Improved Deflectors](../MEDIUM_SHIELD_2.md) - `MEDIUM_SHIELD_2` - Utility, Medium
+- [Medium Nanocomposite Armor](../MEDIUM_ARMOR_1.md) - `MEDIUM_ARMOR_1` - Utility, Medium
+- [Medium Neutronium Armor](../MEDIUM_ARMOR_5.md) - `MEDIUM_ARMOR_5` - Utility, Medium
+- [Medium Plasteel Armor](../MEDIUM_ARMOR_3.md) - `MEDIUM_ARMOR_3` - Utility, Medium
+- [Medium Psionic Shield](../MEDIUM_PSI_SHIELD.md) - `MEDIUM_PSI_SHIELD` - Utility, Medium
+- [Medium Shields](../MEDIUM_SHIELD_3.md) - `MEDIUM_SHIELD_3` - Utility, Medium
+- [Medium Tiyanki Armor](../MEDIUM_TIYANKI_ARMOR.md) - `MEDIUM_TIYANKI_ARMOR` - Utility, Medium
+- [Mind Merge](../required_aura_cruiser_bio_damage.md) - `required_aura_cruiser_bio_damage` - Utility, Medium, Tech: 1
+- [Mine Sweeper](../required_aura_battleship_sweeper.md) - `required_aura_battleship_sweeper` - Utility, Medium, Tech: 1
+- [Mine Sweeper](../required_aura_cruiser_sweeper.md) - `required_aura_cruiser_sweeper` - Utility, Medium, Tech: 1
+- [Mine Sweeper](../required_aura_destroyer_sweeper.md) - `required_aura_destroyer_sweeper` - Utility, Medium, Tech: 1
+- [Miniaturised Mk. II Assimilator](../required_aura_cruiser_aceton_2.md) - `required_aura_cruiser_aceton_2` - Utility, Medium, Tech: 1
+- [Mobile Repair Depot](../required_aura_battleship_repair_2.md) - `required_aura_battleship_repair_2` - Utility, Medium, Tech: 1
+- [Molecular Disruption Field](../utility_medium_disruptor_2.md) - `utility_medium_disruptor_2` - Utility, Medium, Tech: 1
+- [Mounted Aceton Assimilator](../STARBASE_AURA_DISRUPTION.md) - `STARBASE_AURA_DISRUPTION` - Utility, Medium
+- [Mounted Tractor Beam](../STARBASE_AURA_TRACTOR.md) - `STARBASE_AURA_TRACTOR` - Utility, Medium
+- [Multi-Adaptive Plexus](../required_aura_destroyer_borg_adaptive_0.md) - `required_aura_destroyer_borg_adaptive_0` - Utility, Medium
+- [Multi-Adaptive Plexus I](../required_aura_destroyer_borg_adaptive_1.md) - `required_aura_destroyer_borg_adaptive_1` - Utility, Medium, Tech: 1
+- [Multi-Adaptive Plexus II](../required_aura_destroyer_borg_adaptive_2.md) - `required_aura_destroyer_borg_adaptive_2` - Utility, Medium, Tech: 1
+- [Multi-Adaptive Plexus III](../required_aura_destroyer_borg_adaptive_3.md) - `required_aura_destroyer_borg_adaptive_3` - Utility, Medium, Tech: 1
+- [Multi-Adaptive Plexus IV](../required_aura_destroyer_borg_adaptive_4.md) - `required_aura_destroyer_borg_adaptive_4` - Utility, Medium, Tech: 1
+- [Multiphase Tractor Beam](../required_aura_destroyer_tractor_3.md) - `required_aura_destroyer_tractor_3` - Utility, Medium, Tech: 1
+- [Nanite Projector](../required_aura_battleship_borg_repair_1.md) - `required_aura_battleship_borg_repair_1` - Utility, Medium, Tech: 1
+- [Nanite Projector](../required_aura_cruiser_borg_repair_1.md) - `required_aura_cruiser_borg_repair_1` - Utility, Medium, Tech: 1
+- [Nanite Projector](../required_aura_destroyer_borg_repair_1.md) - `required_aura_destroyer_borg_repair_1` - Utility, Medium, Tech: 1
+- [Nanite Projector II](../required_aura_battleship_borg_repair_2.md) - `required_aura_battleship_borg_repair_2` - Utility, Medium, Tech: 1
+- [Nanite Projector II](../required_aura_cruiser_borg_repair_2.md) - `required_aura_cruiser_borg_repair_2` - Utility, Medium, Tech: 1
+- [Nanite Projector II](../required_aura_destroyer_borg_repair_2.md) - `required_aura_destroyer_borg_repair_2` - Utility, Medium, Tech: 1
+- [Nanite Projector III](../required_aura_battleship_borg_repair_3.md) - `required_aura_battleship_borg_repair_3` - Utility, Medium, Tech: 1
+- [Nanite Projector III](../required_aura_cruiser_borg_repair_3.md) - `required_aura_cruiser_borg_repair_3` - Utility, Medium, Tech: 1
+- [Nanite Projector III](../required_aura_destroyer_borg_repair_3.md) - `required_aura_destroyer_borg_repair_3` - Utility, Medium, Tech: 1
+- [Nanite Projector IV](../required_aura_battleship_borg_repair_4.md) - `required_aura_battleship_borg_repair_4` - Utility, Medium, Tech: 1
+- [Nanite Projector IV](../required_aura_cruiser_borg_repair_4.md) - `required_aura_cruiser_borg_repair_4` - Utility, Medium, Tech: 1
+- [Nanite Projector IV](../required_aura_destroyer_borg_repair_4.md) - `required_aura_destroyer_borg_repair_4` - Utility, Medium, Tech: 1
+- [Nano-Repair Bots Injectors](../required_aura_battleship_repair_3.md) - `required_aura_battleship_repair_3` - Utility, Medium, Tech: 1
+- [No FTL Inhibitor](../EMPTY_FTL_INHIBITOR.md) - `EMPTY_FTL_INHIBITOR` - Utility, Medium
+- [Nuclear Mines](../STARBASE_AURA_MINES_1.md) - `STARBASE_AURA_MINES_1` - Utility, Medium
+- [Nuclear Reactor](../UTILITY_REACTOR_1_MEDIUM.md) - `UTILITY_REACTOR_1_MEDIUM` - Utility, Medium, Tech: 1
+- [Promellian Assimilator](../required_aura_cruiser_aceton_ancient_1.md) - `required_aura_cruiser_aceton_ancient_1` - Utility, Medium, Tech: 1
+- [Psi Projection Generator](../UTILITY_REACTOR_UNDINE_FLUIDIC_MEDIUM.md) - `UTILITY_REACTOR_UNDINE_FLUIDIC_MEDIUM` - Utility, Medium, Tech: 1
+- [Psychic Enhancement](../required_aura_battleship_bio_shield.md) - `required_aura_battleship_bio_shield` - Utility, Medium, Tech: 1
+- [Psychic Suppression](../required_aura_battleship_bio_disrupt.md) - `required_aura_battleship_bio_disrupt` - Utility, Medium, Tech: 1
+- [PXK Pergium Reactor](../UTILITY_REACTOR_PERGIUM_MEDIUM.md) - `UTILITY_REACTOR_PERGIUM_MEDIUM` - Utility, Medium, Tech: 1
+- [Quantum Plasmadyne Relay](../utility_medium_plasmadyne_3.md) - `utility_medium_plasmadyne_3` - Utility, Medium, Tech: 1
+- [Radar System](../SENSOR_1.md) - `SENSOR_1` - Utility, Medium
+- [required_aura_defiant_null](../required_aura_defiant_null.md) - `required_aura_defiant_null` - Utility, Medium
+- [required_aura_destroyer_undine_snare](../required_aura_destroyer_undine_snare.md) - `required_aura_destroyer_undine_snare` - Utility, Medium, Tech: 1
+- [required_defense_null](../required_defense_null.md) - `required_defense_null` - Utility, Medium
+- [Rotating Extended Shield](../required_aura_battleship_shield_2.md) - `required_aura_battleship_shield_2` - Utility, Medium, Tech: 1
+- [Scattershot Pattern](../utility_medium_scatter_3.md) - `utility_medium_scatter_3` - Utility, Medium, Tech: 1
+- [Scimitar Thalaron Reactor](../UTILITY_REACTOR_THALARON_MEDIUM.md) - `UTILITY_REACTOR_THALARON_MEDIUM` - Utility, Medium, Tech: 1
+- [Secondary Plasmadyne Relay](../utility_medium_plasmadyne_1.md) - `utility_medium_plasmadyne_1` - Utility, Medium, Tech: 1
+- [Self-Replicating Mines](../STARBASE_AURA_MINES_2.md) - `STARBASE_AURA_MINES_2` - Utility, Medium
+- [Shroud-Borne Shield Suppression](../SHROUD_SHIELD_SUPPRESSION_FIELD.md) - `SHROUD_SHIELD_SUPPRESSION_FIELD` - Utility, Medium
+- [Sonic Disruption Field](../utility_medium_disruptor_1.md) - `utility_medium_disruptor_1` - Utility, Medium, Tech: 1
+- [Station Command Hub](../SPACE_STATION_COMPONENT_MOBILE_COMMAND_HUB_2.md) - `SPACE_STATION_COMPONENT_MOBILE_COMMAND_HUB_2` - Utility, Medium
+- [Station Repair Bay](../SPACE_STATION_COMPONENT_REPAIR_BAY_1.md) - `SPACE_STATION_COMPONENT_REPAIR_BAY_1` - Utility, Medium
+- [Station Warp Inhibitor](../SPACE_STATION_COMPONENT_WARP_INHIBITOR_3.md) - `SPACE_STATION_COMPONENT_WARP_INHIBITOR_3` - Utility, Medium
+- [Subatomic Disruptor Field](../utility_medium_disruptor_4.md) - `utility_medium_disruptor_4` - Utility, Medium, Tech: 1
+- [Subspace Scatter Pattern](../utility_medium_scatter_4.md) - `utility_medium_scatter_4` - Utility, Medium, Tech: 1
+- [Subspace Sensors](../SENSOR_3.md) - `SENSOR_3` - Utility, Medium
+- [Superior Suppression Node](../utility_undine_tactical_3.md) - `utility_undine_tactical_3` - Utility, Medium, Tech: 1
+- [Suppression Node](../utility_undine_tactical_1.md) - `utility_undine_tactical_1` - Utility, Medium, Tech: 1
+- [Tachyon Sensors](../SENSOR_4.md) - `SENSOR_4` - Utility, Medium
+- [Tactical Station](../utility_medium_tactical_station_1.md) - `utility_medium_tactical_station_1` - Utility, Medium, Tech: 1
+- [Tactical Station II](../utility_medium_tactical_station_2.md) - `utility_medium_tactical_station_2` - Utility, Medium, Tech: 1
+- [Tactical Station III](../utility_medium_tactical_station_3.md) - `utility_medium_tactical_station_3` - Utility, Medium, Tech: 1
+- [Temporal Shockwave Snare](../required_aura_destroyer_inhibitor_3.md) - `required_aura_destroyer_inhibitor_3` - Utility, Medium, Tech: 1
+- [Temporal Tractor Beam](../required_aura_destroyer_tractor_4.md) - `required_aura_destroyer_tractor_4` - Utility, Medium, Tech: 1
+- [The Keening of Whales](../SHIP_AURA_WHALE_PROBE_1.md) - `SHIP_AURA_WHALE_PROBE_1` - Utility, Medium
+- [Thermionic Reactor](../UTILITY_REACTOR_6_MEDIUM.md) - `UTILITY_REACTOR_6_MEDIUM` - Utility, Medium, Tech: 1
+- [Theta Radiation Aura](../THETA_RADIATION_COMPONENT_GENERIC_1.md) - `THETA_RADIATION_COMPONENT_GENERIC_1` - Utility, Medium, Tech: 1
+- [Tholian Superluminal Web Spinner](../required_aura_battleship_web_4.md) - `required_aura_battleship_web_4` - Utility, Medium, Tech: 1
+- [Tholian Superluminal Web Spinner](../required_aura_cruiser_web_4.md) - `required_aura_cruiser_web_4` - Utility, Medium, Tech: 1
+- [Tholian Superluminal Web Spinner](../required_aura_destroyer_web_4.md) - `required_aura_destroyer_web_4` - Utility, Medium, Tech: 1
+- [Tholian Web](../required_aura_battleship_web_1.md) - `required_aura_battleship_web_1` - Utility, Medium, Tech: 1
+- [Tholian Web](../required_aura_cruiser_web_1.md) - `required_aura_cruiser_web_1` - Utility, Medium, Tech: 1
+- [Tholian Web](../required_aura_destroyer_web_1.md) - `required_aura_destroyer_web_1` - Utility, Medium, Tech: 1
+- [Tholian Web Spinner](../required_aura_battleship_web_2.md) - `required_aura_battleship_web_2` - Utility, Medium, Tech: 1
+- [Tholian Web Spinner](../required_aura_cruiser_web_2.md) - `required_aura_cruiser_web_2` - Utility, Medium, Tech: 1
+- [Tholian Web Spinner](../required_aura_destroyer_web_2.md) - `required_aura_destroyer_web_2` - Utility, Medium, Tech: 1
+- [Tholian Web Spinner II](../required_aura_battleship_web_3.md) - `required_aura_battleship_web_3` - Utility, Medium, Tech: 1
+- [Tholian Web Spinner II](../required_aura_cruiser_web_3.md) - `required_aura_cruiser_web_3` - Utility, Medium, Tech: 1
+- [Tholian Web Spinner II](../required_aura_destroyer_web_3.md) - `required_aura_destroyer_web_3` - Utility, Medium, Tech: 1
+- [Tractor Beam](../required_aura_destroyer_tractor_2.md) - `required_aura_destroyer_tractor_2` - Utility, Medium, Tech: 1
+- [Traffic Command](../STARBASE_AURA_TRAFFIC.md) - `STARBASE_AURA_TRAFFIC` - Utility, Medium
+- [Utility Reactor 8 Medium](../UTILITY_REACTOR_8_MEDIUM.md) - `UTILITY_REACTOR_8_MEDIUM` - Utility, Medium, Tech: 1
+- [Utility Reactor 9 Medium](../UTILITY_REACTOR_9_MEDIUM.md) - `UTILITY_REACTOR_9_MEDIUM` - Utility, Medium, Tech: 1
+- [Verteron Countermeasures](../required_aura_cruiser_jammer_3.md) - `required_aura_cruiser_jammer_3` - Utility, Medium, Tech: 1
+- [Warp Inhibitor](../required_aura_destroyer_inhibitor_1.md) - `required_aura_destroyer_inhibitor_1` - Utility, Medium, Tech: 1
+- [Warp Inhibitor](../STARBASE_AURA_INHIBITOR.md) - `STARBASE_AURA_INHIBITOR` - Utility, Medium
+- [Warp Plasma Infused EPS Relay](../utility_medium_borg_eps_5.md) - `utility_medium_borg_eps_5` - Utility, Medium, Tech: 1
+- [Warp Plasma Infused EPS Relay](../utility_medium_eps_5.md) - `utility_medium_eps_5` - Utility, Medium, Tech: 1
+- [Wide-Dispersal Pattern](../utility_medium_scatter_1.md) - `utility_medium_scatter_1` - Utility, Medium, Tech: 1
+- [Zone of Control](../SLOW_AURA_COMPONENT_GENERIC_1.md) - `SLOW_AURA_COMPONENT_GENERIC_1` - Utility, Medium

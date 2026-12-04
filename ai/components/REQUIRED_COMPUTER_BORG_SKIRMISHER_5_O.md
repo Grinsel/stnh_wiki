@@ -1,0 +1,71 @@
+# Type-20 Interlinked Computational Array V
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_BORG_SKIRMISHER_5_O`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_SKIRMISHER_5_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_SKIRMISHER_5_O)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_borg_skirmisher_5` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 7
+
+Theoretical Peak Performance: 7.64 Septillion calculations per second
+
+The main computer core is augmented by a matrix of nanoprocessors embedded throughout its hull. The careful manipulation of nearby EM fields loads instructions into the processors via induction. The tiny EM field generated when processing is used to read the result.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -350
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Nano-Processors Laced Hull Frame](../tech/tech_physics_computing_73.md) (`tech_physics_computing_73`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +932 Trained Officers
+- **Upkeep:**
+  - +4.85 Trained Officers
+
+## Modifiers
+
+- **Modifier:**
+  - +40% Weapon Damage
+- **Ship Modifier:**
+  - +5 Accuracy
+  - +11 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-20 Vinculum Basic](REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O`)
+- **Upgraded from:** [Type-20 Interlinked Computational Array IV](REQUIRED_COMPUTER_BORG_SKIRMISHER_4_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_4_O`)
+- **Upgrade path from here:** Type-20 Interlinked Computational Array V -> [Type-20 Vinculum Basic](REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O`) -> [Type-20 Interlinked Vinculum](REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,322 @@
+# Ship components > Utility > Small > Component set required_computer (part 2 of 3)
+
+314 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Utility > Small > Component set required_computer](utility.small.component-set-required-computer.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Type-2 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_PICKET_4_B.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_4_B` - Utility, Small, Tech: 1
+- [Type-2 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_CHARGE_1_B.md) - `REQUIRED_COMPUTER_BORG_CHARGE_1_B` - Utility, Small, Tech: 1
+- [Type-2 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_PICKET_1_B.md) - `REQUIRED_COMPUTER_BORG_PICKET_1_B` - Utility, Small, Tech: 1
+- [Type-2 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SKIRMISHER_1_B.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_1_B` - Utility, Small, Tech: 1
+- [Type-2 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SNIPER_1_B.md) - `REQUIRED_COMPUTER_BORG_SNIPER_1_B` - Utility, Small, Tech: 1
+- [Type-2 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_5_B.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_5_B` - Utility, Small, Tech: 1
+- [Type-2 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_5_B.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_5_B` - Utility, Small, Tech: 1
+- [Type-2 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_B.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_B` - Utility, Small, Tech: 1
+- [Type-2 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_PICKET_2_B.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_2_B` - Utility, Small, Tech: 1
+- [Type-2 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_4_B.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_4_B` - Utility, Small, Tech: 1
+- [Type-2 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_4_B.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_4_B` - Utility, Small, Tech: 1
+- [Type-2 Neural Core](../REQUIRED_COMPUTER_BIO_CHARGE_1_B.md) - `REQUIRED_COMPUTER_BIO_CHARGE_1_B` - Utility, Small, Tech: 1
+- [Type-2 Neural Core](../REQUIRED_COMPUTER_BIO_PICKET_1_B.md) - `REQUIRED_COMPUTER_BIO_PICKET_1_B` - Utility, Small, Tech: 1
+- [Type-2 Neural Core](../REQUIRED_COMPUTER_BIO_SKIRMISHER_1_B.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_1_B` - Utility, Small, Tech: 1
+- [Type-2 Neural Core](../REQUIRED_COMPUTER_BIO_SNIPER_1_B.md) - `REQUIRED_COMPUTER_BIO_SNIPER_1_B` - Utility, Small, Tech: 1
+- [Type-2 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_6_B.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_6_B` - Utility, Small, Tech: 1
+- [Type-2 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_6_B.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_6_B` - Utility, Small, Tech: 1
+- [Type-2 Optical Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_2_B.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_2_B` - Utility, Small, Tech: 1
+- [Type-2 Optical Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_2_B.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_2_B` - Utility, Small, Tech: 1
+- [Type-2 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_1_B.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_1_B` - Utility, Small, Tech: 1
+- [Type-2 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_1_B.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_1_B` - Utility, Small, Tech: 1
+- [Type-2 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_B.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_B` - Utility, Small, Tech: 1
+- [Type-2 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_1_B.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_1_B` - Utility, Small, Tech: 1
+- [Type-20 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_O` - Utility, Small, Tech: 1
+- [Type-20 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_O` - Utility, Small, Tech: 1
+- [Type-20 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_O` - Utility, Small, Tech: 1
+- [Type-20 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_O` - Utility, Small, Tech: 1
+- [Type-20 Digital Computer](../REQUIRED_COMPUTER_NULL_0_O.md) - `REQUIRED_COMPUTER_NULL_0_O` - Utility, Small
+- [Type-20 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_O.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_O` - Utility, Small, Tech: 1
+- [Type-20 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_SNIPER_7_O.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_7_O` - Utility, Small, Tech: 1
+- [Type-20 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_O` - Utility, Small, Tech: 1
+- [Type-20 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_O` - Utility, Small, Tech: 1
+- [Type-20 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_O.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_O` - Utility, Small, Tech: 1
+- [Type-20 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_3_O.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_3_O` - Utility, Small, Tech: 1
+- [Type-20 Energised Neural Core II](../REQUIRED_COMPUTER_BIO_SKIRMISHER_2_O.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_2_O` - Utility, Small, Tech: 1
+- [Type-20 Energised Neural Core III](../REQUIRED_COMPUTER_BIO_SKIRMISHER_3_O.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_3_O` - Utility, Small, Tech: 1
+- [Type-20 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_O` - Utility, Small, Tech: 1
+- [Type-20 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_6_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_6_O` - Utility, Small, Tech: 1
+- [Type-20 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_O` - Utility, Small, Tech: 1
+- [Type-20 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_O` - Utility, Small, Tech: 1
+- [Type-20 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_O` - Utility, Small, Tech: 1
+- [Type-20 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_4_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_4_O` - Utility, Small, Tech: 1
+- [Type-20 High Frequency Neural Core IV](../REQUIRED_COMPUTER_BIO_SKIRMISHER_4_O.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_4_O` - Utility, Small, Tech: 1
+- [Type-20 Insectoid Hive Interface](../REQUIRED_COMPUTER_XINDI_SNIPER_1_O.md) - `REQUIRED_COMPUTER_XINDI_SNIPER_1_O` - Utility, Small, Tech: 1
+- [Type-20 Intergrated Neural Core VI](../REQUIRED_COMPUTER_BIO_SKIRMISHER_6_O.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_6_O` - Utility, Small, Tech: 1
+- [Type-20 Intergrated Neural Core VII](../REQUIRED_COMPUTER_BIO_SKIRMISHER_7_O.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_7_O` - Utility, Small, Tech: 1
+- [Type-20 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SKIRMISHER_1_O.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_1_O` - Utility, Small, Tech: 1
+- [Type-20 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SNIPER_1_O.md) - `REQUIRED_COMPUTER_BORG_SNIPER_1_O` - Utility, Small, Tech: 1
+- [Type-20 Interlinked Computational Array II](../REQUIRED_COMPUTER_BORG_SKIRMISHER_2_O.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_2_O` - Utility, Small, Tech: 1
+- [Type-20 Interlinked Computational Array III](../REQUIRED_COMPUTER_BORG_SKIRMISHER_3_O.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_3_O` - Utility, Small, Tech: 1
+- [Type-20 Interlinked Computational Array IV](../REQUIRED_COMPUTER_BORG_SKIRMISHER_4_O.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_4_O` - Utility, Small, Tech: 1
+- [Type-20 Interlinked Computational Array V](../REQUIRED_COMPUTER_BORG_SKIRMISHER_5_O.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_5_O` - Utility, Small, Tech: 1
+- [Type-20 Interlinked Vinculum](../REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O` - Utility, Small, Tech: 1
+- [Type-20 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_O.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_O` - Utility, Small, Tech: 1
+- [Type-20 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_5_O.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_5_O` - Utility, Small, Tech: 1
+- [Type-20 Linked Neural Core V](../REQUIRED_COMPUTER_BIO_SKIRMISHER_5_O.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_5_O` - Utility, Small, Tech: 1
+- [Type-20 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_O` - Utility, Small, Tech: 1
+- [Type-20 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_O.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_O` - Utility, Small, Tech: 1
+- [Type-20 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_O.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_O` - Utility, Small, Tech: 1
+- [Type-20 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_4_O.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_4_O` - Utility, Small, Tech: 1
+- [Type-20 Neural Core](../REQUIRED_COMPUTER_BIO_SKIRMISHER_1_O.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_1_O` - Utility, Small, Tech: 1
+- [Type-20 Neural Core](../REQUIRED_COMPUTER_BIO_SNIPER_1_O.md) - `REQUIRED_COMPUTER_BIO_SNIPER_1_O` - Utility, Small, Tech: 1
+- [Type-20 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_O.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_O` - Utility, Small, Tech: 1
+- [Type-20 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_6_O.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_6_O` - Utility, Small, Tech: 1
+- [Type-20 Optical Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O` - Utility, Small, Tech: 1
+- [Type-20 Optical Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_2_O.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_2_O` - Utility, Small, Tech: 1
+- [Type-20 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_O.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_O` - Utility, Small, Tech: 1
+- [Type-20 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_1_O.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_1_O` - Utility, Small, Tech: 1
+- [Type-20 Vinculum Basic](../REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O` - Utility, Small, Tech: 1
+- [Type-3 AI Core](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_C.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_C` - Utility, Small, Tech: 1
+- [Type-3 AI Core](../REQUIRED_COMPUTER_ROBOTIC_PICKET_1_C.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_1_C` - Utility, Small, Tech: 1
+- [Type-3 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_C.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_C` - Utility, Small, Tech: 1
+- [Type-3 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_C.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_C` - Utility, Small, Tech: 1
+- [Type-3 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_PICKET_3_C.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_3_C` - Utility, Small, Tech: 1
+- [Type-3 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_C.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_C` - Utility, Small, Tech: 1
+- [Type-3 Digital Computer](../REQUIRED_COMPUTER_NULL_0_C.md) - `REQUIRED_COMPUTER_NULL_0_C` - Utility, Small
+- [Type-3 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_CHARGE_7_C.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_7_C` - Utility, Small, Tech: 1
+- [Type-3 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_C.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_C` - Utility, Small, Tech: 1
+- [Type-3 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_3_C.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_3_C` - Utility, Small, Tech: 1
+- [Type-3 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_3_C.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_3_C` - Utility, Small, Tech: 1
+- [Type-3 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_C.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_C` - Utility, Small, Tech: 1
+- [Type-3 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_C.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_C` - Utility, Small, Tech: 1
+- [Type-3 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_C.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_C` - Utility, Small, Tech: 1
+- [Type-3 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_C.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_CHARGE_1_C.md) - `REQUIRED_COMPUTER_BORG_CHARGE_1_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_PICKET_1_C.md) - `REQUIRED_COMPUTER_BORG_PICKET_1_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SKIRMISHER_1_C.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_1_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Computational Array II](../REQUIRED_COMPUTER_BORG_CHARGE_2_C.md) - `REQUIRED_COMPUTER_BORG_CHARGE_2_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Computational Array III](../REQUIRED_COMPUTER_BORG_CHARGE_3_C.md) - `REQUIRED_COMPUTER_BORG_CHARGE_3_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Computational Array IV](../REQUIRED_COMPUTER_BORG_CHARGE_4_C.md) - `REQUIRED_COMPUTER_BORG_CHARGE_4_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Computational Array V](../REQUIRED_COMPUTER_BORG_CHARGE_5_C.md) - `REQUIRED_COMPUTER_BORG_CHARGE_5_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Vinculum](../REQUIRED_COMPUTER_BORG_CHARGE_7_C.md) - `REQUIRED_COMPUTER_BORG_CHARGE_7_C` - Utility, Small, Tech: 1
+- [Type-3 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_5_C.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_5_C` - Utility, Small, Tech: 1
+- [Type-3 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_C.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_C` - Utility, Small, Tech: 1
+- [Type-3 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_PICKET_2_C.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_2_C` - Utility, Small, Tech: 1
+- [Type-3 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_C.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_C` - Utility, Small, Tech: 1
+- [Type-3 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_4_C.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_4_C` - Utility, Small, Tech: 1
+- [Type-3 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_4_C.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_4_C` - Utility, Small, Tech: 1
+- [Type-3 Neural Core](../REQUIRED_COMPUTER_BIO_CHARGE_1_C.md) - `REQUIRED_COMPUTER_BIO_CHARGE_1_C` - Utility, Small, Tech: 1
+- [Type-3 Neural Core](../REQUIRED_COMPUTER_BIO_PICKET_1_C.md) - `REQUIRED_COMPUTER_BIO_PICKET_1_C` - Utility, Small, Tech: 1
+- [Type-3 Neural Core](../REQUIRED_COMPUTER_BIO_SKIRMISHER_1_C.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_1_C` - Utility, Small, Tech: 1
+- [Type-3 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_6_C.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_6_C` - Utility, Small, Tech: 1
+- [Type-3 Optical Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_2_C.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_2_C` - Utility, Small, Tech: 1
+- [Type-3 Optical Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_2_C.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_2_C` - Utility, Small, Tech: 1
+- [Type-3 Optical Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_C.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_C` - Utility, Small, Tech: 1
+- [Type-3 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_1_C.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_1_C` - Utility, Small, Tech: 1
+- [Type-3 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_1_C.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_1_C` - Utility, Small, Tech: 1
+- [Type-3 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_C.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_C` - Utility, Small, Tech: 1
+- [Type-3 Vinculum Basic](../REQUIRED_COMPUTER_BORG_CHARGE_6_C.md) - `REQUIRED_COMPUTER_BORG_CHARGE_6_C` - Utility, Small, Tech: 1
+- [Type-4 AI Core](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_D.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_D` - Utility, Small, Tech: 1
+- [Type-4 AI Core](../REQUIRED_COMPUTER_ROBOTIC_PICKET_1_D.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_1_D` - Utility, Small, Tech: 1
+- [Type-4 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_D.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_D` - Utility, Small, Tech: 1
+- [Type-4 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D` - Utility, Small, Tech: 1
+- [Type-4 Digital Computer](../REQUIRED_COMPUTER_NULL_0_D.md) - `REQUIRED_COMPUTER_NULL_0_D` - Utility, Small
+- [Type-4 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_3_D.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_3_D` - Utility, Small, Tech: 1
+- [Type-4 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_3_D.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_3_D` - Utility, Small, Tech: 1
+- [Type-4 Energised Neural Core II](../REQUIRED_COMPUTER_BIO_CHARGE_2_D.md) - `REQUIRED_COMPUTER_BIO_CHARGE_2_D` - Utility, Small, Tech: 1
+- [Type-4 Energised Neural Core III](../REQUIRED_COMPUTER_BIO_CHARGE_3_D.md) - `REQUIRED_COMPUTER_BIO_CHARGE_3_D` - Utility, Small, Tech: 1
+- [Type-4 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_D.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_D` - Utility, Small, Tech: 1
+- [Type-4 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_PICKET_4_D.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_4_D` - Utility, Small, Tech: 1
+- [Type-4 High Frequency Neural Core IV](../REQUIRED_COMPUTER_BIO_CHARGE_4_D.md) - `REQUIRED_COMPUTER_BIO_CHARGE_4_D` - Utility, Small, Tech: 1
+- [Type-4 Intergrated Neural Core VI](../REQUIRED_COMPUTER_BIO_CHARGE_6_D.md) - `REQUIRED_COMPUTER_BIO_CHARGE_6_D` - Utility, Small, Tech: 1
+- [Type-4 Intergrated Neural Core VII](../REQUIRED_COMPUTER_BIO_CHARGE_7_D.md) - `REQUIRED_COMPUTER_BIO_CHARGE_7_D` - Utility, Small, Tech: 1
+- [Type-4 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_CHARGE_1_D.md) - `REQUIRED_COMPUTER_BORG_CHARGE_1_D` - Utility, Small, Tech: 1
+- [Type-4 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_PICKET_1_D.md) - `REQUIRED_COMPUTER_BORG_PICKET_1_D` - Utility, Small, Tech: 1
+- [Type-4 Interlinked Computational Array II](../REQUIRED_COMPUTER_BORG_CHARGE_2_D.md) - `REQUIRED_COMPUTER_BORG_CHARGE_2_D` - Utility, Small, Tech: 1
+- [Type-4 Interlinked Computational Array III](../REQUIRED_COMPUTER_BORG_CHARGE_3_D.md) - `REQUIRED_COMPUTER_BORG_CHARGE_3_D` - Utility, Small, Tech: 1
+- [Type-4 Interlinked Computational Array IV](../REQUIRED_COMPUTER_BORG_CHARGE_4_D.md) - `REQUIRED_COMPUTER_BORG_CHARGE_4_D` - Utility, Small, Tech: 1
+- [Type-4 Interlinked Computational Array V](../REQUIRED_COMPUTER_BORG_CHARGE_5_D.md) - `REQUIRED_COMPUTER_BORG_CHARGE_5_D` - Utility, Small, Tech: 1
+- [Type-4 Interlinked Vinculum](../REQUIRED_COMPUTER_BORG_CHARGE_7_D.md) - `REQUIRED_COMPUTER_BORG_CHARGE_7_D` - Utility, Small, Tech: 1
+- [Type-4 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_5_D.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_5_D` - Utility, Small, Tech: 1
+- [Type-4 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_5_D.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_5_D` - Utility, Small, Tech: 1
+- [Type-4 Linked Neural Core V](../REQUIRED_COMPUTER_BIO_CHARGE_5_D.md) - `REQUIRED_COMPUTER_BIO_CHARGE_5_D` - Utility, Small, Tech: 1
+- [Type-4 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_D.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_D` - Utility, Small, Tech: 1
+- [Type-4 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_PICKET_2_D.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_2_D` - Utility, Small, Tech: 1
+- [Type-4 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_4_D.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_4_D` - Utility, Small, Tech: 1
+- [Type-4 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_4_D.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_4_D` - Utility, Small, Tech: 1
+- [Type-4 Neural Core](../REQUIRED_COMPUTER_BIO_CHARGE_1_D.md) - `REQUIRED_COMPUTER_BIO_CHARGE_1_D` - Utility, Small, Tech: 1
+- [Type-4 Neural Core](../REQUIRED_COMPUTER_BIO_PICKET_1_D.md) - `REQUIRED_COMPUTER_BIO_PICKET_1_D` - Utility, Small, Tech: 1
+- [Type-4 Optical Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_2_D.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_2_D` - Utility, Small, Tech: 1
+- [Type-4 Optical Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_2_D.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_2_D` - Utility, Small, Tech: 1
+- [Type-4 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_1_D.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_1_D` - Utility, Small, Tech: 1
+- [Type-4 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_1_D.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_1_D` - Utility, Small, Tech: 1
+- [Type-4 Vinculum Basic](../REQUIRED_COMPUTER_BORG_CHARGE_6_D.md) - `REQUIRED_COMPUTER_BORG_CHARGE_6_D` - Utility, Small, Tech: 1
+- [Type-5 AI Core](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_E.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_E` - Utility, Small, Tech: 1
+- [Type-5 AI Core](../REQUIRED_COMPUTER_ROBOTIC_PICKET_1_E.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_1_E` - Utility, Small, Tech: 1
+- [Type-5 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_E.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_E` - Utility, Small, Tech: 1
+- [Type-5 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E` - Utility, Small, Tech: 1
+- [Type-5 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_PICKET_3_E.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_3_E` - Utility, Small, Tech: 1
+- [Type-5 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_E.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_E` - Utility, Small, Tech: 1
+- [Type-5 Digital Computer](../REQUIRED_COMPUTER_NULL_0_E.md) - `REQUIRED_COMPUTER_NULL_0_E` - Utility, Small
+- [Type-5 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_CHARGE_7_E.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_7_E` - Utility, Small, Tech: 1
+- [Type-5 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_PICKET_7_E.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_7_E` - Utility, Small, Tech: 1
+- [Type-5 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_E.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_E` - Utility, Small, Tech: 1
+- [Type-5 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_PICKET_5_E.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_5_E` - Utility, Small, Tech: 1
+- [Type-5 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_3_E.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_3_E` - Utility, Small, Tech: 1
+- [Type-5 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_3_E.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_3_E` - Utility, Small, Tech: 1
+- [Type-5 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E` - Utility, Small, Tech: 1
+- [Type-5 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_E.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_E` - Utility, Small, Tech: 1
+- [Type-5 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_PICKET_6_E.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_6_E` - Utility, Small, Tech: 1
+- [Type-5 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_E.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_E` - Utility, Small, Tech: 1
+- [Type-5 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_PICKET_7_E.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_7_E` - Utility, Small, Tech: 1
+- [Type-5 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_E.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_E` - Utility, Small, Tech: 1
+- [Type-5 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_PICKET_4_E.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_4_E` - Utility, Small, Tech: 1
+- [Type-5 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_CHARGE_1_E.md) - `REQUIRED_COMPUTER_BORG_CHARGE_1_E` - Utility, Small, Tech: 1
+- [Type-5 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_PICKET_1_E.md) - `REQUIRED_COMPUTER_BORG_PICKET_1_E` - Utility, Small, Tech: 1
+- [Type-5 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SKIRMISHER_1_E.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_1_E` - Utility, Small, Tech: 1
+- [Type-5 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_5_E.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_5_E` - Utility, Small, Tech: 1
+- [Type-5 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_5_E.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_5_E` - Utility, Small, Tech: 1
+- [Type-5 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_E.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_E` - Utility, Small, Tech: 1
+- [Type-5 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_PICKET_2_E.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_2_E` - Utility, Small, Tech: 1
+- [Type-5 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_E.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_E` - Utility, Small, Tech: 1
+- [Type-5 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_4_E.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_4_E` - Utility, Small, Tech: 1
+- [Type-5 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_4_E.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_4_E` - Utility, Small, Tech: 1
+- [Type-5 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E` - Utility, Small, Tech: 1
+- [Type-5 Neural Core](../REQUIRED_COMPUTER_BIO_CHARGE_1_E.md) - `REQUIRED_COMPUTER_BIO_CHARGE_1_E` - Utility, Small, Tech: 1
+- [Type-5 Neural Core](../REQUIRED_COMPUTER_BIO_PICKET_1_E.md) - `REQUIRED_COMPUTER_BIO_PICKET_1_E` - Utility, Small, Tech: 1
+- [Type-5 Neural Core](../REQUIRED_COMPUTER_BIO_SKIRMISHER_1_E.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_1_E` - Utility, Small, Tech: 1
+- [Type-5 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_6_E.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_6_E` - Utility, Small, Tech: 1
+- [Type-5 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_6_E.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_6_E` - Utility, Small, Tech: 1
+- [Type-5 Optical Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_2_E.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_2_E` - Utility, Small, Tech: 1
+- [Type-5 Optical Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_2_E.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_2_E` - Utility, Small, Tech: 1
+- [Type-5 Optical Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_E.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_E` - Utility, Small, Tech: 1
+- [Type-5 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_1_E.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_1_E` - Utility, Small, Tech: 1
+- [Type-5 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_1_E.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_1_E` - Utility, Small, Tech: 1
+- [Type-5 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_E.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_E` - Utility, Small, Tech: 1
+- [Type-6 AI Core](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_F.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_F` - Utility, Small, Tech: 1
+- [Type-6 AI Core](../REQUIRED_COMPUTER_ROBOTIC_PICKET_1_F.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_1_F` - Utility, Small, Tech: 1
+- [Type-6 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_F` - Utility, Small, Tech: 1
+- [Type-6 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_F` - Utility, Small, Tech: 1
+- [Type-6 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_F.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_F` - Utility, Small, Tech: 1
+- [Type-6 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_PICKET_3_F.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_3_F` - Utility, Small, Tech: 1
+- [Type-6 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_F` - Utility, Small, Tech: 1
+- [Type-6 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_F` - Utility, Small, Tech: 1
+- [Type-6 Digital Computer](../REQUIRED_COMPUTER_NULL_0_F.md) - `REQUIRED_COMPUTER_NULL_0_F` - Utility, Small
+- [Type-6 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_CHARGE_7_F.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_7_F` - Utility, Small, Tech: 1
+- [Type-6 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_PICKET_7_F.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_7_F` - Utility, Small, Tech: 1
+- [Type-6 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_F.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_F` - Utility, Small, Tech: 1
+- [Type-6 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_F.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_F` - Utility, Small, Tech: 1
+- [Type-6 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_PICKET_5_F.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_5_F` - Utility, Small, Tech: 1
+- [Type-6 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_F` - Utility, Small, Tech: 1
+- [Type-6 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_3_F.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_3_F` - Utility, Small, Tech: 1
+- [Type-6 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_3_F.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_3_F` - Utility, Small, Tech: 1
+- [Type-6 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_F.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_F` - Utility, Small, Tech: 1
+- [Type-6 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_3_F.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_3_F` - Utility, Small, Tech: 1
+- [Type-6 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_F.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_F` - Utility, Small, Tech: 1
+- [Type-6 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_PICKET_6_F.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_6_F` - Utility, Small, Tech: 1
+- [Type-6 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_F` - Utility, Small, Tech: 1
+- [Type-6 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_F.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_F` - Utility, Small, Tech: 1
+- [Type-6 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_PICKET_7_F.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_7_F` - Utility, Small, Tech: 1
+- [Type-6 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_F` - Utility, Small, Tech: 1
+- [Type-6 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_F.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_F` - Utility, Small, Tech: 1
+- [Type-6 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_PICKET_4_F.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_4_F` - Utility, Small, Tech: 1
+- [Type-6 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_F` - Utility, Small, Tech: 1
+- [Type-6 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_CHARGE_1_F.md) - `REQUIRED_COMPUTER_BORG_CHARGE_1_F` - Utility, Small, Tech: 1
+- [Type-6 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_PICKET_1_F.md) - `REQUIRED_COMPUTER_BORG_PICKET_1_F` - Utility, Small, Tech: 1
+- [Type-6 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SKIRMISHER_1_F.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_1_F` - Utility, Small, Tech: 1
+- [Type-6 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SNIPER_1_F.md) - `REQUIRED_COMPUTER_BORG_SNIPER_1_F` - Utility, Small, Tech: 1
+- [Type-6 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_5_F.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_5_F` - Utility, Small, Tech: 1
+- [Type-6 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_5_F.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_5_F` - Utility, Small, Tech: 1
+- [Type-6 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_F.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_F` - Utility, Small, Tech: 1
+- [Type-6 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_F.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_F` - Utility, Small, Tech: 1
+- [Type-6 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_PICKET_2_F.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_2_F` - Utility, Small, Tech: 1
+- [Type-6 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_F` - Utility, Small, Tech: 1
+- [Type-6 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_F.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_F` - Utility, Small, Tech: 1
+- [Type-6 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_4_F.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_4_F` - Utility, Small, Tech: 1
+- [Type-6 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_4_F.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_4_F` - Utility, Small, Tech: 1
+- [Type-6 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_F.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_F` - Utility, Small, Tech: 1
+- [Type-6 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_4_F.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_4_F` - Utility, Small, Tech: 1
+- [Type-6 Neural Core](../REQUIRED_COMPUTER_BIO_CHARGE_1_F.md) - `REQUIRED_COMPUTER_BIO_CHARGE_1_F` - Utility, Small, Tech: 1
+- [Type-6 Neural Core](../REQUIRED_COMPUTER_BIO_PICKET_1_F.md) - `REQUIRED_COMPUTER_BIO_PICKET_1_F` - Utility, Small, Tech: 1
+- [Type-6 Neural Core](../REQUIRED_COMPUTER_BIO_SKIRMISHER_1_F.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_1_F` - Utility, Small, Tech: 1
+- [Type-6 Neural Core](../REQUIRED_COMPUTER_BIO_SNIPER_1_F.md) - `REQUIRED_COMPUTER_BIO_SNIPER_1_F` - Utility, Small, Tech: 1
+- [Type-6 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_6_F.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_6_F` - Utility, Small, Tech: 1
+- [Type-6 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_6_F.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_6_F` - Utility, Small, Tech: 1
+- [Type-6 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_F.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_F` - Utility, Small, Tech: 1
+- [Type-6 Optical Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_2_F.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_2_F` - Utility, Small, Tech: 1
+- [Type-6 Optical Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_2_F.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_2_F` - Utility, Small, Tech: 1
+- [Type-6 Optical Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_F.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_F` - Utility, Small, Tech: 1
+- [Type-6 Optical Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_2_F.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_2_F` - Utility, Small, Tech: 1
+- [Type-6 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_1_F.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_1_F` - Utility, Small, Tech: 1
+- [Type-6 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_1_F.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_1_F` - Utility, Small, Tech: 1
+- [Type-6 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_F.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_F` - Utility, Small, Tech: 1
+- [Type-6 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_1_F.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_1_F` - Utility, Small, Tech: 1
+- [Type-7 AI Core](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_G.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_G` - Utility, Small, Tech: 1
+- [Type-7 AI Core](../REQUIRED_COMPUTER_ROBOTIC_PICKET_1_G.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_1_G` - Utility, Small, Tech: 1
+- [Type-7 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_G` - Utility, Small, Tech: 1
+- [Type-7 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_G` - Utility, Small, Tech: 1
+- [Type-7 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_G.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_G` - Utility, Small, Tech: 1
+- [Type-7 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_PICKET_3_G.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_3_G` - Utility, Small, Tech: 1
+- [Type-7 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_G` - Utility, Small, Tech: 1
+- [Type-7 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_G` - Utility, Small, Tech: 1
+- [Type-7 Digital Computer](../REQUIRED_COMPUTER_NULL_0_G.md) - `REQUIRED_COMPUTER_NULL_0_G` - Utility, Small
+- [Type-7 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_G.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_G` - Utility, Small, Tech: 1
+- [Type-7 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_G.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_G` - Utility, Small, Tech: 1
+- [Type-7 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_PICKET_5_G.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_5_G` - Utility, Small, Tech: 1
+- [Type-7 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_G` - Utility, Small, Tech: 1
+- [Type-7 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_G` - Utility, Small, Tech: 1
+- [Type-7 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_3_G.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_3_G` - Utility, Small, Tech: 1
+- [Type-7 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_3_G.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_3_G` - Utility, Small, Tech: 1
+- [Type-7 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_G.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_G` - Utility, Small, Tech: 1
+- [Type-7 Duotronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_3_G.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_3_G` - Utility, Small, Tech: 1
+- [Type-7 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_G.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_G` - Utility, Small, Tech: 1
+- [Type-7 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_PICKET_6_G.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_6_G` - Utility, Small, Tech: 1
+- [Type-7 Entangled AI Core VI](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_G` - Utility, Small, Tech: 1
+- [Type-7 Full Entangled AI Core VII](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_G` - Utility, Small, Tech: 1
+- [Type-7 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_G.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_G` - Utility, Small, Tech: 1
+- [Type-7 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_PICKET_4_G.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_4_G` - Utility, Small, Tech: 1
+- [Type-7 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_G` - Utility, Small, Tech: 1
+- [Type-7 High Capacity AI Core IV](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_4_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_4_G` - Utility, Small, Tech: 1
+- [Type-7 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_CHARGE_1_G.md) - `REQUIRED_COMPUTER_BORG_CHARGE_1_G` - Utility, Small, Tech: 1
+- [Type-7 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_PICKET_1_G.md) - `REQUIRED_COMPUTER_BORG_PICKET_1_G` - Utility, Small, Tech: 1
+- [Type-7 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SKIRMISHER_1_G.md) - `REQUIRED_COMPUTER_BORG_SKIRMISHER_1_G` - Utility, Small, Tech: 1
+- [Type-7 Interlinked Computational Array](../REQUIRED_COMPUTER_BORG_SNIPER_1_G.md) - `REQUIRED_COMPUTER_BORG_SNIPER_1_G` - Utility, Small, Tech: 1
+- [Type-7 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_5_G.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_5_G` - Utility, Small, Tech: 1
+- [Type-7 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_5_G.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_5_G` - Utility, Small, Tech: 1
+- [Type-7 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_G.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_G` - Utility, Small, Tech: 1
+- [Type-7 Isolinear Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_5_G.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_5_G` - Utility, Small, Tech: 1
+- [Type-7 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_G.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_G` - Utility, Small, Tech: 1
+- [Type-7 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_PICKET_2_G.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_2_G` - Utility, Small, Tech: 1
+- [Type-7 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_G` - Utility, Small, Tech: 1
+- [Type-7 Main AI Core II](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_G.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_G` - Utility, Small, Tech: 1
+- [Type-7 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_4_G.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_4_G` - Utility, Small, Tech: 1
+- [Type-7 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_4_G.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_4_G` - Utility, Small, Tech: 1
+- [Type-7 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_G.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_G` - Utility, Small, Tech: 1
+- [Type-7 Multitronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_4_G.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_4_G` - Utility, Small, Tech: 1
+- [Type-7 Neural Core](../REQUIRED_COMPUTER_BIO_CHARGE_1_G.md) - `REQUIRED_COMPUTER_BIO_CHARGE_1_G` - Utility, Small, Tech: 1
+- [Type-7 Neural Core](../REQUIRED_COMPUTER_BIO_PICKET_1_G.md) - `REQUIRED_COMPUTER_BIO_PICKET_1_G` - Utility, Small, Tech: 1
+- [Type-7 Neural Core](../REQUIRED_COMPUTER_BIO_SKIRMISHER_1_G.md) - `REQUIRED_COMPUTER_BIO_SKIRMISHER_1_G` - Utility, Small, Tech: 1
+- [Type-7 Neural Core](../REQUIRED_COMPUTER_BIO_SNIPER_1_G.md) - `REQUIRED_COMPUTER_BIO_SNIPER_1_G` - Utility, Small, Tech: 1
+- [Type-7 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_6_G.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_6_G` - Utility, Small, Tech: 1
+- [Type-7 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_6_G.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_6_G` - Utility, Small, Tech: 1
+- [Type-7 Neural Gel Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_G.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_G` - Utility, Small, Tech: 1
+- [Type-7 Optical Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_2_G.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_2_G` - Utility, Small, Tech: 1
+- [Type-7 Optical Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_2_G.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_2_G` - Utility, Small, Tech: 1
+- [Type-7 Optical Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_G.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_G` - Utility, Small, Tech: 1
+- [Type-7 Optical Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_2_G.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_2_G` - Utility, Small, Tech: 1
+- [Type-7 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_CHARGE_1_G.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_1_G` - Utility, Small, Tech: 1
+- [Type-7 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_PICKET_1_G.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_1_G` - Utility, Small, Tech: 1
+- [Type-7 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_G.md) - `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_G` - Utility, Small, Tech: 1
+- [Type-7 Spintronic Computer](../REQUIRED_COMPUTER_STANDARD_SNIPER_1_G.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_1_G` - Utility, Small, Tech: 1
+- [Type-8 AI Core](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_H.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_H` - Utility, Small, Tech: 1
+- [Type-8 AI Core](../REQUIRED_COMPUTER_ROBOTIC_PICKET_1_H.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_1_H` - Utility, Small, Tech: 1
+- [Type-8 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_H.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_H` - Utility, Small, Tech: 1
+- [Type-8 AI Core](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_H.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_H` - Utility, Small, Tech: 1
+- [Type-8 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_H.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_H` - Utility, Small, Tech: 1
+- [Type-8 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_PICKET_3_H.md) - `REQUIRED_COMPUTER_ROBOTIC_PICKET_3_H` - Utility, Small, Tech: 1
+- [Type-8 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_H.md) - `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_H` - Utility, Small, Tech: 1
+- [Type-8 Central AI Core III](../REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_H.md) - `REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_H` - Utility, Small, Tech: 1
+- [Type-8 Digital Computer](../REQUIRED_COMPUTER_NULL_0_H.md) - `REQUIRED_COMPUTER_NULL_0_H` - Utility, Small
+- [Type-8 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_CHARGE_7_H.md) - `REQUIRED_COMPUTER_STANDARD_CHARGE_7_H` - Utility, Small, Tech: 1
+- [Type-8 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_PICKET_7_H.md) - `REQUIRED_COMPUTER_STANDARD_PICKET_7_H` - Utility, Small, Tech: 1
+- [Type-8 Direct Mind-to-Computer Interface](../REQUIRED_COMPUTER_STANDARD_SNIPER_7_H.md) - `REQUIRED_COMPUTER_STANDARD_SNIPER_7_H` - Utility, Small, Tech: 1
+- [Type-8 Distributed AI Core V](../REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_H.md) - `REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_H` - Utility, Small, Tech: 1

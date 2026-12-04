@@ -1,0 +1,71 @@
+# Biology Perfection Hive
+
+- **Type:** Building
+- **ID:** `building_undine_society_1`
+- **Listed in:** [Buildings > Research](groups/research.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_undine_society_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_undine_society_1)
+
+## Properties
+
+- **Category:** Research (`research`)
+- **Build Time:** 360 days
+- **Capital building:** No
+- **Can be built:** Yes
+- **Can be demolished:** Yes
+- **Building sets:** `research`
+- **Icon:** `building_bio_lab_4`
+- **File:** `STH_buildings.txt`
+
+## Description
+
+Research Facility Undine biology is as close to perfection as possible, yet their genetists still work to advance their perfection by studying all branches in the field of biology. This building is equivalent to a level 1 Research Facility.
+
+## Prerequisites (1)
+
+All of these technologies must be researched before the building becomes available:
+
+- [Astrometrics Studies](../tech/tech_society_21562.md) (`tech_society_21562`)
+
+## Resources
+
+Cost to build, upkeep and production:
+
+- Category: Buildings
+- **Cost:**
+  - +300 Minerals
+- **Upkeep:**
+  - +1 Energy Credits
+
+## Jobs provided (1)
+
+Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
+
+- [Calculator](../jobs/calculator.md) (`calculator`): +400 (triggered planet modifier, only while its condition is met)
+
+## Resource links
+
+How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+
+## Modifiers
+
+- **Triggered Planet Modifier:**
+  - **Potential:**
+    - The owner exists
+    - **The owner:**
+      - Is Assimilator Tech: **no**
+  - **Modifier:**
+    - +400 Calculator Jobs
+
+## Potential
+
+Conditions for the building to appear in the build list (`potential`):
+
+- The owner exists
+- **The owner:**
+  - Is Undine Empire: **yes**
+
+---
+
+[Buildings index](index.md) | [All areas](../index.md)

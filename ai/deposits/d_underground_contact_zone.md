@@ -1,0 +1,33 @@
+# Subterranean Contact Zone
+
+- **Type:** Deposit
+- **ID:** `d_underground_contact_zone`
+- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_underground_contact_zone](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_underground_contact_zone)
+
+## Info
+
+- **Category:** `deposit_cat_rare`
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_quarantine_zone`
+- **File:** `02_event_planetary_deposits.txt`
+
+## Description
+
+An area where Subterranean dwellers and Surfacers can work together towards peace and prosperity.
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +2 Max Districts
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

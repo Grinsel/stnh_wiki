@@ -1,0 +1,54 @@
+# Mega-scale Gravitic Compensators
+
+- **Type:** Tradition
+- **ID:** `tr_connectivity_borg_2`
+- **Listed in:** [Traditions > Connectivity Traditions](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_connectivity_borg_2](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_connectivity_borg_2)
+
+## Properties
+
+- **Tree:** Connectivity Traditions (`connectivity_borg`)
+- **Role:** Tradition (`node`)
+- **Position:** level 1 of 2
+- **File:** `STH_borg.txt`
+- **Icon:** `tr_connectivity_borg_2`
+
+## Description
+
+Unicomplex Section Capacity: +2
+
+## Tradition tree: Connectivity Traditions
+
+No predecessor inside the tree (first row).
+
+Leads to (arrows out of this tradition):
+
+- [Mass Interlink Signaling Arrays](tr_connectivity_borg_4.md) (`tr_connectivity_borg_4`)
+
+The whole tree:
+
+- Adoption bonus: [Connectivity Traditions](tr_connectivity_borg_adopt.md) (`tr_connectivity_borg_adopt`)
+- Level 1: [Multidimensional Architectural Simulations](tr_connectivity_borg_1.md) (`tr_connectivity_borg_1`)
+- Level 1: [Mega-scale Gravitic Compensators](tr_connectivity_borg_2.md) (`tr_connectivity_borg_2`)
+- Level 1: [Transwarp Beaming Relays](tr_connectivity_borg_3.md) (`tr_connectivity_borg_3`)
+- Level 2: [Mass Interlink Signaling Arrays](tr_connectivity_borg_4.md) (`tr_connectivity_borg_4`) - after Multidimensional Architectural Simulations, Mega-scale Gravitic Compensators
+- Level 2: [Mega-Structure Assimilation](tr_connectivity_borg_5.md) (`tr_connectivity_borg_5`) - after Transwarp Beaming Relays
+- Completion bonus: [Connectivity Traditions Finished](tr_connectivity_borg_finish.md) (`tr_connectivity_borg_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 5000`
+
+## Referenced by (1)
+
+Governance entries (governments, civics, authorities, policies, edicts, councilors, traditions, ascension perks) whose data mention this entry:
+
+### Traditions (1)
+
+- [Mass Interlink Signaling Arrays](tr_connectivity_borg_4.md) (`tr_connectivity_borg_4`) - in: requirements
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

@@ -1,0 +1,469 @@
+# Energy Credits (part 2 of 3)
+
+Continuation of [Energy Credits](energy.md). Parts: [1](energy.md) | [2](energy.part-2.md) | [3](energy.part-3.md)
+
+## Consumers (636)
+
+Entries whose upkeep includes this resource, with the flat amount:
+
+### Buildings (530)
+
+- [Affluence Center](../buildings/building_affluence_center.md) (`building_affluence_center`) -10
+- [Master Archive](../buildings/building_master_archive.md) (`building_master_archive`) -20
+- [Xeno Preserve](../buildings/building_fe_xeno_zoo.md) (`building_fe_xeno_zoo`) -10
+- [Empyrean Dome](../buildings/building_fe_dome.md) (`building_fe_dome`) -10
+- [Aegis Complex](../buildings/building_fe_stronghold.md) (`building_fe_stronghold`) -10
+- [Xeno-Outreach Agency](../buildings/building_xeno_tourism_agency.md) (`building_xeno_tourism_agency`) -5
+- [Ministry of Truth](../buildings/holding_propaganda_office.md) (`holding_propaganda_office`) -2
+- [Overlord Garrison](../buildings/holding_garrison.md) (`holding_garrison`) -2
+- [Orbital Assembly Complex](../buildings/holding_orbital_assembly_complex.md) (`holding_orbital_assembly_complex`) -2
+- [Satellite Campus](../buildings/holding_satellite_campus.md) (`holding_satellite_campus`) -2
+- [Emporium](../buildings/holding_emporium.md) (`holding_emporium`) -2
+- [Aid Agency](../buildings/holding_aid_agency.md) (`holding_aid_agency`) -2
+- [Ministry of Energy](../buildings/holding_energy_requisitorium.md) (`holding_energy_requisitorium`) -2
+- [Ministry of Extraction](../buildings/holding_material_requisitorium.md) (`holding_material_requisitorium`) -1
+- [Ministry of Acquisition](../buildings/holding_produce_requisitorium.md) (`holding_produce_requisitorium`) -2
+- [Splinter Hive](../buildings/holding_splinter_hive.md) (`holding_splinter_hive`) -2
+- [Distributed Processing](../buildings/holding_distributed_processing.md) (`holding_distributed_processing`) -2
+- [Offspring Nest](../buildings/holding_offspring_nest.md) (`holding_offspring_nest`) -2
+- [Offworld Foundry](../buildings/holding_offworld_foundry.md) (`holding_offworld_foundry`) -2
+- [Vigil Command](../buildings/holding_overlord_vigil_command.md) (`holding_overlord_vigil_command`) -2
+- [Noble Chateaus](../buildings/holding_noble_vacation_homes.md) (`holding_noble_vacation_homes`) -2
+- [Dread Outpost](../buildings/holding_dread_outpost.md) (`holding_dread_outpost`) -2
+- [Communal Housing Outreach](../buildings/holding_communal_housing_outreach.md) (`holding_communal_housing_outreach`) -2
+- [Reemployment Center](../buildings/holding_reemployment_center.md) (`holding_reemployment_center`) -2
+- [Recruitment Office](../buildings/holding_recruitment_office.md) (`holding_recruitment_office`) -2
+- [Ranger Lodge](../buildings/holding_park_ranger_lodge.md) (`holding_park_ranger_lodge`) -2
+- [Sacrificial Shrine](../buildings/holding_sacrificial_shrine.md) (`holding_sacrificial_shrine`) -2
+- [Augmentation Center](../buildings/building_augmentation_center.md) (`building_augmentation_center`) -8
+- [Cyberdome](../buildings/building_cyberdome.md) (`building_cyberdome`) -3
+- [Passenger Estates](../buildings/building_passenger_dorms.md) (`building_passenger_dorms`) -2
+- [Paradise Dome](../buildings/building_passenger_paradise.md) (`building_passenger_paradise`) -5
+- [Voyage Hall](../buildings/building_forever_cruise_passenger_unity.md) (`building_forever_cruise_passenger_unity`) -5
+- [Enrichment Labs](../buildings/building_forever_cruise_passenger_research.md) (`building_forever_cruise_passenger_research`) -5
+- [Indulgence Reprocessors](../buildings/building_forever_cruise_passenger_consumer_goods.md) (`building_forever_cruise_passenger_consumer_goods`) -8
+- [Service Workshops](../buildings/building_forever_cruise_crew_resources.md) (`building_forever_cruise_crew_resources`) -5
+- [Crew Coordination Center](../buildings/building_forever_cruise_crew_industry.md) (`building_forever_cruise_crew_industry`) -5
+- [Holo-Production Studios](../buildings/building_forever_cruise_crew_service.md) (`building_forever_cruise_crew_service`) -5
+- [Holo-Museum of Geology](../buildings/xeno_geology_holomuseum.md) (`xeno_geology_holomuseum`) -2
+- [Holo-Museum of Wonders](../buildings/aesthetic_wonders_holomuseum.md) (`aesthetic_wonders_holomuseum`) -2
+- [Holo-Museum of History](../buildings/galactic_history_holomuseum.md) (`galactic_history_holomuseum`) -2
+- [Starfleet Historical Archives](../buildings/starfleet_history_museum.md) (`starfleet_history_museum`) -2
+- [Wildlife Ranch](../buildings/wildlife_ranch.md) (`wildlife_ranch`) -2
+- [Wildlife Expanse](../buildings/wildlife_ranch_2.md) (`wildlife_ranch_2`) -5
+- [Wildlife Nexus](../buildings/wildlife_ranch_3.md) (`wildlife_ranch_3`) -8
+- [Hunting Grounds](../buildings/hunting_grounds.md) (`hunting_grounds`) -2
+- [Hunting Expanse](../buildings/hunting_grounds_2.md) (`hunting_grounds_2`) -5
+- [Hunting Nexus](../buildings/hunting_grounds_3.md) (`hunting_grounds_3`) -8
+- [Wildlife Sanctuary](../buildings/wildlife_sanctuary.md) (`wildlife_sanctuary`) -2
+- [Advanced Sanctuary](../buildings/wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`) -5
+- [Sanctuary Nexus](../buildings/wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`) -8
+- [Underground Market](../buildings/building_underground_market_1.md) (`building_underground_market_1`) -1
+- [Policing System](../buildings/building_police_1.md) (`building_police_1`) -1
+- [Rehabilitation and Re-Education Centre](../buildings/building_police_2.md) (`building_police_2`) -2.5
+- [Psychotectic Rehabilitation Centre](../buildings/building_police_3.md) (`building_police_3`) -4
+- [Psionic Crime Detection Centre](../buildings/building_police_4.md) (`building_police_4`) -6
+- [Hive Equilibrium Depot](../buildings/building_police_hive_1.md) (`building_police_hive_1`) -1
+- [Hive Equilibrium Node](../buildings/building_police_hive_2.md) (`building_police_hive_2`) -2.5
+- [Hive Equilibrium Segment](../buildings/building_police_hive_3.md) (`building_police_hive_3`) -4
+- [Hive Equilibrium Complex](../buildings/building_police_hive_4.md) (`building_police_hive_4`) -6
+- [Assembly Yard](../buildings/building_robot_assembly_plant_1.md) (`building_robot_assembly_plant_1`) -1
+- [APU Construction Platform](../buildings/building_robot_assembly_plant_2.md) (`building_robot_assembly_plant_2`) -2.5
+- [Robot Assembly Plant](../buildings/building_robot_assembly_plant_3.md) (`building_robot_assembly_plant_3`) -4
+- [Main Assembly Complex](../buildings/building_robot_assembly_plant_4.md) (`building_robot_assembly_plant_4`) -6
+- [Cloning Facility](../buildings/building_spawning_pool_1.md) (`building_spawning_pool_1`) -1
+- [Cloning Complex](../buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`) -2.5
+- [Automated Cloning Centre](../buildings/building_spawning_pool_3.md) (`building_spawning_pool_3`) -4
+- [Fully Automated Cloning Facility](../buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`) -6
+- [Secondary Maturation Chamber](../buildings/space_building_nursery_1.md) (`space_building_nursery_1`) -1
+- [Maturation Chamber](../buildings/space_building_nursery_2.md) (`space_building_nursery_2`) -2.5
+- [Maturation Complex](../buildings/space_building_nursery_3.md) (`space_building_nursery_3`) -4
+- [Nursery](../buildings/space_building_nursery_4.md) (`space_building_nursery_4`) -6
+- [Hydroponics Dome](../buildings/space_building_hydroponics_farm_1.md) (`space_building_hydroponics_farm_1`) -1
+- [Mining Network](../buildings/building_mining_network_1.md) (`building_mining_network_1`) -1
+- [Deep Mining Network](../buildings/building_mining_network_2.md) (`building_mining_network_2`) -2
+- [Stratified Mining Complex](../buildings/building_mining_network_3.md) (`building_mining_network_3`) -3
+- [Particle Impeller Mining Network](../buildings/building_mining_network_4.md) (`building_mining_network_4`) -4
+- [Astro-Mining Bay](../buildings/space_building_basic_mine.md) (`space_building_basic_mine`) -1
+- [Astro-Mining Complex](../buildings/space_building_mining_network_1.md) (`space_building_mining_network_1`) -2
+- [Stratified Astro-Mining Complex](../buildings/space_building_mining_network_2.md) (`space_building_mining_network_2`) -3
+- [Impeller Orbital Mining Network](../buildings/space_building_mining_network_3.md) (`space_building_mining_network_3`) -4
+- [Matter Fabricator](../buildings/building_fabricator_1.md) (`building_fabricator_1`) -10
+- [Matter Synthesiser](../buildings/building_fabricator_2.md) (`building_fabricator_2`) -25
+- [Protein Fabricator](../buildings/building_food_fabricator_1.md) (`building_food_fabricator_1`) -15
+- [Food Replicator](../buildings/building_food_fabricator_2.md) (`building_food_fabricator_2`) -25
+- [Industrial Replicator](../buildings/building_industrial_replicator.md) (`building_industrial_replicator`) -33
+- [Storage Silo](../buildings/building_resource_silo_1.md) (`building_resource_silo_1`) -1
+- [Dilithium Mine](../buildings/building_dilithium_mine_1.md) (`building_dilithium_mine_1`) -1
+- [Kemocite Mine](../buildings/building_kemocite_mine_1.md) (`building_kemocite_mine_1`) -1
+- [Ketracel-White Refinery](../buildings/building_ketracel_white_refinery_1.md) (`building_ketracel_white_refinery_1`) -1
+- [Synthetic Ketracel White Refinery I](../buildings/building_chemical_plant_1.md) (`building_chemical_plant_1`) -2
+- [Fertiliser Collector](../buildings/building_collector_soil_1.md) (`building_collector_soil_1`) -1
+- [Jevonite Artisan Shop](../buildings/building_javonite_jewellery_1.md) (`building_javonite_jewellery_1`) -1
+- [Pharmaceutical Factory](../buildings/building_pharma_factory_1.md) (`building_pharma_factory_1`) -5
+- [Crystal Mine](../buildings/building_time_crystal_mine_1.md) (`building_time_crystal_mine_1`) -1
+- [Trellium Mine](../buildings/building_trellium_mine_1.md) (`building_trellium_mine_1`) -1
+- [Pergium Mine](../buildings/building_pergium_mine_1.md) (`building_pergium_mine_1`) -1
+- [Resort Location](../buildings/building_resort_1.md) (`building_resort_1`) -1
+- [Risian Resorts](../buildings/building_resort_risa.md) (`building_resort_risa`) -1
+- [Metaphasic Collector](../buildings/building_metaphstic_collector.md) (`building_metaphstic_collector`) -1
+- [Xeno Zoo](../buildings/building_xeno_zoo_1.md) (`building_xeno_zoo_1`) -1
+- [Denobulan Xenological Centre](../buildings/building_xeno_zoo_denobulan.md) (`building_xeno_zoo_denobulan`) -1
+- [Iconian Research Site](../buildings/building_iconian_gateway_1.md) (`building_iconian_gateway_1`) -1
+- [Heritage Museum](../buildings/building_museum_1.md) (`building_museum_1`) -1
+- [Imperial Museum](../buildings/building_museum_2.md) (`building_museum_2`) -3
+- [Water-Ice Collector](../buildings/building_collector_water_1.md) (`building_collector_water_1`) -1
+- [Deuterium Collector](../buildings/building_collector_heavy_water_1.md) (`building_collector_heavy_water_1`) -1
+- [Altamid Mine](../buildings/building_altamid_mine.md) (`building_altamid_mine`) -1
+- [War Factory](../buildings/building_war_factory.md) (`building_war_factory`) -1
+- [Verteron Array](../buildings/building_verteron_array.md) (`building_verteron_array`) -1
+- [The Hall of Masaka and Korgano](../buildings/building_museam_darsay_1.md) (`building_museam_darsay_1`) -1
+- [Museum of S'harienian Swordcrafting](../buildings/building_museam_sharien_1.md) (`building_museam_sharien_1`) -1
+- [Primitive Synthetic Dilithium Manufactury](../buildings/building_crystal_plant_1.md) (`building_crystal_plant_1`) -8
+- [Gamma-Radiation Synthetic Dilithium Manufactury](../buildings/building_crystal_plant_2.md) (`building_crystal_plant_2`) -13
+- [Piezoelectric Synthetic Dilithium Manufactury](../buildings/building_crystal_plant_3.md) (`building_crystal_plant_3`) -18
+- [Neutron Enricher](../buildings/building_enricher_1.md) (`building_enricher_1`) -24
+- [Hydrolytic Neutron Enricher](../buildings/building_borg_neutron_enricher.md) (`building_borg_neutron_enricher`) -12
+- [Advanced Water Purifier](../buildings/building_generator_water_1.md) (`building_generator_water_1`) -24
+- [Industrial Water Extractor](../buildings/space_building_generator_water_1.md) (`space_building_generator_water_1`) -22
+- [Duranium Forge](../buildings/building_duranium_forge.md) (`building_duranium_forge`) -5
+- [Omega Reactor](../buildings/building_omega_reactor.md) (`building_omega_reactor`) -100
+- [Nutrient Replicator](../buildings/building_nutrient_replicator.md) (`building_nutrient_replicator`) -4
+- [Fabrication Complex I](../buildings/building_machine_fabrication_1.md) (`building_machine_fabrication_1`) -14
+- [Fabrication Complex II](../buildings/building_machine_fabrication_2.md) (`building_machine_fabrication_2`) -27
+- [Fabrication Complex III](../buildings/building_machine_fabrication_3.md) (`building_machine_fabrication_3`) -39
+- [Alloy Foundries](../buildings/building_foundry_1.md) (`building_foundry_1`) -2
+- [Alloy Mega-Forges](../buildings/building_foundry_2.md) (`building_foundry_2`) -5
+- [Alloy Forge Complex](../buildings/building_foundry_3.md) (`building_foundry_3`) -9
+- [Civilian Industrial Centre](../buildings/building_factory_1.md) (`building_factory_1`) -1
+- [Civilian Fabricator Complex](../buildings/building_factory_2.md) (`building_factory_2`) -2.5
+- [Civilian-Grade Nano-Chambers Replicator](../buildings/building_factory_3.md) (`building_factory_3`) -4
+- [Main Civilian-Grade Replicator](../buildings/building_factory_4.md) (`building_factory_4`) -6
+- [Distillery I](../buildings/building_factory_distillery_1.md) (`building_factory_distillery_1`) -1
+- [Distillery II](../buildings/building_factory_distillery_2.md) (`building_factory_distillery_2`) -2.5
+- [Distillery III](../buildings/building_factory_distillery_3.md) (`building_factory_distillery_3`) -4
+- [Distillery IV](../buildings/building_factory_distillery_4.md) (`building_factory_distillery_4`) -6
+- [Supply Acquisition Site I](../buildings/building_acquisition_plant_1.md) (`building_acquisition_plant_1`) -1
+- [Supply Acquisition Site II](../buildings/building_acquisition_plant_2.md) (`building_acquisition_plant_2`) -2.5
+- [Supply Acquisition Site III](../buildings/building_acquisition_plant_3.md) (`building_acquisition_plant_3`) -4
+- [Supply Acquisition Site IV](../buildings/building_acquisition_plant_4.md) (`building_acquisition_plant_4`) -6
+- [CPM Manufactury I](../buildings/building_cpm_factory_1.md) (`building_cpm_factory_1`) -1
+- [CPM Manufactury II](../buildings/building_cpm_factory_2.md) (`building_cpm_factory_2`) -2.5
+- [CPM Manufactury III](../buildings/building_cpm_factory_3.md) (`building_cpm_factory_3`) -4
+- [CPM Manufactury IV](../buildings/building_cpm_factory_4.md) (`building_cpm_factory_4`) -6
+- [Nanite Foundry I](../buildings/building_nanite_factory_1.md) (`building_nanite_factory_1`) -1
+- [Nanite Foundry II](../buildings/building_nanite_factory_2.md) (`building_nanite_factory_2`) -2.5
+- [Nanite Foundry III](../buildings/building_nanite_factory_3.md) (`building_nanite_factory_3`) -4
+- [Nanite Foundry IV](../buildings/building_nanite_factory_4.md) (`building_nanite_factory_4`) -6
+- [Supercollider](../buildings/building_lab_physics_1.md) (`building_lab_physics_1`) -1
+- [Bio Lab](../buildings/building_lab_society_1.md) (`building_lab_society_1`) -1
+- [Materials Prototype Lab](../buildings/building_lab_engineering_1.md) (`building_lab_engineering_1`) -1
+- [Galactic Research Institute](../buildings/building_galactic_institute_1.md) (`building_galactic_institute_1`) -5
+- [Romulan Ministry of Science](../buildings/building_galactic_institute_ROM.md) (`building_galactic_institute_ROM`) -5
+- [Cardassian Science Ministry](../buildings/building_galactic_institute_CAR.md) (`building_galactic_institute_CAR`) -5
+- [Bajoran Central Archives](../buildings/building_galactic_institute_BAJ.md) (`building_galactic_institute_BAJ`) -5
+- [Trill Science Ministry](../buildings/building_galactic_institute_TRI.md) (`building_galactic_institute_TRI`) -5
+- [Tycho Laboratories](../buildings/building_galactic_institute_earth.md) (`building_galactic_institute_earth`) -5
+- [Circle of Science](../buildings/building_galactic_institute_VOT.md) (`building_galactic_institute_VOT`) -5
+- [Vulcan Science Council](../buildings/building_galactic_institute_VUL.md) (`building_galactic_institute_VUL`) -5
+- [Planetary Supercomputer](../buildings/building_supercomputer_1.md) (`building_supercomputer_1`) -2
+- [Daystrom Institute of Technology](../buildings/building_daystrom_institute.md) (`building_daystrom_institute`) -1
+- [Regional Academy](../buildings/building_school_1.md) (`building_school_1`) -1
+- [Planetary College](../buildings/building_school_2.md) (`building_school_2`) -2.5
+- [Interstellar University](../buildings/building_school_3.md) (`building_school_3`) -4
+- [Intergalactic Campus](../buildings/building_school_4.md) (`building_school_4`) -6
+- [Vulcan Science Academy I](../buildings/building_school_1_vulcan.md) (`building_school_1_vulcan`) -1
+- [Vulcan Science Academy II](../buildings/building_school_2_vulcan.md) (`building_school_2_vulcan`) -2.5
+- [Vulcan Science Academy III](../buildings/building_school_3_vulcan.md) (`building_school_3_vulcan`) -4
+- [Vulcan Science Academy IV](../buildings/building_school_4_vulcan.md) (`building_school_4_vulcan`) -6
+- [University of Cambridge I](../buildings/building_school_1_earth.md) (`building_school_1_earth`) -1
+- [University of Cambridge II](../buildings/building_school_2_earth.md) (`building_school_2_earth`) -2.5
+- [University of Cambridge III](../buildings/building_school_3_earth.md) (`building_school_3_earth`) -4
+- [University of Cambridge IV](../buildings/building_school_4_earth.md) (`building_school_4_earth`) -6
+- [Andorian Art Academy I](../buildings/building_school_1_andor.md) (`building_school_1_andor`) -1
+- [Andorian Art Academy II](../buildings/building_school_2_andor.md) (`building_school_2_andor`) -2.5
+- [Andorian Art Academy III](../buildings/building_school_3_andor.md) (`building_school_3_andor`) -4
+- [Andorian Art Academy IV](../buildings/building_school_4_andor.md) (`building_school_4_andor`) -6
+- [University of Betazed I](../buildings/building_school_1_betazed.md) (`building_school_1_betazed`) -1
+- [University of Betazed II](../buildings/building_school_2_betazed.md) (`building_school_2_betazed`) -2.5
+- [University of Betazed III](../buildings/building_school_3_betazed.md) (`building_school_3_betazed`) -4
+- [University of Betazed IV](../buildings/building_school_4_betazed.md) (`building_school_4_betazed`) -6
+- [University of Bajor I](../buildings/building_school_1_bajor.md) (`building_school_1_bajor`) -1
+- [University of Bajor II](../buildings/building_school_2_bajor.md) (`building_school_2_bajor`) -2.5
+- [University of Bajor III](../buildings/building_school_3_bajor.md) (`building_school_3_bajor`) -4
+- [University of Bajor IV](../buildings/building_school_4_bajor.md) (`building_school_4_bajor`) -6
+- [Orion Institute of Cosmology I](../buildings/building_school_1_orion.md) (`building_school_1_orion`) -1
+- [Orion Institute of Cosmology II](../buildings/building_school_2_orion.md) (`building_school_2_orion`) -2.5
+- [Orion Institute of Cosmology III](../buildings/building_school_3_orion.md) (`building_school_3_orion`) -4
+- [Orion Institute of Cosmology IV](../buildings/building_school_4_orion.md) (`building_school_4_orion`) -6
+- [Denobulan Science Academy I](../buildings/building_school_1_denobulan.md) (`building_school_1_denobulan`) -1
+- [Denobulan Science Academy II](../buildings/building_school_2_denobulan.md) (`building_school_2_denobulan`) -2.5
+- [Denobulan Science Academy III](../buildings/building_school_3_denobulan.md) (`building_school_3_denobulan`) -4
+- [Denobulan Science Academy IV](../buildings/building_school_4_denobulan.md) (`building_school_4_denobulan`) -6
+- [Romulan Astrophysical Academy I](../buildings/building_school_1_rom.md) (`building_school_1_rom`) -1
+- [Romulan Astrophysical Academy II](../buildings/building_school_2_rom.md) (`building_school_2_rom`) -2.5
+- [Romulan Astrophysical Academy III](../buildings/building_school_3_rom.md) (`building_school_3_rom`) -4
+- [Romulan Astrophysical Academy IV](../buildings/building_school_4_rom.md) (`building_school_4_rom`) -6
+- [University of Culat I](../buildings/building_school_1_cardassia.md) (`building_school_1_cardassia`) -1
+- [University of Culat II](../buildings/building_school_2_cardassia.md) (`building_school_2_cardassia`) -2.5
+- [University of Culat III](../buildings/building_school_3_cardassia.md) (`building_school_3_cardassia`) -4
+- [University of Culat IV](../buildings/building_school_4_cardassia.md) (`building_school_4_cardassia`) -6
+- [Banean Engineering Institute I](../buildings/building_school_1_banea.md) (`building_school_1_banea`) -1
+- [Banean Engineering Institute II](../buildings/building_school_2_banea.md) (`building_school_2_banea`) -2.5
+- [Banean Engineering Institute III](../buildings/building_school_3_banea.md) (`building_school_3_banea`) -4
+- [Banean Engineering Institute IV](../buildings/building_school_4_banea.md) (`building_school_4_banea`) -6
+- [Data Node](../buildings/building_research_lab_1.md) (`building_research_lab_1`) -1
+- [Long-Term Data Archive](../buildings/building_research_lab_2.md) (`building_research_lab_2`) -2.5
+- [Planetary Data Storage](../buildings/building_research_lab_3.md) (`building_research_lab_3`) -4
+- [Interstellar Data Storage Network](../buildings/building_research_lab_4.md) (`building_research_lab_4`) -6
+- [Life-Support Dome](../buildings/building_dome_1.md) (`building_dome_1`) -3
+- [Maintenance Depot](../buildings/building_maintenance_depot_1.md) (`building_maintenance_depot_1`) -1
+- [Maintenance Station](../buildings/building_maintenance_depot_2.md) (`building_maintenance_depot_2`) -2
+- [Maintenance Complex](../buildings/building_maintenance_depot_3.md) (`building_maintenance_depot_3`) -3
+- [Entertainment Centre](../buildings/building_holodeck_1.md) (`building_holodeck_1`) -1
+- [Holo-Theatre](../buildings/building_holodeck_2.md) (`building_holodeck_2`) -2.5
+- [Holographic Centre](../buildings/building_holodeck_3.md) (`building_holodeck_3`) -4
+- [Holosuite Entertainment Centre](../buildings/building_holodeck_4.md) (`building_holodeck_4`) -6
+- [Combat Arena](../buildings/building_holodeck_1_combat.md) (`building_holodeck_1_combat`) -1
+- [Gladiatorial Pit](../buildings/building_holodeck_2_combat.md) (`building_holodeck_2_combat`) -2.5
+- [The Colosseum](../buildings/building_holodeck_3_combat.md) (`building_holodeck_3_combat`) -4
+- [The Blood Dome](../buildings/building_holodeck_4_combat.md) (`building_holodeck_4_combat`) -6
+- [Tsunkatse Arena](../buildings/building_holodeck_1_tsunkate.md) (`building_holodeck_1_tsunkate`) -1
+- [Tsunkatse Colosseum](../buildings/building_holodeck_2_tsunkate.md) (`building_holodeck_2_tsunkate`) -2.5
+- [Tsunkatse Primus](../buildings/building_holodeck_3_tsunkate.md) (`building_holodeck_3_tsunkate`) -4
+- [Grand Games Complex](../buildings/building_holodeck_4_tsunkate.md) (`building_holodeck_4_tsunkate`) -6
+- [Jem'Hadar Training Arena](../buildings/building_holodeck_1_jemhadar.md) (`building_holodeck_1_jemhadar`) -1
+- [Jem'Hadar Gladiatorium](../buildings/building_holodeck_2_jemhadar.md) (`building_holodeck_2_jemhadar`) -2.5
+- [Dominion Proving Grounds](../buildings/building_holodeck_3_jemhadar.md) (`building_holodeck_3_jemhadar`) -4
+- [The Final Crucible](../buildings/building_holodeck_4_jemhadar.md) (`building_holodeck_4_jemhadar`) -6
+- [Frontier Hospital](../buildings/building_frontier_clinic_1.md) (`building_frontier_clinic_1`) -1
+- [Starfleet Medical](../buildings/building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`) -1
+- [Vogt Clinic](../buildings/building_frontier_clinic_1_acamar.md) (`building_frontier_clinic_1_acamar`) -1
+- [Ilvian Medical Complex](../buildings/building_frontier_clinic_1_bajor.md) (`building_frontier_clinic_1_bajor`) -1
+- [Vulcan Medical Institute](../buildings/building_frontier_clinic_1_vulcan.md) (`building_frontier_clinic_1_vulcan`) -1
+- [Tholian Crystal Healing Clinic](../buildings/building_frontier_clinic_1_tholian.md) (`building_frontier_clinic_1_tholian`) -1
+- [Tholian Crystal Regeneration Centre](../buildings/building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`) -2.5
+- [Tholian Crystalline Integrity Institute](../buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`) -4
+- [Tholian Integral Vitality Institute](../buildings/building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`) -6
+- [Sheliak Medical Centre](../buildings/building_frontier_clinic_1_sheliak.md) (`building_frontier_clinic_1_sheliak`) -1
+- [Sheliak Regenerative Centre](../buildings/building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`) -2.5
+- [Sheliak Institute of Cellular Reconstruction](../buildings/building_frontier_clinic_3_sheliak.md) (`building_frontier_clinic_3_sheliak`) -4
+- [Sheliak Prime Regeneration Nexus](../buildings/building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`) -6
+- [Heroic Landmark](../buildings/building_central_plaza_1.md) (`building_central_plaza_1`) -1
+- [Cultural Plaza](../buildings/building_central_plaza_2.md) (`building_central_plaza_2`) -2.5
+- [Cultural Forum](../buildings/building_central_plaza_3.md) (`building_central_plaza_3`) -4
+- [Cultural Nexus](../buildings/building_central_plaza_4.md) (`building_central_plaza_4`) -6
+- [Temple](../buildings/building_central_temple_1.md) (`building_central_temple_1`) -1
+- [Holo-Temple](../buildings/building_central_temple_2.md) (`building_central_temple_2`) -2.5
+- [Sacred Nexus](../buildings/building_central_temple_3.md) (`building_central_temple_3`) -4
+- [Citadel of Faith](../buildings/building_central_temple_4.md) (`building_central_temple_4`) -6
+- [Altar of the Prophets](../buildings/building_central_temple_bajor_1.md) (`building_central_temple_bajor_1`) -1
+- [Shrine of the Prophets](../buildings/building_central_temple_bajor_2.md) (`building_central_temple_bajor_2`) -2.5
+- [Temple of the Prophets](../buildings/building_central_temple_bajor_3.md) (`building_central_temple_bajor_3`) -4
+- [Citadel of the Prophets](../buildings/building_central_temple_bajor_4.md) (`building_central_temple_bajor_4`) -6
+- [Monument of Triumph](../buildings/building_central_plaza_terran_1.md) (`building_central_plaza_terran_1`) -1
+- [Site of Triumph](../buildings/building_central_plaza_terran_2.md) (`building_central_plaza_terran_2`) -2.5
+- [Plaza of Triumph](../buildings/building_central_plaza_terran_3.md) (`building_central_plaza_terran_3`) -4
+- [Nexus of Triumph](../buildings/building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`) -6
+- [Monument to Humanity](../buildings/building_central_plaza_confederacy_1.md) (`building_central_plaza_confederacy_1`) -1
+- [Dedication to Humanity](../buildings/building_central_plaza_confederacy_2.md) (`building_central_plaza_confederacy_2`) -2.5
+- [Humanity First](../buildings/building_central_plaza_confederacy_3.md) (`building_central_plaza_confederacy_3`) -4
+- [The Nexus of Humanity](../buildings/building_central_plaza_confederacy_4.md) (`building_central_plaza_confederacy_4`) -6
+- [Tribute to Humankind](../buildings/building_tribute_humanity.md) (`building_tribute_humanity`) -2
+- [Corporate Monument](../buildings/building_corporate_monument_1.md) (`building_corporate_monument_1`) -1
+- [Corporate Site](../buildings/building_corporate_monument_2.md) (`building_corporate_monument_2`) -2.5
+- [Corporate Forum](../buildings/building_corporate_monument_3.md) (`building_corporate_monument_3`) -4
+- [Corporate Nexus](../buildings/building_corporate_monument_4.md) (`building_corporate_monument_4`) -6
+- [Chamber of Heroes](../buildings/building_hall_heroes_1.md) (`building_hall_heroes_1`) -1
+- [House of Heroes](../buildings/building_hall_heroes_2.md) (`building_hall_heroes_2`) -2.5
+- [Forum of Heroes](../buildings/building_hall_heroes_3.md) (`building_hall_heroes_3`) -4
+- [Hall of Heroes](../buildings/building_hall_heroes_4.md) (`building_hall_heroes_4`) -6
+- [Chamber of Justice](../buildings/building_hall_justice_1.md) (`building_hall_justice_1`) -1
+- [House of Justice](../buildings/building_hall_justice_2.md) (`building_hall_justice_2`) -2.5
+- [Forum of Justice](../buildings/building_hall_justice_3.md) (`building_hall_justice_3`) -4
+- [Hall of Justice](../buildings/building_hall_justice_4.md) (`building_hall_justice_4`) -6
+- [Lattice Node](../buildings/building_tholian_hub_1.md) (`building_tholian_hub_1`) -1
+- [Lattice Junction](../buildings/building_tholian_hub_2.md) (`building_tholian_hub_2`) -2.5
+- [Lattice Conflux](../buildings/building_tholian_hub_3.md) (`building_tholian_hub_3`) -4
+- [Lattice Hub](../buildings/building_tholian_hub_4.md) (`building_tholian_hub_4`) -6
+- [Uplink Node](../buildings/building_alpha_hub_1.md) (`building_alpha_hub_1`) -1
+- [Network Junction](../buildings/building_alpha_hub_2.md) (`building_alpha_hub_2`) -2.5
+- [System Conflux](../buildings/building_alpha_hub_3.md) (`building_alpha_hub_3`) -4
+- [Alpha Hub](../buildings/building_alpha_hub_4.md) (`building_alpha_hub_4`) -6
+- [Hive Node](../buildings/space_building_queen_1.md) (`space_building_queen_1`) -1
+- [Hive Junction](../buildings/space_building_queen_2.md) (`space_building_queen_2`) -2.5
+- [Hive Conflux](../buildings/space_building_queen_3.md) (`space_building_queen_3`) -4
+- [Hive Hub](../buildings/space_building_queen_4.md) (`space_building_queen_4`) -6
+- [Undine Hive Node](../buildings/space_building_undine_1.md) (`space_building_undine_1`) -1
+- [Undine Hive Junction](../buildings/space_building_undine_2.md) (`space_building_undine_2`) -2.5
+- [Undine Hive Conflux](../buildings/space_building_undine_3.md) (`space_building_undine_3`) -4
+- [Undine Hive Hub](../buildings/space_building_undine_4.md) (`space_building_undine_4`) -6
+- [Kelpien Breeding Ground](../buildings/building_kelpien_breeding_ground.md) (`building_kelpien_breeding_ground`) -1
+- [Toskian Refuge](../buildings/building_tosk_refuge.md) (`building_tosk_refuge`) -1
+- [Naval Supply Depot](../buildings/building_naval_depot_1.md) (`building_naval_depot_1`) -1
+- [Recruit Academy](../buildings/building_military_academy_1.md) (`building_military_academy_1`) -1
+- [Militia Academy](../buildings/building_military_academy_2.md) (`building_military_academy_2`) -2.5
+- [Army Academy](../buildings/building_military_academy_3.md) (`building_military_academy_3`) -4
+- [Military Academy](../buildings/building_military_academy_4.md) (`building_military_academy_4`) -6
+- [Hunter Training Centre](../buildings/building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`) -1
+- [Hunter Training Academy](../buildings/building_military_academy_hirogen_2.md) (`building_military_academy_hirogen_2`) -2.5
+- [Hunter Training Complex](../buildings/building_military_academy_hirogen_3.md) (`building_military_academy_hirogen_3`) -4
+- [Holographic Training Centre](../buildings/building_military_academy_hirogen_4.md) (`building_military_academy_hirogen_4`) -6
+- [Laikan Military Centre](../buildings/building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`) -1
+- [Laikan Military Academy](../buildings/building_military_academy_andoria_2.md) (`building_military_academy_andoria_2`) -2.5
+- [Laikan Military Complex](../buildings/building_military_academy_andoria_3.md) (`building_military_academy_andoria_3`) -4
+- [Laikan Military Nexus](../buildings/building_military_academy_andoria_4.md) (`building_military_academy_andoria_4`) -6
+- [Zakdornian Military College](../buildings/building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`) -1
+- [Zakdornian Strategium](../buildings/building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`) -2.5
+- [Zakdornian High Strategos](../buildings/building_military_academy_stragegos_3.md) (`building_military_academy_stragegos_3`) -4
+- [Zakdornian Grand Strategos](../buildings/building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`) -6
+- [Jem'Hadar Mustering Square](../buildings/building_jemhadar_mustering_1.md) (`building_jemhadar_mustering_1`) -1
+- [Jem'Hadar Elimination Grounds](../buildings/building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`) -2.5
+- [Jem'Hadar Simulation Matrix](../buildings/building_jemhadar_mustering_3.md) (`building_jemhadar_mustering_3`) -4
+- [Jem'Hadar Armaments Depot](../buildings/building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`) -6
+- [APU Refitting Centre I](../buildings/building_apu_mustering_1.md) (`building_apu_mustering_1`) -1
+- [APU Refitting Centre II](../buildings/building_apu_mustering_2.md) (`building_apu_mustering_2`) -2.5
+- [APU Refitting Centre III](../buildings/building_apu_mustering_3.md) (`building_apu_mustering_3`) -4
+- [APU Refitting Centre IV](../buildings/building_apu_mustering_4.md) (`building_apu_mustering_4`) -6
+- [Drone Repurposing Centre I](../buildings/building_borg_mustering_1.md) (`building_borg_mustering_1`) -1
+- [Drone Repurposing Centre II](../buildings/building_borg_mustering_2.md) (`building_borg_mustering_2`) -2.5
+- [Drone Repurposing Centre III](../buildings/building_borg_mustering_3.md) (`building_borg_mustering_3`) -4
+- [Drone Repurposing Centre IV](../buildings/building_borg_mustering_4.md) (`building_borg_mustering_4`) -6
+- [Local Garrison](../buildings/building_military_camp_1.md) (`building_military_camp_1`) -1
+- [Division Headquarters](../buildings/building_military_camp_2.md) (`building_military_camp_2`) -2.5
+- [Stronghold](../buildings/building_military_camp_3.md) (`building_military_camp_3`) -4
+- [Fortress](../buildings/building_military_camp_4.md) (`building_military_camp_4`) -6
+- [Local Defense Node](../buildings/building_military_camp_borg_1.md) (`building_military_camp_borg_1`) -1
+- [Planetary Defense Node](../buildings/building_military_camp_borg_2.md) (`building_military_camp_borg_2`) -2.5
+- [System Defense Node](../buildings/building_military_camp_borg_3.md) (`building_military_camp_borg_3`) -4
+- [Sector Defense Node](../buildings/building_military_camp_borg_4.md) (`building_military_camp_borg_4`) -6
+- [Military Training Centre](../buildings/building_training_centre_1.md) (`building_training_centre_1`) -1
+- [Zakdornian Training Centre](../buildings/building_training_centre_2.md) (`building_training_centre_2`) -2
+- [Active Planetary Defense System](../buildings/building_planetary_shield_2.md) (`building_planetary_shield_2`) -5
+- [Planetary Shield Generator](../buildings/building_planetary_shield_3.md) (`building_planetary_shield_3`) -10
+- [Aldea Planetary Cloak](../buildings/building_planetary_shield_4.md) (`building_planetary_shield_4`) -15
+- [Planetary Warp Field Nullifier](../buildings/building_planetary_inhibitor_1.md) (`building_planetary_inhibitor_1`) -1
+- [City Ship Barracks](../buildings/space_building_military_camp_1_voth.md) (`space_building_military_camp_1_voth`) -1
+- [City Ship Deflector Array](../buildings/space_building_planetary_shield_1_voth.md) (`space_building_planetary_shield_1_voth`) -10
+- [Altar of the Holy Order](../buildings/building_central_temple_kinshaya_1.md) (`building_central_temple_kinshaya_1`) -1
+- [Shrine of the Holy Order](../buildings/building_central_temple_kinshaya_2.md) (`building_central_temple_kinshaya_2`) -2.5
+- [Temple of the Holy Order](../buildings/building_central_temple_kinshaya_3.md) (`building_central_temple_kinshaya_3`) -4
+- [Ministry of the Holy Order](../buildings/building_central_temple_kinshaya_4.md) (`building_central_temple_kinshaya_4`) -6
+- [Biomass Foundries](../buildings/building_foundry_undine_1.md) (`building_foundry_undine_1`) -2
+- [Biomass Mega-Forges](../buildings/building_foundry_undine_2.md) (`building_foundry_undine_2`) -5
+- [Biomass Nano-Plant Complex](../buildings/building_foundry_undine_3.md) (`building_foundry_undine_3`) -9
+- [Fluidic Industrial Centre](../buildings/building_factory_undine_1.md) (`building_factory_undine_1`) -1
+- [Fluidic Fabricator Complex](../buildings/building_factory_undine_2.md) (`building_factory_undine_2`) -2.5
+- [Fluidic Geo-Fabrication Hub](../buildings/building_factory_undine_3.md) (`building_factory_undine_3`) -4
+- [Fluidic Gestalt Nexus](../buildings/building_factory_undine_4.md) (`building_factory_undine_4`) -6
+- [Communal Merging Centre](../buildings/building_holodeck_undine_1.md) (`building_holodeck_undine_1`) -1
+- [Psi-Theatre](../buildings/building_holodeck_undine_2.md) (`building_holodeck_undine_2`) -2.5
+- [Mind Merge Centre](../buildings/building_holodeck_undine_3.md) (`building_holodeck_undine_3`) -4
+- [Omicron Psi Field Projector](../buildings/building_holodeck_undine_4.md) (`building_holodeck_undine_4`) -6
+- [Ancient Undine Temple](../buildings/building_undine_temple.md) (`building_undine_temple`) -1
+- [Local Spawn](../buildings/building_undine_academy_1.md) (`building_undine_academy_1`) -1
+- [Division Holdings](../buildings/building_undine_academy_2.md) (`building_undine_academy_2`) -2.5
+- [Bio Stronghold](../buildings/building_undine_academy_3.md) (`building_undine_academy_3`) -4
+- [Bio Fortress](../buildings/building_undine_academy_4.md) (`building_undine_academy_4`) -6
+- [Undine Hive Arena](../buildings/building_undine_arena.md) (`building_undine_arena`) -2
+- [Physics Commune](../buildings/building_undine_physics_1.md) (`building_undine_physics_1`) -1
+- [Biology Perfection Hive](../buildings/building_undine_society_1.md) (`building_undine_society_1`) -1
+- [Engineering Advancement Hive](../buildings/building_undine_engineering_1.md) (`building_undine_engineering_1`) -1
+- [Undine Research Pool](../buildings/building_undine_research_lab_1.md) (`building_undine_research_lab_1`) -1
+- [Undine Research Archive](../buildings/building_undine_research_lab_2.md) (`building_undine_research_lab_2`) -2.5
+- [Planetary Research Pool](../buildings/building_undine_research_lab_3.md) (`building_undine_research_lab_3`) -4
+- [Interdimensional Research Archive](../buildings/building_undine_research_lab_4.md) (`building_undine_research_lab_4`) -6
+- [Hive Order Depot](../buildings/building_undine_police_hive_1.md) (`building_undine_police_hive_1`) -1
+- [Hive Order Node](../buildings/building_undine_police_hive_2.md) (`building_undine_police_hive_2`) -2.5
+- [Hive Order Segment](../buildings/building_undine_police_hive_3.md) (`building_undine_police_hive_3`) -4
+- [Hive Order Complex](../buildings/building_undine_police_hive_4.md) (`building_undine_police_hive_4`) -6
+- [Undine Hatchery](../buildings/undine_building_nursery_1.md) (`undine_building_nursery_1`) -1
+- [Improved Undine Hatchery](../buildings/undine_building_nursery_2.md) (`undine_building_nursery_2`) -2.5
+- [Advanced Undine Hatchery](../buildings/undine_building_nursery_3.md) (`undine_building_nursery_3`) -6
+- [Field Headquarters](../buildings/building_colony_shelter.md) (`building_colony_shelter`) -1
+- [Administration Complex](../buildings/building_capital_2.md) (`building_capital_2`) -2
+- [Regional Capital](../buildings/building_capital_3.md) (`building_capital_3`) -3
+- [Major Capital](../buildings/building_capital_4.md) (`building_capital_4`) -5
+- [System Capital](../buildings/building_capital_5.md) (`building_capital_5`) -10
+- [Orbital Post](../buildings/building_orbital_capital_1.md) (`building_orbital_capital_1`) -1
+- [Orbital Headquarters](../buildings/building_orbital_capital_2.md) (`building_orbital_capital_2`) -2
+- [Orbital Administration](../buildings/building_orbital_capital_3.md) (`building_orbital_capital_3`) -3
+- [Orbital Capital](../buildings/building_orbital_capital_4.md) (`building_orbital_capital_4`) -5
+- [Orbital System Capital](../buildings/building_orbital_capital_5.md) (`building_orbital_capital_5`) -10
+- [Deployment Post](../buildings/building_deployment_post.md) (`building_deployment_post`) -1
+- [Administrative Array](../buildings/building_machine_capital_2.md) (`building_machine_capital_2`) -2
+- [Regional Node](../buildings/building_machine_capital_3.md) (`building_machine_capital_3`) -3
+- [Central Processor](../buildings/building_machine_capital_4.md) (`building_machine_capital_4`) -5
+- [Primary Nexus](../buildings/building_machine_capital_5.md) (`building_machine_capital_5`) -10
+- [Planetary Node Adjutant](../buildings/building_borg_capital_1.md) (`building_borg_capital_1`) -1
+- [Local Node](../buildings/building_borg_capital_2.md) (`building_borg_capital_2`) -2
+- [Prime Node](../buildings/building_borg_capital_3.md) (`building_borg_capital_3`) -3
+- [Central Node](../buildings/building_borg_capital_4.md) (`building_borg_capital_4`) -5
+- [Nexus Node](../buildings/building_borg_capital_5.md) (`building_borg_capital_5`) -10
+- [Imperial Palace](../buildings/building_capital_terran_3.md) (`building_capital_terran_3`) -3
+- [Imperial Complex](../buildings/building_capital_terran_4.md) (`building_capital_terran_4`) -5
+- [Imperial Mega-Complex](../buildings/building_capital_terran_5.md) (`building_capital_terran_5`) -10
+- [Presidential Palace](../buildings/building_capital_confederacy_3.md) (`building_capital_confederacy_3`) -3
+- [Presidential Complex](../buildings/building_capital_confederacy_4.md) (`building_capital_confederacy_4`) -5
+- [Presidential Mega-Complex](../buildings/building_capital_confederacy_5.md) (`building_capital_confederacy_5`) -10
+- [City Ship Main Bridge](../buildings/building_city_ship_capital_1.md) (`building_city_ship_capital_1`) -1
+- [City Ship Operations Post](../buildings/building_city_ship_capital_2.md) (`building_city_ship_capital_2`) -2
+- [City Ship Command Centre](../buildings/building_city_ship_capital_3.md) (`building_city_ship_capital_3`) -3
+- [City Ship Administration Complex](../buildings/building_city_ship_capital_4.md) (`building_city_ship_capital_4`) -5
+- [Prison Headquarters I](../buildings/building_penal_capital_2.md) (`building_penal_capital_2`) -1
+- [Prison Headquarters II](../buildings/building_penal_capital_3.md) (`building_penal_capital_3`) -3
+- [Prison Headquarters III](../buildings/building_penal_capital_4.md) (`building_penal_capital_4`) -5
+- [Rura Penthe Penal HQ](../buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`) -1
+- [Rura Penthe Penal Complex](../buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`) -3
+- [Rura Penthe Penal Citadel](../buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`) -5
+- [Overseer Administration](../buildings/building_penal_slave_colony_2.md) (`building_penal_slave_colony_2`) -2
+- [Panopticon Ward](../buildings/building_penal_slave_colony_3.md) (`building_penal_slave_colony_3`) -3
+- [Biometric Sentry](../buildings/building_penal_slave_colony_4.md) (`building_penal_slave_colony_4`) -5
+- [The Ozymandias Complex](../buildings/building_penal_slave_colony_5.md) (`building_penal_slave_colony_5`) -10
+- [Resort Centre](../buildings/building_resort_capital_2.md) (`building_resort_capital_2`) -1
+- [Resort Nexus](../buildings/building_resort_capital_3.md) (`building_resort_capital_3`) -3
+- [Galactic Leisure Hub](../buildings/building_resort_capital_4.md) (`building_resort_capital_4`) -5
+- [The Omni-Resort](../buildings/building_resort_capital_5.md) (`building_resort_capital_5`) -10
+- [Cloning Centre](../buildings/building_cloning_capital_2.md) (`building_cloning_capital_2`) -1
+- [Cloning Complex](../buildings/building_cloning_capital_3.md) (`building_cloning_capital_3`) -3
+- [Cloning Capital](../buildings/building_cloning_capital_4.md) (`building_cloning_capital_4`) -5
+- [Main Cloning Capital](../buildings/building_cloning_capital_5.md) (`building_cloning_capital_5`) -10
+- [Commercial Complex](../buildings/building_commercial_capital_3.md) (`building_commercial_capital_3`) -3
+- [Commercial Capital](../buildings/building_commercial_capital_4.md) (`building_commercial_capital_4`) -5
+- [Main Commercial Capital](../buildings/building_commercial_capital_5.md) (`building_commercial_capital_5`) -10
+- [Industrial Complex](../buildings/building_forge_capital_3.md) (`building_forge_capital_3`) -3
+- [Industrial Capital](../buildings/building_forge_capital_4.md) (`building_forge_capital_4`) -5
+- [The Forge](../buildings/building_forge_capital_5.md) (`building_forge_capital_5`) -10
+- [Holy Site](../buildings/building_religious_capital_2.md) (`building_religious_capital_2`) -1
+- [Holy Shrine](../buildings/building_religious_capital_3.md) (`building_religious_capital_3`) -3
+- [Holy Temple](../buildings/building_religious_capital_4.md) (`building_religious_capital_4`) -5
+- [P'Jem Monastery](../buildings/building_religious_capital_vulcan_2.md) (`building_religious_capital_vulcan_2`) -1
+- [P'Jem Great Monastery](../buildings/building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`) -3
+- [P'Jem Sacred Sanctuary](../buildings/building_religious_capital_vulcan_4.md) (`building_religious_capital_vulcan_4`) -5
+- [Boreth Monastery](../buildings/building_religious_capital_klingon_2.md) (`building_religious_capital_klingon_2`) -1
+- [Boreth Great Monastery](../buildings/building_religious_capital_klingon_3.md) (`building_religious_capital_klingon_3`) -3
+- [Boreth Sacred Citadel](../buildings/building_religious_capital_klingon_4.md) (`building_religious_capital_klingon_4`) -5
+- [Central Museum](../buildings/building_religious_capital_hurq_2.md) (`building_religious_capital_hurq_2`) -1
+- [Imperial Museum](../buildings/building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`) -3
+- [Central Museum Complex](../buildings/building_religious_capital_hurq_4.md) (`building_religious_capital_hurq_4`) -5
+- [Embassy Centre](../buildings/building_embassy_capital_2.md) (`building_embassy_capital_2`) -1
+- [Diplomatic Enclave](../buildings/building_embassy_capital_3.md) (`building_embassy_capital_3`) -3
+- [Galactic Conclave](../buildings/building_embassy_capital_4.md) (`building_embassy_capital_4`) -5
+- [The Grand Embassy Spire](../buildings/building_embassy_capital_5.md) (`building_embassy_capital_5`) -10
+- [Military Complex](../buildings/building_military_capital_3.md) (`building_military_capital_3`) -3
+- [Military Capital](../buildings/building_military_capital_4.md) (`building_military_capital_4`) -5
+- [Military Hub](../buildings/building_military_capital_5.md) (`building_military_capital_5`) -10
+- [Campus Centre](../buildings/building_university_capital_2.md) (`building_university_capital_2`) -1
+- [Campus Complex](../buildings/building_university_capital_3.md) (`building_university_capital_3`) -3
+- [Campus Capital](../buildings/building_university_capital_4.md) (`building_university_capital_4`) -5
+- [Campus Nexus](../buildings/building_university_capital_5.md) (`building_university_capital_5`) -10
+- [Local Planetary Hive](../buildings/building_undine_capital_1.md) (`building_undine_capital_1`) -1
+- [Planetary Hive Centre](../buildings/building_undine_capital_2.md) (`building_undine_capital_2`) -2
+- [Planetary Hive Complex](../buildings/building_undine_capital_3.md) (`building_undine_capital_3`) -3
+- [Planetary Hive Node](../buildings/building_undine_capital_4.md) (`building_undine_capital_4`) -5
+
+Parts: [1](energy.md) | [2](energy.part-2.md) | [3](energy.part-3.md)
+
+---
+
+[Resources index](index.md) | [All areas](../index.md)

@@ -1,0 +1,90 @@
+# Marooned - looking for shelter
+
+- **Type:** Event
+- **ID:** `STH_caretaker.61`
+- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.61](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.61)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_caretaker` (faction: generic, category: misc, 137 events)
+- **Title:** Marooned - looking for shelter (text key `STH_caretaker.61.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_deadOfficer` ([image](https://www.stnewhorizons.org/pictures/deadOfficer.webp))
+- **Source file:** `STH_caretaker_events.txt`
+
+## Description
+
+The cave was not empty! A hostile beast was found living inside the cave and it apparently has a taste for \[root.owner.GetSpeciesName\] and seemed to really enjoy the taste of our Science officer and their team. A lucky escape for the crew, but not the unfortunate few who entered the cave.
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Set country flag *"VOY_crew_science_dead"*
+
+## Options (1)
+
+1. OK.
+
+## Option 1 of 1: OK.
+
+Button text key: `STH_caretaker.61.a`
+
+### Effects
+
+- ***Behind the scenes:***
+  - Trigger event [STH_caretaker.62](STH_caretaker.62.md) after 10 days (random delay up to 7 days)
+
+### Triggers events
+
+- [Basics - Rescue at last](STH_caretaker.62.md) (`STH_caretaker.62`)
+
+## Triggered By (4)
+
+Events that fire this event:
+
+- [Marooned on a hostile planet](STH_caretaker.55.md) (`STH_caretaker.55`) - via option 3 "Send the Science Officer."
+- [Marooned - looking for shelter](STH_caretaker.56.md) (`STH_caretaker.56`) - via option 1 "Fantastic."
+- [Marooned - looking for shelter](STH_caretaker.57.md) (`STH_caretaker.57`) - via option 1 "OK."
+- [Marooned - looking for shelter](STH_caretaker.58.md) (`STH_caretaker.58`) - via option 1 "OK."
+
+## Triggers (1)
+
+Events this event fires:
+
+- [Basics - Rescue at last](STH_caretaker.62.md) (`STH_caretaker.62`) - from option 1
+
+## Event Chain
+
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 15.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`)
+- depth 3: [An intervention](STH_caretaker.13.md) (`STH_caretaker.13`)
+- depth 4: [A debt that can never be repaid](STH_caretaker.14.md) (`STH_caretaker.14`)
+- depth 5: [`STH_caretaker.15`](STH_caretaker.15.md)
+- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](STH_caretaker.16.md) (`STH_caretaker.16`)
+- depth 7: [`STH_caretaker.17`](STH_caretaker.17.md)
+- depth 8: [The adventure continues](STH_caretaker.18.md) (`STH_caretaker.18`)
+- depth 9: [Basics](STH_caretaker.40.md) (`STH_caretaker.40`)
+- depth 10: [Distress Call](STH_caretaker.41.md) (`STH_caretaker.41`)
+- depth 11: [Ambush](STH_caretaker.42.md) (`STH_caretaker.42`)
+- depth 12: [Marooned on a hostile planet](STH_caretaker.47.md) (`STH_caretaker.47`)
+- depth 13: [Marooned on a hostile planet](STH_caretaker.50.md) (`STH_caretaker.50`)
+- depth 14: [Marooned on a hostile planet](STH_caretaker.55.md) (`STH_caretaker.55`)
+- depth 15: [Marooned - looking for shelter](STH_caretaker.61.md) (`STH_caretaker.61`) <- **this event**
+
+## Flags set by this event
+
+`VOY_crew_science_dead`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

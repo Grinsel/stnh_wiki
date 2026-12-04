@@ -1,0 +1,113 @@
+# End the War!
+
+- **Type:** Event
+- **ID:** `STH_policy.41`
+- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.41](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.41)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_policy` (faction: generic, category: misc, 61 events)
+- **Title:** End the War! (text key `STH_policy.41.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Diplomatic:** Yes (diplomatic event window)
+- **Picture:** `conference_room` ([image](https://www.stnewhorizons.org/pictures/conference_room.webp))
+- **Source file:** `STH_policy_mechanics.txt`
+
+## Description
+
+\[Root.GetRulerTitle\], your war is unjust and your continued assaults against the innocent must not continue, we urge you to cease this campaign, should you not take this friendly advice you may find that you are forced to under the firepower of our starships.
+
+## Options (2)
+
+1. We have no choice but to accept.
+2. Stay out of our affairs!
+
+## Option 1 of 2: We have no choice but to accept.
+
+Button text key: `STH_policy.41.a`
+
+### Effects
+
+- Medium Fixed Influence Cost: **yes**
+- ***Behind the scenes:***
+  - **The source:**
+    - **Defender:**
+      - Trigger event [STH_policy.42](STH_policy.42.md) after 7 days
+
+### AI weight
+
+How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):
+
+- `factor = 10`
+- **+20 priority**
+- **+40 priority**
+- **+20 priority**
+- **+40 priority**
+
+### Triggers events
+
+- [End the War!](STH_policy.42.md) (`STH_policy.42`)
+
+## Option 2 of 2: Stay out of our affairs!
+
+Button text key: `STH_policy.41.b`
+
+### Effects
+
+- ***Behind the scenes:***
+  - **The source's source:**
+    - Trigger event [STH_policy.43](STH_policy.43.md) after 7 days
+
+### AI weight
+
+How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):
+
+- `factor = 10`
+- **+20 priority**
+- **+40 priority**
+- **+20 priority**
+- **+40 priority**
+
+### Triggers events
+
+- [No Ceasefire](STH_policy.43.md) (`STH_policy.43`)
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Peacekeeping](STH_policy.40.md) (`STH_policy.40`) - via option 1 "\[policyWar1.GetName\].", option 2 "\[policyWar2.GetName\].", option 3 "\[policyWar3.GetName\].", option 4 "\[policyWar4.GetName\]."
+
+## Triggers (2)
+
+Events this event fires:
+
+- [End the War!](STH_policy.42.md) (`STH_policy.42`) - from option 1
+- [No Ceasefire](STH_policy.43.md) (`STH_policy.43`) - from option 2
+
+## Event Chain
+
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_tng.6`](STH_tng.6.md)
+- depth 1: [`STH_tng.1`](STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
+- depth 10: [Peacekeeping](STH_policy.40.md) (`STH_policy.40`)
+- depth 11: [End the War!](STH_policy.41.md) (`STH_policy.41`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

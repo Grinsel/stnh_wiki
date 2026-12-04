@@ -1,0 +1,57 @@
+# Particle Weapon Array
+
+- **Type:** Technology
+- **ID:** `tech_physics_particle_315`
+- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particle_315](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particle_315)
+
+## Properties
+
+- **Area:** Physics
+- **Category:** Particles
+- **Tier:** 7
+- **Research cost:** 16300
+- **Weight:** 50 (base weight for being offered as a research option)
+- **Rare:** No
+- **Dangerous:** No
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_physics_particle_315`
+
+## Description
+
+Neutral particle beam weapons have traditionally been arranged into banks of a small number of emitters. Neutral particle beam arrays contain a much a larger number of emitters, providing a direct firepower increase. Neutral particles are more difficult to triaxilate than charged particles, but doing so reduces the amount of their energy that is wasted on impact.
+
+## Prerequisites (1)
+
+All of these must be researched first:
+
+- [Neutral Particle Weapon Bank](tech_physics_particle_313.md) (`tech_physics_particle_313`)
+
+## Leads to (1)
+
+Technologies that list this one as a prerequisite:
+
+- [High-Dimension Particle Weapon Matrix](tech_physics_particles_828.md) (`tech_physics_particles_828`)
+
+## Effects
+
+None listed.
+
+## Unlocks
+
+None.
+
+## Required by other wiki entries (3)
+
+These entries need this technology (they list it as a prerequisite):
+
+### Ship components (3)
+
+- [Heavy Neutral Particle Beam III](../components/LARGE_NEUTRAL_POLARON_3.md) (`LARGE_NEUTRAL_POLARON_3`)
+- [Medium Neutral Particle Beam III](../components/MEDIUM_NEUTRAL_POLARON_3.md) (`MEDIUM_NEUTRAL_POLARON_3`)
+- [Light Neutral Particle Beam III](../components/SMALL_NEUTRAL_POLARON_3.md) (`SMALL_NEUTRAL_POLARON_3`)
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

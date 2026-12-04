@@ -1,0 +1,86 @@
+# Events > action
+
+78 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [First Contact](../action.1.md) - `action.1` - Country event, 5 options, triggered only
+- [First Contact](../action.2.md) - `action.2` - Country event, 11 options, triggered only
+- [\[primitive_civ.GetName\] Encountered](../action.5.md) - `action.5` - Country event, 1 option, triggered only
+- [\[primitive_civ.GetName\] Encountered](../action.6.md) - `action.6` - Country event, 1 option, triggered only
+- [action.7](../action.7.md) - `action.7` - Country event, 0 options, hidden, triggered only
+- [action.8](../action.8.md) - `action.8` - Country event, 0 options, hidden, triggered only
+- [Encounter in \[From.From.From.GetName\]](../action.10.md) - `action.10` - Country event, 1 option, triggered only
+- [Communications Established](../action.11.md) - `action.11` - Country event, 3 options, triggered only
+- [action.12](../action.12.md) - `action.12` - Ship event, 0 options, hidden, triggered only
+- [Communications Established](../action.13.md) - `action.13` - Country event, 3 options, triggered only
+- [Subjugating \[GetPreFTLUpperPlural\]](../action.14.md) - `action.14` - Country event, 0 options, hidden, triggered only
+- [action.19](../action.19.md) - `action.19` - Country event, 0 options, hidden, triggered only
+- [action.24](../action.24.md) - `action.24` - Ship event, 0 options, hidden, triggered only
+- [action.30](../action.30.md) - `action.30` - Country event, 0 options, hidden, triggered only
+- [action.32](../action.32.md) - `action.32` - Country event, 0 options, hidden, triggered only
+- [action.35](../action.35.md) - `action.35` - Country event, 0 options, hidden, triggered only
+- [action.36](../action.36.md) - `action.36` - Country event, 0 options, hidden, triggered only
+- [Victory against the \[From.GetName\]](../action.37.md) - `action.37` - Country event, 1 option, triggered only
+- [Defeated by the \[From.GetName\]](../action.38.md) - `action.38` - Country event, 1 option, triggered only
+- [Status Quo Peace with the \[From.GetName\]](../action.39.md) - `action.39` - Country event, 1 option, triggered only
+- [action.40](../action.40.md) - `action.40` - Fleet event, 0 options, hidden, triggered only
+- [Regroup](../action.41.md) - `action.41` - Country event, 1 option, triggered only
+- [action.44](../action.44.md) - `action.44` - Country event, 0 options, hidden, triggered only
+- [action.45](../action.45.md) - `action.45` - Country event, 0 options, hidden, triggered only
+- [action.47](../action.47.md) - `action.47` - Country event, 0 options, hidden, triggered only
+- [action.51](../action.51.md) - `action.51` - Country event, 0 options, hidden, triggered only
+- [action.56](../action.56.md) - `action.56` - Country event, 0 options, hidden, triggered only
+- [action.61](../action.61.md) - `action.61` - Country event, 0 options, hidden, triggered only
+- [End of the \[LastKilledCountryName\]](../action.62.md) - `action.62` - Country event, 1 option, triggered only
+- [End of the \[LastKilledCountryName\]](../action.63.md) - `action.63` - Country event, 1 option, triggered only
+- [Synth Leader Out of Commission](../action.71.md) - `action.71` - Country event, 1 option, triggered only
+- [Synth Leader Out of Commission](../action.72.md) - `action.72` - Country event, 1 option, triggered only
+- [Synth Leader Out of Commission](../action.75.md) - `action.75` - Country event, 1 option, triggered only
+- [Synth Leader Out of Commission](../action.76.md) - `action.76` - Country event, 1 option, triggered only
+- [action.80](../action.80.md) - `action.80` - Country event, 0 options, hidden, triggered only
+- [\[From.GetName\] Bombarded](../action.82.md) - `action.82` - Country event, 1 option, triggered only
+- [\[From.GetName\] Bombarded](../action.83.md) - `action.83` - Country event, 1 option, triggered only
+- [Colony Lost!](../action.87.md) - `action.87` - Country event, 1 option, triggered only
+- [Colony Gained!](../action.88.md) - `action.88` - Country event, 1 option, triggered only
+- [\[Root.GetName\]: New Resource Discovered](../action.94.md) - `action.94` - Ship event, 1 option, triggered only
+- [Birth of the Galactic Market](../action.96.md) - `action.96` - Country event, 2 options, triggered only, fires once
+- [Birth of the Galactic Market](../action.97.md) - `action.97` - Country event, 2 options, triggered only
+- [action.98](../action.98.md) - `action.98` - Country event, 0 options, hidden, triggered only, fires once
+- [Galactic Market: Established in \[market_founder_planet.GetStarName\]](../action.99.md) - `action.99` - Country event, 0 options, hidden, triggered only
+- [First Contact](../action.100.md) - `action.100` - Country event, 3 options, triggered only
+- [Galactic Market: Established](../action.101.md) - `action.101` - Country event, 1 option, triggered only
+- [action.102](../action.102.md) - `action.102` - Country event, 0 options, hidden, triggered only
+- [Galactic Market: Station Moved](../action.103.md) - `action.103` - Country event, 1 option, triggered only
+- [Galactic Market: Established in \[market_founder_planet.GetStarName\]](../action.104.md) - `action.104` - Country event, 1 option, triggered only
+- [action.110](../action.110.md) - `action.110` - Country event, 0 options, hidden, triggered only
+- [Galactic Market](../action.115.md) - `action.115` - Country event, 1 option, triggered only
+- [Last \[From.GetSpeciesNamePlural\] Abducted](../action.123.md) - `action.123` - Country event, 2 options, triggered only
+- [Subjugating \[GetPreFTLUpperPlural\]](../action.140.md) - `action.140` - Country event, 9 options, triggered only
+- [action.200](../action.200.md) - `action.200` - Country event, 0 options, hidden, triggered only
+- [action.201](../action.201.md) - `action.201` - Country event, 0 options, hidden, triggered only
+- [action.205](../action.205.md) - `action.205` - Country event, 0 options, hidden, triggered only
+- [action.212](../action.212.md) - `action.212` - Country event, 0 options, hidden, triggered only
+- [action.213](../action.213.md) - `action.213` - Country event, 0 options, hidden, triggered only
+- [action.214](../action.214.md) - `action.214` - Country event, 0 options, hidden, triggered only
+- [action.215](../action.215.md) - `action.215` - Country event, 0 options, hidden, triggered only
+- [action.220](../action.220.md) - `action.220` - Country event, 0 options, hidden, triggered only
+- [action.221](../action.221.md) - `action.221` - Country event, 0 options, hidden, triggered only
+- [action.223](../action.223.md) - `action.223` - Ship event, 0 options, hidden, triggered only
+- [action.226](../action.226.md) - `action.226` - Country event, 0 options, hidden, triggered only
+- [action.229](../action.229.md) - `action.229` - Country event, 0 options, hidden, triggered only
+- [action.230](../action.230.md) - `action.230` - Country event, 0 options, hidden, triggered only
+- [action.240](../action.240.md) - `action.240` - Country event, 0 options, hidden, triggered only
+- [action.310](../action.310.md) - `action.310` - Country event, 0 options, hidden, triggered only
+- [action.406](../action.406.md) - `action.406` - Country event, 0 options, hidden, triggered only
+- [action.445](../action.445.md) - `action.445` - Country event, 0 options, hidden, triggered only
+- [action.446](../action.446.md) - `action.446` - Country event, 0 options, hidden, triggered only
+- [action.501](../action.501.md) - `action.501` - Country event, 0 options, hidden, triggered only
+- [action.505](../action.505.md) - `action.505` - Country event, 0 options, hidden, triggered only
+- [action.620](../action.620.md) - `action.620` - Country event, 0 options, hidden, triggered only
+- [action.621](../action.621.md) - `action.621` - Country event, 0 options, hidden, triggered only
+- [action.740](../action.740.md) - `action.740` - Country event, 0 options, hidden, triggered only
+- [action.2211](../action.2211.md) - `action.2211` - Country event, 0 options, hidden, triggered only
+- [action.2212](../action.2212.md) - `action.2212` - Country event, 0 options, hidden, triggered only

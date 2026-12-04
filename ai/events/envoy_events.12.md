@@ -1,0 +1,60 @@
+# Special Ops Mission Successful
+
+- **Type:** Event
+- **ID:** `envoy_events.12`
+- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.12](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.12)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `envoy_events` (faction: generic, category: misc, 21 events)
+- **Title:** Special Ops Mission Successful (text key `envoy_events.12.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `GFX_evt_archaeologists_escaping` ([image](https://www.stnewhorizons.org/pictures/archaeologists_escaping.webp))
+- **Source file:** `envoy_events.txt`
+
+## Description
+
+The team we sent to retrieve our rogue envoy, \[event_envoy.GetName\], has successfully completed its mission. The criminal is now safely in our custody and faces a heavy punishment for \[event_envoy.GetHerHis\] sins.
+
+## Options (1)
+
+1. Excellent.
+
+## Option 1 of 1: Excellent.
+
+Button text key: `EXCELLENT`
+
+### Effects
+
+- Small Fixed Influence Reward: **yes**
+- **The source:**
+  - Apply opinion modifier *"opinion_special_ops_vs_us"* towards The root scope
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [\[From.GetAdj\] Special Ops Mission](envoy_events.11.md) (`envoy_events.11`) - via option 1 "How dare they!"
+
+## Event Chain
+
+Part of a chain of 8 events linked by triggering. Chain start: [Star-Crossed Lovers](envoy_events.7.md) (`envoy_events.7`); this event is at depth 4.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [Star-Crossed Lovers](envoy_events.7.md) (`envoy_events.7`)
+- depth 1: [Incoming Transmission](envoy_events.8.md) (`envoy_events.8`)
+- depth 2: [The \[From.GetAdj\] Response](envoy_events.10.md) (`envoy_events.10`)
+- depth 2: [The \[From.GetAdj\] Response](envoy_events.9.md) (`envoy_events.9`)
+- depth 3: [\[From.GetAdj\] Special Ops Mission](envoy_events.11.md) (`envoy_events.11`)
+- depth 3: [\[From.GetAdj\] Special Ops Mission Thwarted](envoy_events.13.md) (`envoy_events.13`)
+- depth 4: [Special Ops Mission Successful](envoy_events.12.md) (`envoy_events.12`) <- **this event**
+- depth 4: [Special Ops Mission Unsuccessful](envoy_events.14.md) (`envoy_events.14`)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

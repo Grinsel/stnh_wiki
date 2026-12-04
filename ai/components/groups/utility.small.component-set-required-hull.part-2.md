@@ -1,0 +1,201 @@
+# Ship components > Utility > Small > Component set required_hull (part 2 of 2)
+
+193 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Utility > Small > Component set required_hull](utility.small.component-set-required-hull.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Type-4 Paricium Memory Foam Alloy Hull](../REQUIRED_HULL_BORG_3_D.md) - `REQUIRED_HULL_BORG_3_D` - Utility, Small, Tech: 1
+- [Type-4 Plasticised Tritanium Mesh](../REQUIRED_HULL_D_8_D.md) - `REQUIRED_HULL_D_8_D` - Utility, Small, Tech: 1
+- [Type-4 PolyDuranium Weave Hull](../REQUIRED_HULL_C_8_D.md) - `REQUIRED_HULL_C_8_D` - Utility, Small, Tech: 1
+- [Type-4 Reactive Kelindide Sheeting](../REQUIRED_HULL_B_7_D.md) - `REQUIRED_HULL_B_7_D` - Utility, Small, Tech: 1
+- [Type-4 Reflective Kelindide Sheeting](../REQUIRED_HULL_B_5_D.md) - `REQUIRED_HULL_B_5_D` - Utility, Small, Tech: 1
+- [Type-4 Self-Polarising Hull](../REQUIRED_HULL_BIO_7_D.md) - `REQUIRED_HULL_BIO_7_D` - Utility, Small, Tech: 1
+- [Type-4 Tetraburnium Nano-Weave Hull](../REQUIRED_HULL_BORG_6_D.md) - `REQUIRED_HULL_BORG_6_D` - Utility, Small, Tech: 1
+- [Type-4 Titanium Hull](../REQUIRED_HULL_BASIC_1_D.md) - `REQUIRED_HULL_BASIC_1_D` - Utility, Small
+- [Type-4 Tritanium Hull](../REQUIRED_HULL_BASIC_2_D.md) - `REQUIRED_HULL_BASIC_2_D` - Utility, Small, Tech: 1
+- [Type-4 Tritanium Mesh Hull](../REQUIRED_HULL_BORG_7_D.md) - `REQUIRED_HULL_BORG_7_D` - Utility, Small, Tech: 1
+- [Type-4 Tritanium Shape Memory Alloy Hull](../REQUIRED_HULL_BORG_8_D.md) - `REQUIRED_HULL_BORG_8_D` - Utility, Small, Tech: 1
+- [Type-4 Tritanium-Magnesite Hull](../REQUIRED_HULL_BASIC_3_D.md) - `REQUIRED_HULL_BASIC_3_D` - Utility, Small, Tech: 1
+- [Type-4 Victurium Shape Memory Alloy Hull](../REQUIRED_HULL_BORG_9_D.md) - `REQUIRED_HULL_BORG_9_D` - Utility, Small, Tech: 1
+- [Type-5 Adaptive Hull](../REQUIRED_HULL_BIO_2_E.md) - `REQUIRED_HULL_BIO_2_E` - Utility, Small, Tech: 1
+- [Type-5 Aware Hull](../REQUIRED_HULL_BIO_5_E.md) - `REQUIRED_HULL_BIO_5_E` - Utility, Small, Tech: 1
+- [Type-5 Dispersive Kelindide Sheeting](../REQUIRED_HULL_B_6_E.md) - `REQUIRED_HULL_B_6_E` - Utility, Small, Tech: 1
+- [Type-5 Duranide Alloy Hull](../REQUIRED_HULL_D_7_E.md) - `REQUIRED_HULL_D_7_E` - Utility, Small, Tech: 1
+- [Type-5 Duranium Buckyball Sheeting](../REQUIRED_HULL_BORG_4_E.md) - `REQUIRED_HULL_BORG_4_E` - Utility, Small, Tech: 1
+- [Type-5 Duranium Composite Sheeting](../REQUIRED_HULL_C_7_E.md) - `REQUIRED_HULL_C_7_E` - Utility, Small, Tech: 1
+- [Type-5 Duranium PolyWeave Hull](../REQUIRED_HULL_BORG_2_E.md) - `REQUIRED_HULL_BORG_2_E` - Utility, Small, Tech: 1
+- [Type-5 Duranium Weave Hull](../REQUIRED_HULL_C_5_E.md) - `REQUIRED_HULL_C_5_E` - Utility, Small, Tech: 1
+- [Type-5 Duranium-Magnesite Hull](../REQUIRED_HULL_C_4_E.md) - `REQUIRED_HULL_C_4_E` - Utility, Small, Tech: 1
+- [Type-5 Duranium-Victurium Hull](../REQUIRED_HULL_C_6_E.md) - `REQUIRED_HULL_C_6_E` - Utility, Small, Tech: 1
+- [Type-5 Electro-Ceramic Hull](../REQUIRED_HULL_A_4_E.md) - `REQUIRED_HULL_A_4_E` - Utility, Small, Tech: 1
+- [Type-5 Hardened Hull](../REQUIRED_HULL_BIO_6_E.md) - `REQUIRED_HULL_BIO_6_E` - Utility, Small, Tech: 1
+- [Type-5 Heavy Kelindide-Tetraburnium Hull](../REQUIRED_HULL_B_8_E.md) - `REQUIRED_HULL_B_8_E` - Utility, Small, Tech: 1
+- [Type-5 Heavy Tetraburnium-Victurium Hull](../REQUIRED_HULL_B_9_E.md) - `REQUIRED_HULL_B_9_E` - Utility, Small, Tech: 1
+- [Type-5 Kelindide-Magnesite Hull](../REQUIRED_HULL_B_4_E.md) - `REQUIRED_HULL_B_4_E` - Utility, Small, Tech: 1
+- [Type-5 Kelindide-Victurium Composite Hull](../REQUIRED_HULL_BORG_5_E.md) - `REQUIRED_HULL_BORG_5_E` - Utility, Small, Tech: 1
+- [Type-5 Learning Hull](../REQUIRED_HULL_BIO_4_E.md) - `REQUIRED_HULL_BIO_4_E` - Utility, Small, Tech: 1
+- [Type-5 Light Magnesite-Tritanium Hull](../REQUIRED_HULL_A_8_E.md) - `REQUIRED_HULL_A_8_E` - Utility, Small, Tech: 1
+- [Type-5 Light Trititanium-Victurium Hull](../REQUIRED_HULL_A_9_E.md) - `REQUIRED_HULL_A_9_E` - Utility, Small, Tech: 1
+- [Type-5 Living Hull](../REQUIRED_HULL_BIO_1_E.md) - `REQUIRED_HULL_BIO_1_E` - Utility, Small, Tech: 1
+- [Type-5 Living Metallic Hull](../REQUIRED_HULL_BORG_1_E.md) - `REQUIRED_HULL_BORG_1_E` - Utility, Small, Tech: 1
+- [Type-5 Magnesite-Monotanium Hull](../REQUIRED_HULL_A_7_E.md) - `REQUIRED_HULL_A_7_E` - Utility, Small, Tech: 1
+- [Type-5 Magnesite-Paricium Hull](../REQUIRED_HULL_A_6_E.md) - `REQUIRED_HULL_A_6_E` - Utility, Small, Tech: 1
+- [Type-5 Memory Hull](../REQUIRED_HULL_BIO_3_E.md) - `REQUIRED_HULL_BIO_3_E` - Utility, Small, Tech: 1
+- [Type-5 Modular Duranium Plating Hull](../REQUIRED_HULL_D_4_E.md) - `REQUIRED_HULL_D_4_E` - Utility, Small, Tech: 1
+- [Type-5 Non-Reactive Victurium Hull](../REQUIRED_HULL_D_6_E.md) - `REQUIRED_HULL_D_6_E` - Utility, Small, Tech: 1
+- [Type-5 Organic Diamond Hull](../REQUIRED_HULL_BIO_8_E.md) - `REQUIRED_HULL_BIO_8_E` - Utility, Small, Tech: 1
+- [Type-5 Parametallic Magnesite Hull](../REQUIRED_HULL_D_5_E.md) - `REQUIRED_HULL_D_5_E` - Utility, Small, Tech: 1
+- [Type-5 Paricium Hull](../REQUIRED_HULL_A_5_E.md) - `REQUIRED_HULL_A_5_E` - Utility, Small, Tech: 1
+- [Type-5 Paricium Memory Foam Alloy Hull](../REQUIRED_HULL_BORG_3_E.md) - `REQUIRED_HULL_BORG_3_E` - Utility, Small, Tech: 1
+- [Type-5 Plasticised Tritanium Mesh](../REQUIRED_HULL_D_8_E.md) - `REQUIRED_HULL_D_8_E` - Utility, Small, Tech: 1
+- [Type-5 PolyDuranium Weave Hull](../REQUIRED_HULL_C_8_E.md) - `REQUIRED_HULL_C_8_E` - Utility, Small, Tech: 1
+- [Type-5 Reactive Kelindide Sheeting](../REQUIRED_HULL_B_7_E.md) - `REQUIRED_HULL_B_7_E` - Utility, Small, Tech: 1
+- [Type-5 Reflective Kelindide Sheeting](../REQUIRED_HULL_B_5_E.md) - `REQUIRED_HULL_B_5_E` - Utility, Small, Tech: 1
+- [Type-5 Self-Polarising Hull](../REQUIRED_HULL_BIO_7_E.md) - `REQUIRED_HULL_BIO_7_E` - Utility, Small, Tech: 1
+- [Type-5 Tetraburnium Nano-Weave Hull](../REQUIRED_HULL_BORG_6_E.md) - `REQUIRED_HULL_BORG_6_E` - Utility, Small, Tech: 1
+- [Type-5 Titanium Hull](../REQUIRED_HULL_BASIC_1_E.md) - `REQUIRED_HULL_BASIC_1_E` - Utility, Small
+- [Type-5 Tritanium Hull](../REQUIRED_HULL_BASIC_2_E.md) - `REQUIRED_HULL_BASIC_2_E` - Utility, Small, Tech: 1
+- [Type-5 Tritanium Mesh Hull](../REQUIRED_HULL_BORG_7_E.md) - `REQUIRED_HULL_BORG_7_E` - Utility, Small, Tech: 1
+- [Type-5 Tritanium Shape Memory Alloy Hull](../REQUIRED_HULL_BORG_8_E.md) - `REQUIRED_HULL_BORG_8_E` - Utility, Small, Tech: 1
+- [Type-5 Tritanium-Magnesite Hull](../REQUIRED_HULL_BASIC_3_E.md) - `REQUIRED_HULL_BASIC_3_E` - Utility, Small, Tech: 1
+- [Type-5 Victurium Shape Memory Alloy Hull](../REQUIRED_HULL_BORG_9_E.md) - `REQUIRED_HULL_BORG_9_E` - Utility, Small, Tech: 1
+- [Type-6 Adaptive Hull](../REQUIRED_HULL_BIO_2_F.md) - `REQUIRED_HULL_BIO_2_F` - Utility, Small, Tech: 1
+- [Type-6 Aware Hull](../REQUIRED_HULL_BIO_5_F.md) - `REQUIRED_HULL_BIO_5_F` - Utility, Small, Tech: 1
+- [Type-6 Dispersive Kelindide Sheeting](../REQUIRED_HULL_B_6_F.md) - `REQUIRED_HULL_B_6_F` - Utility, Small, Tech: 1
+- [Type-6 Duranide Alloy Hull](../REQUIRED_HULL_D_7_F.md) - `REQUIRED_HULL_D_7_F` - Utility, Small, Tech: 1
+- [Type-6 Duranium Buckyball Sheeting](../REQUIRED_HULL_BORG_4_F.md) - `REQUIRED_HULL_BORG_4_F` - Utility, Small, Tech: 1
+- [Type-6 Duranium Composite Sheeting](../REQUIRED_HULL_C_7_F.md) - `REQUIRED_HULL_C_7_F` - Utility, Small, Tech: 1
+- [Type-6 Duranium PolyWeave Hull](../REQUIRED_HULL_BORG_2_F.md) - `REQUIRED_HULL_BORG_2_F` - Utility, Small, Tech: 1
+- [Type-6 Duranium Weave Hull](../REQUIRED_HULL_C_5_F.md) - `REQUIRED_HULL_C_5_F` - Utility, Small, Tech: 1
+- [Type-6 Duranium-Magnesite Hull](../REQUIRED_HULL_C_4_F.md) - `REQUIRED_HULL_C_4_F` - Utility, Small, Tech: 1
+- [Type-6 Duranium-Victurium Hull](../REQUIRED_HULL_C_6_F.md) - `REQUIRED_HULL_C_6_F` - Utility, Small, Tech: 1
+- [Type-6 Electro-Ceramic Hull](../REQUIRED_HULL_A_4_F.md) - `REQUIRED_HULL_A_4_F` - Utility, Small, Tech: 1
+- [Type-6 Hardened Hull](../REQUIRED_HULL_BIO_6_F.md) - `REQUIRED_HULL_BIO_6_F` - Utility, Small, Tech: 1
+- [Type-6 Heavy Kelindide-Tetraburnium Hull](../REQUIRED_HULL_B_8_F.md) - `REQUIRED_HULL_B_8_F` - Utility, Small, Tech: 1
+- [Type-6 Heavy Tetraburnium-Victurium Hull](../REQUIRED_HULL_B_9_F.md) - `REQUIRED_HULL_B_9_F` - Utility, Small, Tech: 1
+- [Type-6 Kelindide-Magnesite Hull](../REQUIRED_HULL_B_4_F.md) - `REQUIRED_HULL_B_4_F` - Utility, Small, Tech: 1
+- [Type-6 Kelindide-Victurium Composite Hull](../REQUIRED_HULL_BORG_5_F.md) - `REQUIRED_HULL_BORG_5_F` - Utility, Small, Tech: 1
+- [Type-6 Learning Hull](../REQUIRED_HULL_BIO_4_F.md) - `REQUIRED_HULL_BIO_4_F` - Utility, Small, Tech: 1
+- [Type-6 Light Magnesite-Tritanium Hull](../REQUIRED_HULL_A_8_F.md) - `REQUIRED_HULL_A_8_F` - Utility, Small, Tech: 1
+- [Type-6 Light Trititanium-Victurium Hull](../REQUIRED_HULL_A_9_F.md) - `REQUIRED_HULL_A_9_F` - Utility, Small, Tech: 1
+- [Type-6 Living Hull](../REQUIRED_HULL_BIO_1_F.md) - `REQUIRED_HULL_BIO_1_F` - Utility, Small, Tech: 1
+- [Type-6 Living Metallic Hull](../REQUIRED_HULL_BORG_1_F.md) - `REQUIRED_HULL_BORG_1_F` - Utility, Small, Tech: 1
+- [Type-6 Magnesite-Monotanium Hull](../REQUIRED_HULL_A_7_F.md) - `REQUIRED_HULL_A_7_F` - Utility, Small, Tech: 1
+- [Type-6 Magnesite-Paricium Hull](../REQUIRED_HULL_A_6_F.md) - `REQUIRED_HULL_A_6_F` - Utility, Small, Tech: 1
+- [Type-6 Memory Hull](../REQUIRED_HULL_BIO_3_F.md) - `REQUIRED_HULL_BIO_3_F` - Utility, Small, Tech: 1
+- [Type-6 Modular Duranium Plating Hull](../REQUIRED_HULL_D_4_F.md) - `REQUIRED_HULL_D_4_F` - Utility, Small, Tech: 1
+- [Type-6 Non-Reactive Victurium Hull](../REQUIRED_HULL_D_6_F.md) - `REQUIRED_HULL_D_6_F` - Utility, Small, Tech: 1
+- [Type-6 Organic Diamond Hull](../REQUIRED_HULL_BIO_8_F.md) - `REQUIRED_HULL_BIO_8_F` - Utility, Small, Tech: 1
+- [Type-6 Parametallic Magnesite Hull](../REQUIRED_HULL_D_5_F.md) - `REQUIRED_HULL_D_5_F` - Utility, Small, Tech: 1
+- [Type-6 Paricium Hull](../REQUIRED_HULL_A_5_F.md) - `REQUIRED_HULL_A_5_F` - Utility, Small, Tech: 1
+- [Type-6 Paricium Memory Foam Alloy Hull](../REQUIRED_HULL_BORG_3_F.md) - `REQUIRED_HULL_BORG_3_F` - Utility, Small, Tech: 1
+- [Type-6 Plasticised Tritanium Mesh](../REQUIRED_HULL_D_8_F.md) - `REQUIRED_HULL_D_8_F` - Utility, Small, Tech: 1
+- [Type-6 PolyDuranium Weave Hull](../REQUIRED_HULL_C_8_F.md) - `REQUIRED_HULL_C_8_F` - Utility, Small, Tech: 1
+- [Type-6 Reactive Kelindide Sheeting](../REQUIRED_HULL_B_7_F.md) - `REQUIRED_HULL_B_7_F` - Utility, Small, Tech: 1
+- [Type-6 Reflective Kelindide Sheeting](../REQUIRED_HULL_B_5_F.md) - `REQUIRED_HULL_B_5_F` - Utility, Small, Tech: 1
+- [Type-6 Self-Polarising Hull](../REQUIRED_HULL_BIO_7_F.md) - `REQUIRED_HULL_BIO_7_F` - Utility, Small, Tech: 1
+- [Type-6 Tetraburnium Nano-Weave Hull](../REQUIRED_HULL_BORG_6_F.md) - `REQUIRED_HULL_BORG_6_F` - Utility, Small, Tech: 1
+- [Type-6 Titanium Hull](../REQUIRED_HULL_BASIC_1_F.md) - `REQUIRED_HULL_BASIC_1_F` - Utility, Small
+- [Type-6 Tritanium Hull](../REQUIRED_HULL_BASIC_2_F.md) - `REQUIRED_HULL_BASIC_2_F` - Utility, Small, Tech: 1
+- [Type-6 Tritanium Mesh Hull](../REQUIRED_HULL_BORG_7_F.md) - `REQUIRED_HULL_BORG_7_F` - Utility, Small, Tech: 1
+- [Type-6 Tritanium Shape Memory Alloy Hull](../REQUIRED_HULL_BORG_8_F.md) - `REQUIRED_HULL_BORG_8_F` - Utility, Small, Tech: 1
+- [Type-6 Tritanium-Magnesite Hull](../REQUIRED_HULL_BASIC_3_F.md) - `REQUIRED_HULL_BASIC_3_F` - Utility, Small, Tech: 1
+- [Type-6 Victurium Shape Memory Alloy Hull](../REQUIRED_HULL_BORG_9_F.md) - `REQUIRED_HULL_BORG_9_F` - Utility, Small, Tech: 1
+- [Type-7 Dispersive Kelindide Sheeting](../REQUIRED_HULL_B_6_G.md) - `REQUIRED_HULL_B_6_G` - Utility, Small, Tech: 1
+- [Type-7 Duranide Alloy Hull](../REQUIRED_HULL_D_7_G.md) - `REQUIRED_HULL_D_7_G` - Utility, Small, Tech: 1
+- [Type-7 Duranium Composite Sheeting](../REQUIRED_HULL_C_7_G.md) - `REQUIRED_HULL_C_7_G` - Utility, Small, Tech: 1
+- [Type-7 Duranium Weave Hull](../REQUIRED_HULL_C_5_G.md) - `REQUIRED_HULL_C_5_G` - Utility, Small, Tech: 1
+- [Type-7 Duranium-Magnesite Hull](../REQUIRED_HULL_C_4_G.md) - `REQUIRED_HULL_C_4_G` - Utility, Small, Tech: 1
+- [Type-7 Duranium-Victurium Hull](../REQUIRED_HULL_C_6_G.md) - `REQUIRED_HULL_C_6_G` - Utility, Small, Tech: 1
+- [Type-7 Electro-Ceramic Hull](../REQUIRED_HULL_A_4_G.md) - `REQUIRED_HULL_A_4_G` - Utility, Small, Tech: 1
+- [Type-7 Heavy Kelindide-Tetraburnium Hull](../REQUIRED_HULL_B_8_G.md) - `REQUIRED_HULL_B_8_G` - Utility, Small, Tech: 1
+- [Type-7 Heavy Tetraburnium-Victurium Hull](../REQUIRED_HULL_B_9_G.md) - `REQUIRED_HULL_B_9_G` - Utility, Small, Tech: 1
+- [Type-7 Kelindide-Magnesite Hull](../REQUIRED_HULL_B_4_G.md) - `REQUIRED_HULL_B_4_G` - Utility, Small, Tech: 1
+- [Type-7 Light Magnesite-Tritanium Hull](../REQUIRED_HULL_A_8_G.md) - `REQUIRED_HULL_A_8_G` - Utility, Small, Tech: 1
+- [Type-7 Light Trititanium-Victurium Hull](../REQUIRED_HULL_A_9_G.md) - `REQUIRED_HULL_A_9_G` - Utility, Small, Tech: 1
+- [Type-7 Living Hull](../REQUIRED_HULL_BIO_1_G.md) - `REQUIRED_HULL_BIO_1_G` - Utility, Small, Tech: 1
+- [Type-7 Living Metallic Hull](../REQUIRED_HULL_BORG_1_G.md) - `REQUIRED_HULL_BORG_1_G` - Utility, Small, Tech: 1
+- [Type-7 Magnesite-Monotanium Hull](../REQUIRED_HULL_A_7_G.md) - `REQUIRED_HULL_A_7_G` - Utility, Small, Tech: 1
+- [Type-7 Magnesite-Paricium Hull](../REQUIRED_HULL_A_6_G.md) - `REQUIRED_HULL_A_6_G` - Utility, Small, Tech: 1
+- [Type-7 Modular Duranium Plating Hull](../REQUIRED_HULL_D_4_G.md) - `REQUIRED_HULL_D_4_G` - Utility, Small, Tech: 1
+- [Type-7 Non-Reactive Victurium Hull](../REQUIRED_HULL_D_6_G.md) - `REQUIRED_HULL_D_6_G` - Utility, Small, Tech: 1
+- [Type-7 Parametallic Magnesite Hull](../REQUIRED_HULL_D_5_G.md) - `REQUIRED_HULL_D_5_G` - Utility, Small, Tech: 1
+- [Type-7 Paricium Hull](../REQUIRED_HULL_A_5_G.md) - `REQUIRED_HULL_A_5_G` - Utility, Small, Tech: 1
+- [Type-7 Plasticised Tritanium Mesh](../REQUIRED_HULL_D_8_G.md) - `REQUIRED_HULL_D_8_G` - Utility, Small, Tech: 1
+- [Type-7 PolyDuranium Weave Hull](../REQUIRED_HULL_C_8_G.md) - `REQUIRED_HULL_C_8_G` - Utility, Small, Tech: 1
+- [Type-7 Reactive Kelindide Sheeting](../REQUIRED_HULL_B_7_G.md) - `REQUIRED_HULL_B_7_G` - Utility, Small, Tech: 1
+- [Type-7 Reflective Kelindide Sheeting](../REQUIRED_HULL_B_5_G.md) - `REQUIRED_HULL_B_5_G` - Utility, Small, Tech: 1
+- [Type-7 Titanium Hull](../REQUIRED_HULL_BASIC_1_G.md) - `REQUIRED_HULL_BASIC_1_G` - Utility, Small
+- [Type-7 Tritanium Hull](../REQUIRED_HULL_BASIC_2_G.md) - `REQUIRED_HULL_BASIC_2_G` - Utility, Small, Tech: 1
+- [Type-7 Tritanium-Magnesite Hull](../REQUIRED_HULL_BASIC_3_G.md) - `REQUIRED_HULL_BASIC_3_G` - Utility, Small, Tech: 1
+- [Type-8 Dispersive Kelindide Sheeting](../REQUIRED_HULL_B_6_H.md) - `REQUIRED_HULL_B_6_H` - Utility, Small, Tech: 1
+- [Type-8 Duranide Alloy Hull](../REQUIRED_HULL_D_7_H.md) - `REQUIRED_HULL_D_7_H` - Utility, Small, Tech: 1
+- [Type-8 Duranium Composite Sheeting](../REQUIRED_HULL_C_7_H.md) - `REQUIRED_HULL_C_7_H` - Utility, Small, Tech: 1
+- [Type-8 Duranium Weave Hull](../REQUIRED_HULL_C_5_H.md) - `REQUIRED_HULL_C_5_H` - Utility, Small, Tech: 1
+- [Type-8 Duranium-Magnesite Hull](../REQUIRED_HULL_C_4_H.md) - `REQUIRED_HULL_C_4_H` - Utility, Small, Tech: 1
+- [Type-8 Duranium-Victurium Hull](../REQUIRED_HULL_C_6_H.md) - `REQUIRED_HULL_C_6_H` - Utility, Small, Tech: 1
+- [Type-8 Electro-Ceramic Hull](../REQUIRED_HULL_A_4_H.md) - `REQUIRED_HULL_A_4_H` - Utility, Small, Tech: 1
+- [Type-8 Heavy Kelindide-Tetraburnium Hull](../REQUIRED_HULL_B_8_H.md) - `REQUIRED_HULL_B_8_H` - Utility, Small, Tech: 1
+- [Type-8 Heavy Tetraburnium-Victurium Hull](../REQUIRED_HULL_B_9_H.md) - `REQUIRED_HULL_B_9_H` - Utility, Small, Tech: 1
+- [Type-8 Kelindide-Magnesite Hull](../REQUIRED_HULL_B_4_H.md) - `REQUIRED_HULL_B_4_H` - Utility, Small, Tech: 1
+- [Type-8 Light Magnesite-Tritanium Hull](../REQUIRED_HULL_A_8_H.md) - `REQUIRED_HULL_A_8_H` - Utility, Small, Tech: 1
+- [Type-8 Light Trititanium-Victurium Hull](../REQUIRED_HULL_A_9_H.md) - `REQUIRED_HULL_A_9_H` - Utility, Small, Tech: 1
+- [Type-8 Living Hull](../REQUIRED_HULL_BIO_1_H.md) - `REQUIRED_HULL_BIO_1_H` - Utility, Small, Tech: 1
+- [Type-8 Living Metallic Hull](../REQUIRED_HULL_BORG_1_H.md) - `REQUIRED_HULL_BORG_1_H` - Utility, Small, Tech: 1
+- [Type-8 Magnesite-Monotanium Hull](../REQUIRED_HULL_A_7_H.md) - `REQUIRED_HULL_A_7_H` - Utility, Small, Tech: 1
+- [Type-8 Magnesite-Paricium Hull](../REQUIRED_HULL_A_6_H.md) - `REQUIRED_HULL_A_6_H` - Utility, Small, Tech: 1
+- [Type-8 Modular Duranium Plating Hull](../REQUIRED_HULL_D_4_H.md) - `REQUIRED_HULL_D_4_H` - Utility, Small, Tech: 1
+- [Type-8 Non-Reactive Victurium Hull](../REQUIRED_HULL_D_6_H.md) - `REQUIRED_HULL_D_6_H` - Utility, Small, Tech: 1
+- [Type-8 Parametallic Magnesite Hull](../REQUIRED_HULL_D_5_H.md) - `REQUIRED_HULL_D_5_H` - Utility, Small, Tech: 1
+- [Type-8 Paricium Hull](../REQUIRED_HULL_A_5_H.md) - `REQUIRED_HULL_A_5_H` - Utility, Small, Tech: 1
+- [Type-8 Plasticised Tritanium Mesh](../REQUIRED_HULL_D_8_H.md) - `REQUIRED_HULL_D_8_H` - Utility, Small, Tech: 1
+- [Type-8 PolyDuranium Weave Hull](../REQUIRED_HULL_C_8_H.md) - `REQUIRED_HULL_C_8_H` - Utility, Small, Tech: 1
+- [Type-8 Reactive Kelindide Sheeting](../REQUIRED_HULL_B_7_H.md) - `REQUIRED_HULL_B_7_H` - Utility, Small, Tech: 1
+- [Type-8 Reflective Kelindide Sheeting](../REQUIRED_HULL_B_5_H.md) - `REQUIRED_HULL_B_5_H` - Utility, Small, Tech: 1
+- [Type-8 Titanium Hull](../REQUIRED_HULL_BASIC_1_H.md) - `REQUIRED_HULL_BASIC_1_H` - Utility, Small
+- [Type-8 Tritanium Hull](../REQUIRED_HULL_BASIC_2_H.md) - `REQUIRED_HULL_BASIC_2_H` - Utility, Small, Tech: 1
+- [Type-8 Tritanium-Magnesite Hull](../REQUIRED_HULL_BASIC_3_H.md) - `REQUIRED_HULL_BASIC_3_H` - Utility, Small, Tech: 1
+- [Type-9 Adaptive Hull](../REQUIRED_HULL_BIO_2_I.md) - `REQUIRED_HULL_BIO_2_I` - Utility, Small, Tech: 1
+- [Type-9 Aware Hull](../REQUIRED_HULL_BIO_5_I.md) - `REQUIRED_HULL_BIO_5_I` - Utility, Small, Tech: 1
+- [Type-9 Dispersive Kelindide Sheeting](../REQUIRED_HULL_B_6_I.md) - `REQUIRED_HULL_B_6_I` - Utility, Small, Tech: 1
+- [Type-9 Duranide Alloy Hull](../REQUIRED_HULL_D_7_I.md) - `REQUIRED_HULL_D_7_I` - Utility, Small, Tech: 1
+- [Type-9 Duranium Buckyball Sheeting](../REQUIRED_HULL_BORG_4_I.md) - `REQUIRED_HULL_BORG_4_I` - Utility, Small, Tech: 1
+- [Type-9 Duranium Composite Sheeting](../REQUIRED_HULL_C_7_I.md) - `REQUIRED_HULL_C_7_I` - Utility, Small, Tech: 1
+- [Type-9 Duranium PolyWeave Hull](../REQUIRED_HULL_BORG_2_I.md) - `REQUIRED_HULL_BORG_2_I` - Utility, Small, Tech: 1
+- [Type-9 Duranium Weave Hull](../REQUIRED_HULL_C_5_I.md) - `REQUIRED_HULL_C_5_I` - Utility, Small, Tech: 1
+- [Type-9 Duranium-Magnesite Hull](../REQUIRED_HULL_C_4_I.md) - `REQUIRED_HULL_C_4_I` - Utility, Small, Tech: 1
+- [Type-9 Duranium-Victurium Hull](../REQUIRED_HULL_C_6_I.md) - `REQUIRED_HULL_C_6_I` - Utility, Small, Tech: 1
+- [Type-9 Electro-Ceramic Hull](../REQUIRED_HULL_A_4_I.md) - `REQUIRED_HULL_A_4_I` - Utility, Small, Tech: 1
+- [Type-9 Hardened Hull](../REQUIRED_HULL_BIO_6_I.md) - `REQUIRED_HULL_BIO_6_I` - Utility, Small, Tech: 1
+- [Type-9 Heavy Kelindide-Tetraburnium Hull](../REQUIRED_HULL_B_8_I.md) - `REQUIRED_HULL_B_8_I` - Utility, Small, Tech: 1
+- [Type-9 Heavy Tetraburnium-Victurium Hull](../REQUIRED_HULL_B_9_I.md) - `REQUIRED_HULL_B_9_I` - Utility, Small, Tech: 1
+- [Type-9 Kelindide-Magnesite Hull](../REQUIRED_HULL_B_4_I.md) - `REQUIRED_HULL_B_4_I` - Utility, Small, Tech: 1
+- [Type-9 Kelindide-Victurium Composite Hull](../REQUIRED_HULL_BORG_5_I.md) - `REQUIRED_HULL_BORG_5_I` - Utility, Small, Tech: 1
+- [Type-9 Learning Hull](../REQUIRED_HULL_BIO_4_I.md) - `REQUIRED_HULL_BIO_4_I` - Utility, Small, Tech: 1
+- [Type-9 Light Magnesite-Tritanium Hull](../REQUIRED_HULL_A_8_I.md) - `REQUIRED_HULL_A_8_I` - Utility, Small, Tech: 1
+- [Type-9 Light Trititanium-Victurium Hull](../REQUIRED_HULL_A_9_I.md) - `REQUIRED_HULL_A_9_I` - Utility, Small, Tech: 1
+- [Type-9 Living Hull](../REQUIRED_HULL_BIO_1_I.md) - `REQUIRED_HULL_BIO_1_I` - Utility, Small, Tech: 1
+- [Type-9 Living Metallic Hull](../REQUIRED_HULL_BORG_1_I.md) - `REQUIRED_HULL_BORG_1_I` - Utility, Small, Tech: 1
+- [Type-9 Magnesite-Monotanium Hull](../REQUIRED_HULL_A_7_I.md) - `REQUIRED_HULL_A_7_I` - Utility, Small, Tech: 1
+- [Type-9 Magnesite-Paricium Hull](../REQUIRED_HULL_A_6_I.md) - `REQUIRED_HULL_A_6_I` - Utility, Small, Tech: 1
+- [Type-9 Memory Hull](../REQUIRED_HULL_BIO_3_I.md) - `REQUIRED_HULL_BIO_3_I` - Utility, Small, Tech: 1
+- [Type-9 Modular Duranium Plating Hull](../REQUIRED_HULL_D_4_I.md) - `REQUIRED_HULL_D_4_I` - Utility, Small, Tech: 1
+- [Type-9 Non-Reactive Victurium Hull](../REQUIRED_HULL_D_6_I.md) - `REQUIRED_HULL_D_6_I` - Utility, Small, Tech: 1
+- [Type-9 Organic Diamond Hull](../REQUIRED_HULL_BIO_8_I.md) - `REQUIRED_HULL_BIO_8_I` - Utility, Small, Tech: 1
+- [Type-9 Parametallic Magnesite Hull](../REQUIRED_HULL_D_5_I.md) - `REQUIRED_HULL_D_5_I` - Utility, Small, Tech: 1
+- [Type-9 Paricium Hull](../REQUIRED_HULL_A_5_I.md) - `REQUIRED_HULL_A_5_I` - Utility, Small, Tech: 1
+- [Type-9 Paricium Memory Foam Alloy Hull](../REQUIRED_HULL_BORG_3_I.md) - `REQUIRED_HULL_BORG_3_I` - Utility, Small, Tech: 1
+- [Type-9 Plasticised Tritanium Mesh](../REQUIRED_HULL_D_8_I.md) - `REQUIRED_HULL_D_8_I` - Utility, Small, Tech: 1
+- [Type-9 PolyDuranium Weave Hull](../REQUIRED_HULL_C_8_I.md) - `REQUIRED_HULL_C_8_I` - Utility, Small, Tech: 1
+- [Type-9 Reactive Kelindide Sheeting](../REQUIRED_HULL_B_7_I.md) - `REQUIRED_HULL_B_7_I` - Utility, Small, Tech: 1
+- [Type-9 Reflective Kelindide Sheeting](../REQUIRED_HULL_B_5_I.md) - `REQUIRED_HULL_B_5_I` - Utility, Small, Tech: 1
+- [Type-9 Self-Polarising Hull](../REQUIRED_HULL_BIO_7_I.md) - `REQUIRED_HULL_BIO_7_I` - Utility, Small, Tech: 1
+- [Type-9 Tetraburnium Nano-Weave Hull](../REQUIRED_HULL_BORG_6_I.md) - `REQUIRED_HULL_BORG_6_I` - Utility, Small, Tech: 1
+- [Type-9 Titanium Hull](../REQUIRED_HULL_BASIC_1_I.md) - `REQUIRED_HULL_BASIC_1_I` - Utility, Small
+- [Type-9 Tritanium Hull](../REQUIRED_HULL_BASIC_2_I.md) - `REQUIRED_HULL_BASIC_2_I` - Utility, Small, Tech: 1
+- [Type-9 Tritanium Mesh Hull](../REQUIRED_HULL_BORG_7_I.md) - `REQUIRED_HULL_BORG_7_I` - Utility, Small, Tech: 1
+- [Type-9 Tritanium Shape Memory Alloy Hull](../REQUIRED_HULL_BORG_8_I.md) - `REQUIRED_HULL_BORG_8_I` - Utility, Small, Tech: 1
+- [Type-9 Tritanium-Magnesite Hull](../REQUIRED_HULL_BASIC_3_I.md) - `REQUIRED_HULL_BASIC_3_I` - Utility, Small, Tech: 1
+- [Type-9 Victurium Shape Memory Alloy Hull](../REQUIRED_HULL_BORG_9_I.md) - `REQUIRED_HULL_BORG_9_I` - Utility, Small, Tech: 1

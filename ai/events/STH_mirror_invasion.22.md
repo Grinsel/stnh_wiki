@@ -1,0 +1,188 @@
+# Broken Mirror
+
+- **Type:** Event
+- **ID:** `STH_mirror_invasion.22`
+- **Listed in:** [Events > STH_mirror_invasion](groups/sth-mirror-invasion.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.22](https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.22)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_mirror_invasion` (faction: mirror, category: misc, 44 events)
+- **Title:** Broken Mirror (text key `STH_mirror_invasion.22.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Diplomatic:** Yes (diplomatic event window)
+- **Picture:** `terran_ship_room` ([image](https://www.stnewhorizons.org/pictures/terran_ship_room.webp))
+- **Source file:** `STH_mirror_invasion_events.txt`
+
+## Description
+
+My name is \[From.GetName\] and I come from the universe on the Other Side. Call it what you will, parallel... mirror... the place is the same.
+
+I represent the Terran Empire, and we are here to destroy the \[mirror_universe_target.GetName\]. I suspect this may interest you too.
+
+Join us, and together we can carve up their worlds between us.
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Is a normal country
+- ruler exists
+- **Can Declare War:**
+  - **Target:** event_target:terran_empire_vanguard
+  - Attacker War Goal: Wg Humiliation
+- **Not:** Country flag *"terran_empire_war_invite"* is set
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Set country flag *"terran_empire_war_invite"*
+
+## Options (5)
+
+1. The 'Other Side'?
+2. Why have you come here?
+3. An opportunity too good to pass!
+4. This is not our fight...
+5. We will side with the \[mirror_universe_target.GetName\]!
+
+## Option 1 of 5: The 'Other Side'?
+
+Button text key: `STH_mirror_invasion.22.a`
+
+### Effects
+
+- **Response text:** Yes, the universe that exists parallel to this one. Call it what you will, alternate, mirror... whatever. Just know that it exists.
+- *Dialog only - no gameplay effects*
+
+## Option 2 of 5: Why have you come here?
+
+Button text key: `STH_mirror_invasion.22.b`
+
+### Effects
+
+- **Response text:** To destroy the \[mirror_universe_target.GetName\]. It's as simple as that. You may not be aware of this, but we have suffered constant incursions by these meddlers over the years. It's only a matter of time before they sought to destroy us, so we've decided to take matters into our own hands and defend ourselves.
+- *Dialog only - no gameplay effects*
+
+## Option 3 of 5: An opportunity too good to pass!
+
+Button text key: `STH_mirror_invasion.22.c`
+
+### Effects
+
+- **Response text:** You truly are a visionary \[Root.GetRulerTitle\].
+- Join War: Event Target:Terran Empire Vanguard
+- Remember this as target *"mirror_universe_war_joiner_hostile"*
+- **Target "mirror universe target":**
+  - Trigger event [STH_mirror_invasion.23](STH_mirror_invasion.23.md)
+
+### AI weight
+
+How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):
+
+- `factor = 0`
+- **More likely (x10)** if
+  - Has communications with Target "mirror universe target"
+  - **None of the following:**
+    - **Opinion:**
+      - Who: Event Target:Mirror Universe Target
+      - Value: more than -100
+
+### Triggers events
+
+- [Broken Mirror](STH_mirror_invasion.23.md) (`STH_mirror_invasion.23`)
+
+## Option 4 of 5: This is not our fight...
+
+Button text key: `STH_mirror_invasion.22.d`
+
+### Effects
+
+- **Response text:** I just hope that decision doesn't come back to bite you.
+- Remember this as target *"mirror_universe_war_joiner_neutral"*
+- **Target "mirror universe target":**
+  - Trigger event [STH_mirror_invasion.25](STH_mirror_invasion.25.md)
+
+### AI weight
+
+How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):
+
+- `factor = 10`
+
+### Triggers events
+
+- [Broken Mirror](STH_mirror_invasion.25.md) (`STH_mirror_invasion.25`)
+
+## Option 5 of 5: We will side with the \[mirror_universe_target.GetName\]!
+
+Button text key: `STH_mirror_invasion.22.e`
+
+### Effects
+
+- **Response text:** In that case \[Root.GetRulerTitle\], you can die alongside them.
+- Join War: Event Target:Mirror Universe Target
+- Remember this as target *"mirror_universe_war_joiner_friendly"*
+- **Target "mirror universe target":**
+  - Trigger event [STH_mirror_invasion.24](STH_mirror_invasion.24.md)
+
+### AI weight
+
+How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):
+
+- `factor = 1`
+- **More likely (x10)** if
+  - Has communications with Target "mirror universe target"
+  - **None of the following:**
+    - **Opinion:**
+      - Who: Event Target:Mirror Universe Target
+      - Value: more than 100
+
+### Triggers events
+
+- [Broken Mirror](STH_mirror_invasion.24.md) (`STH_mirror_invasion.24`)
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Broken Mirror](STH_mirror_invasion.21.md) (`STH_mirror_invasion.21`) - via option 3 "It's war then."
+
+## Triggers (3)
+
+Events this event fires:
+
+- [Broken Mirror](STH_mirror_invasion.23.md) (`STH_mirror_invasion.23`) - from option 3
+- [Broken Mirror](STH_mirror_invasion.24.md) (`STH_mirror_invasion.24`) - from option 5
+- [Broken Mirror](STH_mirror_invasion.25.md) (`STH_mirror_invasion.25`) - from option 4
+
+## Event Chain
+
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_tng.6`](STH_tng.6.md)
+- depth 1: [`STH_tng.1`](STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](STH_tng.11.md)
+- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
+- depth 9: [Unusual Radiation Surge](STH_mirror_invasion.1000.md) (`STH_mirror_invasion.1000`)
+- depth 10: [Broken Mirror](STH_mirror_invasion.20.md) (`STH_mirror_invasion.20`)
+- depth 11: [Broken Mirror](STH_mirror_invasion.21.md) (`STH_mirror_invasion.21`)
+- depth 12: [Broken Mirror](STH_mirror_invasion.22.md) (`STH_mirror_invasion.22`) <- **this event**
+
+## Flags set by this event
+
+`terran_empire_war_invite`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

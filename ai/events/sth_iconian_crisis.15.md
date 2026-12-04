@@ -1,0 +1,52 @@
+# Investigating the region
+
+- **Type:** Event
+- **ID:** `sth_iconian_crisis.15`
+- **Listed in:** [Events > sth_iconian_crisis](groups/sth-iconian-crisis.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.15](https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.15)
+
+## Properties
+
+- **Event type:** Fleet (`fleet_event`)
+- **Namespace:** `sth_iconian_crisis` (faction: generic, category: crisis, 34 events)
+- **Title:** Investigating the region (text key `sth_iconian_crisis.15.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_iconiaPlanet` ([image](https://www.stnewhorizons.org/pictures/iconiaPlanet.webp))
+- **Source file:** `STH_iconian_events.txt`
+
+## Description
+
+As \[Leader.GetName\] and \[Leader.GetHisHer\] team beam down to the site of the recent earthquake and the damage to the surrounding landscape is immediately clear. However, the shift in the earth has revealed part of an ancient hidden complex.
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **The source:**
+  - Set Site Progress Locked: **yes**
+
+## Options (1)
+
+1. Head into the Complex.
+
+## Option 1 of 1: Head into the Complex.
+
+Button text key: `sth_iconian_crisis.15.a`
+
+### Effects
+
+- **The leader:**
+  - +100 Add Experience
+
+## After Effects
+
+Executed after the player has picked an option (whichever it is):
+
+- **The source:**
+  - Set Site Progress Locked: **no**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

@@ -1,0 +1,422 @@
+# Ship components > Utility > Small > Component set required_crew (part 2 of 3)
+
+414 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Utility > Small > Component set required_crew](utility.small.component-set-required-crew.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Type-12 Hunters](../REQUIRED_CREW_HUNTER_K.md) - `REQUIRED_CREW_HUNTER_K` - Utility, Small, Tech: 1
+- [Type-12 Husnock Crew](../REQUIRED_CREW_HUS_1_K.md) - `REQUIRED_CREW_HUS_1_K` - Utility, Small, Tech: 1
+- [Type-12 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_K.md) - `REQUIRED_CREW_DOM_1_K` - Utility, Small, Tech: 1
+- [Type-12 Kazon Crew](../REQUIRED_CREW_KAZ_1_K.md) - `REQUIRED_CREW_KAZ_1_K` - Utility, Small, Tech: 1
+- [Type-12 Klingon Crew](../REQUIRED_CREW_KDF_1_K.md) - `REQUIRED_CREW_KDF_1_K` - Utility, Small
+- [Type-12 Kobali Crew](../REQUIRED_CREW_KOB_1_K.md) - `REQUIRED_CREW_KOB_1_K` - Utility, Small, Tech: 1
+- [Type-12 Mercenaries](../REQUIRED_CREW_MERCENARY_K.md) - `REQUIRED_CREW_MERCENARY_K` - Utility, Small, Tech: 1
+- [Type-12 Militia](../REQUIRED_CREW_BAJ_K.md) - `REQUIRED_CREW_BAJ_K` - Utility, Small, Tech: 1
+- [Type-12 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_K.md) - `REQUIRED_CREW_CAR_2_K` - Utility, Small, Tech: 1
+- [Type-12 Order of the Bat'leth](../REQUIRED_CREW_KDF_2_K.md) - `REQUIRED_CREW_KDF_2_K` - Utility, Small, Tech: 1
+- [Type-12 Pirates](../REQUIRED_CREW_PIRATES_K.md) - `REQUIRED_CREW_PIRATES_K` - Utility, Small, Tech: 1
+- [Type-12 Reman Elite Guard](../REQUIRED_CREW_ROM_REM_1_K.md) - `REQUIRED_CREW_ROM_REM_1_K` - Utility, Small, Tech: 1
+- [Type-12 Remote Controlled Drone Ship](../REQUIRED_CREW_ROM_REMOTE_1_K.md) - `REQUIRED_CREW_ROM_REMOTE_1_K` - Utility, Small, Tech: 1
+- [Type-12 Romulan Crew](../REQUIRED_CREW_ROM_1_K.md) - `REQUIRED_CREW_ROM_1_K` - Utility, Small
+- [Type-12 Sheliak Crew](../REQUIRED_CREW_SHE_1_K.md) - `REQUIRED_CREW_SHE_1_K` - Utility, Small, Tech: 1
+- [Type-12 Skeleton Crew](../REQUIRED_CREW_GENERIC_K.md) - `REQUIRED_CREW_GENERIC_K` - Utility, Small
+- [Type-12 Slave Crew](../REQUIRED_CREW_SLAVES_K.md) - `REQUIRED_CREW_SLAVES_K` - Utility, Small, Tech: 1
+- [Type-12 Suliban Crew](../REQUIRED_CREW_SUL_1_K.md) - `REQUIRED_CREW_SUL_1_K` - Utility, Small, Tech: 1
+- [Type-12 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_K.md) - `REQUIRED_CREW_ROBOTIC_4_K` - Utility, Small, Tech: 1
+- [Type-12 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_K.md) - `REQUIRED_CREW_AUG_2_K` - Utility, Small, Tech: 1
+- [Type-12 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_K.md) - `REQUIRED_CREW_CLONES_2_K` - Utility, Small, Tech: 1
+- [Type-12 Tal Shiar Operatives](../REQUIRED_CREW_ROM_2_K.md) - `REQUIRED_CREW_ROM_2_K` - Utility, Small, Tech: 1
+- [Type-12 Tellarite Crew](../REQUIRED_CREW_TEL_1_K.md) - `REQUIRED_CREW_TEL_1_K` - Utility, Small, Tech: 1
+- [Type-12 Tholian Crew](../REQUIRED_CREW_THO_1_K.md) - `REQUIRED_CREW_THO_1_K` - Utility, Small, Tech: 1
+- [Type-12 Trained Crew](../REQUIRED_CREW_BASIC_1_K.md) - `REQUIRED_CREW_BASIC_1_K` - Utility, Small, Tech: 1
+- [Type-12 True AI Control](../REQUIRED_CREW_AI_2_K.md) - `REQUIRED_CREW_AI_2_K` - Utility, Small, Tech: 1
+- [Type-12 Twinned Crew](../REQUIRED_CREW_BYN_K.md) - `REQUIRED_CREW_BYN_K` - Utility, Small, Tech: 1
+- [Type-12 Vidiian Crew](../REQUIRED_CREW_VID_1_K.md) - `REQUIRED_CREW_VID_1_K` - Utility, Small, Tech: 1
+- [Type-12 Voth Crew](../REQUIRED_CREW_VOTH_1_K.md) - `REQUIRED_CREW_VOTH_1_K` - Utility, Small, Tech: 1
+- [Type-12 Vulcan Crew](../REQUIRED_CREW_VUL_1_K.md) - `REQUIRED_CREW_VUL_1_K` - Utility, Small, Tech: 1
+- [Type-12 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_K.md) - `REQUIRED_CREW_VUL_2_K` - Utility, Small, Tech: 1
+- [Type-12 Xindi Crew](../REQUIRED_CREW_XINDI_1_K.md) - `REQUIRED_CREW_XINDI_1_K` - Utility, Small, Tech: 1
+- [Type-14 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_L.md) - `REQUIRED_CREW_ROBOTIC_3_L` - Utility, Small, Tech: 1
+- [Type-14 AI Complement](../REQUIRED_CREW_AI_1_L.md) - `REQUIRED_CREW_AI_1_L` - Utility, Small, Tech: 1
+- [Type-14 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_L.md) - `REQUIRED_CREW_DOM_2_L` - Utility, Small, Tech: 1
+- [Type-14 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_L.md) - `REQUIRED_CREW_AND_1_L` - Utility, Small, Tech: 1
+- [Type-14 Android Team](../REQUIRED_CREW_ANDROID_L.md) - `REQUIRED_CREW_ANDROID_L` - Utility, Small, Tech: 1
+- [Type-14 APU Crew](../REQUIRED_CREW_ROBOTIC_1_L.md) - `REQUIRED_CREW_ROBOTIC_1_L` - Utility, Small, Tech: 1
+- [Type-14 Augmented Crew](../REQUIRED_CREW_AUG_1_L.md) - `REQUIRED_CREW_AUG_1_L` - Utility, Small, Tech: 1
+- [Type-14 Breen Crew](../REQUIRED_CREW_BRE_1_L.md) - `REQUIRED_CREW_BRE_1_L` - Utility, Small, Tech: 1
+- [Type-14 Cardassian Crew](../REQUIRED_CREW_CAR_1_L.md) - `REQUIRED_CREW_CAR_1_L` - Utility, Small, Tech: 1
+- [Type-14 Clone Crew](../REQUIRED_CREW_CLONES_1_L.md) - `REQUIRED_CREW_CLONES_1_L` - Utility, Small, Tech: 1
+- [Type-14 Cybernetic Crew](../REQUIRED_CREW_CYBER_L.md) - `REQUIRED_CREW_CYBER_L` - Utility, Small, Tech: 1
+- [Type-14 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_L.md) - `REQUIRED_CREW_ROBOTIC_2_L` - Utility, Small, Tech: 1
+- [Type-14 Exocomp Team](../REQUIRED_CREW_EXOCOMP_L.md) - `REQUIRED_CREW_EXOCOMP_L` - Utility, Small, Tech: 1
+- [Type-14 Holographic Crew](../REQUIRED_CREW_HOLO_L.md) - `REQUIRED_CREW_HOLO_L` - Utility, Small, Tech: 1
+- [Type-14 Hunters](../REQUIRED_CREW_HUNTER_L.md) - `REQUIRED_CREW_HUNTER_L` - Utility, Small, Tech: 1
+- [Type-14 Husnock Crew](../REQUIRED_CREW_HUS_1_L.md) - `REQUIRED_CREW_HUS_1_L` - Utility, Small, Tech: 1
+- [Type-14 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_L.md) - `REQUIRED_CREW_DOM_1_L` - Utility, Small, Tech: 1
+- [Type-14 Kazon Crew](../REQUIRED_CREW_KAZ_1_L.md) - `REQUIRED_CREW_KAZ_1_L` - Utility, Small, Tech: 1
+- [Type-14 Kobali Crew](../REQUIRED_CREW_KOB_1_L.md) - `REQUIRED_CREW_KOB_1_L` - Utility, Small, Tech: 1
+- [Type-14 Mercenaries](../REQUIRED_CREW_MERCENARY_L.md) - `REQUIRED_CREW_MERCENARY_L` - Utility, Small, Tech: 1
+- [Type-14 Militia](../REQUIRED_CREW_BAJ_L.md) - `REQUIRED_CREW_BAJ_L` - Utility, Small, Tech: 1
+- [Type-14 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_L.md) - `REQUIRED_CREW_CAR_2_L` - Utility, Small, Tech: 1
+- [Type-14 Pirates](../REQUIRED_CREW_PIRATES_L.md) - `REQUIRED_CREW_PIRATES_L` - Utility, Small, Tech: 1
+- [Type-14 Reman Elite Guard](../REQUIRED_CREW_ROM_REM_1_L.md) - `REQUIRED_CREW_ROM_REM_1_L` - Utility, Small, Tech: 1
+- [Type-14 Sheliak Crew](../REQUIRED_CREW_SHE_1_L.md) - `REQUIRED_CREW_SHE_1_L` - Utility, Small, Tech: 1
+- [Type-14 Skeleton Crew](../REQUIRED_CREW_GENERIC_L.md) - `REQUIRED_CREW_GENERIC_L` - Utility, Small
+- [Type-14 Slave Crew](../REQUIRED_CREW_SLAVES_L.md) - `REQUIRED_CREW_SLAVES_L` - Utility, Small, Tech: 1
+- [Type-14 Suliban Crew](../REQUIRED_CREW_SUL_1_L.md) - `REQUIRED_CREW_SUL_1_L` - Utility, Small, Tech: 1
+- [Type-14 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_L.md) - `REQUIRED_CREW_ROBOTIC_4_L` - Utility, Small, Tech: 1
+- [Type-14 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_L.md) - `REQUIRED_CREW_AUG_2_L` - Utility, Small, Tech: 1
+- [Type-14 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_L.md) - `REQUIRED_CREW_CLONES_2_L` - Utility, Small, Tech: 1
+- [Type-14 Tellarite Crew](../REQUIRED_CREW_TEL_1_L.md) - `REQUIRED_CREW_TEL_1_L` - Utility, Small, Tech: 1
+- [Type-14 Tholian Crew](../REQUIRED_CREW_THO_1_L.md) - `REQUIRED_CREW_THO_1_L` - Utility, Small, Tech: 1
+- [Type-14 Trained Crew](../REQUIRED_CREW_BASIC_1_L.md) - `REQUIRED_CREW_BASIC_1_L` - Utility, Small, Tech: 1
+- [Type-14 True AI Control](../REQUIRED_CREW_AI_2_L.md) - `REQUIRED_CREW_AI_2_L` - Utility, Small, Tech: 1
+- [Type-14 Twinned Crew](../REQUIRED_CREW_BYN_L.md) - `REQUIRED_CREW_BYN_L` - Utility, Small, Tech: 1
+- [Type-14 Vidiian Crew](../REQUIRED_CREW_VID_1_L.md) - `REQUIRED_CREW_VID_1_L` - Utility, Small, Tech: 1
+- [Type-14 Voth Crew](../REQUIRED_CREW_VOTH_1_L.md) - `REQUIRED_CREW_VOTH_1_L` - Utility, Small, Tech: 1
+- [Type-14 Vulcan Crew](../REQUIRED_CREW_VUL_1_L.md) - `REQUIRED_CREW_VUL_1_L` - Utility, Small, Tech: 1
+- [Type-14 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_L.md) - `REQUIRED_CREW_VUL_2_L` - Utility, Small, Tech: 1
+- [Type-14 Xindi Crew](../REQUIRED_CREW_XINDI_1_L.md) - `REQUIRED_CREW_XINDI_1_L` - Utility, Small, Tech: 1
+- [Type-16 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_M.md) - `REQUIRED_CREW_ROBOTIC_3_M` - Utility, Small, Tech: 1
+- [Type-16 AI Complement](../REQUIRED_CREW_AI_1_M.md) - `REQUIRED_CREW_AI_1_M` - Utility, Small, Tech: 1
+- [Type-16 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_M.md) - `REQUIRED_CREW_DOM_2_M` - Utility, Small, Tech: 1
+- [Type-16 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_M.md) - `REQUIRED_CREW_AND_1_M` - Utility, Small, Tech: 1
+- [Type-16 Android Team](../REQUIRED_CREW_ANDROID_M.md) - `REQUIRED_CREW_ANDROID_M` - Utility, Small, Tech: 1
+- [Type-16 APU Crew](../REQUIRED_CREW_ROBOTIC_1_M.md) - `REQUIRED_CREW_ROBOTIC_1_M` - Utility, Small, Tech: 1
+- [Type-16 Augmented Crew](../REQUIRED_CREW_AUG_1_M.md) - `REQUIRED_CREW_AUG_1_M` - Utility, Small, Tech: 1
+- [Type-16 Breen Crew](../REQUIRED_CREW_BRE_1_M.md) - `REQUIRED_CREW_BRE_1_M` - Utility, Small, Tech: 1
+- [Type-16 Cardassian Crew](../REQUIRED_CREW_CAR_1_M.md) - `REQUIRED_CREW_CAR_1_M` - Utility, Small, Tech: 1
+- [Type-16 Clone Crew](../REQUIRED_CREW_CLONES_1_M.md) - `REQUIRED_CREW_CLONES_1_M` - Utility, Small, Tech: 1
+- [Type-16 Cybernetic Crew](../REQUIRED_CREW_CYBER_M.md) - `REQUIRED_CREW_CYBER_M` - Utility, Small, Tech: 1
+- [Type-16 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_M.md) - `REQUIRED_CREW_ROBOTIC_2_M` - Utility, Small, Tech: 1
+- [Type-16 Exocomp Team](../REQUIRED_CREW_EXOCOMP_M.md) - `REQUIRED_CREW_EXOCOMP_M` - Utility, Small, Tech: 1
+- [Type-16 Holographic Crew](../REQUIRED_CREW_HOLO_M.md) - `REQUIRED_CREW_HOLO_M` - Utility, Small, Tech: 1
+- [Type-16 Hunters](../REQUIRED_CREW_HUNTER_M.md) - `REQUIRED_CREW_HUNTER_M` - Utility, Small, Tech: 1
+- [Type-16 Husnock Crew](../REQUIRED_CREW_HUS_1_M.md) - `REQUIRED_CREW_HUS_1_M` - Utility, Small, Tech: 1
+- [Type-16 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_M.md) - `REQUIRED_CREW_DOM_1_M` - Utility, Small, Tech: 1
+- [Type-16 Kazon Crew](../REQUIRED_CREW_KAZ_1_M.md) - `REQUIRED_CREW_KAZ_1_M` - Utility, Small, Tech: 1
+- [Type-16 Kobali Crew](../REQUIRED_CREW_KOB_1_M.md) - `REQUIRED_CREW_KOB_1_M` - Utility, Small, Tech: 1
+- [Type-16 Mercenaries](../REQUIRED_CREW_MERCENARY_M.md) - `REQUIRED_CREW_MERCENARY_M` - Utility, Small, Tech: 1
+- [Type-16 Militia](../REQUIRED_CREW_BAJ_M.md) - `REQUIRED_CREW_BAJ_M` - Utility, Small, Tech: 1
+- [Type-16 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_M.md) - `REQUIRED_CREW_CAR_2_M` - Utility, Small, Tech: 1
+- [Type-16 Pirates](../REQUIRED_CREW_PIRATES_M.md) - `REQUIRED_CREW_PIRATES_M` - Utility, Small, Tech: 1
+- [Type-16 Sheliak Crew](../REQUIRED_CREW_SHE_1_M.md) - `REQUIRED_CREW_SHE_1_M` - Utility, Small, Tech: 1
+- [Type-16 Skeleton Crew](../REQUIRED_CREW_GENERIC_M.md) - `REQUIRED_CREW_GENERIC_M` - Utility, Small
+- [Type-16 Slave Crew](../REQUIRED_CREW_SLAVES_M.md) - `REQUIRED_CREW_SLAVES_M` - Utility, Small, Tech: 1
+- [Type-16 Suliban Crew](../REQUIRED_CREW_SUL_1_M.md) - `REQUIRED_CREW_SUL_1_M` - Utility, Small, Tech: 1
+- [Type-16 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_M.md) - `REQUIRED_CREW_ROBOTIC_4_M` - Utility, Small, Tech: 1
+- [Type-16 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_M.md) - `REQUIRED_CREW_AUG_2_M` - Utility, Small, Tech: 1
+- [Type-16 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_M.md) - `REQUIRED_CREW_CLONES_2_M` - Utility, Small, Tech: 1
+- [Type-16 Tellarite Crew](../REQUIRED_CREW_TEL_1_M.md) - `REQUIRED_CREW_TEL_1_M` - Utility, Small, Tech: 1
+- [Type-16 Tholian Crew](../REQUIRED_CREW_THO_1_M.md) - `REQUIRED_CREW_THO_1_M` - Utility, Small, Tech: 1
+- [Type-16 Trained Crew](../REQUIRED_CREW_BASIC_1_M.md) - `REQUIRED_CREW_BASIC_1_M` - Utility, Small, Tech: 1
+- [Type-16 True AI Control](../REQUIRED_CREW_AI_2_M.md) - `REQUIRED_CREW_AI_2_M` - Utility, Small, Tech: 1
+- [Type-16 Twinned Crew](../REQUIRED_CREW_BYN_M.md) - `REQUIRED_CREW_BYN_M` - Utility, Small, Tech: 1
+- [Type-16 Vidiian Crew](../REQUIRED_CREW_VID_1_M.md) - `REQUIRED_CREW_VID_1_M` - Utility, Small, Tech: 1
+- [Type-16 Voth Crew](../REQUIRED_CREW_VOTH_1_M.md) - `REQUIRED_CREW_VOTH_1_M` - Utility, Small, Tech: 1
+- [Type-16 Vulcan Crew](../REQUIRED_CREW_VUL_1_M.md) - `REQUIRED_CREW_VUL_1_M` - Utility, Small, Tech: 1
+- [Type-16 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_M.md) - `REQUIRED_CREW_VUL_2_M` - Utility, Small, Tech: 1
+- [Type-16 Xindi Crew](../REQUIRED_CREW_XINDI_1_M.md) - `REQUIRED_CREW_XINDI_1_M` - Utility, Small, Tech: 1
+- [Type-18 AI Complement](../REQUIRED_CREW_AI_1_N.md) - `REQUIRED_CREW_AI_1_N` - Utility, Small, Tech: 1
+- [Type-18 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_N.md) - `REQUIRED_CREW_AND_1_N` - Utility, Small, Tech: 1
+- [Type-18 Android Team](../REQUIRED_CREW_ANDROID_N.md) - `REQUIRED_CREW_ANDROID_N` - Utility, Small, Tech: 1
+- [Type-18 Clone Crew](../REQUIRED_CREW_CLONES_1_N.md) - `REQUIRED_CREW_CLONES_1_N` - Utility, Small, Tech: 1
+- [Type-18 Cybernetic Crew](../REQUIRED_CREW_CYBER_N.md) - `REQUIRED_CREW_CYBER_N` - Utility, Small, Tech: 1
+- [Type-18 Exocomp Team](../REQUIRED_CREW_EXOCOMP_N.md) - `REQUIRED_CREW_EXOCOMP_N` - Utility, Small, Tech: 1
+- [Type-18 Holographic Crew](../REQUIRED_CREW_HOLO_N.md) - `REQUIRED_CREW_HOLO_N` - Utility, Small, Tech: 1
+- [Type-18 Human Crew](../REQUIRED_CREW_FED_1_N.md) - `REQUIRED_CREW_FED_1_N` - Utility, Small
+- [Type-18 Hunters](../REQUIRED_CREW_HUNTER_N.md) - `REQUIRED_CREW_HUNTER_N` - Utility, Small, Tech: 1
+- [Type-18 Interspecies Crew](../REQUIRED_CREW_FED_2_N.md) - `REQUIRED_CREW_FED_2_N` - Utility, Small, Tech: 1
+- [Type-18 MACO](../REQUIRED_CREW_FED_MACO_1_N.md) - `REQUIRED_CREW_FED_MACO_1_N` - Utility, Small, Tech: 1
+- [Type-18 Slave Crew](../REQUIRED_CREW_SLAVES_N.md) - `REQUIRED_CREW_SLAVES_N` - Utility, Small, Tech: 1
+- [Type-18 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_N.md) - `REQUIRED_CREW_CLONES_2_N` - Utility, Small, Tech: 1
+- [Type-18 Tellarite Crew](../REQUIRED_CREW_TEL_1_N.md) - `REQUIRED_CREW_TEL_1_N` - Utility, Small, Tech: 1
+- [Type-18 True AI Control](../REQUIRED_CREW_AI_2_N.md) - `REQUIRED_CREW_AI_2_N` - Utility, Small, Tech: 1
+- [Type-18 Vulcan Crew](../REQUIRED_CREW_VUL_1_N.md) - `REQUIRED_CREW_VUL_1_N` - Utility, Small, Tech: 1
+- [Type-18 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_N.md) - `REQUIRED_CREW_VUL_2_N` - Utility, Small, Tech: 1
+- [Type-2 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_B.md) - `REQUIRED_CREW_ROBOTIC_3_B` - Utility, Small, Tech: 1
+- [Type-2 AI Complement](../REQUIRED_CREW_AI_1_B.md) - `REQUIRED_CREW_AI_1_B` - Utility, Small, Tech: 1
+- [Type-2 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_B.md) - `REQUIRED_CREW_DOM_2_B` - Utility, Small, Tech: 1
+- [Type-2 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_B.md) - `REQUIRED_CREW_AND_1_B` - Utility, Small, Tech: 1
+- [Type-2 Android Team](../REQUIRED_CREW_ANDROID_B.md) - `REQUIRED_CREW_ANDROID_B` - Utility, Small, Tech: 1
+- [Type-2 APU Crew](../REQUIRED_CREW_ROBOTIC_1_B.md) - `REQUIRED_CREW_ROBOTIC_1_B` - Utility, Small, Tech: 1
+- [Type-2 Augmented Crew](../REQUIRED_CREW_AUG_1_B.md) - `REQUIRED_CREW_AUG_1_B` - Utility, Small, Tech: 1
+- [Type-2 Breen Crew](../REQUIRED_CREW_BRE_1_B.md) - `REQUIRED_CREW_BRE_1_B` - Utility, Small, Tech: 1
+- [Type-2 Cardassian Crew](../REQUIRED_CREW_CAR_1_B.md) - `REQUIRED_CREW_CAR_1_B` - Utility, Small, Tech: 1
+- [Type-2 Clone Crew](../REQUIRED_CREW_CLONES_1_B.md) - `REQUIRED_CREW_CLONES_1_B` - Utility, Small, Tech: 1
+- [Type-2 Cybernetic Crew](../REQUIRED_CREW_CYBER_B.md) - `REQUIRED_CREW_CYBER_B` - Utility, Small, Tech: 1
+- [Type-2 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_B.md) - `REQUIRED_CREW_ROBOTIC_2_B` - Utility, Small, Tech: 1
+- [Type-2 Exocomp Team](../REQUIRED_CREW_EXOCOMP_B.md) - `REQUIRED_CREW_EXOCOMP_B` - Utility, Small, Tech: 1
+- [Type-2 Fighter Crew](../REQUIRED_CREW_FIGHTER_1_B.md) - `REQUIRED_CREW_FIGHTER_1_B` - Utility, Small, Tech: 1
+- [Type-2 Holographic Crew](../REQUIRED_CREW_HOLO_B.md) - `REQUIRED_CREW_HOLO_B` - Utility, Small, Tech: 1
+- [Type-2 Hunters](../REQUIRED_CREW_HUNTER_B.md) - `REQUIRED_CREW_HUNTER_B` - Utility, Small, Tech: 1
+- [Type-2 Husnock Crew](../REQUIRED_CREW_HUS_1_B.md) - `REQUIRED_CREW_HUS_1_B` - Utility, Small, Tech: 1
+- [Type-2 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_B.md) - `REQUIRED_CREW_DOM_1_B` - Utility, Small, Tech: 1
+- [Type-2 Kazon Crew](../REQUIRED_CREW_KAZ_1_B.md) - `REQUIRED_CREW_KAZ_1_B` - Utility, Small, Tech: 1
+- [Type-2 Kobali Crew](../REQUIRED_CREW_KOB_1_B.md) - `REQUIRED_CREW_KOB_1_B` - Utility, Small, Tech: 1
+- [Type-2 Mercenaries](../REQUIRED_CREW_MERCENARY_B.md) - `REQUIRED_CREW_MERCENARY_B` - Utility, Small, Tech: 1
+- [Type-2 Militia](../REQUIRED_CREW_BAJ_B.md) - `REQUIRED_CREW_BAJ_B` - Utility, Small, Tech: 1
+- [Type-2 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_B.md) - `REQUIRED_CREW_CAR_2_B` - Utility, Small, Tech: 1
+- [Type-2 Pirates](../REQUIRED_CREW_PIRATES_B.md) - `REQUIRED_CREW_PIRATES_B` - Utility, Small, Tech: 1
+- [Type-2 Reman Elite Guard](../REQUIRED_CREW_ROM_REM_1_B.md) - `REQUIRED_CREW_ROM_REM_1_B` - Utility, Small, Tech: 1
+- [Type-2 Remote Controlled Drone Ship](../REQUIRED_CREW_ROM_REMOTE_1_B.md) - `REQUIRED_CREW_ROM_REMOTE_1_B` - Utility, Small, Tech: 1
+- [Type-2 Romulan Crew](../REQUIRED_CREW_ROM_1_B.md) - `REQUIRED_CREW_ROM_1_B` - Utility, Small
+- [Type-2 Sheliak Crew](../REQUIRED_CREW_SHE_1_B.md) - `REQUIRED_CREW_SHE_1_B` - Utility, Small, Tech: 1
+- [Type-2 Shuttle Crew](../REQUIRED_CREW_SHUTTLE_1_B.md) - `REQUIRED_CREW_SHUTTLE_1_B` - Utility, Small, Tech: 1
+- [Type-2 Skeleton Crew](../REQUIRED_CREW_GENERIC_B.md) - `REQUIRED_CREW_GENERIC_B` - Utility, Small
+- [Type-2 Slave Crew](../REQUIRED_CREW_SLAVES_B.md) - `REQUIRED_CREW_SLAVES_B` - Utility, Small, Tech: 1
+- [Type-2 Suliban Crew](../REQUIRED_CREW_SUL_1_B.md) - `REQUIRED_CREW_SUL_1_B` - Utility, Small, Tech: 1
+- [Type-2 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_B.md) - `REQUIRED_CREW_ROBOTIC_4_B` - Utility, Small, Tech: 1
+- [Type-2 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_B.md) - `REQUIRED_CREW_AUG_2_B` - Utility, Small, Tech: 1
+- [Type-2 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_B.md) - `REQUIRED_CREW_CLONES_2_B` - Utility, Small, Tech: 1
+- [Type-2 Tal Shiar Operatives](../REQUIRED_CREW_ROM_2_B.md) - `REQUIRED_CREW_ROM_2_B` - Utility, Small, Tech: 1
+- [Type-2 Tellarite Crew](../REQUIRED_CREW_TEL_1_B.md) - `REQUIRED_CREW_TEL_1_B` - Utility, Small, Tech: 1
+- [Type-2 Tholian Crew](../REQUIRED_CREW_THO_1_B.md) - `REQUIRED_CREW_THO_1_B` - Utility, Small, Tech: 1
+- [Type-2 Trained Crew](../REQUIRED_CREW_BASIC_1_B.md) - `REQUIRED_CREW_BASIC_1_B` - Utility, Small, Tech: 1
+- [Type-2 True AI Control](../REQUIRED_CREW_AI_2_B.md) - `REQUIRED_CREW_AI_2_B` - Utility, Small, Tech: 1
+- [Type-2 Twinned Crew](../REQUIRED_CREW_BYN_B.md) - `REQUIRED_CREW_BYN_B` - Utility, Small, Tech: 1
+- [Type-2 Vidiian Crew](../REQUIRED_CREW_VID_1_B.md) - `REQUIRED_CREW_VID_1_B` - Utility, Small, Tech: 1
+- [Type-2 Voth Crew](../REQUIRED_CREW_VOTH_1_B.md) - `REQUIRED_CREW_VOTH_1_B` - Utility, Small, Tech: 1
+- [Type-2 Vulcan Crew](../REQUIRED_CREW_VUL_1_B.md) - `REQUIRED_CREW_VUL_1_B` - Utility, Small, Tech: 1
+- [Type-2 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_B.md) - `REQUIRED_CREW_VUL_2_B` - Utility, Small, Tech: 1
+- [Type-2 Xindi Crew](../REQUIRED_CREW_XINDI_1_B.md) - `REQUIRED_CREW_XINDI_1_B` - Utility, Small, Tech: 1
+- [Type-20 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_O.md) - `REQUIRED_CREW_ROBOTIC_3_O` - Utility, Small, Tech: 1
+- [Type-20 AI Complement](../REQUIRED_CREW_AI_1_O.md) - `REQUIRED_CREW_AI_1_O` - Utility, Small, Tech: 1
+- [Type-20 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_O.md) - `REQUIRED_CREW_DOM_2_O` - Utility, Small, Tech: 1
+- [Type-20 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_O.md) - `REQUIRED_CREW_AND_1_O` - Utility, Small, Tech: 1
+- [Type-20 Android Team](../REQUIRED_CREW_ANDROID_O.md) - `REQUIRED_CREW_ANDROID_O` - Utility, Small, Tech: 1
+- [Type-20 APU Crew](../REQUIRED_CREW_ROBOTIC_1_O.md) - `REQUIRED_CREW_ROBOTIC_1_O` - Utility, Small, Tech: 1
+- [Type-20 Augmented Crew](../REQUIRED_CREW_AUG_1_O.md) - `REQUIRED_CREW_AUG_1_O` - Utility, Small, Tech: 1
+- [Type-20 Breen Crew](../REQUIRED_CREW_BRE_1_O.md) - `REQUIRED_CREW_BRE_1_O` - Utility, Small, Tech: 1
+- [Type-20 Cardassian Crew](../REQUIRED_CREW_CAR_1_O.md) - `REQUIRED_CREW_CAR_1_O` - Utility, Small, Tech: 1
+- [Type-20 Clone Crew](../REQUIRED_CREW_CLONES_1_O.md) - `REQUIRED_CREW_CLONES_1_O` - Utility, Small, Tech: 1
+- [Type-20 Cybernetic Crew](../REQUIRED_CREW_CYBER_O.md) - `REQUIRED_CREW_CYBER_O` - Utility, Small, Tech: 1
+- [Type-20 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_O.md) - `REQUIRED_CREW_ROBOTIC_2_O` - Utility, Small, Tech: 1
+- [Type-20 Exocomp Team](../REQUIRED_CREW_EXOCOMP_O.md) - `REQUIRED_CREW_EXOCOMP_O` - Utility, Small, Tech: 1
+- [Type-20 Holographic Crew](../REQUIRED_CREW_HOLO_O.md) - `REQUIRED_CREW_HOLO_O` - Utility, Small, Tech: 1
+- [Type-20 Hunters](../REQUIRED_CREW_HUNTER_O.md) - `REQUIRED_CREW_HUNTER_O` - Utility, Small, Tech: 1
+- [Type-20 Husnock Crew](../REQUIRED_CREW_HUS_1_O.md) - `REQUIRED_CREW_HUS_1_O` - Utility, Small, Tech: 1
+- [Type-20 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_O.md) - `REQUIRED_CREW_DOM_1_O` - Utility, Small, Tech: 1
+- [Type-20 Kazon Crew](../REQUIRED_CREW_KAZ_1_O.md) - `REQUIRED_CREW_KAZ_1_O` - Utility, Small, Tech: 1
+- [Type-20 Klingon Crew](../REQUIRED_CREW_KDF_1_O.md) - `REQUIRED_CREW_KDF_1_O` - Utility, Small
+- [Type-20 Kobali Crew](../REQUIRED_CREW_KOB_1_O.md) - `REQUIRED_CREW_KOB_1_O` - Utility, Small, Tech: 1
+- [Type-20 Mercenaries](../REQUIRED_CREW_MERCENARY_O.md) - `REQUIRED_CREW_MERCENARY_O` - Utility, Small, Tech: 1
+- [Type-20 Militia](../REQUIRED_CREW_BAJ_O.md) - `REQUIRED_CREW_BAJ_O` - Utility, Small, Tech: 1
+- [Type-20 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_O.md) - `REQUIRED_CREW_CAR_2_O` - Utility, Small, Tech: 1
+- [Type-20 Order of the Bat'leth](../REQUIRED_CREW_KDF_2_O.md) - `REQUIRED_CREW_KDF_2_O` - Utility, Small
+- [Type-20 Pirates](../REQUIRED_CREW_PIRATES_O.md) - `REQUIRED_CREW_PIRATES_O` - Utility, Small, Tech: 1
+- [Type-20 Sheliak Crew](../REQUIRED_CREW_SHE_1_O.md) - `REQUIRED_CREW_SHE_1_O` - Utility, Small, Tech: 1
+- [Type-20 Skeleton Crew](../REQUIRED_CREW_GENERIC_O.md) - `REQUIRED_CREW_GENERIC_O` - Utility, Small
+- [Type-20 Slave Crew](../REQUIRED_CREW_SLAVES_O.md) - `REQUIRED_CREW_SLAVES_O` - Utility, Small, Tech: 1
+- [Type-20 Station Crew](../REQUIRED_CREW_STATION_1_O.md) - `REQUIRED_CREW_STATION_1_O` - Utility, Small, Tech: 1
+- [Type-20 Suliban Crew](../REQUIRED_CREW_SUL_1_O.md) - `REQUIRED_CREW_SUL_1_O` - Utility, Small, Tech: 1
+- [Type-20 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_O.md) - `REQUIRED_CREW_ROBOTIC_4_O` - Utility, Small, Tech: 1
+- [Type-20 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_O.md) - `REQUIRED_CREW_AUG_2_O` - Utility, Small, Tech: 1
+- [Type-20 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_O.md) - `REQUIRED_CREW_CLONES_2_O` - Utility, Small, Tech: 1
+- [Type-20 Tellarite Crew](../REQUIRED_CREW_TEL_1_O.md) - `REQUIRED_CREW_TEL_1_O` - Utility, Small, Tech: 1
+- [Type-20 Tholian Crew](../REQUIRED_CREW_THO_1_O.md) - `REQUIRED_CREW_THO_1_O` - Utility, Small, Tech: 1
+- [Type-20 Trained Crew](../REQUIRED_CREW_BASIC_1_O.md) - `REQUIRED_CREW_BASIC_1_O` - Utility, Small, Tech: 1
+- [Type-20 True AI Control](../REQUIRED_CREW_AI_2_O.md) - `REQUIRED_CREW_AI_2_O` - Utility, Small, Tech: 1
+- [Type-20 Twinned Crew](../REQUIRED_CREW_BYN_O.md) - `REQUIRED_CREW_BYN_O` - Utility, Small, Tech: 1
+- [Type-20 Vidiian Crew](../REQUIRED_CREW_VID_1_O.md) - `REQUIRED_CREW_VID_1_O` - Utility, Small, Tech: 1
+- [Type-20 Voth Crew](../REQUIRED_CREW_VOTH_1_O.md) - `REQUIRED_CREW_VOTH_1_O` - Utility, Small, Tech: 1
+- [Type-20 Vulcan Crew](../REQUIRED_CREW_VUL_1_O.md) - `REQUIRED_CREW_VUL_1_O` - Utility, Small, Tech: 1
+- [Type-20 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_O.md) - `REQUIRED_CREW_VUL_2_O` - Utility, Small, Tech: 1
+- [Type-20 Xindi Crew](../REQUIRED_CREW_XINDI_1_O.md) - `REQUIRED_CREW_XINDI_1_O` - Utility, Small, Tech: 1
+- [Type-3 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_C.md) - `REQUIRED_CREW_ROBOTIC_3_C` - Utility, Small, Tech: 1
+- [Type-3 AI Complement](../REQUIRED_CREW_AI_1_C.md) - `REQUIRED_CREW_AI_1_C` - Utility, Small, Tech: 1
+- [Type-3 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_C.md) - `REQUIRED_CREW_DOM_2_C` - Utility, Small, Tech: 1
+- [Type-3 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_C.md) - `REQUIRED_CREW_AND_1_C` - Utility, Small, Tech: 1
+- [Type-3 Android Team](../REQUIRED_CREW_ANDROID_C.md) - `REQUIRED_CREW_ANDROID_C` - Utility, Small, Tech: 1
+- [Type-3 APU Crew](../REQUIRED_CREW_ROBOTIC_1_C.md) - `REQUIRED_CREW_ROBOTIC_1_C` - Utility, Small, Tech: 1
+- [Type-3 Augmented Crew](../REQUIRED_CREW_AUG_1_C.md) - `REQUIRED_CREW_AUG_1_C` - Utility, Small, Tech: 1
+- [Type-3 Breen Crew](../REQUIRED_CREW_BRE_1_C.md) - `REQUIRED_CREW_BRE_1_C` - Utility, Small, Tech: 1
+- [Type-3 Cardassian Crew](../REQUIRED_CREW_CAR_1_C.md) - `REQUIRED_CREW_CAR_1_C` - Utility, Small, Tech: 1
+- [Type-3 Clone Crew](../REQUIRED_CREW_CLONES_1_C.md) - `REQUIRED_CREW_CLONES_1_C` - Utility, Small, Tech: 1
+- [Type-3 Cybernetic Crew](../REQUIRED_CREW_CYBER_C.md) - `REQUIRED_CREW_CYBER_C` - Utility, Small, Tech: 1
+- [Type-3 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_C.md) - `REQUIRED_CREW_ROBOTIC_2_C` - Utility, Small, Tech: 1
+- [Type-3 Exocomp Team](../REQUIRED_CREW_EXOCOMP_C.md) - `REQUIRED_CREW_EXOCOMP_C` - Utility, Small, Tech: 1
+- [Type-3 Holographic Crew](../REQUIRED_CREW_HOLO_C.md) - `REQUIRED_CREW_HOLO_C` - Utility, Small, Tech: 1
+- [Type-3 Human Crew](../REQUIRED_CREW_FED_1_C.md) - `REQUIRED_CREW_FED_1_C` - Utility, Small
+- [Type-3 Hunters](../REQUIRED_CREW_HUNTER_C.md) - `REQUIRED_CREW_HUNTER_C` - Utility, Small, Tech: 1
+- [Type-3 Husnock Crew](../REQUIRED_CREW_HUS_1_C.md) - `REQUIRED_CREW_HUS_1_C` - Utility, Small, Tech: 1
+- [Type-3 Interspecies Crew](../REQUIRED_CREW_FED_2_C.md) - `REQUIRED_CREW_FED_2_C` - Utility, Small, Tech: 1
+- [Type-3 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_C.md) - `REQUIRED_CREW_DOM_1_C` - Utility, Small, Tech: 1
+- [Type-3 Kazon Crew](../REQUIRED_CREW_KAZ_1_C.md) - `REQUIRED_CREW_KAZ_1_C` - Utility, Small, Tech: 1
+- [Type-3 Klingon Crew](../REQUIRED_CREW_KDF_1_C.md) - `REQUIRED_CREW_KDF_1_C` - Utility, Small
+- [Type-3 Kobali Crew](../REQUIRED_CREW_KOB_1_C.md) - `REQUIRED_CREW_KOB_1_C` - Utility, Small, Tech: 1
+- [Type-3 MACO](../REQUIRED_CREW_FED_MACO_1_C.md) - `REQUIRED_CREW_FED_MACO_1_C` - Utility, Small, Tech: 1
+- [Type-3 Mercenaries](../REQUIRED_CREW_MERCENARY_C.md) - `REQUIRED_CREW_MERCENARY_C` - Utility, Small, Tech: 1
+- [Type-3 Militia](../REQUIRED_CREW_BAJ_C.md) - `REQUIRED_CREW_BAJ_C` - Utility, Small, Tech: 1
+- [Type-3 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_C.md) - `REQUIRED_CREW_CAR_2_C` - Utility, Small, Tech: 1
+- [Type-3 Order of the Bat'leth](../REQUIRED_CREW_KDF_2_C.md) - `REQUIRED_CREW_KDF_2_C` - Utility, Small, Tech: 1
+- [Type-3 Pirates](../REQUIRED_CREW_PIRATES_C.md) - `REQUIRED_CREW_PIRATES_C` - Utility, Small, Tech: 1
+- [Type-3 Reman Elite Guard](../REQUIRED_CREW_ROM_REM_1_C.md) - `REQUIRED_CREW_ROM_REM_1_C` - Utility, Small, Tech: 1
+- [Type-3 Remote Controlled Drone Ship](../REQUIRED_CREW_ROM_REMOTE_1_C.md) - `REQUIRED_CREW_ROM_REMOTE_1_C` - Utility, Small, Tech: 1
+- [Type-3 Romulan Crew](../REQUIRED_CREW_ROM_1_C.md) - `REQUIRED_CREW_ROM_1_C` - Utility, Small
+- [Type-3 Sheliak Crew](../REQUIRED_CREW_SHE_1_C.md) - `REQUIRED_CREW_SHE_1_C` - Utility, Small, Tech: 1
+- [Type-3 Skeleton Crew](../REQUIRED_CREW_GENERIC_C.md) - `REQUIRED_CREW_GENERIC_C` - Utility, Small
+- [Type-3 Slave Crew](../REQUIRED_CREW_SLAVES_C.md) - `REQUIRED_CREW_SLAVES_C` - Utility, Small, Tech: 1
+- [Type-3 Suliban Crew](../REQUIRED_CREW_SUL_1_C.md) - `REQUIRED_CREW_SUL_1_C` - Utility, Small, Tech: 1
+- [Type-3 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_C.md) - `REQUIRED_CREW_ROBOTIC_4_C` - Utility, Small, Tech: 1
+- [Type-3 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_C.md) - `REQUIRED_CREW_AUG_2_C` - Utility, Small, Tech: 1
+- [Type-3 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_C.md) - `REQUIRED_CREW_CLONES_2_C` - Utility, Small, Tech: 1
+- [Type-3 Tal Shiar Operatives](../REQUIRED_CREW_ROM_2_C.md) - `REQUIRED_CREW_ROM_2_C` - Utility, Small, Tech: 1
+- [Type-3 Tellarite Crew](../REQUIRED_CREW_TEL_1_C.md) - `REQUIRED_CREW_TEL_1_C` - Utility, Small, Tech: 1
+- [Type-3 Tholian Crew](../REQUIRED_CREW_THO_1_C.md) - `REQUIRED_CREW_THO_1_C` - Utility, Small, Tech: 1
+- [Type-3 Trained Crew](../REQUIRED_CREW_BASIC_1_C.md) - `REQUIRED_CREW_BASIC_1_C` - Utility, Small, Tech: 1
+- [Type-3 True AI Control](../REQUIRED_CREW_AI_2_C.md) - `REQUIRED_CREW_AI_2_C` - Utility, Small, Tech: 1
+- [Type-3 Twinned Crew](../REQUIRED_CREW_BYN_C.md) - `REQUIRED_CREW_BYN_C` - Utility, Small, Tech: 1
+- [Type-3 Vidiian Crew](../REQUIRED_CREW_VID_1_C.md) - `REQUIRED_CREW_VID_1_C` - Utility, Small, Tech: 1
+- [Type-3 Voth Crew](../REQUIRED_CREW_VOTH_1_C.md) - `REQUIRED_CREW_VOTH_1_C` - Utility, Small, Tech: 1
+- [Type-3 Vulcan Crew](../REQUIRED_CREW_VUL_1_C.md) - `REQUIRED_CREW_VUL_1_C` - Utility, Small, Tech: 1
+- [Type-3 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_C.md) - `REQUIRED_CREW_VUL_2_C` - Utility, Small, Tech: 1
+- [Type-3 Xindi Crew](../REQUIRED_CREW_XINDI_1_C.md) - `REQUIRED_CREW_XINDI_1_C` - Utility, Small, Tech: 1
+- [Type-4 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_D.md) - `REQUIRED_CREW_ROBOTIC_3_D` - Utility, Small, Tech: 1
+- [Type-4 AI Complement](../REQUIRED_CREW_AI_1_D.md) - `REQUIRED_CREW_AI_1_D` - Utility, Small, Tech: 1
+- [Type-4 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_D.md) - `REQUIRED_CREW_DOM_2_D` - Utility, Small, Tech: 1
+- [Type-4 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_D.md) - `REQUIRED_CREW_AND_1_D` - Utility, Small, Tech: 1
+- [Type-4 Android Team](../REQUIRED_CREW_ANDROID_D.md) - `REQUIRED_CREW_ANDROID_D` - Utility, Small, Tech: 1
+- [Type-4 APU Crew](../REQUIRED_CREW_ROBOTIC_1_D.md) - `REQUIRED_CREW_ROBOTIC_1_D` - Utility, Small, Tech: 1
+- [Type-4 Augmented Crew](../REQUIRED_CREW_AUG_1_D.md) - `REQUIRED_CREW_AUG_1_D` - Utility, Small, Tech: 1
+- [Type-4 Breen Crew](../REQUIRED_CREW_BRE_1_D.md) - `REQUIRED_CREW_BRE_1_D` - Utility, Small, Tech: 1
+- [Type-4 Cardassian Crew](../REQUIRED_CREW_CAR_1_D.md) - `REQUIRED_CREW_CAR_1_D` - Utility, Small, Tech: 1
+- [Type-4 Clone Crew](../REQUIRED_CREW_CLONES_1_D.md) - `REQUIRED_CREW_CLONES_1_D` - Utility, Small, Tech: 1
+- [Type-4 Cybernetic Crew](../REQUIRED_CREW_CYBER_D.md) - `REQUIRED_CREW_CYBER_D` - Utility, Small, Tech: 1
+- [Type-4 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_D.md) - `REQUIRED_CREW_ROBOTIC_2_D` - Utility, Small, Tech: 1
+- [Type-4 Exocomp Team](../REQUIRED_CREW_EXOCOMP_D.md) - `REQUIRED_CREW_EXOCOMP_D` - Utility, Small, Tech: 1
+- [Type-4 Holographic Crew](../REQUIRED_CREW_HOLO_D.md) - `REQUIRED_CREW_HOLO_D` - Utility, Small, Tech: 1
+- [Type-4 Human Crew](../REQUIRED_CREW_FED_1_D.md) - `REQUIRED_CREW_FED_1_D` - Utility, Small
+- [Type-4 Hunters](../REQUIRED_CREW_HUNTER_D.md) - `REQUIRED_CREW_HUNTER_D` - Utility, Small, Tech: 1
+- [Type-4 Husnock Crew](../REQUIRED_CREW_HUS_1_D.md) - `REQUIRED_CREW_HUS_1_D` - Utility, Small, Tech: 1
+- [Type-4 Interspecies Crew](../REQUIRED_CREW_FED_2_D.md) - `REQUIRED_CREW_FED_2_D` - Utility, Small, Tech: 1
+- [Type-4 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_D.md) - `REQUIRED_CREW_DOM_1_D` - Utility, Small, Tech: 1
+- [Type-4 Kazon Crew](../REQUIRED_CREW_KAZ_1_D.md) - `REQUIRED_CREW_KAZ_1_D` - Utility, Small, Tech: 1
+- [Type-4 Klingon Crew](../REQUIRED_CREW_KDF_1_D.md) - `REQUIRED_CREW_KDF_1_D` - Utility, Small
+- [Type-4 Kobali Crew](../REQUIRED_CREW_KOB_1_D.md) - `REQUIRED_CREW_KOB_1_D` - Utility, Small, Tech: 1
+- [Type-4 MACO](../REQUIRED_CREW_FED_MACO_1_D.md) - `REQUIRED_CREW_FED_MACO_1_D` - Utility, Small, Tech: 1
+- [Type-4 Mercenaries](../REQUIRED_CREW_MERCENARY_D.md) - `REQUIRED_CREW_MERCENARY_D` - Utility, Small, Tech: 1
+- [Type-4 Militia](../REQUIRED_CREW_BAJ_D.md) - `REQUIRED_CREW_BAJ_D` - Utility, Small, Tech: 1
+- [Type-4 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_D.md) - `REQUIRED_CREW_CAR_2_D` - Utility, Small, Tech: 1
+- [Type-4 Order of the Bat'leth](../REQUIRED_CREW_KDF_2_D.md) - `REQUIRED_CREW_KDF_2_D` - Utility, Small, Tech: 1
+- [Type-4 Pirates](../REQUIRED_CREW_PIRATES_D.md) - `REQUIRED_CREW_PIRATES_D` - Utility, Small, Tech: 1
+- [Type-4 Reman Elite Guard](../REQUIRED_CREW_ROM_REM_1_D.md) - `REQUIRED_CREW_ROM_REM_1_D` - Utility, Small, Tech: 1
+- [Type-4 Remote Controlled Drone Ship](../REQUIRED_CREW_ROM_REMOTE_1_D.md) - `REQUIRED_CREW_ROM_REMOTE_1_D` - Utility, Small, Tech: 1
+- [Type-4 Romulan Crew](../REQUIRED_CREW_ROM_1_D.md) - `REQUIRED_CREW_ROM_1_D` - Utility, Small
+- [Type-4 Sheliak Crew](../REQUIRED_CREW_SHE_1_D.md) - `REQUIRED_CREW_SHE_1_D` - Utility, Small, Tech: 1
+- [Type-4 Skeleton Crew](../REQUIRED_CREW_GENERIC_D.md) - `REQUIRED_CREW_GENERIC_D` - Utility, Small
+- [Type-4 Slave Crew](../REQUIRED_CREW_SLAVES_D.md) - `REQUIRED_CREW_SLAVES_D` - Utility, Small, Tech: 1
+- [Type-4 Suliban Crew](../REQUIRED_CREW_SUL_1_D.md) - `REQUIRED_CREW_SUL_1_D` - Utility, Small, Tech: 1
+- [Type-4 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_D.md) - `REQUIRED_CREW_ROBOTIC_4_D` - Utility, Small, Tech: 1
+- [Type-4 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_D.md) - `REQUIRED_CREW_AUG_2_D` - Utility, Small, Tech: 1
+- [Type-4 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_D.md) - `REQUIRED_CREW_CLONES_2_D` - Utility, Small, Tech: 1
+- [Type-4 Tal Shiar Operatives](../REQUIRED_CREW_ROM_2_D.md) - `REQUIRED_CREW_ROM_2_D` - Utility, Small, Tech: 1
+- [Type-4 Tellarite Crew](../REQUIRED_CREW_TEL_1_D.md) - `REQUIRED_CREW_TEL_1_D` - Utility, Small, Tech: 1
+- [Type-4 Tholian Crew](../REQUIRED_CREW_THO_1_D.md) - `REQUIRED_CREW_THO_1_D` - Utility, Small, Tech: 1
+- [Type-4 Trained Crew](../REQUIRED_CREW_BASIC_1_D.md) - `REQUIRED_CREW_BASIC_1_D` - Utility, Small, Tech: 1
+- [Type-4 True AI Control](../REQUIRED_CREW_AI_2_D.md) - `REQUIRED_CREW_AI_2_D` - Utility, Small, Tech: 1
+- [Type-4 Twinned Crew](../REQUIRED_CREW_BYN_D.md) - `REQUIRED_CREW_BYN_D` - Utility, Small, Tech: 1
+- [Type-4 Vidiian Crew](../REQUIRED_CREW_VID_1_D.md) - `REQUIRED_CREW_VID_1_D` - Utility, Small, Tech: 1
+- [Type-4 Voth Crew](../REQUIRED_CREW_VOTH_1_D.md) - `REQUIRED_CREW_VOTH_1_D` - Utility, Small, Tech: 1
+- [Type-4 Vulcan Crew](../REQUIRED_CREW_VUL_1_D.md) - `REQUIRED_CREW_VUL_1_D` - Utility, Small, Tech: 1
+- [Type-4 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_D.md) - `REQUIRED_CREW_VUL_2_D` - Utility, Small, Tech: 1
+- [Type-4 Xindi Crew](../REQUIRED_CREW_XINDI_1_D.md) - `REQUIRED_CREW_XINDI_1_D` - Utility, Small, Tech: 1
+- [Type-5 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_E.md) - `REQUIRED_CREW_ROBOTIC_3_E` - Utility, Small, Tech: 1
+- [Type-5 AI Complement](../REQUIRED_CREW_AI_1_E.md) - `REQUIRED_CREW_AI_1_E` - Utility, Small, Tech: 1
+- [Type-5 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_E.md) - `REQUIRED_CREW_DOM_2_E` - Utility, Small, Tech: 1
+- [Type-5 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_E.md) - `REQUIRED_CREW_AND_1_E` - Utility, Small, Tech: 1
+- [Type-5 Android Team](../REQUIRED_CREW_ANDROID_E.md) - `REQUIRED_CREW_ANDROID_E` - Utility, Small, Tech: 1
+- [Type-5 APU Crew](../REQUIRED_CREW_ROBOTIC_1_E.md) - `REQUIRED_CREW_ROBOTIC_1_E` - Utility, Small, Tech: 1
+- [Type-5 Augmented Crew](../REQUIRED_CREW_AUG_1_E.md) - `REQUIRED_CREW_AUG_1_E` - Utility, Small, Tech: 1
+- [Type-5 Breen Crew](../REQUIRED_CREW_BRE_1_E.md) - `REQUIRED_CREW_BRE_1_E` - Utility, Small, Tech: 1
+- [Type-5 Cardassian Crew](../REQUIRED_CREW_CAR_1_E.md) - `REQUIRED_CREW_CAR_1_E` - Utility, Small, Tech: 1
+- [Type-5 Clone Crew](../REQUIRED_CREW_CLONES_1_E.md) - `REQUIRED_CREW_CLONES_1_E` - Utility, Small, Tech: 1
+- [Type-5 Cybernetic Crew](../REQUIRED_CREW_CYBER_E.md) - `REQUIRED_CREW_CYBER_E` - Utility, Small, Tech: 1
+- [Type-5 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_E.md) - `REQUIRED_CREW_ROBOTIC_2_E` - Utility, Small, Tech: 1
+- [Type-5 Exocomp Team](../REQUIRED_CREW_EXOCOMP_E.md) - `REQUIRED_CREW_EXOCOMP_E` - Utility, Small, Tech: 1
+- [Type-5 Holographic Crew](../REQUIRED_CREW_HOLO_E.md) - `REQUIRED_CREW_HOLO_E` - Utility, Small, Tech: 1
+- [Type-5 Human Crew](../REQUIRED_CREW_FED_1_E.md) - `REQUIRED_CREW_FED_1_E` - Utility, Small
+- [Type-5 Hunters](../REQUIRED_CREW_HUNTER_E.md) - `REQUIRED_CREW_HUNTER_E` - Utility, Small, Tech: 1
+- [Type-5 Husnock Crew](../REQUIRED_CREW_HUS_1_E.md) - `REQUIRED_CREW_HUS_1_E` - Utility, Small, Tech: 1
+- [Type-5 Interspecies Crew](../REQUIRED_CREW_FED_2_E.md) - `REQUIRED_CREW_FED_2_E` - Utility, Small, Tech: 1
+- [Type-5 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_E.md) - `REQUIRED_CREW_DOM_1_E` - Utility, Small, Tech: 1
+- [Type-5 Kazon Crew](../REQUIRED_CREW_KAZ_1_E.md) - `REQUIRED_CREW_KAZ_1_E` - Utility, Small, Tech: 1
+- [Type-5 Klingon Crew](../REQUIRED_CREW_KDF_1_E.md) - `REQUIRED_CREW_KDF_1_E` - Utility, Small
+- [Type-5 Kobali Crew](../REQUIRED_CREW_KOB_1_E.md) - `REQUIRED_CREW_KOB_1_E` - Utility, Small, Tech: 1
+- [Type-5 MACO](../REQUIRED_CREW_FED_MACO_1_E.md) - `REQUIRED_CREW_FED_MACO_1_E` - Utility, Small, Tech: 1
+- [Type-5 Mercenaries](../REQUIRED_CREW_MERCENARY_E.md) - `REQUIRED_CREW_MERCENARY_E` - Utility, Small, Tech: 1
+- [Type-5 Militia](../REQUIRED_CREW_BAJ_E.md) - `REQUIRED_CREW_BAJ_E` - Utility, Small, Tech: 1
+- [Type-5 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_E.md) - `REQUIRED_CREW_CAR_2_E` - Utility, Small, Tech: 1
+- [Type-5 Order of the Bat'leth](../REQUIRED_CREW_KDF_2_E.md) - `REQUIRED_CREW_KDF_2_E` - Utility, Small, Tech: 1
+- [Type-5 Pirates](../REQUIRED_CREW_PIRATES_E.md) - `REQUIRED_CREW_PIRATES_E` - Utility, Small, Tech: 1
+- [Type-5 Reman Elite Guard](../REQUIRED_CREW_ROM_REM_1_E.md) - `REQUIRED_CREW_ROM_REM_1_E` - Utility, Small, Tech: 1
+- [Type-5 Remote Controlled Drone Ship](../REQUIRED_CREW_ROM_REMOTE_1_E.md) - `REQUIRED_CREW_ROM_REMOTE_1_E` - Utility, Small, Tech: 1
+- [Type-5 Romulan Crew](../REQUIRED_CREW_ROM_1_E.md) - `REQUIRED_CREW_ROM_1_E` - Utility, Small
+- [Type-5 Sheliak Crew](../REQUIRED_CREW_SHE_1_E.md) - `REQUIRED_CREW_SHE_1_E` - Utility, Small, Tech: 1
+- [Type-5 Skeleton Crew](../REQUIRED_CREW_GENERIC_E.md) - `REQUIRED_CREW_GENERIC_E` - Utility, Small
+- [Type-5 Slave Crew](../REQUIRED_CREW_SLAVES_E.md) - `REQUIRED_CREW_SLAVES_E` - Utility, Small, Tech: 1
+- [Type-5 Suliban Crew](../REQUIRED_CREW_SUL_1_E.md) - `REQUIRED_CREW_SUL_1_E` - Utility, Small, Tech: 1
+- [Type-5 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_E.md) - `REQUIRED_CREW_ROBOTIC_4_E` - Utility, Small, Tech: 1
+- [Type-5 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_E.md) - `REQUIRED_CREW_AUG_2_E` - Utility, Small, Tech: 1
+- [Type-5 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_E.md) - `REQUIRED_CREW_CLONES_2_E` - Utility, Small, Tech: 1
+- [Type-5 Tal Shiar Operatives](../REQUIRED_CREW_ROM_2_E.md) - `REQUIRED_CREW_ROM_2_E` - Utility, Small, Tech: 1
+- [Type-5 Tellarite Crew](../REQUIRED_CREW_TEL_1_E.md) - `REQUIRED_CREW_TEL_1_E` - Utility, Small, Tech: 1
+- [Type-5 Tholian Crew](../REQUIRED_CREW_THO_1_E.md) - `REQUIRED_CREW_THO_1_E` - Utility, Small, Tech: 1
+- [Type-5 Trained Crew](../REQUIRED_CREW_BASIC_1_E.md) - `REQUIRED_CREW_BASIC_1_E` - Utility, Small, Tech: 1
+- [Type-5 True AI Control](../REQUIRED_CREW_AI_2_E.md) - `REQUIRED_CREW_AI_2_E` - Utility, Small, Tech: 1
+- [Type-5 Twinned Crew](../REQUIRED_CREW_BYN_E.md) - `REQUIRED_CREW_BYN_E` - Utility, Small, Tech: 1
+- [Type-5 Vidiian Crew](../REQUIRED_CREW_VID_1_E.md) - `REQUIRED_CREW_VID_1_E` - Utility, Small, Tech: 1
+- [Type-5 Voth Crew](../REQUIRED_CREW_VOTH_1_E.md) - `REQUIRED_CREW_VOTH_1_E` - Utility, Small, Tech: 1
+- [Type-5 Vulcan Crew](../REQUIRED_CREW_VUL_1_E.md) - `REQUIRED_CREW_VUL_1_E` - Utility, Small, Tech: 1
+- [Type-5 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_E.md) - `REQUIRED_CREW_VUL_2_E` - Utility, Small, Tech: 1
+- [Type-5 Xindi Crew](../REQUIRED_CREW_XINDI_1_E.md) - `REQUIRED_CREW_XINDI_1_E` - Utility, Small, Tech: 1
+- [Type-6 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_F.md) - `REQUIRED_CREW_ROBOTIC_3_F` - Utility, Small, Tech: 1
+- [Type-6 AI Complement](../REQUIRED_CREW_AI_1_F.md) - `REQUIRED_CREW_AI_1_F` - Utility, Small, Tech: 1
+- [Type-6 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_F.md) - `REQUIRED_CREW_DOM_2_F` - Utility, Small, Tech: 1
+- [Type-6 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_F.md) - `REQUIRED_CREW_AND_1_F` - Utility, Small, Tech: 1
+- [Type-6 Android Team](../REQUIRED_CREW_ANDROID_F.md) - `REQUIRED_CREW_ANDROID_F` - Utility, Small, Tech: 1
+- [Type-6 APU Crew](../REQUIRED_CREW_ROBOTIC_1_F.md) - `REQUIRED_CREW_ROBOTIC_1_F` - Utility, Small, Tech: 1
+- [Type-6 Augmented Crew](../REQUIRED_CREW_AUG_1_F.md) - `REQUIRED_CREW_AUG_1_F` - Utility, Small, Tech: 1
+- [Type-6 Breen Crew](../REQUIRED_CREW_BRE_1_F.md) - `REQUIRED_CREW_BRE_1_F` - Utility, Small, Tech: 1
+- [Type-6 Cardassian Crew](../REQUIRED_CREW_CAR_1_F.md) - `REQUIRED_CREW_CAR_1_F` - Utility, Small, Tech: 1
+- [Type-6 Clone Crew](../REQUIRED_CREW_CLONES_1_F.md) - `REQUIRED_CREW_CLONES_1_F` - Utility, Small, Tech: 1
+- [Type-6 Cybernetic Crew](../REQUIRED_CREW_CYBER_F.md) - `REQUIRED_CREW_CYBER_F` - Utility, Small, Tech: 1
+- [Type-6 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_F.md) - `REQUIRED_CREW_ROBOTIC_2_F` - Utility, Small, Tech: 1
+- [Type-6 Exocomp Team](../REQUIRED_CREW_EXOCOMP_F.md) - `REQUIRED_CREW_EXOCOMP_F` - Utility, Small, Tech: 1
+- [Type-6 Holographic Crew](../REQUIRED_CREW_HOLO_F.md) - `REQUIRED_CREW_HOLO_F` - Utility, Small, Tech: 1
+- [Type-6 Human Crew](../REQUIRED_CREW_FED_1_F.md) - `REQUIRED_CREW_FED_1_F` - Utility, Small
+- [Type-6 Hunters](../REQUIRED_CREW_HUNTER_F.md) - `REQUIRED_CREW_HUNTER_F` - Utility, Small, Tech: 1
+- [Type-6 Husnock Crew](../REQUIRED_CREW_HUS_1_F.md) - `REQUIRED_CREW_HUS_1_F` - Utility, Small, Tech: 1
+- [Type-6 Interspecies Crew](../REQUIRED_CREW_FED_2_F.md) - `REQUIRED_CREW_FED_2_F` - Utility, Small, Tech: 1
+- [Type-6 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_F.md) - `REQUIRED_CREW_DOM_1_F` - Utility, Small, Tech: 1
+- [Type-6 Kazon Crew](../REQUIRED_CREW_KAZ_1_F.md) - `REQUIRED_CREW_KAZ_1_F` - Utility, Small, Tech: 1
+- [Type-6 Klingon Crew](../REQUIRED_CREW_KDF_1_F.md) - `REQUIRED_CREW_KDF_1_F` - Utility, Small
+- [Type-6 Kobali Crew](../REQUIRED_CREW_KOB_1_F.md) - `REQUIRED_CREW_KOB_1_F` - Utility, Small, Tech: 1
+- [Type-6 MACO](../REQUIRED_CREW_FED_MACO_1_F.md) - `REQUIRED_CREW_FED_MACO_1_F` - Utility, Small, Tech: 1
+- [Type-6 Mercenaries](../REQUIRED_CREW_MERCENARY_F.md) - `REQUIRED_CREW_MERCENARY_F` - Utility, Small, Tech: 1
+- [Type-6 Militia](../REQUIRED_CREW_BAJ_F.md) - `REQUIRED_CREW_BAJ_F` - Utility, Small, Tech: 1
+- [Type-6 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_F.md) - `REQUIRED_CREW_CAR_2_F` - Utility, Small, Tech: 1
+- [Type-6 Order of the Bat'leth](../REQUIRED_CREW_KDF_2_F.md) - `REQUIRED_CREW_KDF_2_F` - Utility, Small, Tech: 1
+- [Type-6 Pirates](../REQUIRED_CREW_PIRATES_F.md) - `REQUIRED_CREW_PIRATES_F` - Utility, Small, Tech: 1
+- [Type-6 Reman Elite Guard](../REQUIRED_CREW_ROM_REM_1_F.md) - `REQUIRED_CREW_ROM_REM_1_F` - Utility, Small, Tech: 1
+- [Type-6 Remote Controlled Drone Ship](../REQUIRED_CREW_ROM_REMOTE_1_F.md) - `REQUIRED_CREW_ROM_REMOTE_1_F` - Utility, Small, Tech: 1
+- [Type-6 Romulan Crew](../REQUIRED_CREW_ROM_1_F.md) - `REQUIRED_CREW_ROM_1_F` - Utility, Small
+- [Type-6 Sheliak Crew](../REQUIRED_CREW_SHE_1_F.md) - `REQUIRED_CREW_SHE_1_F` - Utility, Small, Tech: 1
+- [Type-6 Skeleton Crew](../REQUIRED_CREW_GENERIC_F.md) - `REQUIRED_CREW_GENERIC_F` - Utility, Small
+- [Type-6 Slave Crew](../REQUIRED_CREW_SLAVES_F.md) - `REQUIRED_CREW_SLAVES_F` - Utility, Small, Tech: 1
+- [Type-6 Suliban Crew](../REQUIRED_CREW_SUL_1_F.md) - `REQUIRED_CREW_SUL_1_F` - Utility, Small, Tech: 1
+- [Type-6 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_F.md) - `REQUIRED_CREW_ROBOTIC_4_F` - Utility, Small, Tech: 1
+- [Type-6 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_F.md) - `REQUIRED_CREW_AUG_2_F` - Utility, Small, Tech: 1
+- [Type-6 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_F.md) - `REQUIRED_CREW_CLONES_2_F` - Utility, Small, Tech: 1
+- [Type-6 Tal Shiar Operatives](../REQUIRED_CREW_ROM_2_F.md) - `REQUIRED_CREW_ROM_2_F` - Utility, Small, Tech: 1
+- [Type-6 Tellarite Crew](../REQUIRED_CREW_TEL_1_F.md) - `REQUIRED_CREW_TEL_1_F` - Utility, Small, Tech: 1
+- [Type-6 Tholian Crew](../REQUIRED_CREW_THO_1_F.md) - `REQUIRED_CREW_THO_1_F` - Utility, Small, Tech: 1
+- [Type-6 Trained Crew](../REQUIRED_CREW_BASIC_1_F.md) - `REQUIRED_CREW_BASIC_1_F` - Utility, Small, Tech: 1
+- [Type-6 True AI Control](../REQUIRED_CREW_AI_2_F.md) - `REQUIRED_CREW_AI_2_F` - Utility, Small, Tech: 1
+- [Type-6 Twinned Crew](../REQUIRED_CREW_BYN_F.md) - `REQUIRED_CREW_BYN_F` - Utility, Small, Tech: 1
+- [Type-6 Vidiian Crew](../REQUIRED_CREW_VID_1_F.md) - `REQUIRED_CREW_VID_1_F` - Utility, Small, Tech: 1
+- [Type-6 Voth Crew](../REQUIRED_CREW_VOTH_1_F.md) - `REQUIRED_CREW_VOTH_1_F` - Utility, Small, Tech: 1
+- [Type-6 Vulcan Crew](../REQUIRED_CREW_VUL_1_F.md) - `REQUIRED_CREW_VUL_1_F` - Utility, Small, Tech: 1
+- [Type-6 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_F.md) - `REQUIRED_CREW_VUL_2_F` - Utility, Small, Tech: 1

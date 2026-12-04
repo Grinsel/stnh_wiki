@@ -1,0 +1,40 @@
+# Corpse-Filled Caverns
+
+- **Type:** Deposit
+- **ID:** `d_underground_farm_dead`
+- **Listed in:** [Deposits > deposit_cat_rare_blocker](groups/deposit-cat-rare-blocker.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_underground_farm_dead](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_underground_farm_dead)
+
+## Info
+
+- **Category:** `deposit_cat_rare_blocker`
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_organic_landfill`
+- **File:** `02_event_planetary_deposits.txt`
+
+## Description
+
+Vast numbers of dead Subterraneans need to be removed before we can make use of these areas.
+
+## Resources
+
+Production (and cost to clear, for blockers):
+
+- Category: Blockers
+- **Cost:**
+  - +300 Energy Credits
+
+## Modifiers
+
+- **Planet Modifier:**
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

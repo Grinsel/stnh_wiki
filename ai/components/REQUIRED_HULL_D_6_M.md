@@ -1,0 +1,68 @@
+# Type-16 Non-Reactive Victurium Hull
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_D_6_M`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_6_M](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_6_M)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_d_6` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 7
+
+Pre-ionising the potential weak but light Victurium hull to make it non reactive drastically improves the strength of the hull material.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Non-Reactive Hull Design](../tech/tech_engineering_13097.md) (`tech_engineering_13097`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +957 Alloys
+- **Upkeep:**
+  - +1.68 Alloys
+  - +6.7 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - -5% Ship Upkeep
+  - +6850 Hull Points
+
+## Upgrade path
+
+- **Upgrades to:** [Type-16 Duranide Alloy Hull](REQUIRED_HULL_D_7_M.md) (`REQUIRED_HULL_D_7_M`)
+- **Upgraded from:** [Type-16 Parametallic Magnesite Hull](REQUIRED_HULL_D_5_M.md) (`REQUIRED_HULL_D_5_M`)
+- **Upgrade path from here:** Type-16 Non-Reactive Victurium Hull -> [Type-16 Duranide Alloy Hull](REQUIRED_HULL_D_7_M.md) (`REQUIRED_HULL_D_7_M`) -> [Type-16 Plasticised Tritanium Mesh](REQUIRED_HULL_D_8_M.md) (`REQUIRED_HULL_D_8_M`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

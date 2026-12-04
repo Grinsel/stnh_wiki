@@ -1,0 +1,84 @@
+# Second Portal Destroyed
+
+- **Type:** Event
+- **ID:** `STH_andromeda.1116`
+- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.1116](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.1116)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_andromeda` (faction: generic, category: misc, 56 events)
+- **Title:** Second Portal Destroyed (text key `STH_andromeda.1116.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_exploding_ship` ([image](https://www.stnewhorizons.org/pictures/exploding_ship.webp))
+- **Source file:** `STH_andromedan_events.txt`
+
+## Description (2 variants)
+
+The event text has 2 variants; a variant with a condition is only used when its condition is met.
+
+## Description variant 1 of 2
+
+The second dimensional portal that appeared in our galaxy has been destroyed! It can no longer be used by the Andromedans to reinforce their numbers.
+
+With the destruction of the last portal, the end of these invasions is finally in sight. A profound sense of elation has settled over most of the galaxy. The \[portal_killer.GetName\] has won much admiration, since it was their ships that struck the final blow against the portal. The crews of those vessels will be celebrated as heroes for generations to come.
+
+**Condition** (this text is used if):
+
+- Has communications with Target "portal killer"
+
+## Description variant 2 of 2
+
+The second dimensional portal that appeared in our galaxy has been destroyed! It can no longer be used by the Andromedans to reinforce their numbers.
+
+With the destruction of the last portal, the end of these invasions is finally in sight. A profound sense of elation has settled over most of the galaxy.
+
+**Condition** (this text is used if):
+
+- **Not:** Has communications with Target "portal killer"
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Pick a random system:**
+  - **Where:**
+    - Star flag *"extradimensional_second_portal_system"* is set
+  - Remember this as target *"extradimensional_system"*
+- Remove Point Of Interest: Extradimensional Invasion Poi.2
+- Set country flag *"extradimensionals_expunged"*
+
+## Options (1)
+
+1. A major victory for the Milky Way.
+
+## Option 1 of 1: A major victory for the Milky Way.
+
+Button text key: `STH_andromeda.1013.a`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`STH_andromeda.1115`](STH_andromeda.1115.md) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_andromeda.1115`](STH_andromeda.1115.md); this event is at depth 1.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [`STH_andromeda.1115`](STH_andromeda.1115.md)
+- depth 1: [Second Portal Destroyed](STH_andromeda.1116.md) (`STH_andromeda.1116`) <- **this event**
+- depth 1: [Second Portal Destroyed](STH_andromeda.1117.md) (`STH_andromeda.1117`)
+
+## Flags set by this event
+
+`extradimensionals_expunged`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

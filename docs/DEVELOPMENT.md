@@ -10,7 +10,8 @@
 | Three.js | v0.172 (CDN) | 3D Ship Viewer | Nur ships.html (lazy-loaded per Button-Click) |
 | pygltflib | 1.16+ | GLB-Erzeugung | Nur fuer Ship-Model-Pipeline |
 | Git | - | Versionierung + Deployment | Ja |
-| npm/Node | - | - | Nicht benoetigt |
+| Node.js | 24 | `/ai/`-Klartext-Spiegel (`update/ai/generate_ai_pages.mjs`) | Fuer neue KI-Seiten in jeder UPDATE*.bat; ohne Node bleibt der vorige Stand (Warnung) |
+| npm | - | - | Nicht benoetigt (keine Pakete) |
 
 Die Kern-Pipeline nutzt Python-Standardbibliothek. Die Ship-Model-Pipeline benoetigt `pygltflib` (`pip install -r update/requirements.txt`).
 
@@ -37,6 +38,7 @@ cd update
 python UPDATE_WIKI.py --skip-images     # Vollstaendig ohne Bilder (~58s)
 python UPDATE_WIKI.py --only events     # Nur Events
 python UPDATE_WIKI.py --only search     # Nur Suchindex
+python UPDATE_WIKI.py --only ai         # Nur /ai/-Klartext-Spiegel (Node 24), schreibt ai/ + llms.txt/robots.txt/sitemap.xml (committet)
 ```
 
 ### Lokal ansehen
@@ -54,19 +56,36 @@ Oder jede HTML-Datei direkt im Browser oeffnen (manche Features wie JSON-Fetch f
 
 ### Automatisch (GitHub Pages)
 
-Jeder Push auf `master` triggert `.github/workflows/deploy.yml`:
+Jeder Push auf `master` triggert `.github/workflows/deploy.yml` (und das inhaltsgleiche `pages.yml`, siehe unten):
 ```
 Checkout -> Setup Pages -> Upload artifact -> Deploy
 ```
 
+Der KI-Klartext-Spiegel `/ai/` (plus `llms.txt`, `robots.txt`, `sitemap.xml`) liegt im Repo
+(Entscheid 04.12.2026) und wird von den BAT-Dateien unten erzeugt und mitcommittet; der Deploy
+baut nichts.
+
+**Achtung, zwei Hosts (Stand 04.12.2026):** GitHub Pages bedient nur
+`https://grinsel.github.io/stnh_wiki/` (kein CNAME). `www.stnewhorizons.org` zeigt per DNS auf
+Railway (Caddy, `Caddyfile`), das direkt aus dem Repo ausliefert (deshalb liegt `ai/` im Repo).
+`.github/workflows/pages.yml` ist ein Duplikat von `deploy.yml` (beide deployen bei jedem Push).
+
 ### Via BAT-Dateien
 
+Je Mod-Update genau EINE BAT-Datei; jede erzeugt auch die KI-Seiten neu und committet sie im
+selben Commit wie die Daten.
+
 ```
-UPDATE.bat           # python UPDATE_WIKI.py + git add + commit + push
-UPDATE_QUICK.bat     # python UPDATE_WIKI.py --skip-images + git add + commit + push
-UPDATE_EVENTS.bat    # Nur Events + Deploy
-UPDATE_TECHTREE.bat  # Techtree-Pipeline
+UPDATE.bat               # python UPDATE_WIKI.py (letzte Phase: ai) + git add + commit + push
+UPDATE_QUICK.bat         # python UPDATE_WIKI.py --skip-images (letzte Phase: ai) + git add + commit + push
+UPDATE_EVENTS.bat        # UPDATE_EVENTS.py + UPDATE_WIKI.py --only ai + commit + push
+UPDATE_EVENTS_QUICK.bat  # wie UPDATE_EVENTS.bat, ohne Bilder
+UPDATE_TECHTREE.bat      # UPDATE_TECHTREE_FULL.py + UPDATE_WIKI.py --only ai + commit + push
 ```
+
+Scheitert der KI-Generator (kein Node, Pruefung rot, Absturz), wird die Website trotzdem
+committet und gepusht; Log und Commit-Nachricht tragen eine Warnung, `ai/` bleibt auf dem
+letzten committeten Stand (`restore_ai_output` in `UPDATE_WIKI.py`).
 
 ## Neues Content-Modul hinzufuegen
 

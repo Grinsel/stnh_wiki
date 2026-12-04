@@ -1,0 +1,42 @@
+# STH_hero_age.39
+
+- **Type:** Event
+- **ID:** `STH_hero_age.39`
+- **Listed in:** [Events > STH_hero_age](groups/sth-hero-age.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&selectedEvent=STH_hero_age.39](https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&selectedEvent=STH_hero_age.39)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_hero_age` (faction: generic, category: misc, 38 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** Yes
+- **Source file:** `STH_hero_leader_age_mechanics.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Is Any Starfleet Empire: **yes**
+- **For any owned leader where:**
+  - Leader flag *"deannatroi"* is set
+  - Has Total Skill: at least 5
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Pick a random owned leader:**
+  - **Where:**
+    - Leader flag *"deannatroi"* is set
+  - **If the following is true:**
+    - Leader Class: Scientist
+    - Has Total Skill: at least 5
+  - **Then do:**
+    - Gain trait: **Diplomat**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

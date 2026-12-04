@@ -1,0 +1,243 @@
+# STH_onaction.202
+
+- **Type:** Event
+- **ID:** `STH_onaction.202`
+- **Listed in:** [Events > STH_onaction](groups/sth-onaction.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_onaction&selectedEvent=STH_onaction.202](https://www.stnewhorizons.org/events.html?namespace=STH_onaction&selectedEvent=STH_onaction.202)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_onaction` (faction: generic, category: misc, 65 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_onaction_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- **Any one of:**
+  - Is an Assimilator empire
+  - Is Former Drone Country: **yes**
+  - Country flag *"augment_khanate"* is set
+  - Has Pheromones Country: **yes**
+  - Country flag *"bajoran_republic"* is set
+  - Country flag *"32"* is set
+  - `_united_federation_of_planets = true`
+  - Country flag *"bajoran_republic"* is set AND Country flag *"bajoran_republic_resistance_movement"* is set
+  - **All of:**
+    - Species class is **Humanoid**
+    - **Not:** Global flag *"phageCure"* is set
+  - **FROM:**
+    - **The species:**
+      - Has trait **D'Arsay Personality**
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Is an Assimilator empire
+- **Then do:**
+  - **FROM:**
+    - **If the following is true:**
+      - Leader Class: Scientist OR Leader Class: Commander OR Leader Class: Official OR Leader Class: Legendary Leader
+    - **Then do:**
+      - Gain trait: **Assimilated**
+      - Lose trait: **Partially Assimilated**
+      - Set Borg Name: **yes**
+  - **Every Pool Leader:**
+    - **Where:**
+      - Leader Class: Scientist OR Leader Class: Commander OR Leader Class: Official OR Leader Class: Legendary Leader
+      - **Not:** Has trait **Assimilated**
+    - Gain trait: **Assimilated**
+    - Lose trait: **Partially Assimilated**
+  - **For every owned leader:**
+    - **Where:**
+      - Leader Class: Scientist OR Leader Class: Commander OR Leader Class: Official OR Leader Class: Legendary Leader
+      - **Not:** Has trait **Assimilated**
+    - Gain trait: **Assimilated**
+    - Lose trait: **Partially Assimilated**
+- **If the following is true:**
+  - Is Former Drone Country: **yes**
+- **Then do:**
+  - **FROM:**
+    - Gain trait: **Partially Assimilated**
+  - **Every Pool Leader:**
+    - **Where:**
+      - **Not:** Has trait **Partially Assimilated**
+    - Gain trait: **Partially Assimilated**
+    - Lose trait: **Assimilated**
+  - **For every owned leader:**
+    - **Where:**
+      - **Not:** Has trait **Partially Assimilated**
+    - Gain trait: **Partially Assimilated**
+    - Lose trait: **Assimilated**
+- **If the following is true:**
+  - **FROM:**
+    - **The species:**
+      - Has trait **D'Arsay Personality**
+- **Then do:**
+  - **FROM:**
+    - Set Darsay Name: **yes**
+- **If the following is true:**
+  - Species class is **Humanoid**
+  - **Not:** Global flag *"phageCure"* is set
+- **Then do:**
+  - **FROM:**
+    - **If the following is true:**
+      - Leader Class: Scientist OR Leader Class: Commander OR Leader Class: Official OR Leader Class: Legendary Leader
+    - **Then do:**
+      - Gain trait: **The Phage**
+  - **Every Pool Leader:**
+    - **Where:**
+      - Leader Class: Scientist OR Leader Class: Commander OR Leader Class: Official OR Leader Class: Legendary Leader
+      - **Not:** Has trait **The Phage**
+    - Gain trait: **The Phage**
+  - **For every owned leader:**
+    - **Where:**
+      - Leader Class: Scientist OR Leader Class: Commander OR Leader Class: Official OR Leader Class: Legendary Leader
+      - **Not:** Has trait **The Phage**
+    - Gain trait: **The Phage**
+- **If the following is true:**
+  - Species class is **Humanoid**
+  - **None of the following:**
+    - **FROM:**
+      - Leader flag *"crime_family_known"* is set
+- **Then do:**
+  - **FROM:**
+    - **If the following is true:**
+      - Leader Class: Scientist OR Leader Class: Commander OR Leader Class: Official OR Leader Class: Legendary Leader
+    - **Then do:**
+      - **Randomly choose one of:**
+        - **80:**
+        - **20:**
+          - **Modifier:**
+            - `factor = 2`
+            - Has trait **Syndicate Associate**
+          - Gain trait: **Crime Family**
+- **If the following is true:**
+  - **Any one of:**
+    - Country flag *"orion_free_states"* is set
+    - Country flag *"sona_command"* is set
+    - Country flag *"united_federation_of_planets"* is set
+    - Country flag *"ferengi_alliance"* is set
+    - Country flag *"krios_dynasties"* is set
+    - Country flag *"orion_raiding_country"* is set
+    - Country flag *"rigellian_consortium"* is set
+- **Then do:**
+  - **FROM:**
+    - **If the following is true:**
+      - Is Species: Event Target:OrionSpecies OR Is Species: Event Target:KriosSpecies
+      - Gender: Female
+      - **None of these:**
+        - Leader flag *"tendi"* is set
+        - Leader flag *"shonatendi"* is set
+        - Leader flag *"syndicate_donni"* is set
+        - Leader flag *"brttendi"* is set
+        - Leader flag *"derikatendi"* is set
+    - **Then do:**
+      - **Randomly choose one of:**
+        - **60:**
+        - **40:**
+          - **Modifier:**
+            - `factor = 1.5`
+            - Is Species: Event Target:KriosSpecies
+          - Gain trait: **Advanced Pheromones**
+- **If the following is true:**
+  - Country flag *"paradan_commonwealth"* is set
+- **Then do:**
+  - **FROM:**
+    - **Randomly choose one of:**
+      - **40:**
+      - **60:**
+        - Gain trait: **Advanced Pheromones**
+- **If the following is true:**
+  - Country flag *"augment_khanate"* is set
+- **Then do:**
+  - **FROM:**
+    - **If the following is true:**
+      - **The species:**
+        - Species flag *"augmented_human"* is set
+    - **Then do:**
+      - Gain trait: **Genetically Augmented**
+  - **Every Pool Leader:**
+    - **Where:**
+      - **The species:**
+        - Species flag *"augmented_human"* is set
+    - Gain trait: **Genetically Augmented**
+  - **For every owned leader:**
+    - **Where:**
+      - **The species:**
+        - Species flag *"augmented_human"* is set
+    - Gain trait: **Genetically Augmented**
+- **If the following is true:**
+  - Country flag *"bajoran_republic"* is set
+  - **For any subject where:**
+    - Country flag *"bajoran_republic"* is set
+  - **For any owned planet where:**
+    - Has Carrier Flag: Planet Bajor
+  - **FROM:**
+    - Is Species: Humanoid
+- **Then do:**
+  - **FROM:**
+    - **If the following is true:**
+      - IsBajoranReligiousLeader: **no**
+      - **Not:** Has trait **Resistance Fighter**
+      - **The owner:**
+        - Country flag *"bajoran_republic"* is set
+    - **Then do:**
+      - **Randomly choose one of:**
+        - **60:**
+          - Gain trait: **Resistance Fighter**
+        - **40:**
+  - **FROM:**
+    - **If the following is true:**
+      - IsBajoranReligiousLeader: **no**
+      - Leader Class: Official
+      - **None of these:**
+        - Has trait **Resistance Fighter**
+    - **Then do:**
+      - **Randomly choose one of:**
+        - **40:**
+          - Make Ranjen: **yes**
+        - **60:**
+- **If the following is true:**
+  - Country flag *"32"* is set
+  - `_united_federation_of_planets = true`
+- **Then do:**
+  - **FROM:**
+    - Gain trait: **32nd Century Officer**
+  - **Every Pool Leader:**
+    - **Where:**
+      - **Not:** Has trait **32nd Century Officer**
+    - Gain trait: **32nd Century Officer**
+  - **For every owned leader:**
+    - **Where:**
+      - **Not:** Has trait **32nd Century Officer**
+    - Gain trait: **32nd Century Officer**
+- **If the following is true:**
+  - Country flag *"temporal_defense_agency"* is set
+- **Then do:**
+  - **FROM:**
+    - **If the following is true:**
+      - Leader Class: Scientist
+      - **Not:** Has trait **Temporal Agent**
+    - **Then do:**
+      - **Randomly choose one of:**
+        - **95:**
+        - **5:**
+          - Gain trait: **Temporal Agent**
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_leader_spawned`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

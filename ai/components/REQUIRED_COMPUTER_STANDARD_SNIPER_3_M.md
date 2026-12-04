@@ -1,0 +1,70 @@
+# Type-16 Duotronic Computer
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_STANDARD_SNIPER_3_M`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SNIPER_3_M](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SNIPER_3_M)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_standard_sniper_3` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 3
+
+Theoretical Peak Performance: 350 Sextillion calculations per second
+
+We have designed new computer components based on the breakthroughs in duotronic technology developed by Dr. Richard Daystrom. These revolutionary new computational systems are capable of the advanced calculations needed to noticeably improve target locks and weapon tuning optimisations.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -150
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Duotronic Computers](../tech/tech_physics_duotronic_4.md) (`tech_physics_duotronic_4`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +203 Alloys
+- **Upkeep:**
+  - +0.49 Alloys
+  - +1.94 Energy Credits
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +4 Accuracy
+  - +5 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-16 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_4_M.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_4_M`)
+- **Upgraded from:** [Type-16 Optical Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_2_M.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_2_M`)
+- **Upgrade path from here:** Type-16 Duotronic Computer -> [Type-16 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_4_M.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_4_M`) -> [Type-16 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_5_M.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_5_M`) -> [Type-16 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_6_M.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_6_M`) -> [Type-16 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_SNIPER_7_M.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_7_M`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

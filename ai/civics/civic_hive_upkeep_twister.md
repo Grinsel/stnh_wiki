@@ -1,0 +1,54 @@
+# Autonomous Drones
+
+- **Type:** Civic
+- **ID:** `civic_hive_upkeep_twister`
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_upkeep_twister](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_upkeep_twister)
+
+## Properties
+
+- **Kind:** Civic
+- **Pickable at game start:** Yes
+- **Can be changed after game start (modification):** Yes
+- **File:** `02_gestalt_civics.txt`
+- **Icon:** `civic_hive_upkeep_twister`
+
+## Description
+
+The hypermetabolic drones evolved in this colony possess increased autonomy. While decision-making and situation assessment are enhanced, these drones require an increased intake of digestible materials.
+
+## Modifiers
+
+Effects while this civic is active:
+
+- **Modifier:**
+  - +0.25 Councilor Gestalt Regulatory Exp Gain
+  - +1 Leader Capacity
+
+## Requirements
+
+Conditions to pick this civic (possible):
+
+- *Never*
+
+## Potential
+
+Conditions for this civic to be offered at all (potential):
+
+- *Never*
+
+## Playable
+
+Game-wide condition (for example a required DLC) for the civic to be playable (not shown on the interactive page):
+
+- Requires DLC: **Galactic Paragons**
+
+## Random weight
+
+Weight when a random or AI empire picks civics (not shown on the interactive page):
+
+- Base priority: 4
+
+---
+
+[Civics and origins index](index.md) | [All areas](../index.md)

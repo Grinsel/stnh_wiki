@@ -1,0 +1,67 @@
+# Exploration Cruiser III
+
+- **Type:** Ship type
+- **ID:** `fed_exploration_cruiser_galaxy`
+- **Listed in:** [Ship types > Military](groups/military.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_exploration_cruiser_galaxy](https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_exploration_cruiser_galaxy)
+
+## Properties
+
+- **Class:** Military (`shipclass_military`)
+- **Formation priority:** 8
+- **Acceleration:** 0.2
+- **Rotation speed:** 0.15
+- **Collision radius:** 10
+- **Size multiplier:** 70
+- **Fleet slot size:** 8
+- **Combat disengage chance:** 1.33
+- **Is space station:** No
+- **Is civilian:** No
+- **Is designable:** No
+- **Can have federation design:** No
+- **Default design enabled:** Yes
+- **Graphical cultures (3):** `federation`, `terran`, `confederation`
+- **File:** `STH_ship_sizes_starfleet.txt`
+
+## Stats
+
+- **HP:** 10000
+- **Speed:** 170
+- **Build Time:** 1200 days
+
+## Prerequisites (1)
+
+Technologies required to build this ship type:
+
+- [The Galaxy Project](../tech/tech_engineering_03518.md) (`tech_engineering_03518`)
+
+## Resources
+
+- Category: Ships
+- **Upkeep:**
+  - +2.05 Energy Credits
+  - +1.03 Alloys
+
+## Modifiers
+
+- **Modifier:**
+  - -70% Evasion
+  - +500 Armor
+
+## Section Slots (2)
+
+Slots where ship sections are attached (slot name, model locator):
+
+- stern (locator `part1`)
+- mid (locator `part1`)
+
+## 3D Model
+
+The interactive page has a 3D viewer for this ship type.
+
+- Factions with a 3D model (3): `confederation` (mod), `federation` (mod), `terran` (mod)
+- Default model: `confederation/fed_exploration_cruiser_galaxy`
+
+---
+
+[Ship types index](index.md) | [All areas](../index.md)

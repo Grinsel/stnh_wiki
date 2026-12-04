@@ -1,0 +1,69 @@
+# Miner
+
+- **Type:** Job
+- **ID:** `primitive_miner`
+- **Listed in:** [Jobs > worker](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_miner](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_miner)
+
+## Info
+
+- **Category:** `worker`
+- **Capped by Modifier:** Yes
+- **Icon:** `job_miner`
+- **File:** `05_primitive_jobs.txt`
+
+## Description
+
+Dangerous and sometimes lethal work in the dark bowels of the planet.
+
+## Resources
+
+What this job produces and consumes:
+
+- Category: Mining Jobs
+- **Produces:**
+  - +3 Minerals
+
+## Resource links
+
+How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Produces:** [Minerals](../resources/minerals.md) (`minerals`) +3
+
+## Possible (pre-triggers)
+
+Basic conditions a pop must meet to take this job (`possible_pre_triggers`):
+
+- Has an owner
+- Is not being purged
+- Is not being assimilated
+- Is sapient
+
+## Possible
+
+Further conditions for a pop to work this job (`possible`):
+
+- **Any one of:**
+  - **The planet:**
+    - Is the capital world
+  - **The owner:**
+    - Is a primitive civilization
+    - Country flag *"steam_age"* is set OR Country flag *"machine_age"* is set OR Country flag *"industrial_age"* is set OR Country flag *"atomic_age"* is set OR Country flag *"early_space_age"* is set
+
+## Weight
+
+How strongly pops are drawn to this job (`weight`):
+
+- Base priority: 1
+
+## Provided by (1)
+
+Buildings, districts and deposits whose modifiers add this job (`job_primitive_miner_add`):
+
+### Buildings (1)
+
+- [Primitive Mine](../buildings/building_primitive_mine.md) (`building_primitive_mine`): +200 (planet modifier)
+
+---
+
+[Jobs index](index.md) | [All areas](../index.md)

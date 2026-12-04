@@ -1,0 +1,73 @@
+# Sleepers Awake
+
+- **Type:** Event
+- **ID:** `fallen_empires_awakening.2`
+- **Listed in:** [Events > fallen_empires_awakening](groups/fallen-empires-awakening.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fallen_empires_awakening&selectedEvent=fallen_empires_awakening.2](https://www.stnewhorizons.org/events.html?namespace=fallen_empires_awakening&selectedEvent=fallen_empires_awakening.2)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `fallen_empires_awakening` (faction: generic, category: misc, 6 events)
+- **Title:** Sleepers Awake (text key `fallen_empires_awakening.2.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Location scope:** `from`
+- **Picture:** `sth_GFX_evt_first_federation` ([image](https://www.stnewhorizons.org/pictures/first_federation.webp))
+- **Source file:** `fallen_empire_awakening_events.txt`
+
+## Description
+
+It began as a subtle shift in \[From.GetAdjective\] behavior. Scattered reports of their ships, once rarely seen outside their own space, now being spotted in remote systems all across the galaxy. Highly advanced scouting vessels visiting ancient, ruined worlds, refusing all hails and fleeing when attacked. Their purpose and mission unknown... until now.
+
+We now know that the \[From.GetSpeciesName\] were preparing, recovering the databanks of survey beacons and automated scouting posts left behind when they retreated to their present borders. Gathering information for their return to the galactic stage.
+
+In \[From.GetSpeciesName\] space, fleets are gathering, armies are being mustered and ancient factories roar to life. For the first time in an age, the \[From.GetName\] are looking outwards beyond their borders and towards the galaxy at large.
+
+As their decaying shipyards are repaired and refitted and the dormant systems of Titan foundries come online, the rest of the galaxy is left with only one question - who will this once-sleeping giant target first in their quest to reclaim age-old glory lost?
+
+## Options (1)
+
+1. Giants in the playground...
+
+## Option 1 of 1: Giants in the playground...
+
+Button text key: `fallen_empires_awakening.2.a`
+
+### Effects
+
+- Set country flag *"fallen_empire_target"*
+- **Add Casus Belli:**
+  - Type: Cb Fallen Empire
+  - Who: From
+  - `days = -1`
+
+### Flags set
+
+`fallen_empire_target`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`fallen_empires_awakening.1`](fallen_empires_awakening.1.md) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](action.1.md) (`action.1`)
+- depth 2: [`fallen_empires_awakening.1`](fallen_empires_awakening.1.md)
+- depth 3: [Sleepers Awake](fallen_empires_awakening.2.md) (`fallen_empires_awakening.2`) <- **this event**
+
+## Flags set by this event
+
+`fallen_empire_target`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

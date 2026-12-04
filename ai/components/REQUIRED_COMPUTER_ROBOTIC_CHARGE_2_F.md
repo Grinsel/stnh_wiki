@@ -1,0 +1,71 @@
+# Type-6 Main AI Core II
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_F`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_F)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_robotic_charge_2` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 1
+
+The main AI core of the vessel, now tied in to all major systems, provides command and control over larger vessels.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -30
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Main Plexus](../tech/tech_physics_11043.md) (`tech_physics_11043`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +21 Alloys
+  - +41 Trained Officers
+- **Upkeep:**
+  - +0.34 Trained Officers
+
+## Modifiers
+
+- **Modifier:**
+  - +4% Weapon Damage
+  - +15% Ship Speed
+- **Ship Modifier:**
+  - +3 Accuracy
+  - +6 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-6 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_F.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_F`)
+- **Upgraded from:** [Type-6 AI Core](REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_F.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_F`)
+- **Upgrade path from here:** Type-6 Main AI Core II -> [Type-6 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_F.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_F`) -> [Type-6 High Capacity AI Core IV](REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_F.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_F`) -> [Type-6 Distributed AI Core V](REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_F.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_F`) -> [Type-6 Entangled AI Core VI](REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_F.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_F`) -> [Type-6 Full Entangled AI Core VII](REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_F.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_F`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

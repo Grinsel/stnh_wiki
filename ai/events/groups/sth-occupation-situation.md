@@ -1,0 +1,103 @@
+# Events > STH_occupation_situation
+
+95 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [Starvation strikes Cardassia Prime](../STH_occupation_situation.1.md) - `STH_occupation_situation.1` - Country event, 1 option, triggered only, fires once
+- [Cardassia Starvation Over](../STH_occupation_situation.2.md) - `STH_occupation_situation.2` - Country event, 1 option, triggered only, fires once
+- [Time to put the Bajoran's to Work](../STH_occupation_situation.3.md) - `STH_occupation_situation.3` - Country event, 1 option, triggered only, fires once
+- [Resources low on Cardassia](../STH_occupation_situation.4.md) - `STH_occupation_situation.4` - Country event, 3 options, triggered only
+- [Invitation to join Cardassia](../STH_occupation_situation.5.md) - `STH_occupation_situation.5` - Country event, 3 options, triggered only
+- [Declare War on the Bajoran Republic](../STH_occupation_situation.6.md) - `STH_occupation_situation.6` - Country event, 1 option, triggered only
+- [Bajor belongs to us](../STH_occupation_situation.7.md) - `STH_occupation_situation.7` - Country event, 1 option, triggered only
+- [Cardassia claims Bajor](../STH_occupation_situation.8.md) - `STH_occupation_situation.8` - Country event, 1 option, triggered only
+- [Cardassia annexes Bajor](../STH_occupation_situation.9.md) - `STH_occupation_situation.9` - Country event, 1 option, triggered only
+- [Cardassia wishes to annex Bajor](../STH_occupation_situation.10.md) - `STH_occupation_situation.10` - Country event, 2 options, triggered only, fires once
+- [A Prefect for Bajor](../STH_occupation_situation.11.md) - `STH_occupation_situation.11` - Country event, 5 options, triggered only
+- [The Occupation](../STH_occupation_situation.12.md) - `STH_occupation_situation.12` - Country event, 2 options, triggered only
+- [Cardassian Occupation Begins](../STH_occupation_situation.13.md) - `STH_occupation_situation.13` - Country event, 3 options, triggered only
+- [A New Bajoran Prefect](../STH_occupation_situation.14.md) - `STH_occupation_situation.14` - Country event, 4 options, triggered only
+- [Report from Bajor](../STH_occupation_situation.15.md) - `STH_occupation_situation.15` - Country event, 3 options, triggered only
+- [A New Bajoran Prefect](../STH_occupation_situation.16.md) - `STH_occupation_situation.16` - Country event, 4 options, triggered only
+- [Harvest Resources](../STH_occupation_situation.17.md) - `STH_occupation_situation.17` - Country event, 2 options, triggered only
+- [Resource Collection](../STH_occupation_situation.18.md) - `STH_occupation_situation.18` - Country event, 3 options, triggered only
+- [Resource Collection](../STH_occupation_situation.19.md) - `STH_occupation_situation.19` - Country event, 1 option, triggered only
+- [STH_occupation_situation.20.name](../STH_occupation_situation.20.md) - `STH_occupation_situation.20` - Country event, 1 option, triggered only
+- [STH_occupation_situation.21.name](../STH_occupation_situation.21.md) - `STH_occupation_situation.21` - Country event, 1 option, triggered only
+- [Foreign Troops on our soil](../STH_occupation_situation.22.md) - `STH_occupation_situation.22` - Country event, 1 option, triggered only
+- [STH_occupation_situation.23](../STH_occupation_situation.23.md) - `STH_occupation_situation.23` - Situation event, 0 options, hidden, triggered only
+- [A puppet state](../STH_occupation_situation.24.md) - `STH_occupation_situation.24` - Country event, 1 option, triggered only
+- [A new Regime](../STH_occupation_situation.25.md) - `STH_occupation_situation.25` - Country event, 1 option, triggered only
+- [Greetings from Bajor](../STH_occupation_situation.26.md) - `STH_occupation_situation.26` - Country event, 1 option, triggered only
+- [Religious Leader Speaks Out](../STH_occupation_situation.27.md) - `STH_occupation_situation.27` - Country event, 1 option, triggered only
+- [Bajoran Dissent](../STH_occupation_situation.28.md) - `STH_occupation_situation.28` - Country event, 4 options, triggered only
+- [Vedek Arrested](../STH_occupation_situation.29.md) - `STH_occupation_situation.29` - Country event, 1 option, triggered only
+- [Population Arrested](../STH_occupation_situation.30.md) - `STH_occupation_situation.30` - Country event, 1 option, triggered only
+- [\[BajoranReligiousLeader.GetName\] Executed](../STH_occupation_situation.31.md) - `STH_occupation_situation.31` - Country event, 1 option, triggered only
+- [A message from Cardassia](../STH_occupation_situation.32.md) - `STH_occupation_situation.32` - Country event, 1 option, triggered only
+- [Pacifists Voice their Concern](../STH_occupation_situation.33.md) - `STH_occupation_situation.33` - Country event, 1 option, triggered only
+- [Explosions Heard](../STH_occupation_situation.34.md) - `STH_occupation_situation.34` - Country event, 1 option, triggered only
+- [Riots Averted](../STH_occupation_situation.35.md) - `STH_occupation_situation.35` - Country event, 1 option, triggered only
+- [Terok Nor](../STH_occupation_situation.40.md) - `STH_occupation_situation.40` - Country event, 1 option, triggered only, fires once
+- [Terok Nor](../STH_occupation_situation.41.md) - `STH_occupation_situation.41` - Country event, 1 option, triggered only
+- [Terok Nor](../STH_occupation_situation.42.md) - `STH_occupation_situation.42` - Country event, 1 option, triggered only
+- [Labor Camps Open](../STH_occupation_situation.43.md) - `STH_occupation_situation.43` - Country event, 1 option, triggered only
+- [Labor Camps Open](../STH_occupation_situation.44.md) - `STH_occupation_situation.44` - Country event, 1 option, triggered only
+- [Gallitep labor camp](../STH_occupation_situation.45.md) - `STH_occupation_situation.45` - Country event, 1 option, triggered only
+- [Gallitep labor camp](../STH_occupation_situation.46.md) - `STH_occupation_situation.46` - Country event, 1 option, triggered only
+- [News from Gallitep](../STH_occupation_situation.47.md) - `STH_occupation_situation.47` - Country event, 1 option, triggered only
+- [Liberation of Gallitep](../STH_occupation_situation.48.md) - `STH_occupation_situation.48` - Country event, 1 option, triggered only
+- [Liberation of Gallitep](../STH_occupation_situation.49.md) - `STH_occupation_situation.49` - Country event, 1 option, triggered only
+- [Liberation of Gallitep](../STH_occupation_situation.50.md) - `STH_occupation_situation.50` - Country event, 1 option, triggered only
+- [Liberation of Gallitep](../STH_occupation_situation.51.md) - `STH_occupation_situation.51` - Country event, 1 option, triggered only
+- [Liberation of Gallitep](../STH_occupation_situation.52.md) - `STH_occupation_situation.52` - Country event, 1 option, triggered only
+- [The Bajoran Resistance](../STH_occupation_situation.60.md) - `STH_occupation_situation.60` - Country event, 2 options, triggered only
+- [Bajor Rises Up](../STH_occupation_situation.61.md) - `STH_occupation_situation.61` - Country event, 1 option, triggered only
+- [Bajor Rises Up](../STH_occupation_situation.62.md) - `STH_occupation_situation.62` - Country event, 1 option, triggered only
+- [Bajor is ours](../STH_occupation_situation.63.md) - `STH_occupation_situation.63` - Country event, 1 option, triggered only
+- [Bajoran Freedom](../STH_occupation_situation.70.md) - `STH_occupation_situation.70` - Country event, 1 option, triggered only, fires once
+- [Bajoran Freedom](../STH_occupation_situation.71.md) - `STH_occupation_situation.71` - Country event, 3 options, triggered only
+- [Bajoran Freedom Granted](../STH_occupation_situation.72.md) - `STH_occupation_situation.72` - Country event, 1 option, triggered only
+- [Bajoran Freedom Rejected](../STH_occupation_situation.73.md) - `STH_occupation_situation.73` - Country event, 1 option, triggered only
+- [A further oppertunity](../STH_occupation_situation.79.md) - `STH_occupation_situation.79` - Country event, 1 option, triggered only
+- [Subspace Interferences](../STH_occupation_situation.80.md) - `STH_occupation_situation.80` - Country event, 2 options, triggered only, fires once
+- [Bajoran Resistance](../STH_occupation_situation.81.md) - `STH_occupation_situation.81` - Country event, 1 option, triggered only
+- [Subspace Interferences](../STH_occupation_situation.82.md) - `STH_occupation_situation.82` - Country event, 4 options, triggered only
+- [The Occupation must end](../STH_occupation_situation.83.md) - `STH_occupation_situation.83` - Country event, 1 option, triggered only, fires once
+- [Cardassian Forces Destroyed](../STH_occupation_situation.84.md) - `STH_occupation_situation.84` - Country event, 1 option, triggered only
+- [Trouble brewing on Bajor](../STH_occupation_situation.85.md) - `STH_occupation_situation.85` - Country event, 2 options, triggered only
+- [Galactic Condemnation](../STH_occupation_situation.86.md) - `STH_occupation_situation.86` - Country event, 1 option, triggered only
+- [STH_occupation_situation.87](../STH_occupation_situation.87.md) - `STH_occupation_situation.87` - Country event, 0 options, hidden, triggered only
+- [STH_occupation_situation.88](../STH_occupation_situation.88.md) - `STH_occupation_situation.88` - Situation event, 0 options, hidden, triggered only
+- [STH_occupation_situation.100](../STH_occupation_situation.100.md) - `STH_occupation_situation.100` - Country event, 0 options, hidden, triggered only
+- [The Occupation of Bajor is over](../STH_occupation_situation.101.md) - `STH_occupation_situation.101` - Country event, 1 option, triggered only
+- [The Bajoran Occupation](../STH_occupation_situation.102.md) - `STH_occupation_situation.102` - Country event, 1 option, triggered only
+- [The Occupation of Bajor is over](../STH_occupation_situation.103.md) - `STH_occupation_situation.103` - Country event, 1 option, triggered only
+- [The Occupation must end](../STH_occupation_situation.105.md) - `STH_occupation_situation.105` - Country event, 1 option, triggered only
+- [Bajoran Freedom](../STH_occupation_situation.106.md) - `STH_occupation_situation.106` - Country event, 3 options, triggered only
+- [Cardassia Denies us Liberation](../STH_occupation_situation.107.md) - `STH_occupation_situation.107` - Country event, 1 option, triggered only
+- [Cardassia withdraws from Bajor](../STH_occupation_situation.108.md) - `STH_occupation_situation.108` - Country event, 1 option, triggered only
+- [Cardassia withdraws from Bajor](../STH_occupation_situation.109.md) - `STH_occupation_situation.109` - Country event, 1 option, triggered only
+- [Cardassia withdraws from Bajor](../STH_occupation_situation.110.md) - `STH_occupation_situation.110` - Country event, 1 option, triggered only
+- [STH_occupation_situation.111](../STH_occupation_situation.111.md) - `STH_occupation_situation.111` - Country event, 0 options, hidden, triggered only
+- [Cardassian Forces defeated](../STH_occupation_situation.112.md) - `STH_occupation_situation.112` - Country event, 1 option, triggered only
+- [Bajor Breaks from Cardassia](../STH_occupation_situation.113.md) - `STH_occupation_situation.113` - Country event, 1 option, triggered only
+- [Peace conference sabotaged](../STH_occupation_situation.115.md) - `STH_occupation_situation.115` - Ship event, 2 options, triggered only
+- [Peace reached on Bajor](../STH_occupation_situation.116.md) - `STH_occupation_situation.116` - Ship event, 2 options, triggered only
+- [Bajor and Cardassia unite](../STH_occupation_situation.117.md) - `STH_occupation_situation.117` - Country event, 1 option, triggered only
+- [Cardassians enslave the Bajorans](../STH_occupation_situation.118.md) - `STH_occupation_situation.118` - Country event, 2 options, triggered only
+- [STH_occupation_situation.120](../STH_occupation_situation.120.md) - `STH_occupation_situation.120` - Country event, 0 options, hidden, triggered only
+- [Ship Sabotaged](../STH_occupation_situation.121.md) - `STH_occupation_situation.121` - Country event, 1 option, triggered only
+- [Cardassian Citizens Killed](../STH_occupation_situation.122.md) - `STH_occupation_situation.122` - Country event, 2 options, triggered only
+- [Ship Sabotaged](../STH_occupation_situation.123.md) - `STH_occupation_situation.123` - Country event, 2 options, triggered only
+- [Transport Vanishes](../STH_occupation_situation.124.md) - `STH_occupation_situation.124` - Country event, 2 options, triggered only
+- [Bajoran population pacified](../STH_occupation_situation.130.md) - `STH_occupation_situation.130` - Country event, 1 option, triggered only
+- [Bajor belongs to us](../STH_occupation_situation.1000.md) - `STH_occupation_situation.1000` - Country event, 1 option, triggered only
+- [STH_occupation_situation.1002](../STH_occupation_situation.1002.md) - `STH_occupation_situation.1002` - Situation event, 0 options, hidden, triggered only
+- [STH_occupation_situation.2000](../STH_occupation_situation.2000.md) - `STH_occupation_situation.2000` - Country event, 0 options, hidden, triggered only
+- [STH_occupation_situation.2001](../STH_occupation_situation.2001.md) - `STH_occupation_situation.2001` - Country event, 0 options, hidden, triggered only
+- [STH_occupation_situation.2002](../STH_occupation_situation.2002.md) - `STH_occupation_situation.2002` - Country event, 0 options, hidden, triggered only
+- [STH_occupation_situation.2003](../STH_occupation_situation.2003.md) - `STH_occupation_situation.2003` - Country event, 0 options, hidden, triggered only

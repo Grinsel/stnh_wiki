@@ -1,0 +1,164 @@
+# STH_fix.170
+
+- **Type:** Event
+- **ID:** `STH_fix.170`
+- **Listed in:** [Events > STH_fix](groups/sth-fix.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.170](https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.170)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_fix` (faction: generic, category: misc, 241 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_fixes.txt`
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Pick a random owned fleet:**
+  - **Where:**
+    - Fleet flag *"sth_expedition_ship"* is set
+  - Set Location: Root.Capital Scope
+  - Set Event Locked: **no**
+- **Pick a random owned fleet:**
+  - **Where:**
+    - Fleet flag *"sth_expedition_hero_ship"* is set
+  - Remove fleet flag *"sth_expedition_hero_ship"*
+  - Set Event Locked: **no**
+  - **Set Location:**
+    - **Target:** owner.capital_scope
+    - +300 Distance
+    - +100 Angle
+  - Set Leader: Event Target:Sth Expedition Hero Leader 1
+  - **The leader:**
+    - Lose trait: **On an Expedition**
+    - Remove leader flag *"sth_expedition_hero_Leader_1"*
+- **Pick a random owned fleet:**
+  - **Where:**
+    - Fleet flag *"sth_expedition_flagship"* is set
+  - Remove fleet flag *"sth_expedition_flagship"*
+  - Set Event Locked: **no**
+  - **Set Location:**
+    - **Target:** owner.capital_scope
+    - +300 Distance
+    - +100 Angle
+  - Set Leader: Event Target:Sth Expedition Hero Leader 1
+  - **The leader:**
+    - Lose trait: **On an Expedition**
+    - Remove leader flag *"sth_expedition_hero_Leader_1"*
+- **Pick a random owned ship:**
+  - **Where:**
+    - Ship flag *"sth_expedition_flagship"* is set
+  - **The fleet:**
+    - Remove fleet flag *"sth_expedition_flagship"*
+    - Set Event Locked: **no**
+    - **Set Location:**
+      - **Target:** owner.capital_scope
+      - +300 Distance
+      - +100 Angle
+    - Set Leader: Event Target:Sth Expedition Hero Leader 1
+  - Remove ship flag *"sth_expedition_flagship"*
+- **Pick a random owned ship:**
+  - **Where:**
+    - Ship flag *"sth_expedition_hero_ship"* is set
+  - **The fleet:**
+    - Remove fleet flag *"sth_expedition_hero_ship"*
+    - Set Event Locked: **no**
+    - **Set Location:**
+      - **Target:** owner.capital_scope
+      - +300 Distance
+      - +100 Angle
+    - Set Leader: Event Target:Sth Expedition Hero Leader 1
+  - Remove ship flag *"sth_expedition_hero_ship"*
+- **Pick a random owned ship:**
+  - **Where:**
+    - Ship flag *"sth_expedition_ship"* is set
+  - Remove ship flag *"sth_expedition_ship"*
+  - **The fleet:**
+    - Remove fleet flag *"sth_expedition_ship"*
+    - Set Event Locked: **no**
+    - **Set Location:**
+      - **Target:** owner.capital_scope
+      - +300 Distance
+      - +100 Angle
+    - Set Leader: Event Target:Sth Expedition Leader 1
+    - **The leader:**
+      - Lose trait: **On an Expedition**
+- **Pick a random owned ship:**
+  - **Where:**
+    - Ship flag *"sth_expedition_ship2"* is set
+  - Remove ship flag *"sth_expedition_ship2"*
+  - **The fleet:**
+    - Remove fleet flag *"sth_expedition_ship2"*
+    - Set Event Locked: **no**
+    - **Set Location:**
+      - **Target:** owner.capital_scope
+      - +300 Distance
+      - +100 Angle
+    - Set Leader: Event Target:Sth Expedition Leader 2
+    - **The leader:**
+      - Lose trait: **On an Expedition**
+- **Pick a random owned ship:**
+  - **Where:**
+    - Ship flag *"sth_expedition_ship3"* is set
+  - Remove ship flag *"sth_expedition_ship3"*
+  - **The fleet:**
+    - Remove fleet flag *"sth_expedition_ship3"*
+    - Set Event Locked: **no**
+    - **Set Location:**
+      - **Target:** owner.capital_scope
+      - +300 Distance
+      - +100 Angle
+    - Set Leader: Event Target:Sth Expedition Leader 3
+    - **The leader:**
+      - Lose trait: **On an Expedition**
+- ***Behind the scenes:***
+  - Remove country flag *"STH_expedition_hero1_year_1"*
+  - Remove country flag *"STH_expedition_hero1_year_2"*
+  - Remove country flag *"STH_expedition_hero1_year_3"*
+  - Remove country flag *"sth_expedition_hero_1_ongoing"*
+  - Remove country flag *"STH_expedition1_year_1"*
+  - Remove country flag *"STH_expedition1_year_2"*
+  - Remove country flag *"STH_expedition1_year_3"*
+  - Remove country flag *"STH_expedition2_year_1"*
+  - Remove country flag *"STH_expedition2_year_2"*
+  - Remove country flag *"STH_expedition2_year_3"*
+  - Remove country flag *"STH_expedition3_year_1"*
+  - Remove country flag *"STH_expedition3_year_2"*
+  - Remove country flag *"STH_expedition3_year_3"*
+  - Remove country flag *"STH_expedition_flag_year_1"*
+  - Remove country flag *"STH_expedition_flag_year_2"*
+  - Remove country flag *"STH_expedition_flag_year_3"*
+  - Remove country flag *"STH_expedition_hero_leader_1_dead"*
+  - Remove country flag *"STH_expedition_hero_leader_2_dead"*
+  - Remove country flag *"STH_expedition_hero_leader_3_dead"*
+  - Remove country flag *"sth_expedition_leader_1_dead"*
+  - Remove country flag *"sth_expedition_leader_2_dead"*
+  - Remove country flag *"sth_expedition_leader_3_dead"*
+  - Remove country flag *"sth_expedition_1_ongoing"*
+  - Remove country flag *"sth_expedition_2_ongoing"*
+  - Remove country flag *"sth_expedition_3_ongoing"*
+  - **Random Situation:**
+    - **Where:**
+      - Is Situation Type: Expedition: To Boldly Go
+    - Abort Situation: This
+  - **Random Situation:**
+    - **Where:**
+      - Is Situation Type: Expedition: To Boldly Go
+    - Abort Situation: This
+  - **Random Situation:**
+    - **Where:**
+      - Is Situation Type: Expedition: To Boldly Go
+    - Abort Situation: This
+  - **Random Situation:**
+    - **Where:**
+      - Is Situation Type: Flagship Expedition: To Boldly Go
+    - Abort Situation: This
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

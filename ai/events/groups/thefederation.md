@@ -1,0 +1,127 @@
+# Events > theFederation
+
+119 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [theFederation.0](../theFederation.0.md) - `theFederation.0` - Country event, 0 options, hidden, triggered only
+- [The United Federation of Planets](../theFederation.1.md) - `theFederation.1` - Country event, 2 options, triggered only
+- [The United Federation of Planets](../theFederation.2.md) - `theFederation.2` - Country event, 2 options, triggered only
+- [The United Federation of Planets](../theFederation.3.md) - `theFederation.3` - Country event, 3 options, triggered only
+- [The United Federation of Planets](../theFederation.4.md) - `theFederation.4` - Country event, 2 options, triggered only
+- [The United Federation of Planets](../theFederation.5.md) - `theFederation.5` - Country event, 1 option, triggered only
+- [The United Federation of Planets](../theFederation.6.md) - `theFederation.6` - Country event, 3 options, triggered only
+- [The United Federation of Planets](../theFederation.9.md) - `theFederation.9` - Country event, 1 option, triggered only
+- [The United Federation of Planets](../theFederation.10.md) - `theFederation.10` - Country event, 1 option, triggered only
+- [The United Federation of Planets](../theFederation.11.md) - `theFederation.11` - Country event, 1 option, triggered only
+- [theFederation.14](../theFederation.14.md) - `theFederation.14` - Country event, 0 options, hidden, triggered only
+- [New leaders to join the Federation](../theFederation.15.md) - `theFederation.15` - Country event, 1 option, triggered only
+- [Starfleet Command](../theFederation.16.md) - `theFederation.16` - Country event, 1 option, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.90.md) - `theFederation.90` - Country event, 12 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.91.md) - `theFederation.91` - Country event, 7 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.92.md) - `theFederation.92` - Country event, 4 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.93.md) - `theFederation.93` - Country event, 5 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.94.md) - `theFederation.94` - Country event, 1 option, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.95.md) - `theFederation.95` - Country event, 6 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.96.md) - `theFederation.96` - Country event, 6 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.97.md) - `theFederation.97` - Country event, 4 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.98.md) - `theFederation.98` - Country event, 4 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.99.md) - `theFederation.99` - Country event, 2 options, triggered only
+- [Research opportunities from member worlds](../theFederation.100.md) - `theFederation.100` - Country event, 48 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.112.md) - `theFederation.112` - Country event, 7 options, triggered only
+- [Federation Membership](../theFederation.113.md) - `theFederation.113` - Country event, 2 options, triggered only
+- [Federation Membership Declined](../theFederation.114.md) - `theFederation.114` - Country event, 1 option, triggered only
+- [Federation Membership Accepted](../theFederation.115.md) - `theFederation.115` - Country event, 1 option, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.116.md) - `theFederation.116` - Country event, 1 option, triggered only
+- [Time to join the Federation](../theFederation.117.md) - `theFederation.117` - Country event, 2 options, triggered only
+- [\[From.GetName\] Joins the \[Root.GetName\]](../theFederation.118.md) - `theFederation.118` - Country event, 3 options, triggered only
+- [\[From.GetName\] Rejects the \[Root.GetName\]](../theFederation.119.md) - `theFederation.119` - Country event, 1 option, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.120.md) - `theFederation.120` - Country event, 6 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.121.md) - `theFederation.121` - Country event, 6 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.122.md) - `theFederation.122` - Country event, 2 options, triggered only
+- [\[From.GetName\] Mediation](../theFederation.123.md) - `theFederation.123` - Country event, 2 options, triggered only
+- [\[From.GetName\] Mediation](../theFederation.124.md) - `theFederation.124` - Country event, 2 options, triggered only
+- [\[From.GetName\] - \[FromFrom.GetName\] Mediation](../theFederation.125.md) - `theFederation.125` - Country event, 1 option, triggered only
+- [\[From.GetName\] - \[FromFrom.GetName\] Mediation](../theFederation.126.md) - `theFederation.126` - Country event, 1 option, triggered only
+- [\[From.GetName\] - \[FromFrom.GetName\] Mediation](../theFederation.127.md) - `theFederation.127` - Country event, 1 option, triggered only
+- [\[From.GetName\] Mediation](../theFederation.128.md) - `theFederation.128` - Country event, 1 option, triggered only
+- [\[From.GetName\] - \[FromFrom.GetName\] Mediation](../theFederation.129.md) - `theFederation.129` - Country event, 1 option, triggered only
+- [\[From.GetName\] - \[FromFrom.GetName\] Mediation](../theFederation.130.md) - `theFederation.130` - Country event, 1 option, triggered only
+- [\[From.GetName\] Mediation](../theFederation.131.md) - `theFederation.131` - Country event, 1 option, triggered only
+- [\[From.GetName\] Mediation](../theFederation.132.md) - `theFederation.132` - Country event, 1 option, triggered only
+- [\[From.GetName\] Mediation](../theFederation.133.md) - `theFederation.133` - Country event, 1 option, triggered only
+- [\[From.GetName\] Condemnation](../theFederation.140.md) - `theFederation.140` - Country event, 1 option, triggered only
+- [\[From.GetName\] Support](../theFederation.141.md) - `theFederation.141` - Country event, 1 option, triggered only
+- [\[From.GetName\] Diplomacy](../theFederation.142.md) - `theFederation.142` - Country event, 2 options, triggered only
+- [\[From.GetName\] Diplomacy](../theFederation.143.md) - `theFederation.143` - Country event, 2 options, triggered only
+- [\[From.GetName\] Diplomacy](../theFederation.144.md) - `theFederation.144` - Country event, 2 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.145.md) - `theFederation.145` - Country event, 1 option, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.146.md) - `theFederation.146` - Country event, 1 option, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.147.md) - `theFederation.147` - Country event, 1 option, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.148.md) - `theFederation.148` - Country event, 1 option, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.150.md) - `theFederation.150` - Country event, 5 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.151.md) - `theFederation.151` - Country event, 7 options, triggered only
+- [Proposed Neutral Zone](../theFederation.152.md) - `theFederation.152` - Country event, 2 options, triggered only
+- [Proposed Neutral Zone](../theFederation.153.md) - `theFederation.153` - Country event, 2 options, triggered only
+- [Proposed Neutral Zone](../theFederation.154.md) - `theFederation.154` - Country event, 2 options, triggered only
+- [\[From.GetName\] - \[FromFrom.GetName\] Neutral Zone Established](../theFederation.155.md) - `theFederation.155` - Country event, 2 options, triggered only
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](../theFederation.156.md) - `theFederation.156` - Country event, 1 option, triggered only
+- [theFederation.160](../theFederation.160.md) - `theFederation.160` - Country event, 0 options, hidden, triggered only
+- [theFederation.161](../theFederation.161.md) - `theFederation.161` - Country event, 0 options, hidden, triggered only
+- [theFederation.162](../theFederation.162.md) - `theFederation.162` - Country event, 0 options, hidden, triggered only
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Dismantled](../theFederation.165.md) - `theFederation.165` - Country event, 1 option, triggered only
+- [theFederation.166](../theFederation.166.md) - `theFederation.166` - Country event, 0 options, hidden, triggered only
+- [theFederation.167](../theFederation.167.md) - `theFederation.167` - Country event, 0 options, hidden, triggered only
+- [theFederation.168](../theFederation.168.md) - `theFederation.168` - Country event, 0 options, hidden, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.170.md) - `theFederation.170` - Country event, 5 options, triggered only
+- [\[Root.GetSpecialCountryAdjective\] Council](../theFederation.171.md) - `theFederation.171` - Country event, 4 options, triggered only
+- [Proposed Neutral Zone Extension](../theFederation.172.md) - `theFederation.172` - Country event, 2 options, triggered only
+- [Proposed Neutral Zone Extension](../theFederation.173.md) - `theFederation.173` - Country event, 2 options, triggered only
+- [Proposed Neutral Zone Extension](../theFederation.174.md) - `theFederation.174` - Country event, 2 options, triggered only
+- [\[FromFromFrom.GetName\] Renewed](../theFederation.175.md) - `theFederation.175` - Country event, 2 options, triggered only
+- [\[FromFrom.GetName\] Renewal Rejected](../theFederation.176.md) - `theFederation.176` - Country event, 1 option, triggered only
+- [Update the Federation Flag](../theFederation.180.md) - `theFederation.180` - Country event, 8 options, triggered only
+- [Re-negotiate a Neutral Zone](../theFederation.190.md) - `theFederation.190` - Country event, 5 options, triggered only
+- [theFederation.999](../theFederation.999.md) - `theFederation.999` - Country event, 0 options, hidden, triggered only
+- [The United Federation of Planets](../theFederation.1000.md) - `theFederation.1000` - Country event, 2 options, triggered only
+- [The United Federation of Planets](../theFederation.1001.md) - `theFederation.1001` - Country event, 1 option, triggered only
+- [The United Federation of Planets](../theFederation.1002.md) - `theFederation.1002` - Country event, 1 option, triggered only
+- [The United Federation of Planets](../theFederation.1003.md) - `theFederation.1003` - Country event, 1 option, triggered only
+- [theFederation.1004](../theFederation.1004.md) - `theFederation.1004` - Country event, 0 options, hidden, triggered only
+- [The United Federation of Planets](../theFederation.1005.md) - `theFederation.1005` - Country event, 1 option, triggered only
+- [The United Federation of Planets](../theFederation.1010.md) - `theFederation.1010` - Country event, 3 options, triggered only
+- [theFederation.1011](../theFederation.1011.md) - `theFederation.1011` - Country event, 0 options, hidden, triggered only
+- [The Interstellar Union](../theFederation.1100.md) - `theFederation.1100` - Country event, 2 options, triggered only
+- [The Interstellar Union](../theFederation.1101.md) - `theFederation.1101` - Country event, 1 option, triggered only
+- [The Interstellar Union](../theFederation.1102.md) - `theFederation.1102` - Country event, 1 option, triggered only
+- [The Interstellar Union](../theFederation.1103.md) - `theFederation.1103` - Country event, 1 option, triggered only
+- [theFederation.1104](../theFederation.1104.md) - `theFederation.1104` - Country event, 0 options, hidden, triggered only
+- [The Interstellar Union](../theFederation.1105.md) - `theFederation.1105` - Country event, 1 option, triggered only
+- [The Interstellar Union](../theFederation.1106.md) - `theFederation.1106` - Country event, 1 option, triggered only
+- [The Interstellar Union](../theFederation.1110.md) - `theFederation.1110` - Country event, 1 option, triggered only
+- [Time to join the Federation](../theFederation.1170.md) - `theFederation.1170` - Country event, 2 options, triggered only
+- [\[From.GetName\] Joins the \[Root.GetName\]](../theFederation.1171.md) - `theFederation.1171` - Country event, 1 option, triggered only
+- [Manage Member World](../theFederation.1200.md) - `theFederation.1200` - Country event, 7 options, triggered only
+- [Manage Member World](../theFederation.1201.md) - `theFederation.1201` - Country event, 12 options, triggered only
+- [Transfer a Starfleet Fleet](../theFederation.1202.md) - `theFederation.1202` - Country event, 5 options, triggered only
+- [Upgrade a Starbase](../theFederation.1203.md) - `theFederation.1203` - Country event, 6 options, triggered only
+- [Upgrade Fleet Potential](../theFederation.1205.md) - `theFederation.1205` - Country event, 6 options, triggered only
+- [Upgrade Fleet Potential](../theFederation.1206.md) - `theFederation.1206` - Country event, 6 options
+- [Seek Tactical Support](../theFederation.1207.md) - `theFederation.1207` - Country event, 9 options, triggered only
+- [Share Technology](../theFederation.1208.md) - `theFederation.1208` - Country event, 2 options, triggered only
+- [Transfer Starbase](../theFederation.1210.md) - `theFederation.1210` - Country event, 2 options, triggered only
+- [Rid Member World of Crime](../theFederation.1212.md) - `theFederation.1212` - Country event, 3 options, triggered only
+- [Clearing Crime](../theFederation.1213.md) - `theFederation.1213` - Country event, 1 option, triggered only
+- [Incoming Demand!](../theFederation.1214.md) - `theFederation.1214` - Country event, 3 options, triggered only
+- [Branch Office Closed](../theFederation.1215.md) - `theFederation.1215` - Country event, 1 option, triggered only
+- [Branch Office Remains Open!](../theFederation.1216.md) - `theFederation.1216` - Country event, 3 options, triggered only
+- [Branch Office Closed](../theFederation.1217.md) - `theFederation.1217` - Country event, 1 option, triggered only
+- [Ambush](../theFederation.1218.md) - `theFederation.1218` - Country event, 1 option, triggered only
+- [theFederation.1219](../theFederation.1219.md) - `theFederation.1219` - Country event, 0 options, hidden, triggered only
+- [Fund Building Development](../theFederation.1220.md) - `theFederation.1220` - Country event, 11 options, triggered only
+- [theFederation.1500](../theFederation.1500.md) - `theFederation.1500` - Country event, 0 options, hidden, triggered only
+- [theFederation.1501](../theFederation.1501.md) - `theFederation.1501` - Country event, 0 options, hidden, triggered only
+- [theFederation.1502](../theFederation.1502.md) - `theFederation.1502` - Country event, 0 options, hidden, triggered only
+- [theFederation.1503](../theFederation.1503.md) - `theFederation.1503` - Country event, 0 options, hidden, triggered only

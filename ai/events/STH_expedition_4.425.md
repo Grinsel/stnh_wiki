@@ -1,0 +1,425 @@
+# STH_expedition_4.425
+
+- **Type:** Event
+- **ID:** `STH_expedition_4.425`
+- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.425](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.425)
+
+## Properties
+
+- **Event type:** Situation (`situation_event`)
+- **Namespace:** `STH_expedition_4` (faction: generic, category: misc, 96 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_expedition_events_4.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- **Not:** Has Situation Flag: Expedition Leader Cooldown
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **The owner:**
+  - **If the following is true:**
+    - Is Tng Era: **no**
+    - Years passed: more than 90
+    - Years passed: fewer than 130
+    - **For any owned leader where:**
+      - Leader flag *"christopherPike"* is set OR Leader flag *"april"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **75:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"una_chin_riley"* is set
+        - Trigger event [STH_hero_mechanics.20](STH_hero_mechanics.20.md)
+      - **0:**
+  - **If the following is true:**
+    - Is Tng Era: **no**
+    - Years passed: more than 90
+    - Years passed: fewer than 140
+    - **For any owned leader where:**
+      - Leader flag *"christopherPike"* is set OR Leader flag *"jamesKirk"* is set OR Leader flag *"hemmer"* is set OR Leader flag *"una_chin_riley"* is set OR Leader flag *"spock"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **75:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"nyotauhura"* is set
+        - Trigger event [STH_hero_mechanics.21](STH_hero_mechanics.21.md)
+      - **60:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"georgeSKirk"* is set
+        - Trigger event [STH_hero_mechanics.22](STH_hero_mechanics.22.md)
+      - **0:**
+  - **If the following is true:**
+    - Is Tng Era: **no**
+    - Years passed: more than 90
+    - Years passed: fewer than 130
+    - **For any owned leader where:**
+      - Leader flag *"christopherPike"* is set OR Leader flag *"una_chin_riley"* is set OR Leader flag *"april"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **50:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"ericaOrtegas"* is set
+        - Trigger event [STH_hero_age.45](STH_hero_age.45.md)
+      - **20:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"georgeSKirk"* is set
+        - Trigger event [STH_hero_mechanics.22](STH_hero_mechanics.22.md)
+      - **0:**
+  - **If the following is true:**
+    - Is Tng Era: **no**
+    - Years passed: more than 90
+    - Years passed: fewer than 130
+    - **For any owned leader where:**
+      - Leader flag *"christopherPike"* is set OR Leader flag *"jamesKirk"* is set OR Leader flag *"drMbenga"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **75:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"nurseChapel"* is set
+        - Trigger event [STH_hero_age.44](STH_hero_age.44.md)
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"georgeSKirk"* is set
+        - Trigger event [STH_hero_mechanics.22](STH_hero_mechanics.22.md)
+      - **0:**
+  - **If the following is true:**
+    - Is Tng Era: **no**
+    - Years passed: more than 70
+    - Years passed: fewer than 150
+    - **For any owned leader where:**
+      - **Any one of:**
+        - Leader flag *"hughculber"* is set
+        - Leader flag *"mburnham"* is set
+        - Leader flag *"drMbenga"* is set
+        - Leader flag *"saruLeader"* is set
+        - Leader flag *"paulstahmets"* is set
+        - Leader flag *"mirrorlorca"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **75:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"DrPollard"* is set
+        - Trigger event [STH_hero_mechanics.23](STH_hero_mechanics.23.md)
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"landrey"* is set
+        - Trigger event [STH_hero_mechanics.24](STH_hero_mechanics.24.md)
+      - **0:**
+  - **If the following is true:**
+    - Is Tng Era: **no**
+    - Years passed: more than 100
+    - Years passed: fewer than 123
+    - **Not:** Country flag *"expo_leader_cooldown"* is set
+    - **For any owned leader where:**
+      - **Any one of:**
+        - Leader flag *"mirrorlorca"* is set
+        - Leader flag *"mburnham"* is set
+        - Leader flag *"philippaGeorgiou"* is set
+        - Leader flag *"KeylaDetmer"* is set
+        - Leader flag *"christopherPike"* is set
+        - Leader flag *"saruLeader"* is set
+        - Leader flag *"airiam"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - Country flag *"airiam_spawned"* is set
+        - Trigger event [STH_hero_mechanics.211](STH_hero_mechanics.211.md)
+        - Set country flag *"expo_leader_cooldown"* (180 days)
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - Country flag *"rhys_spawned"* is set
+        - Trigger event [STH_hero_mechanics.212](STH_hero_mechanics.212.md)
+        - Set country flag *"expo_leader_cooldown"* (180 days)
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - Country flag *"detmer_spawned"* is set
+        - Trigger event [STH_hero_mechanics.213](STH_hero_mechanics.213.md)
+        - Set country flag *"expo_leader_cooldown"* (180 days)
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - Country flag *"owo_spawned"* is set
+        - Trigger event [STH_hero_mechanics.214](STH_hero_mechanics.214.md)
+        - Set country flag *"expo_leader_cooldown"* (180 days)
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - Country flag *"byrce_spawned"* is set
+        - Trigger event [STH_hero_mechanics.215](STH_hero_mechanics.215.md)
+        - Set country flag *"expo_leader_cooldown"* (180 days)
+      - **20:**
+  - **If the following is true:**
+    - **For any owned leader where:**
+      - Leader flag *"jeanlucPicard"* is set OR Leader flag *"androidData"* is set OR Leader flag *"worfLeader"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - Is Tng Era: **no**
+          - Years passed: at most 219
+          - **For any owned leader where:**
+            - Leader flag *"raffaelamusiker"* is set
+        - Trigger event [STH_hero_mechanics.208](STH_hero_mechanics.208.md)
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - Is Tng Era: **no**
+          - Years passed: at most 210
+          - **For any owned leader where:**
+            - Leader flag *"tashayar"* is set
+        - Trigger event [STH_hero_mechanics.209](STH_hero_mechanics.209.md)
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - Is Tng Era: **no**
+          - Years passed: at most 207
+          - **For any owned leader where:**
+            - Leader flag *"wesleycrusher"* is set
+        - Trigger event [STH_hero_mechanics.210](STH_hero_mechanics.210.md)
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - Is Tng Era: **yes**
+          - Years passed: at most 75
+          - **For any owned leader where:**
+            - Leader flag *"raffaelamusiker"* is set
+        - Trigger event [STH_hero_mechanics.208](STH_hero_mechanics.208.md)
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - Is Tng Era: **yes**
+          - Years passed: at most 63
+          - **For any owned leader where:**
+            - Leader flag *"tashayar"* is set
+        - Trigger event [STH_hero_mechanics.209](STH_hero_mechanics.209.md)
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - Is Tng Era: **yes**
+          - Years passed: at most 65
+          - **For any owned leader where:**
+            - Leader flag *"wesleycrusher"* is set
+        - Trigger event [STH_hero_mechanics.210](STH_hero_mechanics.210.md)
+      - **0:**
+  - **If the following is true:**
+    - **Any one of:**
+      - **All of:**
+        - Is Tng Era: **no**
+        - Years passed: more than 185
+        - Years passed: fewer than 220
+      - **All of:**
+        - Is Tng Era: **yes**
+        - Years passed: more than 63
+        - Years passed: fewer than 79
+    - **For any owned leader where:**
+      - Leader flag *"drPulaski"* is set OR Leader flag *"drcrusher"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **50:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"selar"* is set
+        - Trigger event [STH_hero_mechanics.201](STH_hero_mechanics.201.md)
+      - **50:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"nurseOgawa"* is set
+        - Trigger event [STH_hero_mechanics.202](STH_hero_mechanics.202.md)
+      - **0:**
+  - **If the following is true:**
+    - Years passed: more than 203
+    - **For any owned leader where:**
+      - **Any one of:**
+        - Leader flag *"tomparis"* is set
+        - Leader flag *"tuvok"* is set
+        - Leader flag *"kathrynJaneway"* is set
+        - Leader flag *"btorres"* is set
+        - Leader flag *"chakotay"* is set
+        - Leader flag *"harrykim"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **50:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"vorik"* is set
+        - Trigger event [STH_hero_mechanics.203](STH_hero_mechanics.203.md)
+      - **50:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"lon_suder"* is set
+        - Trigger event [STH_hero_mechanics.204](STH_hero_mechanics.204.md)
+      - **0:**
+  - **If the following is true:**
+    - **Any one of:**
+      - **All of:**
+        - Is Tng Era: **no**
+        - Years passed: more than 225
+      - **All of:**
+        - Is Tng Era: **yes**
+        - Years passed: more than 75
+    - **For any owned leader where:**
+      - Leader flag *"willriker"* is set OR Leader flag *"deannatroi"* is set OR Leader flag *"christinevale"* is set OR Leader flag *"tuvok"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"ranulkeru"* is set
+        - Trigger event [STH_hero_mechanics.205](STH_hero_mechanics.205.md)
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"christinevale"* is set
+        - Trigger event [STH_hero_mechanics.206](STH_hero_mechanics.206.md)
+      - **33:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"Ra-Havreii"* is set
+        - Trigger event [STH_hero_mechanics.207](STH_hero_mechanics.207.md)
+      - **0:**
+  - **If the following is true:**
+    - **Any one of:**
+      - **All of:**
+        - Is Tng Era: **no**
+        - Years passed: more than 225
+      - **All of:**
+        - Is Tng Era: **yes**
+        - Years passed: more than 75
+    - **For any owned leader where:**
+      - Leader flag *"chakotay"* is set OR Leader flag *"kathrynJaneway"* is set OR Leader flag *"tysess"* is set
+      - Has trait **On an Expedition**
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **50:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"tysess"* is set
+        - Trigger event [STH_hero_mechanics.25](STH_hero_mechanics.25.md)
+      - **50:**
+        - **Modifier:**
+          - `factor = 0`
+          - **For any owned leader where:**
+            - Leader flag *"adreek_hu"* is set
+        - Trigger event [STH_hero_mechanics.26](STH_hero_mechanics.26.md)
+      - **0:**
+- **Set Timed Situation Flag:**
+  - Flag: Expedition Leader Cooldown
+  - `days = 360`
+
+## Triggers (24)
+
+Events this event fires:
+
+- [Nurse Chapel I presume?](STH_hero_age.44.md) (`STH_hero_age.44`) - from the event's own effects (not a specific option)
+- [Lt Ortegas](STH_hero_age.45.md) (`STH_hero_age.45`) - from the event's own effects (not a specific option)
+- [Number One](STH_hero_mechanics.20.md) (`STH_hero_mechanics.20`) - from the event's own effects (not a specific option)
+- [Open Hailing Frequences](STH_hero_mechanics.21.md) (`STH_hero_mechanics.21`) - from the event's own effects (not a specific option)
+- [So you've met my Brother?](STH_hero_mechanics.22.md) (`STH_hero_mechanics.22`) - from the event's own effects (not a specific option)
+- [Doctor Pollard](STH_hero_mechanics.23.md) (`STH_hero_mechanics.23`) - from the event's own effects (not a specific option)
+- [Ellen Landry](STH_hero_mechanics.24.md) (`STH_hero_mechanics.24`) - from the event's own effects (not a specific option)
+- [Commander Adreek-Hu](STH_hero_mechanics.25.md) (`STH_hero_mechanics.25`) - from the event's own effects (not a specific option)
+- [Commander Tysess](STH_hero_mechanics.26.md) (`STH_hero_mechanics.26`) - from the event's own effects (not a specific option)
+- [Dr Selar Reporting for Duty](STH_hero_mechanics.201.md) (`STH_hero_mechanics.201`) - from the event's own effects (not a specific option)
+- [Nurse Ogawa](STH_hero_mechanics.202.md) (`STH_hero_mechanics.202`) - from the event's own effects (not a specific option)
+- [Engineer Vorik](STH_hero_mechanics.203.md) (`STH_hero_mechanics.203`) - from the event's own effects (not a specific option)
+- [Watch out Suder's About](STH_hero_mechanics.204.md) (`STH_hero_mechanics.204`) - from the event's own effects (not a specific option)
+- [Security Officer Keru](STH_hero_mechanics.205.md) (`STH_hero_mechanics.205`) - from the event's own effects (not a specific option)
+- [Ms Vale, I presume?](STH_hero_mechanics.206.md) (`STH_hero_mechanics.206`) - from the event's own effects (not a specific option)
+- [Dr Xin in the House](STH_hero_mechanics.207.md) (`STH_hero_mechanics.207`) - from the event's own effects (not a specific option)
+- [The Star Gazer](STH_hero_mechanics.208.md) (`STH_hero_mechanics.208`) - from the event's own effects (not a specific option)
+- [Tasha Yar reporting for duty](STH_hero_mechanics.209.md) (`STH_hero_mechanics.209`) - from the event's own effects (not a specific option)
+- [Shut up Wesley!](STH_hero_mechanics.210.md) (`STH_hero_mechanics.210`) - from the event's own effects (not a specific option)
+- [Lieutenant Commander Airiam](STH_hero_mechanics.211.md) (`STH_hero_mechanics.211`) - from the event's own effects (not a specific option)
+- [Gen Rhys](STH_hero_mechanics.212.md) (`STH_hero_mechanics.212`) - from the event's own effects (not a specific option)
+- [Keyla Detmer](STH_hero_mechanics.213.md) (`STH_hero_mechanics.213`) - from the event's own effects (not a specific option)
+- [Joann 'Owo' Owosekun](STH_hero_mechanics.214.md) (`STH_hero_mechanics.214`) - from the event's own effects (not a specific option)
+- [R.A. Bryce](STH_hero_mechanics.215.md) (`STH_hero_mechanics.215`) - from the event's own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 25 events linked by triggering. Chain start: [`STH_expedition_4.425`](STH_expedition_4.425.md) (this event); this event is at depth 0.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [`STH_expedition_4.425`](STH_expedition_4.425.md) <- **this event**
+- depth 1: [Nurse Chapel I presume?](STH_hero_age.44.md) (`STH_hero_age.44`)
+- depth 1: [Lt Ortegas](STH_hero_age.45.md) (`STH_hero_age.45`)
+- depth 1: [Number One](STH_hero_mechanics.20.md) (`STH_hero_mechanics.20`)
+- depth 1: [Dr Selar Reporting for Duty](STH_hero_mechanics.201.md) (`STH_hero_mechanics.201`)
+- depth 1: [Nurse Ogawa](STH_hero_mechanics.202.md) (`STH_hero_mechanics.202`)
+- depth 1: [Engineer Vorik](STH_hero_mechanics.203.md) (`STH_hero_mechanics.203`)
+- depth 1: [Watch out Suder's About](STH_hero_mechanics.204.md) (`STH_hero_mechanics.204`)
+- depth 1: [Security Officer Keru](STH_hero_mechanics.205.md) (`STH_hero_mechanics.205`)
+- depth 1: [Ms Vale, I presume?](STH_hero_mechanics.206.md) (`STH_hero_mechanics.206`)
+- depth 1: [Dr Xin in the House](STH_hero_mechanics.207.md) (`STH_hero_mechanics.207`)
+- depth 1: [The Star Gazer](STH_hero_mechanics.208.md) (`STH_hero_mechanics.208`)
+- depth 1: [Tasha Yar reporting for duty](STH_hero_mechanics.209.md) (`STH_hero_mechanics.209`)
+- depth 1: [Open Hailing Frequences](STH_hero_mechanics.21.md) (`STH_hero_mechanics.21`)
+- depth 1: [Shut up Wesley!](STH_hero_mechanics.210.md) (`STH_hero_mechanics.210`)
+- depth 1: [Lieutenant Commander Airiam](STH_hero_mechanics.211.md) (`STH_hero_mechanics.211`)
+- depth 1: [Gen Rhys](STH_hero_mechanics.212.md) (`STH_hero_mechanics.212`)
+- depth 1: [Keyla Detmer](STH_hero_mechanics.213.md) (`STH_hero_mechanics.213`)
+- depth 1: [Joann 'Owo' Owosekun](STH_hero_mechanics.214.md) (`STH_hero_mechanics.214`)
+- depth 1: [R.A. Bryce](STH_hero_mechanics.215.md) (`STH_hero_mechanics.215`)
+- depth 1: [So you've met my Brother?](STH_hero_mechanics.22.md) (`STH_hero_mechanics.22`)
+- depth 1: [Doctor Pollard](STH_hero_mechanics.23.md) (`STH_hero_mechanics.23`)
+- depth 1: [Ellen Landry](STH_hero_mechanics.24.md) (`STH_hero_mechanics.24`)
+- depth 1: [Commander Adreek-Hu](STH_hero_mechanics.25.md) (`STH_hero_mechanics.25`)
+- depth 1: [Commander Tysess](STH_hero_mechanics.26.md) (`STH_hero_mechanics.26`)
+
+## Flags set by this event
+
+`expo_leader_cooldown`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

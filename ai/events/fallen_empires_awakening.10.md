@@ -1,0 +1,62 @@
+# fallen_empires_awakening.10
+
+- **Type:** Event
+- **ID:** `fallen_empires_awakening.10`
+- **Listed in:** [Events > fallen_empires_awakening](groups/fallen-empires-awakening.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fallen_empires_awakening&selectedEvent=fallen_empires_awakening.10](https://www.stnewhorizons.org/events.html?namespace=fallen_empires_awakening&selectedEvent=fallen_empires_awakening.10)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `fallen_empires_awakening` (faction: generic, category: misc, 6 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `fallen_empire_awakening_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Country flag *"stnh_sleeping_giant"* is set
+- Country flag *"qomar_planetary_alliance"* is set
+- Years passed: more than 260
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- *Log: "Sleepers Awake: \[This.GetName\] \[GetDate\]"*
+- Set global flag *"sleepers_awake_happened"*
+- Trigger event [fallen_empires_awakening.2001](fallen_empires_awakening.2001.md)
+- **For every country:**
+  - **Where:**
+    - Is a normal country
+  - Trigger event [fallen_empires_awakening.2000](fallen_empires_awakening.2000.md)
+
+## Triggers (2)
+
+Events this event fires:
+
+- [The Qomar join the Galaxy](fallen_empires_awakening.2000.md) (`fallen_empires_awakening.2000`) - from the event's own effects (not a specific option)
+- [`fallen_empires_awakening.2001`](fallen_empires_awakening.2001.md) - from the event's own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](action.1.md) (`action.1`)
+- depth 2: [`fallen_empires_awakening.2001`](fallen_empires_awakening.2001.md)
+- depth 3: [`fallen_empires_awakening.10`](fallen_empires_awakening.10.md) <- **this event**
+
+## Flags set by this event
+
+`sleepers_awake_happened`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

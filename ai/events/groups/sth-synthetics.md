@@ -1,0 +1,87 @@
+# Events > STH_synthetics
+
+79 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [STH_synthetics.1](../STH_synthetics.1.md) - `STH_synthetics.1` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_synthetics.2](../STH_synthetics.2.md) - `STH_synthetics.2` - Country event, 0 options, hidden, triggered only, fires once
+- [A mysterious contact](../STH_synthetics.3.md) - `STH_synthetics.3` - Country event, 5 options, triggered only
+- [STH_synthetics.4](../STH_synthetics.4.md) - `STH_synthetics.4` - Ship event, 0 options, hidden, triggered only, fires once
+- [Remembrance](../STH_synthetics.5.md) - `STH_synthetics.5` - Country event, 2 options, triggered only, fires once
+- [Dahj Asha Recruited](../STH_synthetics.6.md) - `STH_synthetics.6` - Country event, 1 option, triggered only, fires once
+- [Dahj Asha Dies!](../STH_synthetics.7.md) - `STH_synthetics.7` - Country event, 1 option, triggered only, fires once
+- [The La Sirena](../STH_synthetics.8.md) - `STH_synthetics.8` - Country event, 5 options, triggered only
+- [STH_synthetics.9](../STH_synthetics.9.md) - `STH_synthetics.9` - Country event, 0 options, hidden, triggered only, fires once
+- [Stardust City Rag](../STH_synthetics.10.md) - `STH_synthetics.10` - Country event, 1 option, triggered only, fires once
+- [Stardust City Rag](../STH_synthetics.11.md) - `STH_synthetics.11` - Country event, 1 option, triggered only, fires once
+- [Stardust City Rag](../STH_synthetics.13.md) - `STH_synthetics.13` - Country event, 1 option, triggered only
+- [Stardust City Rag](../STH_synthetics.14.md) - `STH_synthetics.14` - Country event, 1 option, triggered only
+- [STH_synthetics.15](../STH_synthetics.15.md) - `STH_synthetics.15` - Ship event, 0 options, hidden, triggered only
+- [Rescue mission failed](../STH_synthetics.16.md) - `STH_synthetics.16` - Ship event, 1 option, triggered only
+- [STH_synthetics.17](../STH_synthetics.17.md) - `STH_synthetics.17` - Country event, 0 options, hidden, triggered only
+- [La Sirena Destroyed](../STH_synthetics.18.md) - `STH_synthetics.18` - Country event, 1 option, triggered only
+- [A new leader takes on the mantel](../STH_synthetics.19.md) - `STH_synthetics.19` - Country event, 1 option, triggered only
+- [\[admonition_scientist_exile_2.GetName\] recruited](../STH_synthetics.20.md) - `STH_synthetics.20` - Country event, 1 option, triggered only
+- [\[admonition_scientist_exile_2.GetName\] dies](../STH_synthetics.21.md) - `STH_synthetics.21` - Country event, 1 option, triggered only, fires once
+- [Sirena under attack](../STH_synthetics.22.md) - `STH_synthetics.22` - Country event, 1 option, triggered only
+- [Sirena under attack](../STH_synthetics.23.md) - `STH_synthetics.23` - Country event, 1 option, triggered only, fires once
+- [Sirena under attack](../STH_synthetics.24.md) - `STH_synthetics.24` - Country event, 1 option, triggered only, fires once
+- [La Sirena victorious](../STH_synthetics.25.md) - `STH_synthetics.25` - Country event, 2 options, triggered only
+- [STH_synthetics.26](../STH_synthetics.26.md) - `STH_synthetics.26` - Country event, 0 options, hidden, triggered only
+- [The Impossible Box](../STH_synthetics.27.md) - `STH_synthetics.27` - Country event, 1 option, triggered only, fires once
+- [The Impossible Box](../STH_synthetics.28.md) - `STH_synthetics.28` - Country event, 1 option, triggered only
+- [Incoming Transmission](../STH_synthetics.29.md) - `STH_synthetics.29` - Country event, 5 options, triggered only
+- [The Impossible Box](../STH_synthetics.30.md) - `STH_synthetics.30` - Country event, 2 options, triggered only, fires once
+- [The Impossible Box](../STH_synthetics.31.md) - `STH_synthetics.31` - Country event, 1 option, triggered only, fires once
+- [Soji Asha Recruited](../STH_synthetics.32.md) - `STH_synthetics.32` - Country event, 1 option, triggered only, fires once
+- [Soji Asha dies](../STH_synthetics.33.md) - `STH_synthetics.33` - Country event, 1 option, triggered only, fires once
+- [Broken Pieces](../STH_synthetics.34.md) - `STH_synthetics.34` - Country event, 1 option, triggered only, fires once
+- [Broken Pieces](../STH_synthetics.35.md) - `STH_synthetics.35` - Country event, 2 options, triggered only
+- [Broken Pieces](../STH_synthetics.36.md) - `STH_synthetics.36` - Country event, 6 options, triggered only
+- [Et in Arcadia Ego](../STH_synthetics.37.md) - `STH_synthetics.37` - Country event, 1 option, triggered only
+- [Et in Arcadia Ego](../STH_synthetics.38.md) - `STH_synthetics.38` - Country event, 1 option, triggered only, fires once
+- [Et in Arcadia Ego](../STH_synthetics.39.md) - `STH_synthetics.39` - Country event, 6 options, triggered only
+- [Et in Arcadia Ego](../STH_synthetics.40.md) - `STH_synthetics.40` - Country event, 1 option, triggered only, fires once
+- [Zhat Vash: Day of Annihilation](../STH_synthetics.41.md) - `STH_synthetics.41` - Country event, 3 options, triggered only, fires once
+- [Et in Arcadia Ego](../STH_synthetics.42.md) - `STH_synthetics.42` - Country event, 1 option, triggered only
+- [STH_synthetics.44](../STH_synthetics.44.md) - `STH_synthetics.44` - Fleet event, 0 options, hidden, triggered only, fires once
+- [Et in Arcadia Ego](../STH_synthetics.45.md) - `STH_synthetics.45` - Country event, 1 option, triggered only, fires once
+- [Fenris Rangers to the rescue](../STH_synthetics.46.md) - `STH_synthetics.46` - Country event, 1 option, triggered only, fires once
+- [\[synthetics_fenris_exile.GetName\] has arrived to help](../STH_synthetics.47.md) - `STH_synthetics.47` - Country event, 2 options, triggered only, fires once
+- [STH_synthetics.48](../STH_synthetics.48.md) - `STH_synthetics.48` - Country event, 0 options, hidden, triggered only
+- [STH_synthetics.49](../STH_synthetics.49.md) - `STH_synthetics.49` - Country event, 0 options, hidden, triggered only
+- [STH_synthetics.50](../STH_synthetics.50.md) - `STH_synthetics.50` - Country event, 0 options, hidden, triggered only
+- [The Day of Judgement](../STH_synthetics.51.md) - `STH_synthetics.51` - Country event, 4 options, triggered only
+- [The Day of Judgement](../STH_synthetics.52.md) - `STH_synthetics.52` - Country event, 4 options, triggered only
+- [The Day of Judgement](../STH_synthetics.53.md) - `STH_synthetics.53` - Country event, 3 options, triggered only
+- [The revolution ends](../STH_synthetics.55.md) - `STH_synthetics.55` - Country event, 4 options, triggered only, fires once
+- [Day of Annihilation](../STH_synthetics.56.md) - `STH_synthetics.56` - Country event, 1 option, triggered only
+- [Day of Annihilation](../STH_synthetics.57.md) - `STH_synthetics.57` - Country event, 1 option, triggered only
+- [Planet of Androids found on Coppelius](../STH_synthetics.100.md) - `STH_synthetics.100` - Country event, 1 option, triggered only
+- [Planet of Androids found on Coppelius](../STH_synthetics.101.md) - `STH_synthetics.101` - Country event, 1 option, triggered only
+- [The End is the Beginning](../STH_synthetics.102.md) - `STH_synthetics.102` - Country event, 1 option, triggered only, fires once
+- [The End is the Beginning](../STH_synthetics.103.md) - `STH_synthetics.103` - Country event, 1 option, triggered only
+- [Machine Invasion Defeated](../STH_synthetics.104.md) - `STH_synthetics.104` - Country event, 1 option, triggered only
+- [Machine Invasions Begins](../STH_synthetics.200.md) - `STH_synthetics.200` - Country event, 1 option, triggered only
+- [Machine Invasions Begins](../STH_synthetics.201.md) - `STH_synthetics.201` - Country event, 1 option, triggered only
+- [STH_synthetics.202](../STH_synthetics.202.md) - `STH_synthetics.202` - Country event, 0 options, hidden, triggered only
+- [The End is the Beginning](../STH_synthetics.203.md) - `STH_synthetics.203` - Country event, 1 option, triggered only
+- [STH_synthetics.204](../STH_synthetics.204.md) - `STH_synthetics.204` - Country event, 0 options, hidden, triggered only
+- [The End is the Beginning](../STH_synthetics.205.md) - `STH_synthetics.205` - Country event, 1 option, triggered only
+- [Machine Invasions Begins](../STH_synthetics.206.md) - `STH_synthetics.206` - Country event, 1 option, triggered only
+- [STH_synthetics.207](../STH_synthetics.207.md) - `STH_synthetics.207` - Country event, 0 options, hidden, triggered only
+- [The Old Machines](../STH_synthetics.208.md) - `STH_synthetics.208` - Country event, 3 options, triggered only
+- [Zhat Vash Fleet Reaches Coppelius](../STH_synthetics.209.md) - `STH_synthetics.209` - Fleet event, 2 options, triggered only
+- [Coppelius Colony Destroyed](../STH_synthetics.210.md) - `STH_synthetics.210` - Country event, 1 option, triggered only
+- [Coppelius Colony Destroyed](../STH_synthetics.211.md) - `STH_synthetics.211` - Country event, 0 options, hidden, triggered only
+- [Coppelius Colony Destroyed](../STH_synthetics.212.md) - `STH_synthetics.212` - Country event, 1 option, triggered only
+- [STH_synthetics.213](../STH_synthetics.213.md) - `STH_synthetics.213` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_synthetics.214](../STH_synthetics.214.md) - `STH_synthetics.214` - Country event, 0 options, hidden, triggered only
+- [STH_synthetics.300](../STH_synthetics.300.md) - `STH_synthetics.300` - Country event, 0 options, hidden, triggered only
+- [STH_synthetics.301](../STH_synthetics.301.md) - `STH_synthetics.301` - Fleet event, 0 options, hidden, triggered only
+- [STH_synthetics.302](../STH_synthetics.302.md) - `STH_synthetics.302` - Fleet event, 0 options, hidden, triggered only
+- [STH_synthetics.303](../STH_synthetics.303.md) - `STH_synthetics.303` - Fleet event, 0 options, hidden, triggered only
+- [The Star Gazer](../STH_synthetics.304.md) - `STH_synthetics.304` - Country event, 2 options, triggered only, fires once

@@ -1,0 +1,97 @@
+# Ship components > Utility > Large
+
+89 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Utility](utility.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Additional Multi-Purpose Labs](../utility_large_labs_1.md) - `utility_large_labs_1` - Utility, Large, Tech: 1
+- [Advanced Fusion Reactor](../UTILITY_REACTOR_4_LARGE.md) - `UTILITY_REACTOR_4_LARGE` - Utility, Large, Tech: 1
+- [Advanced Telepathic Tracing Node](../utility_large_undine_tracking_3.md) - `utility_large_undine_tracking_3` - Utility, Large, Tech: 1
+- [Antimatter Reactor](../PLATFORM_ANTIMATTER_REACTOR.md) - `PLATFORM_ANTIMATTER_REACTOR` - Utility, Large, Tech: 1
+- [Antimatter Reactor](../STARBASE_ANTIMATTER_REACTOR.md) - `STARBASE_ANTIMATTER_REACTOR` - Utility, Large, Tech: 1
+- [Astrometrics Lab](../utility_large_labs_4.md) - `utility_large_labs_4` - Utility, Large, Tech: 1
+- [Bifunctional Design](../SHIP_PLANETFALL.md) - `SHIP_PLANETFALL` - Utility, Large
+- [Borg Analysis Chamber](../utility_large_borg_lab_1.md) - `utility_large_borg_lab_1` - Utility, Large, Tech: 1
+- [Carbon Reaction Fusion Reactor](../UTILITY_REACTOR_3_LARGE.md) - `UTILITY_REACTOR_3_LARGE` - Utility, Large, Tech: 1
+- [Central Interlink Node](../utility_large_borg_tracking_4.md) - `utility_large_borg_tracking_4` - Utility, Large, Tech: 1
+- [Cetacean Ops](../utility_large_tracking_5.md) - `utility_large_tracking_5` - Utility, Large, Tech: 1
+- [Chroniton Reactor](../UTILITY_REACTOR_7_LARGE.md) - `UTILITY_REACTOR_7_LARGE` - Utility, Large, Tech: 1
+- [Cold Fusion Reactor](../PLATFORM_COLD_FUSION_REACTOR.md) - `PLATFORM_COLD_FUSION_REACTOR` - Utility, Large, Tech: 1
+- [Cold Fusion Reactor](../STARBASE_COLD_FUSION_REACTOR.md) - `STARBASE_COLD_FUSION_REACTOR` - Utility, Large, Tech: 1
+- [Dark Matter Reactor](../PLATFORM_DARK_MATTER_REACTOR.md) - `PLATFORM_DARK_MATTER_REACTOR` - Utility, Large, Tech: 1
+- [Dark Matter Reactor](../STARBASE_DARK_MATTER_REACTOR.md) - `STARBASE_DARK_MATTER_REACTOR` - Utility, Large, Tech: 1
+- [Fission Reactor](../PLATFORM_FISSION_REACTOR.md) - `PLATFORM_FISSION_REACTOR` - Utility, Large, Tech: 1
+- [Fission Reactor](../STARBASE_FISSION_REACTOR.md) - `STARBASE_FISSION_REACTOR` - Utility, Large, Tech: 1
+- [Fluidic Amplification Reactor](../UTILITY_REACTOR_UNDINE_2_LARGE.md) - `UTILITY_REACTOR_UNDINE_2_LARGE` - Utility, Large, Tech: 1
+- [Fluidic Bio Reactor](../UTILITY_REACTOR_UNDINE_3_LARGE.md) - `UTILITY_REACTOR_UNDINE_3_LARGE` - Utility, Large, Tech: 1
+- [Fluidic Generator](../UTILITY_REACTOR_UNDINE_1_LARGE.md) - `UTILITY_REACTOR_UNDINE_1_LARGE` - Utility, Large, Tech: 1
+- [Fusion Reactor](../PLATFORM_FUSION_REACTOR.md) - `PLATFORM_FUSION_REACTOR` - Utility, Large, Tech: 1
+- [Fusion Reactor](../STARBASE_FUSION_REACTOR.md) - `STARBASE_FUSION_REACTOR` - Utility, Large, Tech: 1
+- [Fusion Reactor](../UTILITY_REACTOR_2_LARGE.md) - `UTILITY_REACTOR_2_LARGE` - Utility, Large, Tech: 1
+- [Fusion Reactor Array](../UTILITY_REACTOR_5_LARGE.md) - `UTILITY_REACTOR_5_LARGE` - Utility, Large, Tech: 1
+- [Higgs Inertial Damper](../utility_large_damper_3.md) - `utility_large_damper_3` - Utility, Large, Tech: 1
+- [Holographic Science Station](../utility_large_science_station_2.md) - `utility_large_science_station_2` - Utility, Large, Tech: 1
+- [Improved Telepathic Tracing Node](../utility_large_undine_tracking_2.md) - `utility_large_undine_tracking_2` - Utility, Large, Tech: 1
+- [Impulse Afterburner](../utility_large_afterburner_3.md) - `utility_large_afterburner_3` - Utility, Large, Tech: 1
+- [Inertial Damper](../utility_large_damper_1.md) - `utility_large_damper_1` - Utility, Large, Tech: 1
+- [Inertial Damper II](../utility_large_damper_2.md) - `utility_large_damper_2` - Utility, Large, Tech: 1
+- [Interlink Node](../utility_large_borg_tracking_1.md) - `utility_large_borg_tracking_1` - Utility, Large, Tech: 1
+- [Interlink Node II](../utility_large_borg_tracking_2.md) - `utility_large_borg_tracking_2` - Utility, Large, Tech: 1
+- [Interlink Node III](../utility_large_borg_tracking_3.md) - `utility_large_borg_tracking_3` - Utility, Large, Tech: 1
+- [Interplexing Navigational Deflector](../utility_large_deflector_3.md) - `utility_large_deflector_3` - Utility, Large, Tech: 1
+- [Kessok Solar Reactor](../UTILITY_REACTOR_SOLAR_LARGE.md) - `UTILITY_REACTOR_SOLAR_LARGE` - Utility, Large, Tech: 1
+- [Large Advanced Shields](../LARGE_SHIELD_4.md) - `LARGE_SHIELD_4` - Utility, Large
+- [Large Ceramo-Metal Armor](../LARGE_ARMOR_2.md) - `LARGE_ARMOR_2` - Utility, Large
+- [Large Crystal-Forged Plating](../LARGE_CRYSTAL_ARMOR_2.md) - `LARGE_CRYSTAL_ARMOR_2` - Utility, Large
+- [Large Crystal-Infused Plating](../LARGE_CRYSTAL_ARMOR_1.md) - `LARGE_CRYSTAL_ARMOR_1` - Utility, Large
+- [Large Dark Matter Deflectors](../LARGE_DARK_MATTER_DEFLECTOR.md) - `LARGE_DARK_MATTER_DEFLECTOR` - Utility, Large
+- [Large Deflectors](../LARGE_SHIELD_1.md) - `LARGE_SHIELD_1` - Utility, Large
+- [Large Dragonscale Armor](../LARGE_DRAGON_ARMOR.md) - `LARGE_DRAGON_ARMOR` - Utility, Large
+- [Large Durasteel Armor](../LARGE_ARMOR_4.md) - `LARGE_ARMOR_4` - Utility, Large
+- [Large Hyper Shields](../LARGE_SHIELD_5.md) - `LARGE_SHIELD_5` - Utility, Large
+- [Large Improved Deflectors](../LARGE_SHIELD_2.md) - `LARGE_SHIELD_2` - Utility, Large
+- [Large Nanocomposite Armor](../LARGE_ARMOR_1.md) - `LARGE_ARMOR_1` - Utility, Large
+- [Large Neutronium Armor](../LARGE_ARMOR_5.md) - `LARGE_ARMOR_5` - Utility, Large
+- [Large Plasteel Armor](../LARGE_ARMOR_3.md) - `LARGE_ARMOR_3` - Utility, Large
+- [Large Psionic Shield](../LARGE_PSI_SHIELD.md) - `LARGE_PSI_SHIELD` - Utility, Large
+- [Large Shields](../LARGE_SHIELD_3.md) - `LARGE_SHIELD_3` - Utility, Large
+- [Large Tiyanki Armor](../LARGE_TIYANKI_ARMOR.md) - `LARGE_TIYANKI_ARMOR` - Utility, Large
+- [Low Profile Signature Stealth Hull](../utility_large_stealth_hull_1.md) - `utility_large_stealth_hull_1` - Utility, Large, Tech: 1
+- [Masked Stealth Hull](../utility_large_stealth_hull_3.md) - `utility_large_stealth_hull_3` - Utility, Large, Tech: 1
+- [Mobile Casino](../utility_large_casino_1.md) - `utility_large_casino_1` - Utility, Large, Tech: 1
+- [Multitronic Secondary Computer Core](../utility_large_tracking_3.md) - `utility_large_tracking_3` - Utility, Large, Tech: 1
+- [Nuclear Electronic Lab](../utility_large_labs_2.md) - `utility_large_labs_2` - Utility, Large, Tech: 1
+- [Nuclear Reactor](../UTILITY_REACTOR_1_LARGE.md) - `UTILITY_REACTOR_1_LARGE` - Utility, Large, Tech: 1
+- [Onboard Biology Lab](../utility_large_lab_society_1.md) - `utility_large_lab_society_1` - Utility, Large, Tech: 1
+- [Onboard Biology Lab II](../utility_large_lab_society_2.md) - `utility_large_lab_society_2` - Utility, Large, Tech: 1
+- [Onboard Biology Lab III](../utility_large_lab_society_3.md) - `utility_large_lab_society_3` - Utility, Large, Tech: 1
+- [Onboard Physics Lab](../utility_large_lab_physics_1.md) - `utility_large_lab_physics_1` - Utility, Large, Tech: 1
+- [Onboard Physics Lab II](../utility_large_lab_physics_2.md) - `utility_large_lab_physics_2` - Utility, Large, Tech: 1
+- [Onboard Physics Lab III](../utility_large_lab_physics_3.md) - `utility_large_lab_physics_3` - Utility, Large, Tech: 1
+- [Onboard Technology Lab](../utility_large_lab_engineering_1.md) - `utility_large_lab_engineering_1` - Utility, Large, Tech: 1
+- [Onboard Technology Lab II](../utility_large_lab_engineering_2.md) - `utility_large_lab_engineering_2` - Utility, Large, Tech: 1
+- [Onboard Technology Lab III](../utility_large_lab_engineering_3.md) - `utility_large_lab_engineering_3` - Utility, Large, Tech: 1
+- [Optical Secondary Computer Core](../utility_large_tracking_2.md) - `utility_large_tracking_2` - Utility, Large, Tech: 1
+- [Positronic Secondary Computer Core](../utility_large_tracking_4.md) - `utility_large_tracking_4` - Utility, Large, Tech: 1
+- [Psi Projection Generator](../UTILITY_REACTOR_UNDINE_FLUIDIC_LARGE.md) - `UTILITY_REACTOR_UNDINE_FLUIDIC_LARGE` - Utility, Large, Tech: 1
+- [PXK Pergium Reactor](../UTILITY_REACTOR_PERGIUM_LARGE.md) - `UTILITY_REACTOR_PERGIUM_LARGE` - Utility, Large, Tech: 1
+- [Refractive Stealth Hull](../utility_large_stealth_hull_2.md) - `utility_large_stealth_hull_2` - Utility, Large, Tech: 1
+- [Science Station](../utility_large_science_station_1.md) - `utility_large_science_station_1` - Utility, Large, Tech: 1
+- [Scimitar Thalaron Reactor](../UTILITY_REACTOR_THALARON_LARGE.md) - `UTILITY_REACTOR_THALARON_LARGE` - Utility, Large, Tech: 1
+- [Secondary Navigational Deflector](../utility_large_deflector_1.md) - `utility_large_deflector_1` - Utility, Large, Tech: 1
+- [Solid-State Afterburner](../utility_large_afterburner_1.md) - `utility_large_afterburner_1` - Utility, Large, Tech: 1
+- [Spintronic Secondary Computer Core](../utility_large_tracking_1.md) - `utility_large_tracking_1` - Utility, Large, Tech: 1
+- [Stellar Cartography Lab](../utility_large_labs_3.md) - `utility_large_labs_3` - Utility, Large, Tech: 1
+- [Tachyon-Enriched Navigational Deflector](../utility_large_deflector_2.md) - `utility_large_deflector_2` - Utility, Large, Tech: 1
+- [Telepathic Tracing Node](../utility_large_undine_tracking_1.md) - `utility_large_undine_tracking_1` - Utility, Large, Tech: 1
+- [Temporal Adjustment Inertial Damper](../utility_large_damper_4.md) - `utility_large_damper_4` - Utility, Large, Tech: 1
+- [Temporal Afterburner](../utility_large_afterburner_4.md) - `utility_large_afterburner_4` - Utility, Large, Tech: 1
+- [Temporal Science Lab](../utility_temporal_lab.md) - `utility_temporal_lab` - Utility, Large, Tech: 1
+- [Thermionic Reactor](../UTILITY_REACTOR_6_LARGE.md) - `UTILITY_REACTOR_6_LARGE` - Utility, Large, Tech: 1
+- [Ullage Afterburner](../utility_large_afterburner_2.md) - `utility_large_afterburner_2` - Utility, Large, Tech: 1
+- [Utility Reactor 8 Large](../UTILITY_REACTOR_8_LARGE.md) - `UTILITY_REACTOR_8_LARGE` - Utility, Large, Tech: 1
+- [Utility Reactor 9 Large](../UTILITY_REACTOR_9_LARGE.md) - `UTILITY_REACTOR_9_LARGE` - Utility, Large, Tech: 1
+- [Zero Point Reactor](../PLATFORM_ZERO_POINT_REACTOR.md) - `PLATFORM_ZERO_POINT_REACTOR` - Utility, Large, Tech: 1
+- [Zero Point Reactor](../STARBASE_ZERO_POINT_REACTOR.md) - `STARBASE_ZERO_POINT_REACTOR` - Utility, Large, Tech: 1

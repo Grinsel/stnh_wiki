@@ -1,0 +1,53 @@
+# Heavy Advanced Long-Range Photon Torpedo
+
+- **Type:** Ship component
+- **ID:** `TORPEDO_D_PHOTON_TORPEDO_deep`
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PHOTON_TORPEDO_deep](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PHOTON_TORPEDO_deep)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Torpedo (`torpedo`)
+- **Component set:** `PHOTON_TORPEDO_deep_D`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_photon_torpedo_deep_torpedo` (frame 1)
+- **File:** `STH_weapons_torpedos.txt`
+
+## Description
+
+Technology Level: 4
+
+Exotic Torpedo - can only be installed on some advanced ship types
+
+Long-Range Artillery Weapon
+
+Weapon Cost: Expensive
+
+Warhead Explosive Yield:
+
+Heavy Advanced Long-Range Photon Torpedo: 1910 IsotonsHeavy Andorian Phaser: 13 Isotons
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Deep Strike Advanced Torpedoes](../tech/tech_engineering_deep_655.md) (`tech_engineering_deep_655`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +57 Alloys
+  - +20.87 Kemocite
+- **Upkeep:**
+  - +0.81 Energy Credits
+  - +0.21 Alloys
+
+## Tags
+
+- `weapon_type_explosive`
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,61 @@
+# Exploratory Firmware 2.0
+
+- **Type:** Tradition
+- **ID:** `tr_perfection_5`
+- **Listed in:** [Traditions > Perfection Traditions](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_perfection_5](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_perfection_5)
+
+## Properties
+
+- **Tree:** Perfection Traditions (`perfection`)
+- **Role:** Tradition (`node`)
+- **Position:** level 2 of 2
+- **File:** `STH_borg.txt`
+- **Icon:** `tr_perfection_5`
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - +0.33 Leader Experience Gain
+
+## Requirements
+
+Conditions to adopt this tradition (possible):
+
+- Has Active Tradition: Coordinated Drone Interlink
+
+## Tradition tree: Perfection Traditions
+
+Unlocks after (arrows into this tradition):
+
+- [Coordinated Drone Interlink](tr_perfection_3.md) (`tr_perfection_3`)
+
+The whole tree:
+
+- Adoption bonus: [Perfection Traditions](tr_perfection_adopt.md) (`tr_perfection_adopt`)
+- Level 1: [Uplink Latency Reduction](tr_perfection_1.md) (`tr_perfection_1`)
+- Level 1: [Coordinated Drone Interlink](tr_perfection_3.md) (`tr_perfection_3`)
+- Level 2: [Irrelevant Data Filtration](tr_perfection_2.md) (`tr_perfection_2`) - after Uplink Latency Reduction
+- Level 2: [Bilateral Quantum Computing Algorithms](tr_perfection_4.md) (`tr_perfection_4`) - after Coordinated Drone Interlink
+- Level 2: [Exploratory Firmware 2.0](tr_perfection_5.md) (`tr_perfection_5`) - after Coordinated Drone Interlink
+- Completion bonus: [Perfection Traditions Finished](tr_perfection_finish.md) (`tr_perfection_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 1000`
+
+## Mentioned in this entry (1)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Traditions (1)
+
+- [Coordinated Drone Interlink](tr_perfection_3.md) (`tr_perfection_3`) - in: requirements
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

@@ -1,0 +1,73 @@
+# Duotronic Computer
+
+- **Type:** Ship component
+- **ID:** `required_hero_computer_3`
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_hero_computer_3](https://www.stnewhorizons.org/ships.html?tab=components&select=required_hero_computer_3)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hero_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hero_computer_3` (frame 1)
+- **File:** `STH_sensors_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+We have designed new computer components based on the breakthroughs in duotronic technology developed by Dr. Richard Daystrom. These revolutionary new computational systems are capable of the advanced calculations needed to noticeably improve target locks and weapon tuning optimisations.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -15
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Duotronic Computers](../tech/tech_physics_duotronic_4.md) (`tech_physics_duotronic_4`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +15 Alloys
+- **Upkeep:**
+  - +0.03 Alloys
+  - +0.12 Energy Credits
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +4 Accuracy
+  - +9 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Multitronic Computer](required_hero_computer_4.md) (`required_hero_computer_4`)
+- **Upgraded from:** [Optical Computer](required_hero_computer_2.md) (`required_hero_computer_2`)
+- **Upgrade path from here:** Duotronic Computer -> [Multitronic Computer](required_hero_computer_4.md) (`required_hero_computer_4`) -> [Isolinear Computer](required_hero_computer_5.md) (`required_hero_computer_5`) -> [Neural Gel Computer](required_hero_computer_6.md) (`required_hero_computer_6`) -> [Direct Mind-to-Computer Interface](required_hero_computer_7.md) (`required_hero_computer_7`)
+
+## Same component set (6)
+
+Other components in set `required_hero_computer`:
+
+- [Direct Mind-to-Computer Interface](required_hero_computer_7.md) (`required_hero_computer_7`) - Small
+- [Isolinear Computer](required_hero_computer_5.md) (`required_hero_computer_5`) - Small
+- [Multitronic Computer](required_hero_computer_4.md) (`required_hero_computer_4`) - Small
+- [Neural Gel Computer](required_hero_computer_6.md) (`required_hero_computer_6`) - Small
+- [Optical Computer](required_hero_computer_2.md) (`required_hero_computer_2`) - Small
+- [Spintronic Computer](required_hero_computer_1.md) (`required_hero_computer_1`) - Small
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

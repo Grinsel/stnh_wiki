@@ -1,0 +1,45 @@
+# Bankruptcy!
+
+- **Type:** Event
+- **ID:** `deficit.160`
+- **Listed in:** [Events > deficit](groups/deficit.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=deficit&selectedEvent=deficit.160](https://www.stnewhorizons.org/events.html?namespace=deficit&selectedEvent=deficit.160)
+
+## Properties
+
+- **Event type:** Situation (`situation_event`)
+- **Namespace:** `deficit` (faction: generic, category: misc, 13 events)
+- **Title:** Bankruptcy! (text key `BANKRUPTCY`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `GFX_evt_news_room` ([image](https://www.stnewhorizons.org/pictures/news_room.webp))
+- **Source file:** `situation_deficit_events.txt`
+
+## Description
+
+Consumer goods shortages have increased to the point that there is no realistic way our deficits can be recouped. Sharp cutbacks will be enforced, as we have no choice but to accept bankruptcy and default on our obligations.
+
+## Options (1)
+
+1. Unfortunate.
+
+## Option 1 of 1: Unfortunate.
+
+Button text key: `UNFORTUNATE`
+
+### Effects
+
+- **The owner:**
+  - Colossal Fixed Consumer Goods Reward: **yes**
+  - Country Defaulted Effect: **yes**
+
+## After Effects
+
+Executed after the player has picked an option (whichever it is):
+
+- Destroy Situation: This
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

@@ -1,0 +1,70 @@
+# Type-6 Cooled Mk. V Stealth Thrusters
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_THRUSTER_B_5_F`
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_B_5_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_B_5_F)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_thruster`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_thruster_b_5` (frame 1)
+- **File:** `STH_thruster_components.txt`
+
+## Description
+
+Thrusters
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 5
+
+Maximum Sublight Speed: 0.123c
+
+Stealth impulse thruster augmented with cooled impulse capacitor banks. The capacitor banks store cold drive plasma, primarily for use in combat situations. In combat their use increases RCS exhaust pressure, yielding an increase to the manoeuvrability of the ship. Enough plasma is stored that they can also be routed to the primary exhaust manifold, providing a medium term speed increase.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -40
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Cooled Impulse Capacitance Cell](../tech/tech_engineering_low_636.md) (`tech_engineering_low_636`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +162 Alloys
+- **Upkeep:**
+  - +0.41 Alloys
+  - +1.62 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +39 Evasion
+  - +50% Ship Base Speed
+
+## Upgrade path
+
+- **Upgrades to:** [Type-6 Masked Mk. VI Stealth Thrusters](REQUIRED_THRUSTER_B_6_F.md) (`REQUIRED_THRUSTER_B_6_F`)
+- **Upgraded from:** [Type-6 RCS Mk. IV Stealth Thrusters](REQUIRED_THRUSTER_B_4_F.md) (`REQUIRED_THRUSTER_B_4_F`)
+- **Upgrade path from here:** Type-6 Cooled Mk. V Stealth Thrusters -> [Type-6 Masked Mk. VI Stealth Thrusters](REQUIRED_THRUSTER_B_6_F.md) (`REQUIRED_THRUSTER_B_6_F`) -> [Type-6 Paragravitic Mk. VII Stealth Thrusters](REQUIRED_THRUSTER_B_7_F.md) (`REQUIRED_THRUSTER_B_7_F`) -> [Type-6 Subspace-Shifted Mk. VIII Stealth Thrusters](REQUIRED_THRUSTER_B_8_F.md) (`REQUIRED_THRUSTER_B_8_F`)
+
+## Same component set
+
+403 other components belong to set `required_thruster` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

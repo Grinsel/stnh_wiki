@@ -24,6 +24,7 @@ _Last updated: 2026-04-27_
 | `docs/ASSETS.md` | All 38 JSON files, images, icons, cross-references, search index |
 | `docs/HUMANIZE.md` | Humanize engine: Architektur, Maps, Modifier, Scopes, Erweiterung |
 | `docs/DEVELOPMENT.md` | Local setup, deployment, adding modules, maintenance, conventions |
+| `update/ai/README.md` | `/ai/` plain-text mirror generator for chatbots (plan: `PLAN_AI_ACCESS_2026-12.md`) |
 
 **Read order:** This file first, then `TODO.md` for open tasks, then `docs/` files as needed.
 
@@ -91,9 +92,23 @@ python -m http.server 8000
 
 ### Deploy
 ```bash
-# UPDATE.bat does: python UPDATE_WIKI.py + git add + git commit + git push
+# UPDATE.bat does: python UPDATE_WIKI.py (incl. AI pages) + git add + git commit + git push
 # GitHub Pages deploys automatically on push to master
 ```
+Hosting: `www.stnewhorizons.org` is served by Railway (`Caddyfile`, straight from the repo);
+the GitHub Pages workflows (`deploy.yml`, duplicate `pages.yml`) serve `grinsel.github.io/stnh_wiki/`.
+
+### AI mirror (`/ai/`)
+Plain-text Markdown copy of all wiki entries for chatbots (`/ai/index.md`, plus `llms.txt`,
+`robots.txt`, `sitemap.xml`). Generator: `update/ai/generate_ai_pages.mjs` (Node 24, no npm
+packages; reads `assets/*.json` and runs `js/humanize.js` unmodified; docs in `update/ai/README.md`).
+`ai/` and the three root files are committed (LF via `.gitattributes`) and shipped by the
+UPDATE*.bat files in the same commit as their data: `UPDATE(_QUICK).bat` run it as the last phase
+`ai` of `UPDATE_WIKI.py`, `UPDATE_EVENTS*.bat` / `UPDATE_TECHTREE.bat` call
+`python UPDATE_WIKI.py --only ai` after their own pipeline. The deploy does not build them. If
+the generator fails, the site update is still committed and pushed with a warning, and the
+committed `ai/` is restored (previous, consistent version). Every HTML page has a static footer
+link to `https://www.stnewhorizons.org/ai/index.md` (`.footer-ai` in `style.css`, English only).
 
 ## Key Design Decisions
 

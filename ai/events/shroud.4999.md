@@ -1,0 +1,40 @@
+# shroud.4999
+
+- **Type:** Event
+- **ID:** `shroud.4999`
+- **Listed in:** [Events > shroud](groups/shroud.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.4999](https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.4999)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `shroud` (faction: generic, category: misc, 13 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `shroud_events.txt`
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Set country flag *"proxy_war_cooldown"* (30 days)
+- **Set Saved Date:**
+  - Key: Proxy War Cooldown Timer
+  - +30 Days From Present
+  - +30 Expires
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_proxy_war_started`
+
+## Flags set by this event
+
+`proxy_war_cooldown`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

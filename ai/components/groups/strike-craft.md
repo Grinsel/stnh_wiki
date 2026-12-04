@@ -1,0 +1,117 @@
+# Ship components > Strike Craft
+
+107 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components](../index.md) | [All areas](../../index.md)
+
+## Large (107)
+
+- [Advanced Pursuit Wing](../HANGAR_CARDASSIAN_4_LARGE.md) - `HANGAR_CARDASSIAN_4_LARGE` - Strike Craft, Large, Tech: 1
+- [Advanced Pursuit Wing](../HANGAR_CARDASSIAN_4_MEDIUM.md) - `HANGAR_CARDASSIAN_4_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Advanced Pursuit Wing](../HANGAR_CARDASSIAN_4_SMALL.md) - `HANGAR_CARDASSIAN_4_SMALL` - Strike Craft, Large, Tech: 1
+- [Advanced Strike Craft](../STRIKE_CRAFT_HANGAR_3.md) - `STRIKE_CRAFT_HANGAR_3` - Strike Craft, Large
+- [AI Drone Squadron](../HANGAR_FEDERATION_DRONE_1_SMALL.md) - `HANGAR_FEDERATION_DRONE_1_SMALL` - Strike Craft, Large, Tech: 1
+- [Alpha Jem'Hadar Fighter](../HANGAR_DOMINION_4_LARGE.md) - `HANGAR_DOMINION_4_LARGE` - Strike Craft, Large, Tech: 1
+- [Alpha Jem'Hadar Fighter](../HANGAR_DOMINION_4_MEDIUM.md) - `HANGAR_DOMINION_4_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Alpha Jem'Hadar Fighter](../HANGAR_DOMINION_4_SMALL.md) - `HANGAR_DOMINION_4_SMALL` - Strike Craft, Large, Tech: 1
+- [Amoeba Flagella](../AMOEBA_STRIKE_CRAFT.md) - `AMOEBA_STRIKE_CRAFT` - Strike Craft, Large
+- [Aquarius Aux Craft](../HANGAR_FEDERATION_6_LARGE.md) - `HANGAR_FEDERATION_6_LARGE` - Strike Craft, Large, Tech: 1
+- [Basic Strike Craft](../STRIKE_CRAFT_HANGAR_1.md) - `STRIKE_CRAFT_HANGAR_1` - Strike Craft, Large
+- [Borg Nano Pod](../HANGAR_BORG_1_LARGE.md) - `HANGAR_BORG_1_LARGE` - Strike Craft, Large, Tech: 1
+- [Borg Nano Pod](../HANGAR_BORG_1_MEDIUM.md) - `HANGAR_BORG_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Borg Nano Pod](../HANGAR_BORG_1_SMALL.md) - `HANGAR_BORG_1_SMALL` - Strike Craft, Large, Tech: 1
+- [Class F Shuttlecraft Wing](../HANGAR_FEDERATION_2_LARGE.md) - `HANGAR_FEDERATION_2_LARGE` - Strike Craft, Large, Tech: 1
+- [Class F Shuttlecraft Wing](../HANGAR_FEDERATION_2_MEDIUM.md) - `HANGAR_FEDERATION_2_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Class F Shuttlecraft Wing](../HANGAR_FEDERATION_2_SMALL.md) - `HANGAR_FEDERATION_2_SMALL` - Strike Craft, Large, Tech: 1
+- [Deep-Space Fighters Wing](../HANGAR_STANDARD_2_LARGE.md) - `HANGAR_STANDARD_2_LARGE` - Strike Craft, Large, Tech: 1
+- [Deep-Space Fighters Wing](../HANGAR_STANDARD_2_MEDIUM.md) - `HANGAR_STANDARD_2_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Deep-Space Fighters Wing](../HANGAR_STANDARD_2_SMALL.md) - `HANGAR_STANDARD_2_SMALL` - Strike Craft, Large, Tech: 1
+- [Delta Flyer Wing](../HANGAR_FEDERATION_DELTA_4_LARGE.md) - `HANGAR_FEDERATION_DELTA_4_LARGE` - Strike Craft, Large, Tech: 1
+- [Delta Flyer Wing](../HANGAR_FEDERATION_DELTA_4_MEDIUM.md) - `HANGAR_FEDERATION_DELTA_4_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Delta Flyer Wing](../HANGAR_FEDERATION_DELTA_4_SMALL.md) - `HANGAR_FEDERATION_DELTA_4_SMALL` - Strike Craft, Large, Tech: 1
+- [Drone Fighter](../HANGAR_ROMULAN_HOLO_1_LARGE.md) - `HANGAR_ROMULAN_HOLO_1_LARGE` - Strike Craft, Large, Tech: 1
+- [Drone Fighter](../HANGAR_ROMULAN_HOLO_1_MEDIUM.md) - `HANGAR_ROMULAN_HOLO_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Drone Fighter](../HANGAR_ROMULAN_HOLO_1_SMALL.md) - `HANGAR_ROMULAN_HOLO_1_SMALL` - Strike Craft, Large, Tech: 1
+- [DuQwl Raider Wing](../HANGAR_KLINGON_1_LARGE.md) - `HANGAR_KLINGON_1_LARGE` - Strike Craft, Large, Tech: 1
+- [DuQwl Raider Wing](../HANGAR_KLINGON_1_MEDIUM.md) - `HANGAR_KLINGON_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [DuQwl Raider Wing](../HANGAR_KLINGON_1_SMALL.md) - `HANGAR_KLINGON_1_SMALL` - Strike Craft, Large, Tech: 1
+- [Elite Fighters Wing](../HANGAR_STANDARD_4_LARGE.md) - `HANGAR_STANDARD_4_LARGE` - Strike Craft, Large, Tech: 1
+- [Elite Fighters Wing](../HANGAR_STANDARD_4_MEDIUM.md) - `HANGAR_STANDARD_4_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Elite Fighters Wing](../HANGAR_STANDARD_4_SMALL.md) - `HANGAR_STANDARD_4_SMALL` - Strike Craft, Large, Tech: 1
+- [Fer'Jai Interceptor](../HANGAR_KLINGON_3_LARGE.md) - `HANGAR_KLINGON_3_LARGE` - Strike Craft, Large, Tech: 1
+- [Fer'Jai Interceptor](../HANGAR_KLINGON_3_MEDIUM.md) - `HANGAR_KLINGON_3_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Fer'Jai Interceptor](../HANGAR_KLINGON_3_SMALL.md) - `HANGAR_KLINGON_3_SMALL` - Strike Craft, Large, Tech: 1
+- [Gladius Space Superiority Fighter](../HANGAR_ROMULAN_2_LARGE.md) - `HANGAR_ROMULAN_2_LARGE` - Strike Craft, Large, Tech: 1
+- [Gladius Space Superiority Fighter](../HANGAR_ROMULAN_2_MEDIUM.md) - `HANGAR_ROMULAN_2_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Gladius Space Superiority Fighter](../HANGAR_ROMULAN_2_SMALL.md) - `HANGAR_ROMULAN_2_SMALL` - Strike Craft, Large, Tech: 1
+- [HANGAR_BORG_2_LARGE](../HANGAR_BORG_2_LARGE.md) - `HANGAR_BORG_2_LARGE` - Strike Craft, Large, Tech: 1
+- [HANGAR_BORG_2_MEDIUM](../HANGAR_BORG_2_MEDIUM.md) - `HANGAR_BORG_2_MEDIUM` - Strike Craft, Large, Tech: 1
+- [HANGAR_BORG_2_SMALL](../HANGAR_BORG_2_SMALL.md) - `HANGAR_BORG_2_SMALL` - Strike Craft, Large, Tech: 1
+- [HANGAR_FEDERATION_RUNABOUT_4_MEDIUM](../HANGAR_FEDERATION_RUNABOUT_4_MEDIUM.md) - `HANGAR_FEDERATION_RUNABOUT_4_MEDIUM` - Strike Craft, Large, Tech: 1
+- [HANGAR_FEDERATION_RUNABOUT_4_SMALL](../HANGAR_FEDERATION_RUNABOUT_4_SMALL.md) - `HANGAR_FEDERATION_RUNABOUT_4_SMALL` - Strike Craft, Large, Tech: 1
+- [Hideki Assault Wing](../HANGAR_CARDASSIAN_3_LARGE.md) - `HANGAR_CARDASSIAN_3_LARGE` - Strike Craft, Large, Tech: 1
+- [Hideki Assault Wing](../HANGAR_CARDASSIAN_3_MEDIUM.md) - `HANGAR_CARDASSIAN_3_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Hideki Assault Wing](../HANGAR_CARDASSIAN_3_SMALL.md) - `HANGAR_CARDASSIAN_3_SMALL` - Strike Craft, Large, Tech: 1
+- [Improved Strike Craft](../STRIKE_CRAFT_HANGAR_2.md) - `STRIKE_CRAFT_HANGAR_2` - Strike Craft, Large
+- [Jem'Hadar Assault Craft](../HANGAR_DOMINION_2_LARGE.md) - `HANGAR_DOMINION_2_LARGE` - Strike Craft, Large, Tech: 1
+- [Jem'Hadar Assault Craft](../HANGAR_DOMINION_2_MEDIUM.md) - `HANGAR_DOMINION_2_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Jem'Hadar Assault Craft](../HANGAR_DOMINION_2_SMALL.md) - `HANGAR_DOMINION_2_SMALL` - Strike Craft, Large, Tech: 1
+- [Jem'Hadar Heavy Patrol Boat](../HANGAR_DOMINION_3_LARGE.md) - `HANGAR_DOMINION_3_LARGE` - Strike Craft, Large, Tech: 1
+- [Jem'Hadar Heavy Patrol Boat](../HANGAR_DOMINION_3_MEDIUM.md) - `HANGAR_DOMINION_3_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Jem'Hadar Heavy Patrol Boat](../HANGAR_DOMINION_3_SMALL.md) - `HANGAR_DOMINION_3_SMALL` - Strike Craft, Large, Tech: 1
+- [Jian Short-Range Defender](../HANGAR_ROMULAN_1_LARGE.md) - `HANGAR_ROMULAN_1_LARGE` - Strike Craft, Large, Tech: 1
+- [Jian Short-Range Defender](../HANGAR_ROMULAN_1_MEDIUM.md) - `HANGAR_ROMULAN_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Jian Short-Range Defender](../HANGAR_ROMULAN_1_SMALL.md) - `HANGAR_ROMULAN_1_SMALL` - Strike Craft, Large, Tech: 1
+- [Kahleh Light Fighter](../HANGAR_ROMULAN_3_LARGE.md) - `HANGAR_ROMULAN_3_LARGE` - Strike Craft, Large, Tech: 1
+- [Kahleh Light Fighter](../HANGAR_ROMULAN_3_MEDIUM.md) - `HANGAR_ROMULAN_3_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Kahleh Light Fighter](../HANGAR_ROMULAN_3_SMALL.md) - `HANGAR_ROMULAN_3_SMALL` - Strike Craft, Large, Tech: 1
+- [Lander Pod Wing](../HANGAR_FEDERATION_POD_1_LARGE.md) - `HANGAR_FEDERATION_POD_1_LARGE` - Strike Craft, Large, Tech: 1
+- [Lander Pod Wing](../HANGAR_FEDERATION_POD_1_MEDIUM.md) - `HANGAR_FEDERATION_POD_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Lander Pod Wing](../HANGAR_FEDERATION_POD_1_SMALL.md) - `HANGAR_FEDERATION_POD_1_SMALL` - Strike Craft, Large, Tech: 1
+- [MVAM Section Alpha](../HANGAR_FEDERATION_MVA_6_SMALL.md) - `HANGAR_FEDERATION_MVA_6_SMALL` - Strike Craft, Large, Tech: 1
+- [MVAM Section Beta](../HANGAR_FEDERATION_MVA_6_MEDIUM.md) - `HANGAR_FEDERATION_MVA_6_MEDIUM` - Strike Craft, Large, Tech: 1
+- [MVAM Section Gamma](../HANGAR_FEDERATION_MVA_6_LARGE.md) - `HANGAR_FEDERATION_MVA_6_LARGE` - Strike Craft, Large, Tech: 1
+- [NuQ'Duj Assault Fighter](../HANGAR_KLINGON_4_LARGE.md) - `HANGAR_KLINGON_4_LARGE` - Strike Craft, Large, Tech: 1
+- [NuQ'Duj Assault Fighter](../HANGAR_KLINGON_4_MEDIUM.md) - `HANGAR_KLINGON_4_MEDIUM` - Strike Craft, Large, Tech: 1
+- [NuQ'Duj Assault Fighter](../HANGAR_KLINGON_4_SMALL.md) - `HANGAR_KLINGON_4_SMALL` - Strike Craft, Large, Tech: 1
+- [NX Shuttlepod Wing](../HANGAR_FEDERATION_1_LARGE.md) - `HANGAR_FEDERATION_1_LARGE` - Strike Craft, Large, Tech: 1
+- [NX Shuttlepod Wing](../HANGAR_FEDERATION_1_MEDIUM.md) - `HANGAR_FEDERATION_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [NX Shuttlepod Wing](../HANGAR_FEDERATION_1_SMALL.md) - `HANGAR_FEDERATION_1_SMALL` - Strike Craft, Large, Tech: 1
+- [Peregrine Assault Fighters Wing](../HANGAR_FEDERATION_POD_4_LARGE.md) - `HANGAR_FEDERATION_POD_4_LARGE` - Strike Craft, Large, Tech: 1
+- [Peregrine Assault Fighters Wing](../HANGAR_FEDERATION_POD_4_MEDIUM.md) - `HANGAR_FEDERATION_POD_4_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Peregrine Assault Fighters Wing](../HANGAR_FEDERATION_POD_4_SMALL.md) - `HANGAR_FEDERATION_POD_4_SMALL` - Strike Craft, Large, Tech: 1
+- [Precision Drone](../DRONE_STRIKE_CRAFT.md) - `DRONE_STRIKE_CRAFT` - Strike Craft, Large
+- [Pursuit Craft Wing](../HANGAR_CARDASSIAN_1_LARGE.md) - `HANGAR_CARDASSIAN_1_LARGE` - Strike Craft, Large, Tech: 1
+- [Pursuit Craft Wing](../HANGAR_CARDASSIAN_1_MEDIUM.md) - `HANGAR_CARDASSIAN_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Pursuit Craft Wing](../HANGAR_CARDASSIAN_1_SMALL.md) - `HANGAR_CARDASSIAN_1_SMALL` - Strike Craft, Large, Tech: 1
+- [Runabout Wing](../hangar_federation_runabout_4_large.md) - `hangar_federation_runabout_4_large` - Strike Craft, Large, Tech: 1
+- [S'Kul Raider Wing](../HANGAR_KLINGON_2_LARGE.md) - `HANGAR_KLINGON_2_LARGE` - Strike Craft, Large, Tech: 1
+- [S'Kul Raider Wing](../HANGAR_KLINGON_2_MEDIUM.md) - `HANGAR_KLINGON_2_MEDIUM` - Strike Craft, Large, Tech: 1
+- [S'Kul Raider Wing](../HANGAR_KLINGON_2_SMALL.md) - `HANGAR_KLINGON_2_SMALL` - Strike Craft, Large, Tech: 1
+- [SC-Type Shuttlecraft Wing](../HANGAR_FEDERATION_5_LARGE.md) - `HANGAR_FEDERATION_5_LARGE` - Strike Craft, Large, Tech: 1
+- [SC-Type Shuttlecraft Wing](../HANGAR_FEDERATION_5_MEDIUM.md) - `HANGAR_FEDERATION_5_MEDIUM` - Strike Craft, Large, Tech: 1
+- [SC-Type Shuttlecraft Wing](../HANGAR_FEDERATION_5_SMALL.md) - `HANGAR_FEDERATION_5_SMALL` - Strike Craft, Large, Tech: 1
+- [Scorpion Attack Fighter](../HANGAR_ROMULAN_4_LARGE.md) - `HANGAR_ROMULAN_4_LARGE` - Strike Craft, Large, Tech: 1
+- [Scorpion Attack Fighter](../HANGAR_ROMULAN_4_MEDIUM.md) - `HANGAR_ROMULAN_4_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Scorpion Attack Fighter](../HANGAR_ROMULAN_4_SMALL.md) - `HANGAR_ROMULAN_4_SMALL` - Strike Craft, Large, Tech: 1
+- [Scout Wing](../LARGE_SCOUT_HANGAR_1.md) - `LARGE_SCOUT_HANGAR_1` - Strike Craft, Large
+- [Seeker Drones](../AI_STRIKE_CRAFT.md) - `AI_STRIKE_CRAFT` - Strike Craft, Large
+- [Short-Range Jem'Hadar Fighter](../HANGAR_DOMINION_1_LARGE.md) - `HANGAR_DOMINION_1_LARGE` - Strike Craft, Large, Tech: 1
+- [Short-Range Jem'Hadar Fighter](../HANGAR_DOMINION_1_MEDIUM.md) - `HANGAR_DOMINION_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Short-Range Jem'Hadar Fighter](../HANGAR_DOMINION_1_SMALL.md) - `HANGAR_DOMINION_1_SMALL` - Strike Craft, Large, Tech: 1
+- [Space Superiority Fighters Wing](../HANGAR_STANDARD_3_LARGE.md) - `HANGAR_STANDARD_3_LARGE` - Strike Craft, Large, Tech: 1
+- [Space Superiority Fighters Wing](../HANGAR_STANDARD_3_MEDIUM.md) - `HANGAR_STANDARD_3_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Space Superiority Fighters Wing](../HANGAR_STANDARD_3_SMALL.md) - `HANGAR_STANDARD_3_SMALL` - Strike Craft, Large, Tech: 1
+- [Swarm Strikers](../HIVE_STRIKE_CRAFT.md) - `HIVE_STRIKE_CRAFT` - Strike Craft, Large
+- [Swarm Strikers](../SWARM_STRIKE_CRAFT.md) - `SWARM_STRIKE_CRAFT` - Strike Craft, Large, Tech: 1
+- [Transorbital Fighters Wing](../HANGAR_STANDARD_1_LARGE.md) - `HANGAR_STANDARD_1_LARGE` - Strike Craft, Large, Tech: 1
+- [Transorbital Fighters Wing](../HANGAR_STANDARD_1_MEDIUM.md) - `HANGAR_STANDARD_1_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Transorbital Fighters Wing](../HANGAR_STANDARD_1_SMALL.md) - `HANGAR_STANDARD_1_SMALL` - Strike Craft, Large, Tech: 1
+- [Type 7 Shuttlecraft Wing](../HANGAR_FEDERATION_3_LARGE.md) - `HANGAR_FEDERATION_3_LARGE` - Strike Craft, Large, Tech: 1
+- [Type 7 Shuttlecraft Wing](../HANGAR_FEDERATION_3_MEDIUM.md) - `HANGAR_FEDERATION_3_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Type 7 Shuttlecraft Wing](../HANGAR_FEDERATION_3_SMALL.md) - `HANGAR_FEDERATION_3_SMALL` - Strike Craft, Large, Tech: 1
+- [Vystan Stealth Fighters Wing](../HANGAR_CARDASSIAN_2_LARGE.md) - `HANGAR_CARDASSIAN_2_LARGE` - Strike Craft, Large, Tech: 1
+- [Vystan Stealth Fighters Wing](../HANGAR_CARDASSIAN_2_MEDIUM.md) - `HANGAR_CARDASSIAN_2_MEDIUM` - Strike Craft, Large, Tech: 1
+- [Vystan Stealth Fighters Wing](../HANGAR_CARDASSIAN_2_SMALL.md) - `HANGAR_CARDASSIAN_2_SMALL` - Strike Craft, Large, Tech: 1

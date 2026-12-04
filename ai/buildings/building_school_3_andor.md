@@ -1,0 +1,90 @@
+# Andorian Art Academy III
+
+- **Type:** Building
+- **ID:** `building_school_3_andor`
+- **Listed in:** [Buildings > Research](groups/research.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_3_andor](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_3_andor)
+
+## Properties
+
+- **Category:** Research (`research`)
+- **Build Time:** 480 days
+- **Capital building:** No
+- **Can be built:** No
+- **Can be demolished:** Yes
+- **Building sets:** `government`, `research`, `urban`
+- **Icon:** `building_school_4_andor`
+- **File:** `STH_buildings.txt`
+
+## Description
+
+Research Facility Now a fully-fledged university of the arts, the Academy's fame has spread far beyond Andorian space. It attracts promising students and established masters from several neighboring species, solidifying its reputation as a galactic hub for artistic expression. This building is equivalent to a level 3 Research Facility.
+
+## Prerequisites (1)
+
+All of these technologies must be researched before the building becomes available:
+
+- [Interstellar Academic Board](../tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
+
+## Upgrades To
+
+- [Andorian Art Academy IV](building_school_4_andor.md) (`building_school_4_andor`)
+
+## Upgraded from
+
+- [Andorian Art Academy II](building_school_2_andor.md) (`building_school_2_andor`)
+
+## Upgrade chain (4 levels)
+
+1. [Andorian Art Academy I](building_school_1_andor.md) (`building_school_1_andor`)
+2. [Andorian Art Academy II](building_school_2_andor.md) (`building_school_2_andor`)
+3. [Andorian Art Academy III](building_school_3_andor.md) (`building_school_3_andor`) (this building)
+4. [Andorian Art Academy IV](building_school_4_andor.md) (`building_school_4_andor`)
+
+## Resources
+
+Cost to build, upkeep and production:
+
+- Category: Buildings
+- **Cost:**
+  - +600 Minerals
+- **Upkeep:**
+  - +4 Energy Credits
+
+## Jobs provided (1)
+
+Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
+
+- [Academic](../jobs/student.md) (`student`): +400 (planet modifier)
+
+## Resource links
+
+How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Modifies resources (1):**
+  - +3% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_researchers_society_research_produces_mult`, country modifier)
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +400 Student Jobs
+- **Country Modifier:**
+  - +3% Researchers Society Research Production
+
+## Potential
+
+Conditions for the building to appear in the build list (`potential`):
+
+- **The planet:**
+  - Has Carrier Flag: Planet Andoria
+
+## Allow
+
+Conditions that must be met to build it (`allow`):
+
+- Requires Capital 4: **yes**
+
+---
+
+[Buildings index](index.md) | [All areas](../index.md)

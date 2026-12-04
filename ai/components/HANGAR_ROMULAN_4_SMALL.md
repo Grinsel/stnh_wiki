@@ -1,0 +1,62 @@
+# Scorpion Attack Fighter
+
+- **Type:** Ship component
+- **ID:** `HANGAR_ROMULAN_4_SMALL`
+- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_ROMULAN_4_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_ROMULAN_4_SMALL)
+
+## Properties
+
+- **Type:** Strike Craft (`strike_craft`)
+- **Size:** Large (`LARGE`)
+- **Component set:** `hangar_romulan_4_small`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_LARGE_romulan_hangar_4` (frame 1)
+- **File:** `STH_fighters_components.txt`
+
+## Description
+
+Technology Level: 8
+
+The Scorpion-class is a type of small attack fighter. They utilise disruptor turrets and standard photon torpedoes, as well as shields and cloaking devices in order to sow confusion in enemy fleets.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -40
+- **Damage:** 6-31
+- **Range:** 10
+- **Accuracy:** 0.95
+- **Tracking:** 0.555
+
+Further values in the data:
+
+- **Cooldown:** 2
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Scorpion Attack Fighter](../tech/tech_engineering_industry_1317.md) (`tech_engineering_industry_1317`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +75 Alloys
+- **Upkeep:**
+  - +0.4 Alloys
+  - +0.79 Trained Officers
+
+## Tags
+
+- `weapon_type_strike_craft`
+
+## Upgrade path
+
+- **Upgraded from:** [Kahleh Light Fighter](HANGAR_ROMULAN_3_SMALL.md) (`HANGAR_ROMULAN_3_SMALL`)
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

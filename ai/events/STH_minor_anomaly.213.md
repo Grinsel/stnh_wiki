@@ -1,0 +1,68 @@
+# Graviton Crystal
+
+- **Type:** Event
+- **ID:** `STH_minor_anomaly.213`
+- **Listed in:** [Events > STH_minor_anomaly](groups/sth-minor-anomaly.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.213](https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.213)
+
+## Properties
+
+- **Event type:** Ship (`ship_event`)
+- **Namespace:** `STH_minor_anomaly` (faction: generic, category: anomaly, 43 events)
+- **Title:** Graviton Crystal (text key `STH_minor_anomaly.213.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_buildingDestroyed` ([image](https://www.stnewhorizons.org/pictures/buildingDestroyed.webp))
+- **Source file:** `STH_anomaly_minor_events.txt`
+
+## Description
+
+Attempting to destroy the promethean quartz crystal has proven disastrous. When the crystal fractured, the gravitons contained in it were instantly released causing a massive shockwave. Hundreds were killed and thousands injured.
+
+## Options (1)
+
+1. This is a disaster!
+
+## Option 1 of 1: This is a disaster!
+
+Button text key: `STH_minor_anomaly.213.a`
+
+### Effects
+
+- **FROM:**
+  - +10 Add Planet Devastation
+- **The owner:**
+  - **Very Small Scaling Research Reward:**
+    - Research Type: Physics Research
+- ***Behind the scenes:***
+  - **FROM:**
+    - Remove planet flag *"spaceborn_alien_egg_museum"*
+    - Remove planet flag *"spaceborn_alien_egg_research"*
+    - Remove planet flag *"spaceborn_alien_egg_bought"*
+  - Clear Global Event Target: Spaceborn Alien Nest
+  - Clear Global Event Target: Spaceborn Alien Nest System
+  - Clear Global Event Target: Alien Eggs Ship
+  - Clear Global Event Target: Alien Eggs Scientist
+  - Clear Global Event Target: Alien Eggs Planet
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Powergrid Failures on \[From.GetName\]](STH_minor_anomaly.210.md) (`STH_minor_anomaly.210`) - via option 3 "Destroy it."
+
+## Event Chain
+
+Part of a chain of 4 events linked by triggering. Chain start: [Powergrid Failures on \[From.GetName\]](STH_minor_anomaly.210.md) (`STH_minor_anomaly.210`); this event is at depth 1.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [Powergrid Failures on \[From.GetName\]](STH_minor_anomaly.210.md) (`STH_minor_anomaly.210`)
+- depth 1: [Graviton Crystal](STH_minor_anomaly.211.md) (`STH_minor_anomaly.211`)
+- depth 1: [Graviton Crystal](STH_minor_anomaly.212.md) (`STH_minor_anomaly.212`)
+- depth 1: [Graviton Crystal](STH_minor_anomaly.213.md) (`STH_minor_anomaly.213`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

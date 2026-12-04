@@ -8,6 +8,12 @@ stnh_wiki/
 +-- .github/
 |   +-- workflows/
 |       +-- deploy.yml                 # GitHub Pages Auto-Deployment
+|       +-- pages.yml                  # Duplikat von deploy.yml (deployt ebenfalls bei jedem Push)
+|
++-- ai/                                # [GENERIERT, committet von den UPDATE*.bat] Markdown-Spiegel fuer KI-Assistenten
+|   +-- index.md                       # Einstieg (https://www.stnewhorizons.org/ai/index.md)
+|   +-- <bereich>/index.md, <id>.md    # Verzeichnis + eine Seite je Eintrag (siehe update/ai/README.md)
++-- llms.txt, robots.txt, sitemap.xml  # [GENERIERT, committet] vom /ai/-Generator geschrieben
 |
 +-- assets/                            # [GENERIERT] JSON-Daten (40+ Dateien)
 |   +-- events_index.json              # Event-Index (2,6 MB)
@@ -185,6 +191,11 @@ stnh_wiki/
 |   +-- pdx_mesh_reader.py            # Binaer-Parser fuer PdxMesh (.mesh)
 |   +-- data/                          # Statische Daten fuer Pipeline
 |   |   +-- missing_loc.json           # 101 fehlende Loc-Keys pro Sprache
+|   +-- ai/                            # Node-Generator fuer den /ai/-Klartext-Spiegel (Node 24, keine npm-Pakete)
+|   |   +-- generate_ai_pages.mjs      # Einstieg; Phase `ai` in UPDATE_WIKI.py (alle UPDATE*.bat)
+|   |   +-- lib/                       # Runtime (humanize.js in node:vm), Markdown, Checks
+|   |   +-- areas/                     # Ein Modul je Bereich (tech, ships, events, ...)
+|   |   +-- README.md                  # Aufbau, Bereichs-Schnittstelle, Pruefungen
 |   +-- techtree/                      # Techtree-Pipeline (27 Scripts, aus git09, NOCH NICHT LAUFFAEHIG)
 |
 +-- docs/                              # Projekt-Dokumentation
@@ -220,7 +231,10 @@ stnh_wiki/
 +-- CLAUDE.md                          # Entwickler-Handover (Einstiegspunkt)
 +-- DOCUMENTATION.md                   # Ausfuehrliche Doku (Legacy, verweist auf docs/)
 +-- TODO.md                            # Master-Projektplan (12 Phasen + Backlog)
++-- PLAN_AI_ACCESS_2026-12.md          # Plan KI-Zugang /ai/
++-- Caddyfile                          # Railway-Auslieferung (www.stnewhorizons.org)
 +-- .gitignore
++-- .gitattributes                     # ai/ + llms.txt/robots.txt/sitemap.xml immer LF
 ```
 
 ## Quell-Verzeichnisse in git01 (Mod, READ-ONLY)

@@ -1,0 +1,64 @@
+# Large Wave Disruptor Phaser 5
+
+- **Type:** Ship component
+- **ID:** `LARGE_WAVE_DISRUPTOR_PHASER_5`
+- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_WAVE_DISRUPTOR_PHASER_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_WAVE_DISRUPTOR_PHASER_5)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Large (`large`)
+- **Component set:** `WAVE_DISRUPTOR_PHASER_5`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_wave_disruptor_phaser_5_large` (frame 1)
+- **File:** `STH_weapons_beam.txt`
+
+## Description
+
+Technology Level: 7
+
+Anti-Hull Weapon
+
+Weapon Cost: Standard
+
+Energy Weapon Maximum Output:
+
+Light Spiral-Wave Disruptor V: 90 Gigawatts
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Spiral Cresting-Wave Disruptor](../tech/tech_physics_particles_423.md) (`tech_physics_particles_423`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +117 Alloys
+  - +15.49 Tallonian Crystal
+- **Upkeep:**
+  - +0.97 Energy Credits
+  - +0.25 Alloys
+
+## Tags
+
+- `weapon_type_energy`
+
+## Upgrade path
+
+- **Upgrades to:** [Large Cresting-Wave Disruptor VI](LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`LARGE_WAVE_DISRUPTOR_PHASER_6`)
+- **Upgraded from:** [Large Wave Disruptor III](LARGE_WAVE_DISRUPTOR_PHASER_4.md) (`LARGE_WAVE_DISRUPTOR_PHASER_4`)
+
+## Same component set (3)
+
+Other components in set `WAVE_DISRUPTOR_PHASER_5`:
+
+- [Large Wave Disruptor III](LARGE_WAVE_DISRUPTOR_PHASER_4.md) (`LARGE_WAVE_DISRUPTOR_PHASER_4`) - Large
+- [Light Spiral-Wave Disruptor V](SMALL_WAVE_DISRUPTOR_PHASER_5.md) (`SMALL_WAVE_DISRUPTOR_PHASER_5`) - Small
+- [Very Heavy Wave Disruptor III](MEDIUM_WAVE_DISRUPTOR_PHASER_5.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_5`) - Medium
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

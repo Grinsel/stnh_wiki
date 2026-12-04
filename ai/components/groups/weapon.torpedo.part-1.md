@@ -1,0 +1,362 @@
+# Ship components > Weapon > Torpedo (part 1 of 2)
+
+354 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Weapon > Torpedo](weapon.torpedo.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Antimatter Missiles](../MISSILE_3.md) - `MISSILE_3` - Weapon, Torpedo, Tech: 1
+- [Armored Torpedoes](../TORPEDO_2.md) - `TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Devastator Torpedoes](../TORPEDO_3.md) - `TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Fusion Missiles](../MISSILE_2.md) - `MISSILE_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Advanced Long-Range Photon Torpedo](../TORPEDO_D_PHOTON_TORPEDO_deep.md) - `TORPEDO_D_PHOTON_TORPEDO_deep` - Weapon, Torpedo, Tech: 1
+- [Heavy Anicium Torpedo](../TORPEDO_D_POLARIZED_TORPEDO_3.md) - `TORPEDO_D_POLARIZED_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Armor Piercing Quantum Torpedo](../TORPEDO_D_QUANTUM_TORPEDO_5a.md) - `TORPEDO_D_QUANTUM_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Heavy Armor Piercing Quantum Torpedo II](../TORPEDO_D_QUANTUM_TORPEDO_6a.md) - `TORPEDO_D_QUANTUM_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Heavy Armor Piercing Quantum Torpedo III](../TORPEDO_D_QUANTUM_TORPEDO_7a.md) - `TORPEDO_D_QUANTUM_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Heavy Basic Photonic Torpedo](../TORPEDO_D_PHOTON_TORPEDO_1.md) - `TORPEDO_D_PHOTON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Bilitrium Torpedo](../TORPEDO_D_POLARIZED_TORPEDO_4.md) - `TORPEDO_D_POLARIZED_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Bio Torpedo](../TORPEDO_D_UNDINE_TORPEDO_1.md) - `TORPEDO_D_UNDINE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Calabi-Yau Manifold Torpedo](../TORPEDO_D_RESONANCE_TORPEDO_3.md) - `TORPEDO_D_RESONANCE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Charged Bio Torpedo](../TORPEDO_D_UNDINE_TORPEDO_2.md) - `TORPEDO_D_UNDINE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Charged Torpedo IV](../TORPEDO_D_PLASMA_TORPEDO_4b.md) - `TORPEDO_D_PLASMA_TORPEDO_4b` - Weapon, Torpedo, Tech: 1
+- [Heavy Charged Torpedo V](../TORPEDO_D_PLASMA_TORPEDO_5b.md) - `TORPEDO_D_PLASMA_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Heavy Charged Torpedo VI](../TORPEDO_D_PLASMA_TORPEDO_6b.md) - `TORPEDO_D_PLASMA_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Heavy Charged Torpedo VII](../TORPEDO_D_PLASMA_TORPEDO_7b.md) - `TORPEDO_D_PLASMA_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Heavy Charged Torpedo VIII](../TORPEDO_D_PLASMA_TORPEDO_8b.md) - `TORPEDO_D_PLASMA_TORPEDO_8b` - Weapon, Torpedo, Tech: 1
+- [Heavy Chronometric-Shifted Polaron Torpedo](../TORPEDO_D_POLARON_TORPEDO_4.md) - `TORPEDO_D_POLARON_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Concussive Charge](../TORPEDO_D_CHARGE_TORPEDO_3.md) - `TORPEDO_D_CHARGE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Decalithium Torpedo](../TORPEDO_D_POLARIZED_TORPEDO_6.md) - `TORPEDO_D_POLARIZED_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Heavy Dicobalt Charge](../TORPEDO_D_TRICOBALT_TORPEDO_1.md) - `TORPEDO_D_TRICOBALT_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Dicobalt Warhead](../TORPEDO_D_TRICOBALT_TORPEDO_2.md) - `TORPEDO_D_TRICOBALT_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Early Polaron Torpedo](../TORPEDO_D_POLARON_TORPEDO_1.md) - `TORPEDO_D_POLARON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Enriched Chroniton Bio Torpedo](../TORPEDO_D_UNDINE_TORPEDO_6.md) - `TORPEDO_D_UNDINE_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Heavy Fusion Warhead](../TORPEDO_D_FUSION_TORPEDO_1.md) - `TORPEDO_D_FUSION_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Gravimetric Torpedo](../TORPEDO_D_GRAVIMETRIC_TORPEDO_2.md) - `TORPEDO_D_GRAVIMETRIC_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Gravimetric-Maelstrom Torpedo](../TORPEDO_D_GRAVIMETRIC_TORPEDO_4.md) - `TORPEDO_D_GRAVIMETRIC_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Gravimetric-Shear Torpedo](../TORPEDO_D_GRAVIMETRIC_TORPEDO_3.md) - `TORPEDO_D_GRAVIMETRIC_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Harmonic Resonance Torpedo](../TORPEDO_D_RESONANCE_TORPEDO_2.md) - `TORPEDO_D_RESONANCE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy High Density Bio Torpedo](../TORPEDO_D_UNDINE_TORPEDO_3.md) - `TORPEDO_D_UNDINE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Hyper-Harmonics Torpedo](../TORPEDO_D_RESONANCE_TORPEDO_4.md) - `TORPEDO_D_RESONANCE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Interlacing Polaron Torpedo](../TORPEDO_D_POLARON_TORPEDO_5b.md) - `TORPEDO_D_POLARON_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Heavy InterPhased Bio Torpedo](../TORPEDO_D_UNDINE_TORPEDO_4.md) - `TORPEDO_D_UNDINE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Interspatial Charge IV](../TORPEDO_D_BORG_TORPEDO_4.md) - `TORPEDO_D_BORG_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Interspatial Charge V](../TORPEDO_D_BORG_TORPEDO_5.md) - `TORPEDO_D_BORG_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Heavy Interspatial Charge VI](../TORPEDO_D_BORG_TORPEDO_6.md) - `TORPEDO_D_BORG_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Heavy Interspatial Charge VII](../TORPEDO_D_BORG_TORPEDO_7.md) - `TORPEDO_D_BORG_TORPEDO_7` - Weapon, Torpedo, Tech: 1
+- [Heavy Kemocite Torpedo](../TORPEDO_D_POLARIZED_TORPEDO_1.md) - `TORPEDO_D_POLARIZED_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Magnetometric Charge](../TORPEDO_D_BORG_TORPEDO_1.md) - `TORPEDO_D_BORG_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Magnetometric Charge II](../TORPEDO_D_BORG_TORPEDO_2.md) - `TORPEDO_D_BORG_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Magnetometric Charge III](../TORPEDO_D_BORG_TORPEDO_3.md) - `TORPEDO_D_BORG_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Multi-Phased Bio Torpedo](../TORPEDO_D_UNDINE_TORPEDO_5.md) - `TORPEDO_D_UNDINE_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Heavy Muon-Enriched Polaron Torpedo](../TORPEDO_D_POLARON_TORPEDO_3.md) - `TORPEDO_D_POLARON_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Nuclear Torpedo](../TORPEDO_D_SPATIAL_TORPEDO_1.md) - `TORPEDO_D_SPATIAL_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Nucleonic Charge](../TORPEDO_D_CHARGE_TORPEDO_4.md) - `TORPEDO_D_CHARGE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Phased Torpedo IV](../TORPEDO_D_PLASMA_TORPEDO_4a.md) - `TORPEDO_D_PLASMA_TORPEDO_4a` - Weapon, Torpedo, Tech: 1
+- [Heavy Phased Torpedo V](../TORPEDO_D_PLASMA_TORPEDO_5a.md) - `TORPEDO_D_PLASMA_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Heavy Phased Torpedo VI](../TORPEDO_D_PLASMA_TORPEDO_6a.md) - `TORPEDO_D_PLASMA_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Heavy Phased Torpedo VII](../TORPEDO_D_PLASMA_TORPEDO_7a.md) - `TORPEDO_D_PLASMA_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Heavy Phased Torpedo VIII](../TORPEDO_D_PLASMA_TORPEDO_8a.md) - `TORPEDO_D_PLASMA_TORPEDO_8a` - Weapon, Torpedo, Tech: 1
+- [Heavy Photon Torpedo](../TORPEDO_D_PHOTON_TORPEDO_3.md) - `TORPEDO_D_PHOTON_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Photonic Torpedo](../TORPEDO_D_PHOTON_TORPEDO_2.md) - `TORPEDO_D_PHOTON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Plasma Torpedo](../TORPEDO_D_PLASMA_TORPEDO_1.md) - `TORPEDO_D_PLASMA_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Plasma Torpedo II](../TORPEDO_D_PLASMA_TORPEDO_2.md) - `TORPEDO_D_PLASMA_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Plasma Torpedo III](../TORPEDO_D_PLASMA_TORPEDO_3.md) - `TORPEDO_D_PLASMA_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Polaron Torpedo](../TORPEDO_D_POLARON_TORPEDO_2.md) - `TORPEDO_D_POLARON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Pulse Wave Torpedo](../TORPEDO_D_GRAVIMETRIC_TORPEDO_1.md) - `TORPEDO_D_GRAVIMETRIC_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Quasi-Interlacing Polaron Torpedo](../TORPEDO_D_POLARON_TORPEDO_6b.md) - `TORPEDO_D_POLARON_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Heavy Resonance Torpedo](../TORPEDO_D_RESONANCE_TORPEDO_1.md) - `TORPEDO_D_RESONANCE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Sarium Torpedo](../TORPEDO_D_POLARIZED_TORPEDO_2.md) - `TORPEDO_D_POLARIZED_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Shield Piercing Quantum Torpedo](../TORPEDO_D_QUANTUM_TORPEDO_5b.md) - `TORPEDO_D_QUANTUM_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Heavy Shield Piercing Quantum Torpedo II](../TORPEDO_D_QUANTUM_TORPEDO_6b.md) - `TORPEDO_D_QUANTUM_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Heavy Shield Piercing Quantum Torpedo III](../TORPEDO_D_QUANTUM_TORPEDO_7b.md) - `TORPEDO_D_QUANTUM_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Heavy Spatial Charge](../TORPEDO_D_CHARGE_TORPEDO_1.md) - `TORPEDO_D_CHARGE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Temporal Torpedo](../TORPEDO_D_TEMPORAL_TORPEDO_2.md) - `TORPEDO_D_TEMPORAL_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Temporal Torpedo III](../TORPEDO_D_TEMPORAL_TORPEDO_3.md) - `TORPEDO_D_TEMPORAL_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Temporal Torpedo IV](../TORPEDO_D_TEMPORAL_TORPEDO_4.md) - `TORPEDO_D_TEMPORAL_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Temporal Torpedo V](../TORPEDO_D_TEMPORAL_TORPEDO_5.md) - `TORPEDO_D_TEMPORAL_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Heavy Temporal Warhead](../TORPEDO_D_TEMPORAL_TORPEDO_1.md) - `TORPEDO_D_TEMPORAL_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Thermokinetic Warhead](../TORPEDO_D_CHARGE_TORPEDO_2.md) - `TORPEDO_D_CHARGE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Heavy Transphasic Torpedo](../TORPEDO_D_TRANSPHASIC_TORPEDO_1.md) - `TORPEDO_D_TRANSPHASIC_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Heavy Tricobalt Coilgun](../TORPEDO_D_TRICOBALT_TORPEDO_6.md) - `TORPEDO_D_TRICOBALT_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Heavy Tricobalt Torpedo](../TORPEDO_D_TRICOBALT_TORPEDO_4.md) - `TORPEDO_D_TRICOBALT_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Tricobalt Warhead](../TORPEDO_D_TRICOBALT_TORPEDO_3.md) - `TORPEDO_D_TRICOBALT_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Heavy Trilithium Torpedo](../TORPEDO_D_POLARIZED_TORPEDO_5.md) - `TORPEDO_D_POLARIZED_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Heavy Type-10 Photon Torpedo](../TORPEDO_D_PHOTON_TORPEDO_7b.md) - `TORPEDO_D_PHOTON_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Heavy Type-12 Photon Torpedo](../TORPEDO_D_PHOTON_TORPEDO_8b.md) - `TORPEDO_D_PHOTON_TORPEDO_8b` - Weapon, Torpedo, Tech: 1
+- [Heavy Type-14 Photon Torpedo](../TORPEDO_D_PHOTON_TORPEDO_9b.md) - `TORPEDO_D_PHOTON_TORPEDO_9b` - Weapon, Torpedo, Tech: 1
+- [Heavy Type-4 Photon Torpedo](../TORPEDO_D_PHOTON_TORPEDO_4.md) - `TORPEDO_D_PHOTON_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Heavy Type-6 Photon Torpedo](../TORPEDO_D_PHOTON_TORPEDO_5.md) - `TORPEDO_D_PHOTON_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Heavy Type-8 Photon Torpedo](../TORPEDO_D_PHOTON_TORPEDO_6.md) - `TORPEDO_D_PHOTON_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Large Scourge Missile](../LARGE_SCOURGE_MISSILE_1.md) - `LARGE_SCOURGE_MISSILE_1` - Weapon, Torpedo, Tech: 1
+- [Light Anicium Torpedo](../TORPEDO_B_POLARIZED_TORPEDO_3.md) - `TORPEDO_B_POLARIZED_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Armor Piercing Quantum Torpedo](../TORPEDO_B_QUANTUM_TORPEDO_5a.md) - `TORPEDO_B_QUANTUM_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Light Armor Piercing Quantum Torpedo II](../TORPEDO_B_QUANTUM_TORPEDO_6a.md) - `TORPEDO_B_QUANTUM_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Light Armor Piercing Quantum Torpedo III](../TORPEDO_B_QUANTUM_TORPEDO_7a.md) - `TORPEDO_B_QUANTUM_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Light Basic Photonic Torpedo](../TORPEDO_B_PHOTON_TORPEDO_1.md) - `TORPEDO_B_PHOTON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Bilitrium Torpedo](../TORPEDO_B_POLARIZED_TORPEDO_4.md) - `TORPEDO_B_POLARIZED_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Bio Torpedo](../TORPEDO_B_UNDINE_TORPEDO_1.md) - `TORPEDO_B_UNDINE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Calabi-Yau Manifold Torpedo](../TORPEDO_B_RESONANCE_TORPEDO_3.md) - `TORPEDO_B_RESONANCE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Charged Bio Torpedo](../TORPEDO_B_UNDINE_TORPEDO_2.md) - `TORPEDO_B_UNDINE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Charged Torpedo IV](../TORPEDO_B_PLASMA_TORPEDO_4b.md) - `TORPEDO_B_PLASMA_TORPEDO_4b` - Weapon, Torpedo, Tech: 1
+- [Light Charged Torpedo V](../TORPEDO_B_PLASMA_TORPEDO_5b.md) - `TORPEDO_B_PLASMA_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Light Charged Torpedo VI](../TORPEDO_B_PLASMA_TORPEDO_6b.md) - `TORPEDO_B_PLASMA_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Light Charged Torpedo VII](../TORPEDO_B_PLASMA_TORPEDO_7b.md) - `TORPEDO_B_PLASMA_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Light Charged Torpedo VIII](../TORPEDO_B_PLASMA_TORPEDO_8b.md) - `TORPEDO_B_PLASMA_TORPEDO_8b` - Weapon, Torpedo, Tech: 1
+- [Light Chroniton Torpedo](../TORPEDO_B_CHRONITON_TORPEDO_1.md) - `TORPEDO_B_CHRONITON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Chroniton Torpedo II](../TORPEDO_B_CHRONITON_TORPEDO_2.md) - `TORPEDO_B_CHRONITON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Chronometric-Shifted Polaron Torpedo](../TORPEDO_B_POLARON_TORPEDO_4.md) - `TORPEDO_B_POLARON_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Concussive Charge](../TORPEDO_B_CHARGE_TORPEDO_3.md) - `TORPEDO_B_CHARGE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Decalithium Torpedo](../TORPEDO_B_POLARIZED_TORPEDO_6.md) - `TORPEDO_B_POLARIZED_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Light Dicobalt Charge](../TORPEDO_B_TRICOBALT_TORPEDO_1.md) - `TORPEDO_B_TRICOBALT_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Dicobalt Warhead](../TORPEDO_B_TRICOBALT_TORPEDO_2.md) - `TORPEDO_B_TRICOBALT_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Early Polaron Torpedo](../TORPEDO_B_POLARON_TORPEDO_1.md) - `TORPEDO_B_POLARON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Enriched Chroniton Bio Torpedo](../TORPEDO_B_UNDINE_TORPEDO_6.md) - `TORPEDO_B_UNDINE_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Light Fusion Torpedo](../TORPEDO_B_FUSION_TORPEDO_2.md) - `TORPEDO_B_FUSION_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Fusion Torpedo II](../TORPEDO_B_FUSION_TORPEDO_3.md) - `TORPEDO_B_FUSION_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Fusion Torpedo III](../TORPEDO_B_FUSION_TORPEDO_4.md) - `TORPEDO_B_FUSION_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Fusion Warhead](../TORPEDO_B_FUSION_TORPEDO_1.md) - `TORPEDO_B_FUSION_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Gravimetric Torpedo](../TORPEDO_B_GRAVIMETRIC_TORPEDO_2.md) - `TORPEDO_B_GRAVIMETRIC_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Gravimetric-Maelstrom Torpedo](../TORPEDO_B_GRAVIMETRIC_TORPEDO_4.md) - `TORPEDO_B_GRAVIMETRIC_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Gravimetric-Shear Torpedo](../TORPEDO_B_GRAVIMETRIC_TORPEDO_3.md) - `TORPEDO_B_GRAVIMETRIC_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Harmonic Resonance Torpedo](../TORPEDO_B_RESONANCE_TORPEDO_2.md) - `TORPEDO_B_RESONANCE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light High Density Bio Torpedo](../TORPEDO_B_UNDINE_TORPEDO_3.md) - `TORPEDO_B_UNDINE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Hyper-Harmonics Torpedo](../TORPEDO_B_RESONANCE_TORPEDO_4.md) - `TORPEDO_B_RESONANCE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Improved Spatial Torpedo](../TORPEDO_B_SPATIAL_TORPEDO_3.md) - `TORPEDO_B_SPATIAL_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light InterPhased Bio Torpedo](../TORPEDO_B_UNDINE_TORPEDO_4.md) - `TORPEDO_B_UNDINE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Interspatial Charge IV](../TORPEDO_B_BORG_TORPEDO_4.md) - `TORPEDO_B_BORG_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Interspatial Charge V](../TORPEDO_B_BORG_TORPEDO_5.md) - `TORPEDO_B_BORG_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Light Interspatial Charge VI](../TORPEDO_B_BORG_TORPEDO_6.md) - `TORPEDO_B_BORG_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Light Interspatial Charge VII](../TORPEDO_B_BORG_TORPEDO_7.md) - `TORPEDO_B_BORG_TORPEDO_7` - Weapon, Torpedo, Tech: 1
+- [Light Kaon Torpedo](../TORPEDO_B_FUSION_TORPEDO_6.md) - `TORPEDO_B_FUSION_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Light Kemocite Torpedo](../TORPEDO_B_POLARIZED_TORPEDO_1.md) - `TORPEDO_B_POLARIZED_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Magnetometric Charge](../TORPEDO_B_BORG_TORPEDO_1.md) - `TORPEDO_B_BORG_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Magnetometric Charge II](../TORPEDO_B_BORG_TORPEDO_2.md) - `TORPEDO_B_BORG_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Magnetometric Charge III](../TORPEDO_B_BORG_TORPEDO_3.md) - `TORPEDO_B_BORG_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Multi-Phased Bio Torpedo](../TORPEDO_B_UNDINE_TORPEDO_5.md) - `TORPEDO_B_UNDINE_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Light Muon-Enriched Polaron Torpedo](../TORPEDO_B_POLARON_TORPEDO_3.md) - `TORPEDO_B_POLARON_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Nuclear Torpedo](../TORPEDO_B_SPATIAL_TORPEDO_1.md) - `TORPEDO_B_SPATIAL_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Nucleonic Charge](../TORPEDO_B_CHARGE_TORPEDO_4.md) - `TORPEDO_B_CHARGE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Phased Torpedo IV](../TORPEDO_B_PLASMA_TORPEDO_4a.md) - `TORPEDO_B_PLASMA_TORPEDO_4a` - Weapon, Torpedo, Tech: 1
+- [Light Phased Torpedo V](../TORPEDO_B_PLASMA_TORPEDO_5a.md) - `TORPEDO_B_PLASMA_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Light Phased Torpedo VI](../TORPEDO_B_PLASMA_TORPEDO_6a.md) - `TORPEDO_B_PLASMA_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Light Phased Torpedo VII](../TORPEDO_B_PLASMA_TORPEDO_7a.md) - `TORPEDO_B_PLASMA_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Light Phased Torpedo VIII](../TORPEDO_B_PLASMA_TORPEDO_8a.md) - `TORPEDO_B_PLASMA_TORPEDO_8a` - Weapon, Torpedo, Tech: 1
+- [Light Photon Torpedo](../TORPEDO_B_PHOTON_TORPEDO_3.md) - `TORPEDO_B_PHOTON_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Photonic Torpedo](../TORPEDO_B_PHOTON_TORPEDO_2.md) - `TORPEDO_B_PHOTON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Pion Torpedo](../TORPEDO_B_FUSION_TORPEDO_5.md) - `TORPEDO_B_FUSION_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Light Plasma Torpedo](../TORPEDO_B_PLASMA_TORPEDO_1.md) - `TORPEDO_B_PLASMA_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Plasma Torpedo II](../TORPEDO_B_PLASMA_TORPEDO_2.md) - `TORPEDO_B_PLASMA_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Plasma Torpedo III](../TORPEDO_B_PLASMA_TORPEDO_3.md) - `TORPEDO_B_PLASMA_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Polaron Torpedo](../TORPEDO_B_POLARON_TORPEDO_2.md) - `TORPEDO_B_POLARON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Pulse Wave Torpedo](../TORPEDO_B_GRAVIMETRIC_TORPEDO_1.md) - `TORPEDO_B_GRAVIMETRIC_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Rapid Mk. X Photon Torpedo](../TORPEDO_B_PHOTON_TORPEDO_7a.md) - `TORPEDO_B_PHOTON_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Light Rapid Mk. XII Photon Torpedo](../TORPEDO_B_PHOTON_TORPEDO_8a.md) - `TORPEDO_B_PHOTON_TORPEDO_8a` - Weapon, Torpedo, Tech: 1
+- [Light Rapid Mk. XIV Photon Torpedo](../TORPEDO_B_PHOTON_TORPEDO_9a.md) - `TORPEDO_B_PHOTON_TORPEDO_9a` - Weapon, Torpedo, Tech: 1
+- [Light Rapid Polaron Torpedo Launcher](../TORPEDO_B_POLARON_TORPEDO_5a.md) - `TORPEDO_B_POLARON_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Light Rapid TI-polaron Decay Torpedo](../TORPEDO_B_POLARON_TORPEDO_6a.md) - `TORPEDO_B_POLARON_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Light Resonance Torpedo](../TORPEDO_B_RESONANCE_TORPEDO_1.md) - `TORPEDO_B_RESONANCE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Sarium Torpedo](../TORPEDO_B_POLARIZED_TORPEDO_2.md) - `TORPEDO_B_POLARIZED_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Shield Piercing Quantum Torpedo](../TORPEDO_B_QUANTUM_TORPEDO_5b.md) - `TORPEDO_B_QUANTUM_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Light Shield Piercing Quantum Torpedo II](../TORPEDO_B_QUANTUM_TORPEDO_6b.md) - `TORPEDO_B_QUANTUM_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Light Shield Piercing Quantum Torpedo III](../TORPEDO_B_QUANTUM_TORPEDO_7b.md) - `TORPEDO_B_QUANTUM_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Light Spatial Charge](../TORPEDO_B_CHARGE_TORPEDO_1.md) - `TORPEDO_B_CHARGE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Spatial Torpedo](../TORPEDO_B_SPATIAL_TORPEDO_2.md) - `TORPEDO_B_SPATIAL_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Temporal Torpedo](../TORPEDO_B_TEMPORAL_TORPEDO_2.md) - `TORPEDO_B_TEMPORAL_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Temporal Torpedo III](../TORPEDO_B_TEMPORAL_TORPEDO_3.md) - `TORPEDO_B_TEMPORAL_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Temporal Torpedo IV](../TORPEDO_B_TEMPORAL_TORPEDO_4.md) - `TORPEDO_B_TEMPORAL_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Temporal Torpedo V](../TORPEDO_B_TEMPORAL_TORPEDO_5.md) - `TORPEDO_B_TEMPORAL_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Light Temporal Warhead](../TORPEDO_B_TEMPORAL_TORPEDO_1.md) - `TORPEDO_B_TEMPORAL_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Thermokinetic Warhead](../TORPEDO_B_CHARGE_TORPEDO_2.md) - `TORPEDO_B_CHARGE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Light Transphasic Torpedo](../TORPEDO_B_TRANSPHASIC_TORPEDO_1.md) - `TORPEDO_B_TRANSPHASIC_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Light Tricobalt Coilgun](../TORPEDO_B_TRICOBALT_TORPEDO_6.md) - `TORPEDO_B_TRICOBALT_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Light Tricobalt Railgun](../TORPEDO_B_TRICOBALT_TORPEDO_5.md) - `TORPEDO_B_TRICOBALT_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Light Tricobalt Torpedo](../TORPEDO_B_TRICOBALT_TORPEDO_4.md) - `TORPEDO_B_TRICOBALT_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Tricobalt Warhead](../TORPEDO_B_TRICOBALT_TORPEDO_3.md) - `TORPEDO_B_TRICOBALT_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Light Trilithium Torpedo](../TORPEDO_B_POLARIZED_TORPEDO_5.md) - `TORPEDO_B_POLARIZED_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Light Type-4 Photon Torpedo](../TORPEDO_B_PHOTON_TORPEDO_4.md) - `TORPEDO_B_PHOTON_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Light Type-6 Photon Torpedo](../TORPEDO_B_PHOTON_TORPEDO_5.md) - `TORPEDO_B_PHOTON_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Light Type-8 Photon Torpedo](../TORPEDO_B_PHOTON_TORPEDO_6.md) - `TORPEDO_B_PHOTON_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Marauder Missiles](../MISSILE_5.md) - `MISSILE_5` - Weapon, Torpedo, Tech: 1
+- [Medium Advanced Long-Range Photon Torpedo](../TORPEDO_C_PHOTON_TORPEDO_deep.md) - `TORPEDO_C_PHOTON_TORPEDO_deep` - Weapon, Torpedo, Tech: 1
+- [Medium Anicium Torpedo](../TORPEDO_C_POLARIZED_TORPEDO_3.md) - `TORPEDO_C_POLARIZED_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Armor Piercing Quantum Torpedo](../TORPEDO_C_QUANTUM_TORPEDO_5a.md) - `TORPEDO_C_QUANTUM_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Medium Armor Piercing Quantum Torpedo II](../TORPEDO_C_QUANTUM_TORPEDO_6a.md) - `TORPEDO_C_QUANTUM_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Medium Armor Piercing Quantum Torpedo III](../TORPEDO_C_QUANTUM_TORPEDO_7a.md) - `TORPEDO_C_QUANTUM_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Medium Basic Photonic Torpedo](../TORPEDO_C_PHOTON_TORPEDO_1.md) - `TORPEDO_C_PHOTON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Bilitrium Torpedo](../TORPEDO_C_POLARIZED_TORPEDO_4.md) - `TORPEDO_C_POLARIZED_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Bio Torpedo](../TORPEDO_C_UNDINE_TORPEDO_1.md) - `TORPEDO_C_UNDINE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Calabi-Yau Manifold Torpedo](../TORPEDO_C_RESONANCE_TORPEDO_3.md) - `TORPEDO_C_RESONANCE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Charged Bio Torpedo](../TORPEDO_C_UNDINE_TORPEDO_2.md) - `TORPEDO_C_UNDINE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Charged Torpedo IV](../TORPEDO_C_PLASMA_TORPEDO_4b.md) - `TORPEDO_C_PLASMA_TORPEDO_4b` - Weapon, Torpedo, Tech: 1
+- [Medium Charged Torpedo V](../TORPEDO_C_PLASMA_TORPEDO_5b.md) - `TORPEDO_C_PLASMA_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Medium Charged Torpedo VI](../TORPEDO_C_PLASMA_TORPEDO_6b.md) - `TORPEDO_C_PLASMA_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Medium Charged Torpedo VII](../TORPEDO_C_PLASMA_TORPEDO_7b.md) - `TORPEDO_C_PLASMA_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Medium Charged Torpedo VIII](../TORPEDO_C_PLASMA_TORPEDO_8b.md) - `TORPEDO_C_PLASMA_TORPEDO_8b` - Weapon, Torpedo, Tech: 1
+- [Medium Chroniton Torpedo](../TORPEDO_C_CHRONITON_TORPEDO_1.md) - `TORPEDO_C_CHRONITON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Chroniton Torpedo II](../TORPEDO_C_CHRONITON_TORPEDO_2.md) - `TORPEDO_C_CHRONITON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Chronometric-Shifted Polaron Torpedo](../TORPEDO_C_POLARON_TORPEDO_4.md) - `TORPEDO_C_POLARON_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Concussive Charge](../TORPEDO_C_CHARGE_TORPEDO_3.md) - `TORPEDO_C_CHARGE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Decalithium Torpedo](../TORPEDO_C_POLARIZED_TORPEDO_6.md) - `TORPEDO_C_POLARIZED_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Medium Dicobalt Charge](../TORPEDO_C_TRICOBALT_TORPEDO_1.md) - `TORPEDO_C_TRICOBALT_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Dicobalt Warhead](../TORPEDO_C_TRICOBALT_TORPEDO_2.md) - `TORPEDO_C_TRICOBALT_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Early Polaron Torpedo](../TORPEDO_C_POLARON_TORPEDO_1.md) - `TORPEDO_C_POLARON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Enriched Chroniton Bio Torpedo](../TORPEDO_C_UNDINE_TORPEDO_6.md) - `TORPEDO_C_UNDINE_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Medium Fusion Torpedo](../TORPEDO_C_FUSION_TORPEDO_2.md) - `TORPEDO_C_FUSION_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Fusion Torpedo II](../TORPEDO_C_FUSION_TORPEDO_3.md) - `TORPEDO_C_FUSION_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Fusion Torpedo III](../TORPEDO_C_FUSION_TORPEDO_4.md) - `TORPEDO_C_FUSION_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Fusion Warhead](../TORPEDO_C_FUSION_TORPEDO_1.md) - `TORPEDO_C_FUSION_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Gravimetric Torpedo](../TORPEDO_C_GRAVIMETRIC_TORPEDO_2.md) - `TORPEDO_C_GRAVIMETRIC_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Gravimetric-Maelstrom Torpedo](../TORPEDO_C_GRAVIMETRIC_TORPEDO_4.md) - `TORPEDO_C_GRAVIMETRIC_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Gravimetric-Shear Torpedo](../TORPEDO_C_GRAVIMETRIC_TORPEDO_3.md) - `TORPEDO_C_GRAVIMETRIC_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Harmonic Resonance Torpedo](../TORPEDO_C_RESONANCE_TORPEDO_2.md) - `TORPEDO_C_RESONANCE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium High Density Bio Torpedo](../TORPEDO_C_UNDINE_TORPEDO_3.md) - `TORPEDO_C_UNDINE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Hyper-Harmonics Torpedo](../TORPEDO_C_RESONANCE_TORPEDO_4.md) - `TORPEDO_C_RESONANCE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Interlacing Polaron Torpedo](../TORPEDO_C_POLARON_TORPEDO_5b.md) - `TORPEDO_C_POLARON_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Medium InterPhased Bio Torpedo](../TORPEDO_C_UNDINE_TORPEDO_4.md) - `TORPEDO_C_UNDINE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Interspatial Charge IV](../TORPEDO_C_BORG_TORPEDO_4.md) - `TORPEDO_C_BORG_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Interspatial Charge V](../TORPEDO_C_BORG_TORPEDO_5.md) - `TORPEDO_C_BORG_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Medium Interspatial Charge VI](../TORPEDO_C_BORG_TORPEDO_6.md) - `TORPEDO_C_BORG_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Medium Interspatial Charge VII](../TORPEDO_C_BORG_TORPEDO_7.md) - `TORPEDO_C_BORG_TORPEDO_7` - Weapon, Torpedo, Tech: 1
+- [Medium Kaon Torpedo](../TORPEDO_C_FUSION_TORPEDO_6.md) - `TORPEDO_C_FUSION_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Medium Kemocite Torpedo](../TORPEDO_C_POLARIZED_TORPEDO_1.md) - `TORPEDO_C_POLARIZED_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Magnetometric Charge](../TORPEDO_C_BORG_TORPEDO_1.md) - `TORPEDO_C_BORG_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Magnetometric Charge II](../TORPEDO_C_BORG_TORPEDO_2.md) - `TORPEDO_C_BORG_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Magnetometric Charge III](../TORPEDO_C_BORG_TORPEDO_3.md) - `TORPEDO_C_BORG_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Multi-Phased Bio Torpedo](../TORPEDO_C_UNDINE_TORPEDO_5.md) - `TORPEDO_C_UNDINE_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Medium Muon-Enriched Polaron Torpedo](../TORPEDO_C_POLARON_TORPEDO_3.md) - `TORPEDO_C_POLARON_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Nuclear Torpedo](../TORPEDO_C_SPATIAL_TORPEDO_1.md) - `TORPEDO_C_SPATIAL_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Nucleonic Charge](../TORPEDO_C_CHARGE_TORPEDO_4.md) - `TORPEDO_C_CHARGE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Phased Torpedo IV](../TORPEDO_C_PLASMA_TORPEDO_4a.md) - `TORPEDO_C_PLASMA_TORPEDO_4a` - Weapon, Torpedo, Tech: 1
+- [Medium Phased Torpedo V](../TORPEDO_C_PLASMA_TORPEDO_5a.md) - `TORPEDO_C_PLASMA_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Medium Phased Torpedo VI](../TORPEDO_C_PLASMA_TORPEDO_6a.md) - `TORPEDO_C_PLASMA_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Medium Phased Torpedo VII](../TORPEDO_C_PLASMA_TORPEDO_7a.md) - `TORPEDO_C_PLASMA_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Medium Phased Torpedo VIII](../TORPEDO_C_PLASMA_TORPEDO_8a.md) - `TORPEDO_C_PLASMA_TORPEDO_8a` - Weapon, Torpedo, Tech: 1
+- [Medium Photon Torpedo](../TORPEDO_C_PHOTON_TORPEDO_3.md) - `TORPEDO_C_PHOTON_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Photonic Torpedo](../TORPEDO_C_PHOTON_TORPEDO_2.md) - `TORPEDO_C_PHOTON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Pion Torpedo](../TORPEDO_C_FUSION_TORPEDO_5.md) - `TORPEDO_C_FUSION_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Medium Plasma Torpedo](../TORPEDO_C_PLASMA_TORPEDO_1.md) - `TORPEDO_C_PLASMA_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Plasma Torpedo II](../TORPEDO_C_PLASMA_TORPEDO_2.md) - `TORPEDO_C_PLASMA_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Plasma Torpedo III](../TORPEDO_C_PLASMA_TORPEDO_3.md) - `TORPEDO_C_PLASMA_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Polaron Torpedo](../TORPEDO_C_POLARON_TORPEDO_2.md) - `TORPEDO_C_POLARON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Pulse Wave Torpedo](../TORPEDO_C_GRAVIMETRIC_TORPEDO_1.md) - `TORPEDO_C_GRAVIMETRIC_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Quasi-Interlacing Polaron Torpedo](../TORPEDO_C_POLARON_TORPEDO_6b.md) - `TORPEDO_C_POLARON_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Medium Resonance Torpedo](../TORPEDO_C_RESONANCE_TORPEDO_1.md) - `TORPEDO_C_RESONANCE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Sarium Torpedo](../TORPEDO_C_POLARIZED_TORPEDO_2.md) - `TORPEDO_C_POLARIZED_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Shield Piercing Quantum Torpedo](../TORPEDO_C_QUANTUM_TORPEDO_5b.md) - `TORPEDO_C_QUANTUM_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Medium Shield Piercing Quantum Torpedo II](../TORPEDO_C_QUANTUM_TORPEDO_6b.md) - `TORPEDO_C_QUANTUM_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Medium Shield Piercing Quantum Torpedo III](../TORPEDO_A_QUANTUM_TORPEDO_7b.md) - `TORPEDO_A_QUANTUM_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Medium Shield Piercing Quantum Torpedo III](../TORPEDO_C_QUANTUM_TORPEDO_7b.md) - `TORPEDO_C_QUANTUM_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Medium Spatial Charge](../TORPEDO_C_CHARGE_TORPEDO_1.md) - `TORPEDO_C_CHARGE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Temporal Torpedo](../TORPEDO_C_TEMPORAL_TORPEDO_2.md) - `TORPEDO_C_TEMPORAL_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Temporal Torpedo III](../TORPEDO_C_TEMPORAL_TORPEDO_3.md) - `TORPEDO_C_TEMPORAL_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Temporal Torpedo IV](../TORPEDO_C_TEMPORAL_TORPEDO_4.md) - `TORPEDO_C_TEMPORAL_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Temporal Torpedo V](../TORPEDO_C_TEMPORAL_TORPEDO_5.md) - `TORPEDO_C_TEMPORAL_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Medium Temporal Warhead](../TORPEDO_C_TEMPORAL_TORPEDO_1.md) - `TORPEDO_C_TEMPORAL_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Thermokinetic Warhead](../TORPEDO_C_CHARGE_TORPEDO_2.md) - `TORPEDO_C_CHARGE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Medium Transphasic Torpedo](../TORPEDO_C_TRANSPHASIC_TORPEDO_1.md) - `TORPEDO_C_TRANSPHASIC_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Medium Tricobalt Coilgun](../TORPEDO_C_TRICOBALT_TORPEDO_6.md) - `TORPEDO_C_TRICOBALT_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Medium Tricobalt Railgun](../TORPEDO_C_TRICOBALT_TORPEDO_5.md) - `TORPEDO_C_TRICOBALT_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Medium Tricobalt Torpedo](../TORPEDO_C_TRICOBALT_TORPEDO_4.md) - `TORPEDO_C_TRICOBALT_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Tricobalt Warhead](../TORPEDO_C_TRICOBALT_TORPEDO_3.md) - `TORPEDO_C_TRICOBALT_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Medium Trilithium Torpedo](../TORPEDO_C_POLARIZED_TORPEDO_5.md) - `TORPEDO_C_POLARIZED_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Medium Type-10 Photon Torpedo](../TORPEDO_C_PHOTON_TORPEDO_7b.md) - `TORPEDO_C_PHOTON_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Medium Type-12 Photon Torpedo](../TORPEDO_C_PHOTON_TORPEDO_8b.md) - `TORPEDO_C_PHOTON_TORPEDO_8b` - Weapon, Torpedo, Tech: 1
+- [Medium Type-14 Photon Torpedo](../TORPEDO_C_PHOTON_TORPEDO_9b.md) - `TORPEDO_C_PHOTON_TORPEDO_9b` - Weapon, Torpedo, Tech: 1
+- [Medium Type-4 Photon Torpedo](../TORPEDO_C_PHOTON_TORPEDO_4.md) - `TORPEDO_C_PHOTON_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Medium Type-6 Photon Torpedo](../TORPEDO_C_PHOTON_TORPEDO_5.md) - `TORPEDO_C_PHOTON_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Medium Type-8 Photon Torpedo](../TORPEDO_C_PHOTON_TORPEDO_6.md) - `TORPEDO_C_PHOTON_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Anicium Torpedo](../TORPEDO_A_POLARIZED_TORPEDO_3.md) - `TORPEDO_A_POLARIZED_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Armor Piercing Quantum Torpedo](../TORPEDO_A_QUANTUM_TORPEDO_5a.md) - `TORPEDO_A_QUANTUM_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Armor Piercing Quantum Torpedo II](../TORPEDO_A_QUANTUM_TORPEDO_6a.md) - `TORPEDO_A_QUANTUM_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Armor Piercing Quantum Torpedo III](../TORPEDO_A_QUANTUM_TORPEDO_7a.md) - `TORPEDO_A_QUANTUM_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Basic Photonic Torpedo](../TORPEDO_A_PHOTON_TORPEDO_1.md) - `TORPEDO_A_PHOTON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Bilitrium Torpedo](../TORPEDO_A_POLARIZED_TORPEDO_4.md) - `TORPEDO_A_POLARIZED_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Bio Torpedo](../TORPEDO_A_UNDINE_TORPEDO_1.md) - `TORPEDO_A_UNDINE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Calabi-Yau Manifold Torpedo](../TORPEDO_A_RESONANCE_TORPEDO_3.md) - `TORPEDO_A_RESONANCE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Charged Bio Torpedo](../TORPEDO_A_UNDINE_TORPEDO_2.md) - `TORPEDO_A_UNDINE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Charged Torpedo IV](../TORPEDO_A_PLASMA_TORPEDO_4b.md) - `TORPEDO_A_PLASMA_TORPEDO_4b` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Charged Torpedo V](../TORPEDO_A_PLASMA_TORPEDO_5b.md) - `TORPEDO_A_PLASMA_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Charged Torpedo VI](../TORPEDO_A_PLASMA_TORPEDO_6b.md) - `TORPEDO_A_PLASMA_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Charged Torpedo VII](../TORPEDO_A_PLASMA_TORPEDO_7b.md) - `TORPEDO_A_PLASMA_TORPEDO_7b` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Charged Torpedo VIII](../TORPEDO_A_PLASMA_TORPEDO_8b.md) - `TORPEDO_A_PLASMA_TORPEDO_8b` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Chroniton Torpedo](../TORPEDO_A_CHRONITON_TORPEDO_1.md) - `TORPEDO_A_CHRONITON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Chroniton Torpedo II](../TORPEDO_A_CHRONITON_TORPEDO_2.md) - `TORPEDO_A_CHRONITON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Chronometric-Shifted Polaron Torpedo](../TORPEDO_A_POLARON_TORPEDO_4.md) - `TORPEDO_A_POLARON_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Concussive Charge](../TORPEDO_A_CHARGE_TORPEDO_3.md) - `TORPEDO_A_CHARGE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Decalithium Torpedo](../TORPEDO_A_POLARIZED_TORPEDO_6.md) - `TORPEDO_A_POLARIZED_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Dicobalt Charge](../TORPEDO_A_TRICOBALT_TORPEDO_1.md) - `TORPEDO_A_TRICOBALT_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Dicobalt Warhead](../TORPEDO_A_TRICOBALT_TORPEDO_2.md) - `TORPEDO_A_TRICOBALT_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Early Polaron Torpedo](../TORPEDO_A_POLARON_TORPEDO_1.md) - `TORPEDO_A_POLARON_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Enriched Chroniton Bio Torpedo](../TORPEDO_A_UNDINE_TORPEDO_6.md) - `TORPEDO_A_UNDINE_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Fusion Torpedo](../TORPEDO_A_FUSION_TORPEDO_2.md) - `TORPEDO_A_FUSION_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Fusion Torpedo II](../TORPEDO_A_FUSION_TORPEDO_3.md) - `TORPEDO_A_FUSION_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Fusion Torpedo III](../TORPEDO_A_FUSION_TORPEDO_4.md) - `TORPEDO_A_FUSION_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Fusion Warhead](../TORPEDO_A_FUSION_TORPEDO_1.md) - `TORPEDO_A_FUSION_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Gravimetric Torpedo](../TORPEDO_A_GRAVIMETRIC_TORPEDO_2.md) - `TORPEDO_A_GRAVIMETRIC_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Gravimetric-Maelstrom Torpedo](../TORPEDO_A_GRAVIMETRIC_TORPEDO_4.md) - `TORPEDO_A_GRAVIMETRIC_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Gravimetric-Shear Torpedo](../TORPEDO_A_GRAVIMETRIC_TORPEDO_3.md) - `TORPEDO_A_GRAVIMETRIC_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Harmonic Resonance Torpedo](../TORPEDO_A_RESONANCE_TORPEDO_2.md) - `TORPEDO_A_RESONANCE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised High Density Bio Torpedo](../TORPEDO_A_UNDINE_TORPEDO_3.md) - `TORPEDO_A_UNDINE_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Hyper-Harmonics Torpedo](../TORPEDO_A_RESONANCE_TORPEDO_4.md) - `TORPEDO_A_RESONANCE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Improved Spatial Torpedo](../TORPEDO_A_SPATIAL_TORPEDO_3.md) - `TORPEDO_A_SPATIAL_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised InterPhased Bio Torpedo](../TORPEDO_A_UNDINE_TORPEDO_4.md) - `TORPEDO_A_UNDINE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Interspatial Charge IV](../TORPEDO_A_BORG_TORPEDO_4.md) - `TORPEDO_A_BORG_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Interspatial Charge V](../TORPEDO_A_BORG_TORPEDO_5.md) - `TORPEDO_A_BORG_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Interspatial Charge VI](../TORPEDO_A_BORG_TORPEDO_6.md) - `TORPEDO_A_BORG_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Interspatial Charge VII](../TORPEDO_A_BORG_TORPEDO_7.md) - `TORPEDO_A_BORG_TORPEDO_7` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Kaon Torpedo](../TORPEDO_A_FUSION_TORPEDO_6.md) - `TORPEDO_A_FUSION_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Kemocite Torpedo](../TORPEDO_A_POLARIZED_TORPEDO_1.md) - `TORPEDO_A_POLARIZED_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Magnetometric Charge](../TORPEDO_A_BORG_TORPEDO_1.md) - `TORPEDO_A_BORG_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Magnetometric Charge II](../TORPEDO_A_BORG_TORPEDO_2.md) - `TORPEDO_A_BORG_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Magnetometric Charge III](../TORPEDO_A_BORG_TORPEDO_3.md) - `TORPEDO_A_BORG_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Mk. XIV Photon Torpedo](../TORPEDO_A_PHOTON_TORPEDO_9a.md) - `TORPEDO_A_PHOTON_TORPEDO_9a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Multi-Phased Bio Torpedo](../TORPEDO_A_UNDINE_TORPEDO_5.md) - `TORPEDO_A_UNDINE_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Muon-Enriched Polaron Torpedo](../TORPEDO_A_POLARON_TORPEDO_3.md) - `TORPEDO_A_POLARON_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Nuclear Torpedo](../TORPEDO_A_SPATIAL_TORPEDO_1.md) - `TORPEDO_A_SPATIAL_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Nucleonic Charge](../TORPEDO_A_CHARGE_TORPEDO_4.md) - `TORPEDO_A_CHARGE_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Phased Torpedo IV](../TORPEDO_A_PLASMA_TORPEDO_4a.md) - `TORPEDO_A_PLASMA_TORPEDO_4a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Phased Torpedo V](../TORPEDO_A_PLASMA_TORPEDO_5a.md) - `TORPEDO_A_PLASMA_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Phased Torpedo VI](../TORPEDO_A_PLASMA_TORPEDO_6a.md) - `TORPEDO_A_PLASMA_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Phased Torpedo VII](../TORPEDO_A_PLASMA_TORPEDO_7a.md) - `TORPEDO_A_PLASMA_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Phased Torpedo VIII](../TORPEDO_A_PLASMA_TORPEDO_8a.md) - `TORPEDO_A_PLASMA_TORPEDO_8a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Photon Torpedo](../TORPEDO_A_PHOTON_TORPEDO_3.md) - `TORPEDO_A_PHOTON_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Photonic Torpedo](../TORPEDO_A_PHOTON_TORPEDO_2.md) - `TORPEDO_A_PHOTON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Pion Torpedo](../TORPEDO_A_FUSION_TORPEDO_5.md) - `TORPEDO_A_FUSION_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Plasma Torpedo](../TORPEDO_A_PLASMA_TORPEDO_1.md) - `TORPEDO_A_PLASMA_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Plasma Torpedo II](../TORPEDO_A_PLASMA_TORPEDO_2.md) - `TORPEDO_A_PLASMA_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Plasma Torpedo III](../TORPEDO_A_PLASMA_TORPEDO_3.md) - `TORPEDO_A_PLASMA_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Polaron Torpedo](../TORPEDO_A_POLARON_TORPEDO_2.md) - `TORPEDO_A_POLARON_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Pulse Wave Torpedo](../TORPEDO_A_GRAVIMETRIC_TORPEDO_1.md) - `TORPEDO_A_GRAVIMETRIC_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Rapid Mk. X Photon Torpedo](../TORPEDO_A_PHOTON_TORPEDO_7a.md) - `TORPEDO_A_PHOTON_TORPEDO_7a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Rapid Mk. XII Photon Torpedo](../TORPEDO_A_PHOTON_TORPEDO_8a.md) - `TORPEDO_A_PHOTON_TORPEDO_8a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Rapid Polaron Torpedo Launcher](../TORPEDO_A_POLARON_TORPEDO_5a.md) - `TORPEDO_A_POLARON_TORPEDO_5a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Rapid TI-polaron Decay Torpedo](../TORPEDO_A_POLARON_TORPEDO_6a.md) - `TORPEDO_A_POLARON_TORPEDO_6a` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Resonance Torpedo](../TORPEDO_A_RESONANCE_TORPEDO_1.md) - `TORPEDO_A_RESONANCE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Sarium Torpedo](../TORPEDO_A_POLARIZED_TORPEDO_2.md) - `TORPEDO_A_POLARIZED_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Shield Piercing Quantum Torpedo](../TORPEDO_A_QUANTUM_TORPEDO_5b.md) - `TORPEDO_A_QUANTUM_TORPEDO_5b` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Shield Piercing Quantum Torpedo II](../TORPEDO_A_QUANTUM_TORPEDO_6b.md) - `TORPEDO_A_QUANTUM_TORPEDO_6b` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Spatial Charge](../TORPEDO_A_CHARGE_TORPEDO_1.md) - `TORPEDO_A_CHARGE_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Spatial Torpedo](../TORPEDO_A_SPATIAL_TORPEDO_2.md) - `TORPEDO_A_SPATIAL_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Temporal Torpedo](../TORPEDO_A_TEMPORAL_TORPEDO_2.md) - `TORPEDO_A_TEMPORAL_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Temporal Torpedo III](../TORPEDO_A_TEMPORAL_TORPEDO_3.md) - `TORPEDO_A_TEMPORAL_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Temporal Torpedo IV](../TORPEDO_A_TEMPORAL_TORPEDO_4.md) - `TORPEDO_A_TEMPORAL_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Temporal Torpedo V](../TORPEDO_A_TEMPORAL_TORPEDO_5.md) - `TORPEDO_A_TEMPORAL_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Temporal Warhead](../TORPEDO_A_TEMPORAL_TORPEDO_1.md) - `TORPEDO_A_TEMPORAL_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Thermokinetic Warhead](../TORPEDO_A_CHARGE_TORPEDO_2.md) - `TORPEDO_A_CHARGE_TORPEDO_2` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Transphasic Torpedo](../TORPEDO_A_TRANSPHASIC_TORPEDO_1.md) - `TORPEDO_A_TRANSPHASIC_TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Tricobalt Coilgun](../TORPEDO_A_TRICOBALT_TORPEDO_6.md) - `TORPEDO_A_TRICOBALT_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Tricobalt Railgun](../TORPEDO_A_TRICOBALT_TORPEDO_5.md) - `TORPEDO_A_TRICOBALT_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Tricobalt Torpedo](../TORPEDO_A_TRICOBALT_TORPEDO_4.md) - `TORPEDO_A_TRICOBALT_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Tricobalt Warhead](../TORPEDO_A_TRICOBALT_TORPEDO_3.md) - `TORPEDO_A_TRICOBALT_TORPEDO_3` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Trilithium Torpedo](../TORPEDO_A_POLARIZED_TORPEDO_5.md) - `TORPEDO_A_POLARIZED_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Type-4 Photon Torpedo](../TORPEDO_A_PHOTON_TORPEDO_4.md) - `TORPEDO_A_PHOTON_TORPEDO_4` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Type-6 Photon Torpedo](../TORPEDO_A_PHOTON_TORPEDO_5.md) - `TORPEDO_A_PHOTON_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Miniaturised Type-8 Photon Torpedo](../TORPEDO_A_PHOTON_TORPEDO_6.md) - `TORPEDO_A_PHOTON_TORPEDO_6` - Weapon, Torpedo, Tech: 1
+- [Nuclear Missiles](../MISSILE_1.md) - `MISSILE_1` - Weapon, Torpedo, Tech: 1
+- [Quantum Missiles](../MISSILE_4.md) - `MISSILE_4` - Weapon, Torpedo, Tech: 1
+- [Space Torpedoes](../TORPEDO_1.md) - `TORPEDO_1` - Weapon, Torpedo, Tech: 1
+- [Swarmer Missiles](../SWARMER_MISSILE_1.md) - `SWARMER_MISSILE_1` - Weapon, Torpedo, Tech: 1
+- [Torpedo E Tricobalt Torpedo 5](../TORPEDO_E_TRICOBALT_TORPEDO_5.md) - `TORPEDO_E_TRICOBALT_TORPEDO_5` - Weapon, Torpedo, Tech: 1
+- [Very Heavy Advanced Long-Range Photon Torpedo](../TORPEDO_E_PHOTON_TORPEDO_deep.md) - `TORPEDO_E_PHOTON_TORPEDO_deep` - Weapon, Torpedo, Tech: 1

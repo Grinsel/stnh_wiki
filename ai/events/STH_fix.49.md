@@ -1,0 +1,32 @@
+# STH_fix.49
+
+- **Type:** Event
+- **ID:** `STH_fix.49`
+- **Listed in:** [Events > STH_fix](groups/sth-fix.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.49](https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.49)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_fix` (faction: generic, category: misc, 241 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_fixes.txt`
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Set country flag *"alrijil_civilisation"*
+- Set Pre Ftl Age: Early Space Age
+- Set country flag *"early_space_age"*
+
+## Flags set by this event
+
+`alrijil_civilisation`, `early_space_age`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

@@ -1,0 +1,25 @@
+# Virtuality Traditions
+
+- **Type:** Tradition
+- **ID:** `tr_virtuality_adopt`
+- **Listed in:** [Traditions > Virtuality Traditions](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_virtuality_adopt](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_virtuality_adopt)
+
+## Properties
+
+- **Tree:** Virtuality Traditions (`virtuality`)
+- **Role:** Adoption bonus (`adopt`)
+- **Position:** adoption bonus
+- **File:** `STH_4_4_compat_traditions.txt`
+- **Icon:** `tradition_icon_virtuality`
+
+## Tradition tree: Virtuality Traditions
+
+The whole tree:
+
+- Adoption bonus: [Virtuality Traditions](tr_virtuality_adopt.md) (`tr_virtuality_adopt`)
+- Completion bonus: [Virtuality Traditions Finished](tr_virtuality_finish.md) (`tr_virtuality_finish`)
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

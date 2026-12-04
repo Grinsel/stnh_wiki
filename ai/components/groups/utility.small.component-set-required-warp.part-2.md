@@ -1,0 +1,356 @@
+# Ship components > Utility > Small > Component set required_warp (part 2 of 3)
+
+348 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Utility > Small > Component set required_warp](utility.small.component-set-required-warp.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Type-2 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_B.md) - `REQUIRED_WARP_3_B` - Utility, Small, Tech: 1
+- [Type-2 Hyper-Injection Combat Warp Engine](../REQUIRED_WARP_COMBAT_8_B.md) - `REQUIRED_WARP_COMBAT_8_B` - Utility, Small, Tech: 1
+- [Type-2 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_B.md) - `REQUIRED_WARP_RING_4_B` - Utility, Small, Tech: 1
+- [Type-2 Internal Reactor](../REQUIRED_WARP_NULL_B.md) - `REQUIRED_WARP_NULL_B` - Utility, Small
+- [Type-2 Isodynamic Warp Engine](../REQUIRED_WARP_EXPLORATION_8_B.md) - `REQUIRED_WARP_EXPLORATION_8_B` - Utility, Small, Tech: 1
+- [Type-2 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_B.md) - `REQUIRED_WARP_EXPLORATION_4_B` - Utility, Small, Tech: 1
+- [Type-2 Multi-Ring Mk. VII Coleopteric Warp Engine](../REQUIRED_WARP_RING_7_B.md) - `REQUIRED_WARP_RING_7_B` - Utility, Small, Tech: 1
+- [Type-2 Multi-Ring Mk. VIII Coleopteric Warp Engine](../REQUIRED_WARP_RING_8_B.md) - `REQUIRED_WARP_RING_8_B` - Utility, Small, Tech: 1
+- [Type-2 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_B.md) - `REQUIRED_WARP_COMBAT_5_B` - Utility, Small, Tech: 1
+- [Type-2 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_B.md) - `REQUIRED_WARP_RING_3_B` - Utility, Small, Tech: 1
+- [Type-2 Temporal Core Jump Drive](../REQUIRED_WARP_KRENIM_9_B.md) - `REQUIRED_WARP_KRENIM_9_B` - Utility, Small, Tech: 1
+- [Type-2 Theta-Class Combat Warp Engine](../REQUIRED_WARP_COMBAT_6_B.md) - `REQUIRED_WARP_COMBAT_6_B` - Utility, Small, Tech: 1
+- [Type-2 Transwarp Conduit](../REQUIRED_WARP_BORG_1_B.md) - `REQUIRED_WARP_BORG_1_B` - Utility, Small, Tech: 1
+- [Type-2 Tricyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_7_B.md) - `REQUIRED_WARP_EXPLORATION_7_B` - Utility, Small, Tech: 1
+- [Type-2 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_B.md) - `REQUIRED_WARP_RING_5_B` - Utility, Small, Tech: 1
+- [Type-2 Xindi Subspace Vortex Drive](../REQUIRED_WARP_XINDI_1_B.md) - `REQUIRED_WARP_XINDI_1_B` - Utility, Small, Tech: 1
+- [Type-2 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_B.md) - `REQUIRED_WARP_2_B` - Utility, Small, Tech: 1
+- [Type-20 Advanced Mk. II Coleopteric Warp Engine](../REQUIRED_WARP_RING_2_O.md) - `REQUIRED_WARP_RING_2_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Lower-Space Singularity Core IX](../REQUIRED_WARP_SINGULARITY_9_O.md) - `REQUIRED_WARP_SINGULARITY_9_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Lower-Space Singularity Core VIII](../REQUIRED_WARP_SINGULARITY_8_O.md) - `REQUIRED_WARP_SINGULARITY_8_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Macro-Singularity Core III](../REQUIRED_WARP_SINGULARITY_3_O.md) - `REQUIRED_WARP_SINGULARITY_3_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Micro-Singularity Core II](../REQUIRED_WARP_SINGULARITY_2_O.md) - `REQUIRED_WARP_SINGULARITY_2_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Quantum Singularity Core V](../REQUIRED_WARP_SINGULARITY_5_O.md) - `REQUIRED_WARP_SINGULARITY_5_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Quantum Singularity Core VI](../REQUIRED_WARP_SINGULARITY_6_O.md) - `REQUIRED_WARP_SINGULARITY_6_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Quantum Singularity Core VII](../REQUIRED_WARP_SINGULARITY_7_O.md) - `REQUIRED_WARP_SINGULARITY_7_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Singularity Core](../REQUIRED_WARP_SINGULARITY_1_O.md) - `REQUIRED_WARP_SINGULARITY_1_O` - Utility, Small, Tech: 1
+- [Type-20 Artificial Thoron-Enriched Singularity Core IV](../REQUIRED_WARP_SINGULARITY_4_O.md) - `REQUIRED_WARP_SINGULARITY_4_O` - Utility, Small, Tech: 1
+- [Type-20 Basic Warp Engine](../REQUIRED_WARP_1_O.md) - `REQUIRED_WARP_1_O` - Utility, Small, Tech: 1
+- [Type-20 Battle-Ready Combat Warp Engine](../REQUIRED_WARP_COMBAT_4_O.md) - `REQUIRED_WARP_COMBAT_4_O` - Utility, Small, Tech: 1
+- [Type-20 Bi-Polar Combat Warp Engine](../REQUIRED_WARP_COMBAT_7_O.md) - `REQUIRED_WARP_COMBAT_7_O` - Utility, Small, Tech: 1
+- [Type-20 Bio Warp Drive](../REQUIRED_WARP_BIO_1_O.md) - `REQUIRED_WARP_BIO_1_O` - Utility, Small, Tech: 1
+- [Type-20 Coaxial Combat Warp Engine](../REQUIRED_WARP_COMBAT_9_O.md) - `REQUIRED_WARP_COMBAT_9_O` - Utility, Small, Tech: 1
+- [Type-20 Coaxial Warp Engine](../REQUIRED_WARP_EXPLORATION_9_O.md) - `REQUIRED_WARP_EXPLORATION_9_O` - Utility, Small, Tech: 1
+- [Type-20 Coleopteric Warp Engine](../REQUIRED_WARP_RING_1_O.md) - `REQUIRED_WARP_RING_1_O` - Utility, Small, Tech: 1
+- [Type-20 Cyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_5_O.md) - `REQUIRED_WARP_EXPLORATION_5_O` - Utility, Small, Tech: 1
+- [Type-20 Dicyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_6_O.md) - `REQUIRED_WARP_EXPLORATION_6_O` - Utility, Small, Tech: 1
+- [Type-20 Dynamic Arc Mk. VI Coleopteric Warp Engine](../REQUIRED_WARP_RING_6_O.md) - `REQUIRED_WARP_RING_6_O` - Utility, Small, Tech: 1
+- [Type-20 Experimental Fluidic Space Shunt](../REQUIRED_WARP_BIO_9_O.md) - `REQUIRED_WARP_BIO_9_O` - Utility, Small, Tech: 1
+- [Type-20 Extra Rapid Fluidic Space Shunt](../REQUIRED_WARP_BIO_7_O.md) - `REQUIRED_WARP_BIO_7_O` - Utility, Small, Tech: 1
+- [Type-20 Extradimensional Drive](../REQUIRED_WARP_BIO_4_O.md) - `REQUIRED_WARP_BIO_4_O` - Utility, Small, Tech: 1
+- [Type-20 Fluidic Space Shunt](../REQUIRED_WARP_BIO_5_O.md) - `REQUIRED_WARP_BIO_5_O` - Utility, Small, Tech: 1
+- [Type-20 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_O.md) - `REQUIRED_WARP_3_O` - Utility, Small, Tech: 1
+- [Type-20 Hyper-Injection Combat Warp Engine](../REQUIRED_WARP_COMBAT_8_O.md) - `REQUIRED_WARP_COMBAT_8_O` - Utility, Small, Tech: 1
+- [Type-20 Interdimensional Drive](../REQUIRED_WARP_BIO_2_O.md) - `REQUIRED_WARP_BIO_2_O` - Utility, Small, Tech: 1
+- [Type-20 Interlinked Transwarp Conduit](../REQUIRED_WARP_BORG_8_O.md) - `REQUIRED_WARP_BORG_8_O` - Utility, Small, Tech: 1
+- [Type-20 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_O.md) - `REQUIRED_WARP_RING_4_O` - Utility, Small, Tech: 1
+- [Type-20 Internal Reactor](../REQUIRED_WARP_NULL_O.md) - `REQUIRED_WARP_NULL_O` - Utility, Small
+- [Type-20 Isodynamic Warp Engine](../REQUIRED_WARP_EXPLORATION_8_O.md) - `REQUIRED_WARP_EXPLORATION_8_O` - Utility, Small, Tech: 1
+- [Type-20 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_O.md) - `REQUIRED_WARP_EXPLORATION_4_O` - Utility, Small, Tech: 1
+- [Type-20 Multi-Adaptive Transwarp Hub](../REQUIRED_WARP_BORG_9_O.md) - `REQUIRED_WARP_BORG_9_O` - Utility, Small, Tech: 1
+- [Type-20 Multi-Ring Mk. VII Coleopteric Warp Engine](../REQUIRED_WARP_RING_7_O.md) - `REQUIRED_WARP_RING_7_O` - Utility, Small, Tech: 1
+- [Type-20 Multi-Ring Mk. VIII Coleopteric Warp Engine](../REQUIRED_WARP_RING_8_O.md) - `REQUIRED_WARP_RING_8_O` - Utility, Small, Tech: 1
+- [Type-20 Oscillating Fluidic Space Shunt](../REQUIRED_WARP_BIO_8_O.md) - `REQUIRED_WARP_BIO_8_O` - Utility, Small, Tech: 1
+- [Type-20 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_O.md) - `REQUIRED_WARP_COMBAT_5_O` - Utility, Small, Tech: 1
+- [Type-20 Rapid Fluidic Space Shunt](../REQUIRED_WARP_BIO_6_O.md) - `REQUIRED_WARP_BIO_6_O` - Utility, Small, Tech: 1
+- [Type-20 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_O.md) - `REQUIRED_WARP_RING_3_O` - Utility, Small, Tech: 1
+- [Type-20 Temporal Core Jump Drive](../REQUIRED_WARP_KRENIM_9_O.md) - `REQUIRED_WARP_KRENIM_9_O` - Utility, Small, Tech: 1
+- [Type-20 Theta-Class Combat Warp Engine](../REQUIRED_WARP_COMBAT_6_O.md) - `REQUIRED_WARP_COMBAT_6_O` - Utility, Small, Tech: 1
+- [Type-20 Transdimensional Drive](../REQUIRED_WARP_BIO_3_O.md) - `REQUIRED_WARP_BIO_3_O` - Utility, Small, Tech: 1
+- [Type-20 Transwarp Conduit](../REQUIRED_WARP_BORG_1_O.md) - `REQUIRED_WARP_BORG_1_O` - Utility, Small, Tech: 1
+- [Type-20 Transwarp Conduit II](../REQUIRED_WARP_BORG_2_O.md) - `REQUIRED_WARP_BORG_2_O` - Utility, Small, Tech: 1
+- [Type-20 Transwarp Conduit III](../REQUIRED_WARP_BORG_3_O.md) - `REQUIRED_WARP_BORG_3_O` - Utility, Small, Tech: 1
+- [Type-20 Transwarp Conduit IV](../REQUIRED_WARP_BORG_4_O.md) - `REQUIRED_WARP_BORG_4_O` - Utility, Small, Tech: 1
+- [Type-20 Transwarp Conduit V](../REQUIRED_WARP_BORG_5_O.md) - `REQUIRED_WARP_BORG_5_O` - Utility, Small, Tech: 1
+- [Type-20 Transwarp Conduit VI](../REQUIRED_WARP_BORG_6_O.md) - `REQUIRED_WARP_BORG_6_O` - Utility, Small, Tech: 1
+- [Type-20 Transwarp Conduit VII](../REQUIRED_WARP_BORG_7_O.md) - `REQUIRED_WARP_BORG_7_O` - Utility, Small, Tech: 1
+- [Type-20 Tricyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_7_O.md) - `REQUIRED_WARP_EXPLORATION_7_O` - Utility, Small, Tech: 1
+- [Type-20 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_O.md) - `REQUIRED_WARP_RING_5_O` - Utility, Small, Tech: 1
+- [Type-20 Xindi Subspace Vortex Drive](../REQUIRED_WARP_XINDI_1_O.md) - `REQUIRED_WARP_XINDI_1_O` - Utility, Small, Tech: 1
+- [Type-20 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_O.md) - `REQUIRED_WARP_2_O` - Utility, Small, Tech: 1
+- [Type-3 Advanced Mk. II Coleopteric Warp Engine](../REQUIRED_WARP_RING_2_C.md) - `REQUIRED_WARP_RING_2_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Lower-Space Singularity Core IX](../REQUIRED_WARP_SINGULARITY_9_C.md) - `REQUIRED_WARP_SINGULARITY_9_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Lower-Space Singularity Core VIII](../REQUIRED_WARP_SINGULARITY_8_C.md) - `REQUIRED_WARP_SINGULARITY_8_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Macro-Singularity Core III](../REQUIRED_WARP_SINGULARITY_3_C.md) - `REQUIRED_WARP_SINGULARITY_3_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Micro-Singularity Core II](../REQUIRED_WARP_SINGULARITY_2_C.md) - `REQUIRED_WARP_SINGULARITY_2_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Quantum Singularity Core V](../REQUIRED_WARP_SINGULARITY_5_C.md) - `REQUIRED_WARP_SINGULARITY_5_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Quantum Singularity Core VI](../REQUIRED_WARP_SINGULARITY_6_C.md) - `REQUIRED_WARP_SINGULARITY_6_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Quantum Singularity Core VII](../REQUIRED_WARP_SINGULARITY_7_C.md) - `REQUIRED_WARP_SINGULARITY_7_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Singularity Core](../REQUIRED_WARP_SINGULARITY_1_C.md) - `REQUIRED_WARP_SINGULARITY_1_C` - Utility, Small, Tech: 1
+- [Type-3 Artificial Thoron-Enriched Singularity Core IV](../REQUIRED_WARP_SINGULARITY_4_C.md) - `REQUIRED_WARP_SINGULARITY_4_C` - Utility, Small, Tech: 1
+- [Type-3 Basic Warp Engine](../REQUIRED_WARP_1_C.md) - `REQUIRED_WARP_1_C` - Utility, Small
+- [Type-3 Battle-Ready Combat Warp Engine](../REQUIRED_WARP_COMBAT_4_C.md) - `REQUIRED_WARP_COMBAT_4_C` - Utility, Small, Tech: 1
+- [Type-3 Bi-Polar Combat Warp Engine](../REQUIRED_WARP_COMBAT_7_C.md) - `REQUIRED_WARP_COMBAT_7_C` - Utility, Small, Tech: 1
+- [Type-3 Bio Warp Drive](../REQUIRED_WARP_BIO_1_C.md) - `REQUIRED_WARP_BIO_1_C` - Utility, Small, Tech: 1
+- [Type-3 Coaxial Combat Warp Engine](../REQUIRED_WARP_COMBAT_9_C.md) - `REQUIRED_WARP_COMBAT_9_C` - Utility, Small, Tech: 1
+- [Type-3 Coaxial Warp Engine](../REQUIRED_WARP_EXPLORATION_9_C.md) - `REQUIRED_WARP_EXPLORATION_9_C` - Utility, Small, Tech: 1
+- [Type-3 Coleopteric Warp Engine](../REQUIRED_WARP_RING_1_C.md) - `REQUIRED_WARP_RING_1_C` - Utility, Small, Tech: 1
+- [Type-3 Cyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_5_C.md) - `REQUIRED_WARP_EXPLORATION_5_C` - Utility, Small, Tech: 1
+- [Type-3 Dicyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_6_C.md) - `REQUIRED_WARP_EXPLORATION_6_C` - Utility, Small, Tech: 1
+- [Type-3 Dynamic Arc Mk. VI Coleopteric Warp Engine](../REQUIRED_WARP_RING_6_C.md) - `REQUIRED_WARP_RING_6_C` - Utility, Small, Tech: 1
+- [Type-3 Experimental Fluidic Space Shunt](../REQUIRED_WARP_BIO_9_C.md) - `REQUIRED_WARP_BIO_9_C` - Utility, Small, Tech: 1
+- [Type-3 Extra Rapid Fluidic Space Shunt](../REQUIRED_WARP_BIO_7_C.md) - `REQUIRED_WARP_BIO_7_C` - Utility, Small, Tech: 1
+- [Type-3 Extradimensional Drive](../REQUIRED_WARP_BIO_4_C.md) - `REQUIRED_WARP_BIO_4_C` - Utility, Small, Tech: 1
+- [Type-3 Fluidic Space Shunt](../REQUIRED_WARP_BIO_5_C.md) - `REQUIRED_WARP_BIO_5_C` - Utility, Small, Tech: 1
+- [Type-3 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_C.md) - `REQUIRED_WARP_3_C` - Utility, Small, Tech: 1
+- [Type-3 Hyper-Injection Combat Warp Engine](../REQUIRED_WARP_COMBAT_8_C.md) - `REQUIRED_WARP_COMBAT_8_C` - Utility, Small, Tech: 1
+- [Type-3 Interdimensional Drive](../REQUIRED_WARP_BIO_2_C.md) - `REQUIRED_WARP_BIO_2_C` - Utility, Small, Tech: 1
+- [Type-3 Interlinked Transwarp Conduit](../REQUIRED_WARP_BORG_8_C.md) - `REQUIRED_WARP_BORG_8_C` - Utility, Small, Tech: 1
+- [Type-3 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_C.md) - `REQUIRED_WARP_RING_4_C` - Utility, Small, Tech: 1
+- [Type-3 Internal Reactor](../REQUIRED_WARP_NULL_C.md) - `REQUIRED_WARP_NULL_C` - Utility, Small
+- [Type-3 Isodynamic Warp Engine](../REQUIRED_WARP_EXPLORATION_8_C.md) - `REQUIRED_WARP_EXPLORATION_8_C` - Utility, Small, Tech: 1
+- [Type-3 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_C.md) - `REQUIRED_WARP_EXPLORATION_4_C` - Utility, Small, Tech: 1
+- [Type-3 Multi-Adaptive Transwarp Hub](../REQUIRED_WARP_BORG_9_C.md) - `REQUIRED_WARP_BORG_9_C` - Utility, Small, Tech: 1
+- [Type-3 Multi-Ring Mk. VII Coleopteric Warp Engine](../REQUIRED_WARP_RING_7_C.md) - `REQUIRED_WARP_RING_7_C` - Utility, Small, Tech: 1
+- [Type-3 Multi-Ring Mk. VIII Coleopteric Warp Engine](../REQUIRED_WARP_RING_8_C.md) - `REQUIRED_WARP_RING_8_C` - Utility, Small, Tech: 1
+- [Type-3 Oscillating Fluidic Space Shunt](../REQUIRED_WARP_BIO_8_C.md) - `REQUIRED_WARP_BIO_8_C` - Utility, Small, Tech: 1
+- [Type-3 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_C.md) - `REQUIRED_WARP_COMBAT_5_C` - Utility, Small, Tech: 1
+- [Type-3 Protostar Drive](../REQUIRED_WARP_Z_PROTOSTAR_1_C.md) - `REQUIRED_WARP_Z_PROTOSTAR_1_C` - Utility, Small, Tech: 1
+- [Type-3 Quantum Slipstream Drive](../REQUIRED_WARP_Z_SLIPSTREAM_1_C.md) - `REQUIRED_WARP_Z_SLIPSTREAM_1_C` - Utility, Small, Tech: 1
+- [Type-3 Rapid Fluidic Space Shunt](../REQUIRED_WARP_BIO_6_C.md) - `REQUIRED_WARP_BIO_6_C` - Utility, Small, Tech: 1
+- [Type-3 Spore Drive](../REQUIRED_WARP_Z_SPORE_1_C.md) - `REQUIRED_WARP_Z_SPORE_1_C` - Utility, Small, Tech: 1
+- [Type-3 Super-Mycelial Reactor](../REQUIRED_WARP_Z_MYLECIAL_1_C.md) - `REQUIRED_WARP_Z_MYLECIAL_1_C` - Utility, Small, Tech: 1
+- [Type-3 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_C.md) - `REQUIRED_WARP_RING_3_C` - Utility, Small, Tech: 1
+- [Type-3 Temporal Core Jump Drive](../REQUIRED_WARP_KRENIM_9_C.md) - `REQUIRED_WARP_KRENIM_9_C` - Utility, Small, Tech: 1
+- [Type-3 Theta-Class Combat Warp Engine](../REQUIRED_WARP_COMBAT_6_C.md) - `REQUIRED_WARP_COMBAT_6_C` - Utility, Small, Tech: 1
+- [Type-3 Transdimensional Drive](../REQUIRED_WARP_BIO_3_C.md) - `REQUIRED_WARP_BIO_3_C` - Utility, Small, Tech: 1
+- [Type-3 Transwarp Conduit](../REQUIRED_WARP_BORG_1_C.md) - `REQUIRED_WARP_BORG_1_C` - Utility, Small, Tech: 1
+- [Type-3 Transwarp Conduit II](../REQUIRED_WARP_BORG_2_C.md) - `REQUIRED_WARP_BORG_2_C` - Utility, Small, Tech: 1
+- [Type-3 Transwarp Conduit III](../REQUIRED_WARP_BORG_3_C.md) - `REQUIRED_WARP_BORG_3_C` - Utility, Small, Tech: 1
+- [Type-3 Transwarp Conduit IV](../REQUIRED_WARP_BORG_4_C.md) - `REQUIRED_WARP_BORG_4_C` - Utility, Small, Tech: 1
+- [Type-3 Transwarp Conduit V](../REQUIRED_WARP_BORG_5_C.md) - `REQUIRED_WARP_BORG_5_C` - Utility, Small, Tech: 1
+- [Type-3 Transwarp Conduit VI](../REQUIRED_WARP_BORG_6_C.md) - `REQUIRED_WARP_BORG_6_C` - Utility, Small, Tech: 1
+- [Type-3 Transwarp Conduit VII](../REQUIRED_WARP_BORG_7_C.md) - `REQUIRED_WARP_BORG_7_C` - Utility, Small, Tech: 1
+- [Type-3 Transwarp Drive](../REQUIRED_WARP_Z_TRANSWARP_1_C.md) - `REQUIRED_WARP_Z_TRANSWARP_1_C` - Utility, Small, Tech: 1
+- [Type-3 Tricyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_7_C.md) - `REQUIRED_WARP_EXPLORATION_7_C` - Utility, Small, Tech: 1
+- [Type-3 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_C.md) - `REQUIRED_WARP_RING_5_C` - Utility, Small, Tech: 1
+- [Type-3 Xindi Subspace Vortex Drive](../REQUIRED_WARP_XINDI_1_C.md) - `REQUIRED_WARP_XINDI_1_C` - Utility, Small, Tech: 1
+- [Type-3 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_C.md) - `REQUIRED_WARP_2_C` - Utility, Small, Tech: 1
+- [Type-4 Advanced Mk. II Coleopteric Warp Engine](../REQUIRED_WARP_RING_2_D.md) - `REQUIRED_WARP_RING_2_D` - Utility, Small, Tech: 1
+- [Type-4 Artificial Macro-Singularity Core III](../REQUIRED_WARP_SINGULARITY_3_D.md) - `REQUIRED_WARP_SINGULARITY_3_D` - Utility, Small, Tech: 1
+- [Type-4 Artificial Micro-Singularity Core II](../REQUIRED_WARP_SINGULARITY_2_D.md) - `REQUIRED_WARP_SINGULARITY_2_D` - Utility, Small, Tech: 1
+- [Type-4 Artificial Quantum Singularity Core V](../REQUIRED_WARP_SINGULARITY_5_D.md) - `REQUIRED_WARP_SINGULARITY_5_D` - Utility, Small, Tech: 1
+- [Type-4 Artificial Singularity Core](../REQUIRED_WARP_SINGULARITY_1_D.md) - `REQUIRED_WARP_SINGULARITY_1_D` - Utility, Small, Tech: 1
+- [Type-4 Artificial Thoron-Enriched Singularity Core IV](../REQUIRED_WARP_SINGULARITY_4_D.md) - `REQUIRED_WARP_SINGULARITY_4_D` - Utility, Small, Tech: 1
+- [Type-4 Basic Warp Engine](../REQUIRED_WARP_1_D.md) - `REQUIRED_WARP_1_D` - Utility, Small, Tech: 1
+- [Type-4 Battle-Ready Combat Warp Engine](../REQUIRED_WARP_COMBAT_4_D.md) - `REQUIRED_WARP_COMBAT_4_D` - Utility, Small, Tech: 1
+- [Type-4 Bio Warp Drive](../REQUIRED_WARP_BIO_1_D.md) - `REQUIRED_WARP_BIO_1_D` - Utility, Small, Tech: 1
+- [Type-4 Coleopteric Warp Engine](../REQUIRED_WARP_RING_1_D.md) - `REQUIRED_WARP_RING_1_D` - Utility, Small, Tech: 1
+- [Type-4 Cyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_5_D.md) - `REQUIRED_WARP_EXPLORATION_5_D` - Utility, Small, Tech: 1
+- [Type-4 Experimental Fluidic Space Shunt](../REQUIRED_WARP_BIO_9_D.md) - `REQUIRED_WARP_BIO_9_D` - Utility, Small, Tech: 1
+- [Type-4 Extra Rapid Fluidic Space Shunt](../REQUIRED_WARP_BIO_7_D.md) - `REQUIRED_WARP_BIO_7_D` - Utility, Small, Tech: 1
+- [Type-4 Extradimensional Drive](../REQUIRED_WARP_BIO_4_D.md) - `REQUIRED_WARP_BIO_4_D` - Utility, Small, Tech: 1
+- [Type-4 Fluidic Space Shunt](../REQUIRED_WARP_BIO_5_D.md) - `REQUIRED_WARP_BIO_5_D` - Utility, Small, Tech: 1
+- [Type-4 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_D.md) - `REQUIRED_WARP_3_D` - Utility, Small, Tech: 1
+- [Type-4 Interdimensional Drive](../REQUIRED_WARP_BIO_2_D.md) - `REQUIRED_WARP_BIO_2_D` - Utility, Small, Tech: 1
+- [Type-4 Interlinked Transwarp Conduit](../REQUIRED_WARP_BORG_8_D.md) - `REQUIRED_WARP_BORG_8_D` - Utility, Small, Tech: 1
+- [Type-4 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_D.md) - `REQUIRED_WARP_RING_4_D` - Utility, Small, Tech: 1
+- [Type-4 Internal Reactor](../REQUIRED_WARP_NULL_D.md) - `REQUIRED_WARP_NULL_D` - Utility, Small
+- [Type-4 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_D.md) - `REQUIRED_WARP_EXPLORATION_4_D` - Utility, Small, Tech: 1
+- [Type-4 Multi-Adaptive Transwarp Hub](../REQUIRED_WARP_BORG_9_D.md) - `REQUIRED_WARP_BORG_9_D` - Utility, Small, Tech: 1
+- [Type-4 Oscillating Fluidic Space Shunt](../REQUIRED_WARP_BIO_8_D.md) - `REQUIRED_WARP_BIO_8_D` - Utility, Small, Tech: 1
+- [Type-4 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_D.md) - `REQUIRED_WARP_COMBAT_5_D` - Utility, Small, Tech: 1
+- [Type-4 Rapid Fluidic Space Shunt](../REQUIRED_WARP_BIO_6_D.md) - `REQUIRED_WARP_BIO_6_D` - Utility, Small, Tech: 1
+- [Type-4 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_D.md) - `REQUIRED_WARP_RING_3_D` - Utility, Small, Tech: 1
+- [Type-4 Transdimensional Drive](../REQUIRED_WARP_BIO_3_D.md) - `REQUIRED_WARP_BIO_3_D` - Utility, Small, Tech: 1
+- [Type-4 Transwarp Conduit](../REQUIRED_WARP_BORG_1_D.md) - `REQUIRED_WARP_BORG_1_D` - Utility, Small, Tech: 1
+- [Type-4 Transwarp Conduit II](../REQUIRED_WARP_BORG_2_D.md) - `REQUIRED_WARP_BORG_2_D` - Utility, Small, Tech: 1
+- [Type-4 Transwarp Conduit III](../REQUIRED_WARP_BORG_3_D.md) - `REQUIRED_WARP_BORG_3_D` - Utility, Small, Tech: 1
+- [Type-4 Transwarp Conduit IV](../REQUIRED_WARP_BORG_4_D.md) - `REQUIRED_WARP_BORG_4_D` - Utility, Small, Tech: 1
+- [Type-4 Transwarp Conduit V](../REQUIRED_WARP_BORG_5_D.md) - `REQUIRED_WARP_BORG_5_D` - Utility, Small, Tech: 1
+- [Type-4 Transwarp Conduit VI](../REQUIRED_WARP_BORG_6_D.md) - `REQUIRED_WARP_BORG_6_D` - Utility, Small, Tech: 1
+- [Type-4 Transwarp Conduit VII](../REQUIRED_WARP_BORG_7_D.md) - `REQUIRED_WARP_BORG_7_D` - Utility, Small, Tech: 1
+- [Type-4 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_D.md) - `REQUIRED_WARP_RING_5_D` - Utility, Small, Tech: 1
+- [Type-4 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_D.md) - `REQUIRED_WARP_2_D` - Utility, Small, Tech: 1
+- [Type-5 Advanced Mk. II Coleopteric Warp Engine](../REQUIRED_WARP_RING_2_E.md) - `REQUIRED_WARP_RING_2_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Lower-Space Singularity Core IX](../REQUIRED_WARP_SINGULARITY_9_E.md) - `REQUIRED_WARP_SINGULARITY_9_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Lower-Space Singularity Core VIII](../REQUIRED_WARP_SINGULARITY_8_E.md) - `REQUIRED_WARP_SINGULARITY_8_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Macro-Singularity Core III](../REQUIRED_WARP_SINGULARITY_3_E.md) - `REQUIRED_WARP_SINGULARITY_3_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Micro-Singularity Core II](../REQUIRED_WARP_SINGULARITY_2_E.md) - `REQUIRED_WARP_SINGULARITY_2_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Quantum Singularity Core V](../REQUIRED_WARP_SINGULARITY_5_E.md) - `REQUIRED_WARP_SINGULARITY_5_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Quantum Singularity Core VI](../REQUIRED_WARP_SINGULARITY_6_E.md) - `REQUIRED_WARP_SINGULARITY_6_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Quantum Singularity Core VII](../REQUIRED_WARP_SINGULARITY_7_E.md) - `REQUIRED_WARP_SINGULARITY_7_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Singularity Core](../REQUIRED_WARP_SINGULARITY_1_E.md) - `REQUIRED_WARP_SINGULARITY_1_E` - Utility, Small, Tech: 1
+- [Type-5 Artificial Thoron-Enriched Singularity Core IV](../REQUIRED_WARP_SINGULARITY_4_E.md) - `REQUIRED_WARP_SINGULARITY_4_E` - Utility, Small, Tech: 1
+- [Type-5 Basic Warp Engine](../REQUIRED_WARP_1_E.md) - `REQUIRED_WARP_1_E` - Utility, Small, Tech: 1
+- [Type-5 Battle-Ready Combat Warp Engine](../REQUIRED_WARP_COMBAT_4_E.md) - `REQUIRED_WARP_COMBAT_4_E` - Utility, Small, Tech: 1
+- [Type-5 Bi-Polar Combat Warp Engine](../REQUIRED_WARP_COMBAT_7_E.md) - `REQUIRED_WARP_COMBAT_7_E` - Utility, Small, Tech: 1
+- [Type-5 Bio Warp Drive](../REQUIRED_WARP_BIO_1_E.md) - `REQUIRED_WARP_BIO_1_E` - Utility, Small, Tech: 1
+- [Type-5 Coaxial Combat Warp Engine](../REQUIRED_WARP_COMBAT_9_E.md) - `REQUIRED_WARP_COMBAT_9_E` - Utility, Small, Tech: 1
+- [Type-5 Coaxial Warp Engine](../REQUIRED_WARP_EXPLORATION_9_E.md) - `REQUIRED_WARP_EXPLORATION_9_E` - Utility, Small, Tech: 1
+- [Type-5 Coleopteric Warp Engine](../REQUIRED_WARP_RING_1_E.md) - `REQUIRED_WARP_RING_1_E` - Utility, Small, Tech: 1
+- [Type-5 Cyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_5_E.md) - `REQUIRED_WARP_EXPLORATION_5_E` - Utility, Small, Tech: 1
+- [Type-5 Dicyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_6_E.md) - `REQUIRED_WARP_EXPLORATION_6_E` - Utility, Small, Tech: 1
+- [Type-5 Dynamic Arc Mk. VI Coleopteric Warp Engine](../REQUIRED_WARP_RING_6_E.md) - `REQUIRED_WARP_RING_6_E` - Utility, Small, Tech: 1
+- [Type-5 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_E.md) - `REQUIRED_WARP_3_E` - Utility, Small, Tech: 1
+- [Type-5 Hyper-Injection Combat Warp Engine](../REQUIRED_WARP_COMBAT_8_E.md) - `REQUIRED_WARP_COMBAT_8_E` - Utility, Small, Tech: 1
+- [Type-5 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_E.md) - `REQUIRED_WARP_RING_4_E` - Utility, Small, Tech: 1
+- [Type-5 Internal Reactor](../REQUIRED_WARP_NULL_E.md) - `REQUIRED_WARP_NULL_E` - Utility, Small
+- [Type-5 Isodynamic Warp Engine](../REQUIRED_WARP_EXPLORATION_8_E.md) - `REQUIRED_WARP_EXPLORATION_8_E` - Utility, Small, Tech: 1
+- [Type-5 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_E.md) - `REQUIRED_WARP_EXPLORATION_4_E` - Utility, Small, Tech: 1
+- [Type-5 Multi-Ring Mk. VII Coleopteric Warp Engine](../REQUIRED_WARP_RING_7_E.md) - `REQUIRED_WARP_RING_7_E` - Utility, Small, Tech: 1
+- [Type-5 Multi-Ring Mk. VIII Coleopteric Warp Engine](../REQUIRED_WARP_RING_8_E.md) - `REQUIRED_WARP_RING_8_E` - Utility, Small, Tech: 1
+- [Type-5 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_E.md) - `REQUIRED_WARP_COMBAT_5_E` - Utility, Small, Tech: 1
+- [Type-5 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_E.md) - `REQUIRED_WARP_RING_3_E` - Utility, Small, Tech: 1
+- [Type-5 Temporal Core Jump Drive](../REQUIRED_WARP_KRENIM_9_E.md) - `REQUIRED_WARP_KRENIM_9_E` - Utility, Small, Tech: 1
+- [Type-5 Theta-Class Combat Warp Engine](../REQUIRED_WARP_COMBAT_6_E.md) - `REQUIRED_WARP_COMBAT_6_E` - Utility, Small, Tech: 1
+- [Type-5 Transwarp Conduit](../REQUIRED_WARP_BORG_1_E.md) - `REQUIRED_WARP_BORG_1_E` - Utility, Small, Tech: 1
+- [Type-5 Tricyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_7_E.md) - `REQUIRED_WARP_EXPLORATION_7_E` - Utility, Small, Tech: 1
+- [Type-5 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_E.md) - `REQUIRED_WARP_RING_5_E` - Utility, Small, Tech: 1
+- [Type-5 Xindi Subspace Vortex Drive](../REQUIRED_WARP_XINDI_1_E.md) - `REQUIRED_WARP_XINDI_1_E` - Utility, Small, Tech: 1
+- [Type-5 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_E.md) - `REQUIRED_WARP_2_E` - Utility, Small, Tech: 1
+- [Type-6 Advanced Mk. II Coleopteric Warp Engine](../REQUIRED_WARP_RING_2_F.md) - `REQUIRED_WARP_RING_2_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Lower-Space Singularity Core VIII](../REQUIRED_WARP_SINGULARITY_8_F.md) - `REQUIRED_WARP_SINGULARITY_8_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Macro-Singularity Core III](../REQUIRED_WARP_SINGULARITY_3_F.md) - `REQUIRED_WARP_SINGULARITY_3_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Micro-Singularity Core II](../REQUIRED_WARP_SINGULARITY_2_F.md) - `REQUIRED_WARP_SINGULARITY_2_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Quantum Singularity Core V](../REQUIRED_WARP_SINGULARITY_5_F.md) - `REQUIRED_WARP_SINGULARITY_5_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Quantum Singularity Core VI](../REQUIRED_WARP_SINGULARITY_6_F.md) - `REQUIRED_WARP_SINGULARITY_6_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Quantum Singularity Core VII](../REQUIRED_WARP_SINGULARITY_7_F.md) - `REQUIRED_WARP_SINGULARITY_7_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Singularity Core](../REQUIRED_WARP_SINGULARITY_1_F.md) - `REQUIRED_WARP_SINGULARITY_1_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Thoron-Enriched Singularity Core IV](../REQUIRED_WARP_SINGULARITY_4_F.md) - `REQUIRED_WARP_SINGULARITY_4_F` - Utility, Small, Tech: 1
+- [Type-6 Basic Warp Engine](../REQUIRED_WARP_1_F.md) - `REQUIRED_WARP_1_F` - Utility, Small, Tech: 1
+- [Type-6 Battle-Ready Combat Warp Engine](../REQUIRED_WARP_COMBAT_4_F.md) - `REQUIRED_WARP_COMBAT_4_F` - Utility, Small, Tech: 1
+- [Type-6 Bi-Polar Combat Warp Engine](../REQUIRED_WARP_COMBAT_7_F.md) - `REQUIRED_WARP_COMBAT_7_F` - Utility, Small, Tech: 1
+- [Type-6 Bio Warp Drive](../REQUIRED_WARP_BIO_1_F.md) - `REQUIRED_WARP_BIO_1_F` - Utility, Small, Tech: 1
+- [Type-6 Coleopteric Warp Engine](../REQUIRED_WARP_RING_1_F.md) - `REQUIRED_WARP_RING_1_F` - Utility, Small, Tech: 1
+- [Type-6 Cyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_5_F.md) - `REQUIRED_WARP_EXPLORATION_5_F` - Utility, Small, Tech: 1
+- [Type-6 Dicyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_6_F.md) - `REQUIRED_WARP_EXPLORATION_6_F` - Utility, Small, Tech: 1
+- [Type-6 Dynamic Arc Mk. VI Coleopteric Warp Engine](../REQUIRED_WARP_RING_6_F.md) - `REQUIRED_WARP_RING_6_F` - Utility, Small, Tech: 1
+- [Type-6 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_F.md) - `REQUIRED_WARP_3_F` - Utility, Small, Tech: 1
+- [Type-6 Hyper-Injection Combat Warp Engine](../REQUIRED_WARP_COMBAT_8_F.md) - `REQUIRED_WARP_COMBAT_8_F` - Utility, Small, Tech: 1
+- [Type-6 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_F.md) - `REQUIRED_WARP_RING_4_F` - Utility, Small, Tech: 1
+- [Type-6 Internal Reactor](../REQUIRED_WARP_NULL_F.md) - `REQUIRED_WARP_NULL_F` - Utility, Small
+- [Type-6 Isodynamic Warp Engine](../REQUIRED_WARP_EXPLORATION_8_F.md) - `REQUIRED_WARP_EXPLORATION_8_F` - Utility, Small, Tech: 1
+- [Type-6 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_F.md) - `REQUIRED_WARP_EXPLORATION_4_F` - Utility, Small, Tech: 1
+- [Type-6 Multi-Ring Mk. VII Coleopteric Warp Engine](../REQUIRED_WARP_RING_7_F.md) - `REQUIRED_WARP_RING_7_F` - Utility, Small, Tech: 1
+- [Type-6 Multi-Ring Mk. VIII Coleopteric Warp Engine](../REQUIRED_WARP_RING_8_F.md) - `REQUIRED_WARP_RING_8_F` - Utility, Small, Tech: 1
+- [Type-6 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_F.md) - `REQUIRED_WARP_COMBAT_5_F` - Utility, Small, Tech: 1
+- [Type-6 Quantum Slipstream Drive](../REQUIRED_WARP_Z_SLIPSTREAM_1_F.md) - `REQUIRED_WARP_Z_SLIPSTREAM_1_F` - Utility, Small, Tech: 1
+- [Type-6 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_F.md) - `REQUIRED_WARP_RING_3_F` - Utility, Small, Tech: 1
+- [Type-6 Theta-Class Combat Warp Engine](../REQUIRED_WARP_COMBAT_6_F.md) - `REQUIRED_WARP_COMBAT_6_F` - Utility, Small, Tech: 1
+- [Type-6 Transwarp Conduit](../REQUIRED_WARP_BORG_1_F.md) - `REQUIRED_WARP_BORG_1_F` - Utility, Small, Tech: 1
+- [Type-6 Tricyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_7_F.md) - `REQUIRED_WARP_EXPLORATION_7_F` - Utility, Small, Tech: 1
+- [Type-6 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_F.md) - `REQUIRED_WARP_RING_5_F` - Utility, Small, Tech: 1
+- [Type-6 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_F.md) - `REQUIRED_WARP_2_F` - Utility, Small, Tech: 1
+- [Type-7 Advanced Mk. II Coleopteric Warp Engine](../REQUIRED_WARP_RING_2_G.md) - `REQUIRED_WARP_RING_2_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Lower-Space Singularity Core IX](../REQUIRED_WARP_SINGULARITY_9_G.md) - `REQUIRED_WARP_SINGULARITY_9_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Lower-Space Singularity Core VIII](../REQUIRED_WARP_SINGULARITY_8_G.md) - `REQUIRED_WARP_SINGULARITY_8_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Macro-Singularity Core III](../REQUIRED_WARP_SINGULARITY_3_G.md) - `REQUIRED_WARP_SINGULARITY_3_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Micro-Singularity Core II](../REQUIRED_WARP_SINGULARITY_2_G.md) - `REQUIRED_WARP_SINGULARITY_2_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Quantum Singularity Core V](../REQUIRED_WARP_SINGULARITY_5_G.md) - `REQUIRED_WARP_SINGULARITY_5_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Quantum Singularity Core VI](../REQUIRED_WARP_SINGULARITY_6_G.md) - `REQUIRED_WARP_SINGULARITY_6_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Quantum Singularity Core VII](../REQUIRED_WARP_SINGULARITY_7_G.md) - `REQUIRED_WARP_SINGULARITY_7_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Singularity Core](../REQUIRED_WARP_SINGULARITY_1_G.md) - `REQUIRED_WARP_SINGULARITY_1_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Thoron-Enriched Singularity Core IV](../REQUIRED_WARP_SINGULARITY_4_G.md) - `REQUIRED_WARP_SINGULARITY_4_G` - Utility, Small, Tech: 1
+- [Type-7 Basic Warp Engine](../REQUIRED_WARP_1_G.md) - `REQUIRED_WARP_1_G` - Utility, Small, Tech: 1
+- [Type-7 Battle-Ready Combat Warp Engine](../REQUIRED_WARP_COMBAT_4_G.md) - `REQUIRED_WARP_COMBAT_4_G` - Utility, Small, Tech: 1
+- [Type-7 Bi-Polar Combat Warp Engine](../REQUIRED_WARP_COMBAT_7_G.md) - `REQUIRED_WARP_COMBAT_7_G` - Utility, Small, Tech: 1
+- [Type-7 Bio Warp Drive](../REQUIRED_WARP_BIO_1_G.md) - `REQUIRED_WARP_BIO_1_G` - Utility, Small, Tech: 1
+- [Type-7 Coaxial Combat Warp Engine](../REQUIRED_WARP_COMBAT_9_G.md) - `REQUIRED_WARP_COMBAT_9_G` - Utility, Small, Tech: 1
+- [Type-7 Coaxial Warp Engine](../REQUIRED_WARP_EXPLORATION_9_G.md) - `REQUIRED_WARP_EXPLORATION_9_G` - Utility, Small, Tech: 1
+- [Type-7 Coleopteric Warp Engine](../REQUIRED_WARP_RING_1_G.md) - `REQUIRED_WARP_RING_1_G` - Utility, Small, Tech: 1
+- [Type-7 Cyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_5_G.md) - `REQUIRED_WARP_EXPLORATION_5_G` - Utility, Small, Tech: 1
+- [Type-7 Dicyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_6_G.md) - `REQUIRED_WARP_EXPLORATION_6_G` - Utility, Small, Tech: 1
+- [Type-7 Dynamic Arc Mk. VI Coleopteric Warp Engine](../REQUIRED_WARP_RING_6_G.md) - `REQUIRED_WARP_RING_6_G` - Utility, Small, Tech: 1
+- [Type-7 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_G.md) - `REQUIRED_WARP_3_G` - Utility, Small, Tech: 1
+- [Type-7 Hyper-Injection Combat Warp Engine](../REQUIRED_WARP_COMBAT_8_G.md) - `REQUIRED_WARP_COMBAT_8_G` - Utility, Small, Tech: 1
+- [Type-7 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_G.md) - `REQUIRED_WARP_RING_4_G` - Utility, Small, Tech: 1
+- [Type-7 Internal Reactor](../REQUIRED_WARP_NULL_G.md) - `REQUIRED_WARP_NULL_G` - Utility, Small
+- [Type-7 Isodynamic Warp Engine](../REQUIRED_WARP_EXPLORATION_8_G.md) - `REQUIRED_WARP_EXPLORATION_8_G` - Utility, Small, Tech: 1
+- [Type-7 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_G.md) - `REQUIRED_WARP_EXPLORATION_4_G` - Utility, Small, Tech: 1
+- [Type-7 Multi-Ring Mk. VII Coleopteric Warp Engine](../REQUIRED_WARP_RING_7_G.md) - `REQUIRED_WARP_RING_7_G` - Utility, Small, Tech: 1
+- [Type-7 Multi-Ring Mk. VIII Coleopteric Warp Engine](../REQUIRED_WARP_RING_8_G.md) - `REQUIRED_WARP_RING_8_G` - Utility, Small, Tech: 1
+- [Type-7 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_G.md) - `REQUIRED_WARP_COMBAT_5_G` - Utility, Small, Tech: 1
+- [Type-7 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_G.md) - `REQUIRED_WARP_RING_3_G` - Utility, Small, Tech: 1
+- [Type-7 Temporal Core Jump Drive](../REQUIRED_WARP_KRENIM_9_G.md) - `REQUIRED_WARP_KRENIM_9_G` - Utility, Small, Tech: 1
+- [Type-7 Theta-Class Combat Warp Engine](../REQUIRED_WARP_COMBAT_6_G.md) - `REQUIRED_WARP_COMBAT_6_G` - Utility, Small, Tech: 1
+- [Type-7 Transwarp Conduit](../REQUIRED_WARP_BORG_1_G.md) - `REQUIRED_WARP_BORG_1_G` - Utility, Small, Tech: 1
+- [Type-7 Tricyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_7_G.md) - `REQUIRED_WARP_EXPLORATION_7_G` - Utility, Small, Tech: 1
+- [Type-7 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_G.md) - `REQUIRED_WARP_RING_5_G` - Utility, Small, Tech: 1
+- [Type-7 Xindi Subspace Vortex Drive](../REQUIRED_WARP_XINDI_1_G.md) - `REQUIRED_WARP_XINDI_1_G` - Utility, Small, Tech: 1
+- [Type-7 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_G.md) - `REQUIRED_WARP_2_G` - Utility, Small, Tech: 1
+- [Type-8 Advanced Mk. II Coleopteric Warp Engine](../REQUIRED_WARP_RING_2_H.md) - `REQUIRED_WARP_RING_2_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Lower-Space Singularity Core IX](../REQUIRED_WARP_SINGULARITY_9_H.md) - `REQUIRED_WARP_SINGULARITY_9_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Lower-Space Singularity Core VIII](../REQUIRED_WARP_SINGULARITY_8_H.md) - `REQUIRED_WARP_SINGULARITY_8_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Macro-Singularity Core III](../REQUIRED_WARP_SINGULARITY_3_H.md) - `REQUIRED_WARP_SINGULARITY_3_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Micro-Singularity Core II](../REQUIRED_WARP_SINGULARITY_2_H.md) - `REQUIRED_WARP_SINGULARITY_2_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Quantum Singularity Core V](../REQUIRED_WARP_SINGULARITY_5_H.md) - `REQUIRED_WARP_SINGULARITY_5_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Quantum Singularity Core VI](../REQUIRED_WARP_SINGULARITY_6_H.md) - `REQUIRED_WARP_SINGULARITY_6_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Quantum Singularity Core VII](../REQUIRED_WARP_SINGULARITY_7_H.md) - `REQUIRED_WARP_SINGULARITY_7_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Singularity Core](../REQUIRED_WARP_SINGULARITY_1_H.md) - `REQUIRED_WARP_SINGULARITY_1_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Thoron-Enriched Singularity Core IV](../REQUIRED_WARP_SINGULARITY_4_H.md) - `REQUIRED_WARP_SINGULARITY_4_H` - Utility, Small, Tech: 1
+- [Type-8 Basic Warp Engine](../REQUIRED_WARP_1_H.md) - `REQUIRED_WARP_1_H` - Utility, Small, Tech: 1
+- [Type-8 Battle-Ready Combat Warp Engine](../REQUIRED_WARP_COMBAT_4_H.md) - `REQUIRED_WARP_COMBAT_4_H` - Utility, Small, Tech: 1
+- [Type-8 Bi-Polar Combat Warp Engine](../REQUIRED_WARP_COMBAT_7_H.md) - `REQUIRED_WARP_COMBAT_7_H` - Utility, Small, Tech: 1
+- [Type-8 Bio Warp Drive](../REQUIRED_WARP_BIO_1_H.md) - `REQUIRED_WARP_BIO_1_H` - Utility, Small, Tech: 1
+- [Type-8 Coaxial Combat Warp Engine](../REQUIRED_WARP_COMBAT_9_H.md) - `REQUIRED_WARP_COMBAT_9_H` - Utility, Small, Tech: 1
+- [Type-8 Coaxial Warp Engine](../REQUIRED_WARP_EXPLORATION_9_H.md) - `REQUIRED_WARP_EXPLORATION_9_H` - Utility, Small, Tech: 1
+- [Type-8 Coleopteric Warp Engine](../REQUIRED_WARP_RING_1_H.md) - `REQUIRED_WARP_RING_1_H` - Utility, Small, Tech: 1
+- [Type-8 Cyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_5_H.md) - `REQUIRED_WARP_EXPLORATION_5_H` - Utility, Small, Tech: 1
+- [Type-8 Dicyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_6_H.md) - `REQUIRED_WARP_EXPLORATION_6_H` - Utility, Small, Tech: 1
+- [Type-8 Dynamic Arc Mk. VI Coleopteric Warp Engine](../REQUIRED_WARP_RING_6_H.md) - `REQUIRED_WARP_RING_6_H` - Utility, Small, Tech: 1
+- [Type-8 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_H.md) - `REQUIRED_WARP_3_H` - Utility, Small, Tech: 1
+- [Type-8 Hyper-Injection Combat Warp Engine](../REQUIRED_WARP_COMBAT_8_H.md) - `REQUIRED_WARP_COMBAT_8_H` - Utility, Small, Tech: 1
+- [Type-8 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_H.md) - `REQUIRED_WARP_RING_4_H` - Utility, Small, Tech: 1
+- [Type-8 Internal Reactor](../REQUIRED_WARP_NULL_H.md) - `REQUIRED_WARP_NULL_H` - Utility, Small
+- [Type-8 Isodynamic Warp Engine](../REQUIRED_WARP_EXPLORATION_8_H.md) - `REQUIRED_WARP_EXPLORATION_8_H` - Utility, Small, Tech: 1
+- [Type-8 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_H.md) - `REQUIRED_WARP_EXPLORATION_4_H` - Utility, Small, Tech: 1
+- [Type-8 Multi-Ring Mk. VII Coleopteric Warp Engine](../REQUIRED_WARP_RING_7_H.md) - `REQUIRED_WARP_RING_7_H` - Utility, Small, Tech: 1
+- [Type-8 Multi-Ring Mk. VIII Coleopteric Warp Engine](../REQUIRED_WARP_RING_8_H.md) - `REQUIRED_WARP_RING_8_H` - Utility, Small, Tech: 1
+- [Type-8 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_H.md) - `REQUIRED_WARP_COMBAT_5_H` - Utility, Small, Tech: 1
+- [Type-8 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_H.md) - `REQUIRED_WARP_RING_3_H` - Utility, Small, Tech: 1
+- [Type-8 Temporal Core Jump Drive](../REQUIRED_WARP_KRENIM_9_H.md) - `REQUIRED_WARP_KRENIM_9_H` - Utility, Small, Tech: 1
+- [Type-8 Theta-Class Combat Warp Engine](../REQUIRED_WARP_COMBAT_6_H.md) - `REQUIRED_WARP_COMBAT_6_H` - Utility, Small, Tech: 1
+- [Type-8 Transwarp Conduit](../REQUIRED_WARP_BORG_1_H.md) - `REQUIRED_WARP_BORG_1_H` - Utility, Small, Tech: 1
+- [Type-8 Tricyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_7_H.md) - `REQUIRED_WARP_EXPLORATION_7_H` - Utility, Small, Tech: 1
+- [Type-8 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_H.md) - `REQUIRED_WARP_RING_5_H` - Utility, Small, Tech: 1
+- [Type-8 Xindi Subspace Vortex Drive](../REQUIRED_WARP_XINDI_1_H.md) - `REQUIRED_WARP_XINDI_1_H` - Utility, Small, Tech: 1
+- [Type-8 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_H.md) - `REQUIRED_WARP_2_H` - Utility, Small, Tech: 1
+- [Type-9 Advanced Mk. II Coleopteric Warp Engine](../REQUIRED_WARP_RING_2_I.md) - `REQUIRED_WARP_RING_2_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Lower-Space Singularity Core IX](../REQUIRED_WARP_SINGULARITY_9_I.md) - `REQUIRED_WARP_SINGULARITY_9_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Lower-Space Singularity Core VIII](../REQUIRED_WARP_SINGULARITY_8_I.md) - `REQUIRED_WARP_SINGULARITY_8_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Macro-Singularity Core III](../REQUIRED_WARP_SINGULARITY_3_I.md) - `REQUIRED_WARP_SINGULARITY_3_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Micro-Singularity Core II](../REQUIRED_WARP_SINGULARITY_2_I.md) - `REQUIRED_WARP_SINGULARITY_2_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Quantum Singularity Core V](../REQUIRED_WARP_SINGULARITY_5_I.md) - `REQUIRED_WARP_SINGULARITY_5_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Quantum Singularity Core VI](../REQUIRED_WARP_SINGULARITY_6_I.md) - `REQUIRED_WARP_SINGULARITY_6_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Quantum Singularity Core VII](../REQUIRED_WARP_SINGULARITY_7_I.md) - `REQUIRED_WARP_SINGULARITY_7_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Singularity Core](../REQUIRED_WARP_SINGULARITY_1_I.md) - `REQUIRED_WARP_SINGULARITY_1_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Thoron-Enriched Singularity Core IV](../REQUIRED_WARP_SINGULARITY_4_I.md) - `REQUIRED_WARP_SINGULARITY_4_I` - Utility, Small, Tech: 1
+- [Type-9 Basic Warp Engine](../REQUIRED_WARP_1_I.md) - `REQUIRED_WARP_1_I` - Utility, Small, Tech: 1
+- [Type-9 Battle-Ready Combat Warp Engine](../REQUIRED_WARP_COMBAT_4_I.md) - `REQUIRED_WARP_COMBAT_4_I` - Utility, Small, Tech: 1
+- [Type-9 Bi-Polar Combat Warp Engine](../REQUIRED_WARP_COMBAT_7_I.md) - `REQUIRED_WARP_COMBAT_7_I` - Utility, Small, Tech: 1
+- [Type-9 Bio Warp Drive](../REQUIRED_WARP_BIO_1_I.md) - `REQUIRED_WARP_BIO_1_I` - Utility, Small, Tech: 1
+- [Type-9 Coaxial Combat Warp Engine](../REQUIRED_WARP_COMBAT_9_I.md) - `REQUIRED_WARP_COMBAT_9_I` - Utility, Small, Tech: 1
+- [Type-9 Coaxial Warp Engine](../REQUIRED_WARP_EXPLORATION_9_I.md) - `REQUIRED_WARP_EXPLORATION_9_I` - Utility, Small, Tech: 1
+- [Type-9 Coleopteric Warp Engine](../REQUIRED_WARP_RING_1_I.md) - `REQUIRED_WARP_RING_1_I` - Utility, Small, Tech: 1
+- [Type-9 Cyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_5_I.md) - `REQUIRED_WARP_EXPLORATION_5_I` - Utility, Small, Tech: 1
+- [Type-9 Dicyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_6_I.md) - `REQUIRED_WARP_EXPLORATION_6_I` - Utility, Small, Tech: 1
+- [Type-9 Dynamic Arc Mk. VI Coleopteric Warp Engine](../REQUIRED_WARP_RING_6_I.md) - `REQUIRED_WARP_RING_6_I` - Utility, Small, Tech: 1
+- [Type-9 Gravimetric Manifold Warp Engine](../REQUIRED_WARP_3_I.md) - `REQUIRED_WARP_3_I` - Utility, Small, Tech: 1
+- [Type-9 Hyper-Injection Combat Warp Engine](../REQUIRED_WARP_COMBAT_8_I.md) - `REQUIRED_WARP_COMBAT_8_I` - Utility, Small, Tech: 1
+- [Type-9 Interlocking Mk. IV Coleopteric Warp Engine](../REQUIRED_WARP_RING_4_I.md) - `REQUIRED_WARP_RING_4_I` - Utility, Small, Tech: 1
+- [Type-9 Internal Reactor](../REQUIRED_WARP_NULL_I.md) - `REQUIRED_WARP_NULL_I` - Utility, Small
+- [Type-9 Isodynamic Warp Engine](../REQUIRED_WARP_EXPLORATION_8_I.md) - `REQUIRED_WARP_EXPLORATION_8_I` - Utility, Small, Tech: 1
+- [Type-9 Main-Stage Exploration Warp Engine](../REQUIRED_WARP_EXPLORATION_4_I.md) - `REQUIRED_WARP_EXPLORATION_4_I` - Utility, Small, Tech: 1
+- [Type-9 Multi-Ring Mk. VII Coleopteric Warp Engine](../REQUIRED_WARP_RING_7_I.md) - `REQUIRED_WARP_RING_7_I` - Utility, Small, Tech: 1
+- [Type-9 Multi-Ring Mk. VIII Coleopteric Warp Engine](../REQUIRED_WARP_RING_8_I.md) - `REQUIRED_WARP_RING_8_I` - Utility, Small, Tech: 1
+- [Type-9 Polarised Combat Warp Engine](../REQUIRED_WARP_COMBAT_5_I.md) - `REQUIRED_WARP_COMBAT_5_I` - Utility, Small, Tech: 1
+- [Type-9 Quantum Slipstream Drive](../REQUIRED_WARP_Z_SLIPSTREAM_1_I.md) - `REQUIRED_WARP_Z_SLIPSTREAM_1_I` - Utility, Small, Tech: 1
+- [Type-9 Spore Drive](../REQUIRED_WARP_Z_SPORE_1_I.md) - `REQUIRED_WARP_Z_SPORE_1_I` - Utility, Small, Tech: 1
+- [Type-9 Super-Mycelial Reactor](../REQUIRED_WARP_Z_MYLECIAL_1_I.md) - `REQUIRED_WARP_Z_MYLECIAL_1_I` - Utility, Small, Tech: 1
+- [Type-9 Superior Mk. III Coleopteric Warp Engine](../REQUIRED_WARP_RING_3_I.md) - `REQUIRED_WARP_RING_3_I` - Utility, Small, Tech: 1
+- [Type-9 Temporal Core Jump Drive](../REQUIRED_WARP_KRENIM_9_I.md) - `REQUIRED_WARP_KRENIM_9_I` - Utility, Small, Tech: 1
+- [Type-9 Theta-Class Combat Warp Engine](../REQUIRED_WARP_COMBAT_6_I.md) - `REQUIRED_WARP_COMBAT_6_I` - Utility, Small, Tech: 1
+- [Type-9 Transwarp Conduit](../REQUIRED_WARP_BORG_1_I.md) - `REQUIRED_WARP_BORG_1_I` - Utility, Small, Tech: 1
+- [Type-9 Transwarp Drive](../REQUIRED_WARP_Z_TRANSWARP_1_I.md) - `REQUIRED_WARP_Z_TRANSWARP_1_I` - Utility, Small, Tech: 1
+- [Type-9 Tricyclic Warp Engine](../REQUIRED_WARP_EXPLORATION_7_I.md) - `REQUIRED_WARP_EXPLORATION_7_I` - Utility, Small, Tech: 1
+- [Type-9 Triple-Ring Mk. V Coleopteric Warp Engine](../REQUIRED_WARP_RING_5_I.md) - `REQUIRED_WARP_RING_5_I` - Utility, Small, Tech: 1
+- [Type-9 Xindi Subspace Vortex Drive](../REQUIRED_WARP_XINDI_1_I.md) - `REQUIRED_WARP_XINDI_1_I` - Utility, Small, Tech: 1

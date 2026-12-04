@@ -1,0 +1,47 @@
+# Skirmisher Tactics
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_FLEET_SCOUT_SKIRMISHER_SHORT_RANGE`
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_SCOUT_SKIRMISHER_SHORT_RANGE](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_SCOUT_SKIRMISHER_SHORT_RANGE)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_fleet_scout`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_fleet_skirmish` (frame 1)
+- **File:** `STH_fleet_components.txt`
+
+## Description
+
+Scout Tactics
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+The ship will charge directly at the enemy, closing down its minimum weapon range and will try to deal as much damage as possible.
+
+## Prerequisites
+
+None (no technology required).
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +20% Evasion
+  - -5% Tracking
+  - -5% Accuracy
+
+## Same component set (2)
+
+Other components in set `required_fleet_scout`:
+
+- [Hit & Run Tactics](REQUIRED_FLEET_SCOUT_HIT_AND_RUN.md) (`REQUIRED_FLEET_SCOUT_HIT_AND_RUN`) - Small
+- [`REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE`](REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE.md) - Small
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

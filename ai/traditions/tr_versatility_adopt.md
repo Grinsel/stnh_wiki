@@ -1,0 +1,37 @@
+# Versatility Traditions
+
+- **Type:** Tradition
+- **ID:** `tr_versatility_adopt`
+- **Listed in:** [Traditions > Versatility Traditions (versatility)](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_versatility_adopt](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_versatility_adopt)
+
+## Properties
+
+- **Tree:** Versatility Traditions (`versatility`)
+- **Role:** Adoption bonus (`adopt`)
+- **Position:** adoption bonus
+- **File:** `STH_traditions.txt`
+- **Icon:** `tradition_icon_versatility`
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - -10% Pop Assemblers Upkeep
+
+## Tradition tree: Versatility Traditions
+
+The whole tree:
+
+- Adoption bonus: [Versatility Traditions](tr_versatility_adopt.md) (`tr_versatility_adopt`)
+- Level 1: [Digital Compatibility](tr_versatility_universal_compatibility.md) (`tr_versatility_universal_compatibility`)
+- Level 1: [Spatial Optimization](tr_versatility_spatial_optimization.md) (`tr_versatility_spatial_optimization`)
+- Level 2: [Adaptive Programming](tr_versatility_adaptive_programming.md) (`tr_versatility_adaptive_programming`) - after Digital Compatibility
+- Level 2: [Material Analysis](tr_versatility_material_analysis.md) (`tr_versatility_material_analysis`) - after Spatial Optimization
+- Level 2: [Operational Proxies](tr_versatility_operational_proxies.md) (`tr_versatility_operational_proxies`) - after Spatial Optimization
+- Completion bonus: [Versatility Traditions Finished](tr_versatility_finish.md) (`tr_versatility_finish`)
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

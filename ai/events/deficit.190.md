@@ -1,0 +1,45 @@
+# Bankruptcy!
+
+- **Type:** Event
+- **ID:** `deficit.190`
+- **Listed in:** [Events > deficit](groups/deficit.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=deficit&selectedEvent=deficit.190](https://www.stnewhorizons.org/events.html?namespace=deficit&selectedEvent=deficit.190)
+
+## Properties
+
+- **Event type:** Situation (`situation_event`)
+- **Namespace:** `deficit` (faction: generic, category: misc, 13 events)
+- **Title:** Bankruptcy! (text key `BANKRUPTCY`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `GFX_evt_news_room` ([image](https://www.stnewhorizons.org/pictures/news_room.webp))
+- **Source file:** `situation_deficit_events.txt`
+
+## Description
+
+Our supply of rare crystals has diminished to the point that even critical systems can no longer be supported. \[Owner.GetFinancialAdvisorAgencyCap\], which recommends that they be renamed to "rarest crystals", is enforcing harsh cutbacks to return our usage of them to sustainable levels.
+
+## Options (1)
+
+1. Unfortunate.
+
+## Option 1 of 1: Unfortunate.
+
+Button text key: `UNFORTUNATE`
+
+### Effects
+
+- **The owner:**
+  - Gain Rare Crystals +1000
+  - Country Defaulted Effect: **yes**
+
+## After Effects
+
+Executed after the player has picked an option (whichever it is):
+
+- Destroy Situation: This
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

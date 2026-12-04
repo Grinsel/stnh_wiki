@@ -1,0 +1,64 @@
+# Heavy Antimatter Spread II
+
+- **Type:** Ship component
+- **ID:** `LARGE_SPREAD_ANTI_3`
+- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SPREAD_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SPREAD_ANTI_3)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Large (`large`)
+- **Component set:** `SPREAD_ANTI_3`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_spread_anti_3_large` (frame 1)
+- **File:** `STH_weapons_beam_heavies.txt`
+
+## Description
+
+Technology Level: 4
+
+High-Accuracy Point Defense Weapon
+
+Weapon Cost: Expensive
+
+Energy Weapon Maximum Output:
+
+Medium Antimatter Spread II: 140 Gigawatts
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Extended Antimatter Spread](../tech/tech_physics_01908.md) (`tech_physics_01908`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +113 Alloys
+  - +2.5 Tallonian Crystal
+- **Upkeep:**
+  - +0.63 Energy Credits
+  - +0.16 Alloys
+
+## Tags
+
+- `weapon_type_energy`
+- `s_slot`
+
+## Upgrade path
+
+- **Upgrades to:** [Heavy Red Field](LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`)
+- **Upgraded from:** [Heavy Antimatter Spread](LARGE_SPREAD_ANTI_2.md) (`LARGE_SPREAD_ANTI_2`)
+- **Upgrade path from here:** Heavy Antimatter Spread II -> [Heavy Red Field](LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`) -> [Heavy Gluon Cannon](LARGE_POSITRON_CANNON_ANTI_3.md) (`LARGE_POSITRON_CANNON_ANTI_3`)
+
+## Same component set (1)
+
+Other components in set `SPREAD_ANTI_3`:
+
+- [Medium Antimatter Spread II](MEDIUM_SPREAD_ANTI_3.md) (`MEDIUM_SPREAD_ANTI_3`) - Medium
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

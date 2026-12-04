@@ -1,0 +1,65 @@
+# Heavy Assault Disruptor
+
+- **Type:** Ship component
+- **ID:** `LARGE_LONG_RANGE_DISRUPTOR_1`
+- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_LONG_RANGE_DISRUPTOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_LONG_RANGE_DISRUPTOR_1)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Large (`large`)
+- **Component set:** `LONG_RANGE_DISRUPTOR_1`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_long_range_disruptor_1_large` (frame 1)
+- **File:** `STH_weapons_cannons_heavies.txt`
+
+## Description
+
+Technology Level: 4
+
+Long-Range Artillery Weapon
+
+Weapon Cost: Expensive
+
+Energy Weapon Maximum Output:
+
+Medium Assault Disruptor: 24 Gigawatts
+
+Medium Assault Phaser: 39 Gigawatts
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Assault Disruptor](../tech/tech_physics_type-1_215.md) (`tech_physics_type-1_215`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +108 Alloys
+  - +2.4 Tallonian Crystal
+- **Upkeep:**
+  - +0.6 Energy Credits
+  - +0.15 Alloys
+
+## Tags
+
+- `weapon_type_kinetic`
+- `weapon_type_energy`
+
+## Upgrade path
+
+- **Upgrades to:** [Heavy Focused Assault Disruptor](LARGE_LONG_RANGE_DISRUPTOR_2.md) (`LARGE_LONG_RANGE_DISRUPTOR_2`)
+- **Upgrade path from here:** Heavy Assault Disruptor -> [Heavy Focused Assault Disruptor](LARGE_LONG_RANGE_DISRUPTOR_2.md) (`LARGE_LONG_RANGE_DISRUPTOR_2`) -> [Heavy Sub-Atomic Disruptor](LARGE_LONG_RANGE_DISRUPTOR_3.md) (`LARGE_LONG_RANGE_DISRUPTOR_3`) -> [Heavy Sub-Atomic System-6 Disruptor](LARGE_LONG_RANGE_DISRUPTOR_4.md) (`LARGE_LONG_RANGE_DISRUPTOR_4`)
+
+## Same component set (1)
+
+Other components in set `LONG_RANGE_DISRUPTOR_1`:
+
+- [Medium Assault Disruptor](MEDIUM_LONG_RANGE_DISRUPTOR_1.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_1`) - Medium
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

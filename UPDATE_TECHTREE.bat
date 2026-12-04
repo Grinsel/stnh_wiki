@@ -57,18 +57,34 @@ python UPDATE_TECHTREE_FULL.py
 if %ERRORLEVEL% neq 0 goto :pipeline_failed
 
 echo.
+echo [AI] Regenerating AI pages (UPDATE_WIKI.py --only ai) ...
+echo.
+cd /d "%~dp0update"
+set AI_WARN=
+python UPDATE_WIKI.py --only ai
+if %ERRORLEVEL% equ 0 goto :ai_ok
+echo.
+echo WARNING: AI page generation failed - the site update is still committed and
+echo          pushed, ai/ keeps its last committed version. See the messages above.
+set AI_WARN= (AI pages not updated)
+:ai_ok
+
+echo.
 echo [2/3] Git commit ...
 echo.
 cd /d "%~dp0"
 
 git add assets/tech/ icons/tech/ models/
+rem AI mirror (update/ai/generate_ai_pages.mjs): same commit as its data. Own line,
+rem so a missing path can never keep the site files above from being staged.
+git add ai/ llms.txt robots.txt sitemap.xml
 git diff --cached --quiet
 if %ERRORLEVEL% equ 0 (
     echo No changes to commit.
     goto :done
 )
 
-git commit -m "Update techtree - %date% %time:~0,8%"
+git commit -m "Update techtree - %date% %time:~0,8%%AI_WARN%"
 if %ERRORLEVEL% neq 0 goto :commit_failed
 
 echo.

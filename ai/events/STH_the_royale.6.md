@@ -1,0 +1,67 @@
+# Foreign investors
+
+- **Type:** Event
+- **ID:** `STH_the_royale.6`
+- **Listed in:** [Events > STH_the_royale](groups/sth-the-royale.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.6](https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.6)
+
+## Properties
+
+- **Event type:** Ship (`ship_event`)
+- **Namespace:** `STH_the_royale` (faction: generic, category: anomaly, 19 events)
+- **Title:** Foreign investors (text key `STH_the_royale.6.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Location scope:** `FROM`
+- **Picture:** `sth_GFX_evt_blackjack` ([image](https://www.stnewhorizons.org/pictures/blackjack.webp))
+- **Source file:** `STH_anomaly_the_royale.txt`
+
+## Description
+
+After carefully studying the notes the translation team has come up with an approximation of how the situation progresses in the book. Apparently a group of foreigners arrive at the establishment, play the games available there, win big and purchase the whole place. With this information and with the help of the local humans the away team spends time carefully analysing the various games available, how they are played and which game offers the best mathematical odds of winning. This analysis points to a game the humans call black jack.
+
+## Options (1)
+
+1. Let the games begin.
+
+## Option 1 of 1: Let the games begin.
+
+Button text key: `STH_the_royale.6.a`
+
+### Effects
+
+- Trigger event [STH_the_royale.7](STH_the_royale.7.md) after 25 days
+
+### Triggers events
+
+- [Big winners!](STH_the_royale.7.md) (`STH_the_royale.7`)
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Contact with the ship re-established](STH_the_royale.5.md) (`STH_the_royale.5`) - via option 1 "Stay and study the artificial environment."
+
+## Triggers (1)
+
+Events this event fires:
+
+- [Big winners!](STH_the_royale.7.md) (`STH_the_royale.7`) - from option 1
+
+## Event Chain
+
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](STH_the_royale.1.md); this event is at depth 5.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_the_royale.1`](STH_the_royale.1.md)
+- depth 1: [A structure found on the planet's surface](STH_the_royale.2.md) (`STH_the_royale.2`)
+- depth 2: [The structure on the surface](STH_the_royale.3.md) (`STH_the_royale.3`)
+- depth 3: [Stuck inside](STH_the_royale.4.md) (`STH_the_royale.4`)
+- depth 4: [Contact with the ship re-established](STH_the_royale.5.md) (`STH_the_royale.5`)
+- depth 5: [Foreign investors](STH_the_royale.6.md) (`STH_the_royale.6`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

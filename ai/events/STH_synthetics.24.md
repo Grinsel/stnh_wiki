@@ -1,0 +1,83 @@
+# Sirena under attack
+
+- **Type:** Event
+- **ID:** `STH_synthetics.24`
+- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.24](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.24)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_synthetics` (faction: generic, category: misc, 79 events)
+- **Title:** Sirena under attack (text key `STH_synthetics.24.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** Yes
+- **Picture:** `sth_GFX_evt_freecloudBattle` ([image](https://www.stnewhorizons.org/pictures/freecloudBattle.webp))
+- **Source file:** `STH_synthetic_revolution_events.txt`
+
+## Description
+
+Sir! There is another vessel entering the battle, a small fleet of attack ships under the jurisdiction of the Fenris Rangers - an independent group of peacekeepers who try to maintain a semblance of law and order in the wake of the damage done as a result of the incident with the Romulan Sun. Many call them vigilanties, but they are attracting more and more influential figures from across the galaxy.
+
+The fleet leader is hailing us, claiming to be former Borg drone Hugh, the leader of the Borg Reclamation project, having been sent to by a Doctor Soji Asha and a sense of loyalty.
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Set country flag *"freecloudBattle_2"*
+- Set country flag *"fenris_leader_hugh"*
+- **Create a new leader:**
+  - Class: Commander
+  - Species: Event Target:HumanSpecies
+  - Name: Hugh
+  - Gender: Male
+  - +40 Set Age
+  - +3 Skill
+  - **Traits:**
+    - Trait: Ex-Borg
+  - **Effect:**
+    - Set leader flag *"sevenofnine"*
+    - Change Leader Portrait: HughBorg
+- **The newly created leader:**
+  - Remember this as target *"synthetics_hugh"*
+- Spawn Hero Ship Fenris Ranger: **yes**
+- **The newly created fleet:**
+  - Set Leader: Event Target:Synthetics Hugh
+  - Set fleet flag *"freecloudBattle_fenris"*
+  - Set Location: Event Target:Freecloud Loc
+
+## Options (1)
+
+1. Thank you Hugh.
+
+## Option 1 of 1: Thank you Hugh.
+
+Button text key: `STH_synthetics.24.a`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Sirena under attack](STH_synthetics.22.md) (`STH_synthetics.22`) - via option 1 "Red Alert!"
+
+## Event Chain
+
+Part of a chain of 5 events linked by triggering. Chain start: [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`); this event is at depth 2.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`)
+- depth 1: [Sirena under attack](STH_synthetics.22.md) (`STH_synthetics.22`)
+- depth 2: [Sirena under attack](STH_synthetics.23.md) (`STH_synthetics.23`)
+- depth 2: [Sirena under attack](STH_synthetics.24.md) (`STH_synthetics.24`) <- **this event**
+- depth 2: [\[admonition_scientist_exile_2.GetName\] dies](STH_synthetics.21.md) (`STH_synthetics.21`)
+
+## Flags set by this event
+
+`fenris_leader_hugh`, `freecloudBattle_2`, `freecloudBattle_fenris`, `sevenofnine`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

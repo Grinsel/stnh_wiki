@@ -1,0 +1,371 @@
+# Ship components > Utility > Small > Other component sets (part 1 of 2)
+
+363 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Utility > Small > Other component sets](utility.small.other-component-sets.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Ablative Armour](../utility_small_armor_5.md) - `utility_small_armor_5` - Utility, Small, Tech: 1
+- [Achilles-Class Artillery Cruiser](../required_data_fed_heavy_cruiser_achilles_1.md) - `required_data_fed_heavy_cruiser_achilles_1` - Utility, Small
+- [Adaptive Armour Plating](../utility_small_borg_armor_2.md) - `utility_small_borg_armor_2` - Utility, Small, Tech: 1
+- [Adaptive Force Field](../utility_small_borg_forcefield_1.md) - `utility_small_borg_forcefield_1` - Utility, Small, Tech: 1
+- [Adaptive Integrity Field](../utility_small_borg_forcefield_2.md) - `utility_small_borg_forcefield_2` - Utility, Small, Tech: 1
+- [Adaptive Plating](../utility_small_undine_armor_1.md) - `utility_small_undine_armor_1` - Utility, Small, Tech: 1
+- [Adaptive Regeneration](../utility_small_undine_regen_1.md) - `utility_small_undine_regen_1` - Utility, Small, Tech: 1
+- [Adaptive Structural Integrity Field](../utility_small_borg_forcefield_3.md) - `utility_small_borg_forcefield_3` - Utility, Small, Tech: 1
+- [Adaptive Structural Integrity Field II](../utility_small_borg_forcefield_4.md) - `utility_small_borg_forcefield_4` - Utility, Small, Tech: 1
+- [Advanced Combat Computer (Artillery)](../COMBAT_COMPUTER_ARTILLERY_ADVANCED.md) - `COMBAT_COMPUTER_ARTILLERY_ADVANCED` - Utility, Small
+- [Advanced Combat Computer (Line)](../COMBAT_COMPUTER_LINE_ADVANCED.md) - `COMBAT_COMPUTER_LINE_ADVANCED` - Utility, Small
+- [Advanced Combat Computer (Picket)](../COMBAT_COMPUTER_PICKET_ADVANCED.md) - `COMBAT_COMPUTER_PICKET_ADVANCED` - Utility, Small
+- [Advanced Combat Computer (Platform)](../COMBAT_COMPUTER_PLATFORM_ADVANCED.md) - `COMBAT_COMPUTER_PLATFORM_ADVANCED` - Utility, Small
+- [Advanced Combat Computer (Swarm)](../COMBAT_COMPUTER_SWARM_ADVANCED.md) - `COMBAT_COMPUTER_SWARM_ADVANCED` - Utility, Small
+- [Advanced Forcefields](../utility_small_forcefield_3.md) - `utility_small_forcefield_3` - Utility, Small, Tech: 1
+- [Advanced Fusion Reactor](../UTILITY_REACTOR_4_SMALL.md) - `UTILITY_REACTOR_4_SMALL` - Utility, Small, Tech: 1
+- [Akira-Class Heavy Long-Range Striker](../required_data_fed_mmv_akira_1.md) - `required_data_fed_mmv_akira_1` - Utility, Small
+- [Akula-Class Frigate](../required_data_fed_frigate_akula_1.md) - `required_data_fed_frigate_akula_1` - Utility, Small
+- [Akyazi-Class Scout](../required_data_fed_scout_akyazi_1.md) - `required_data_fed_scout_akyazi_1` - Utility, Small
+- [Aldean Engineering Station](../utility_small_engineering_station_4.md) - `utility_small_engineering_station_4` - Utility, Small, Tech: 1
+- [Alita-Class](../required_data_fed_mmv_akira_4.md) - `required_data_fed_mmv_akira_4` - Utility, Small, Tech: 1
+- [Ambassador-Class Exploration Cruiser](../required_data_fed_exploration_cruiser_ambassador_1.md) - `required_data_fed_exploration_cruiser_ambassador_1` - Utility, Small
+- [Ambassador-Class Flagship Cruiser](../required_data_fed_hero_ship_ambassador_1.md) - `required_data_fed_hero_ship_ambassador_1` - Utility, Small
+- [Annorax-Class Time Ship](../required_data_time_ship_annorax_1.md) - `required_data_time_ship_annorax_1` - Utility, Small
+- [Antimatter Reactor](../BATTLESHIP_ANTIMATTER_REACTOR.md) - `BATTLESHIP_ANTIMATTER_REACTOR` - Utility, Small, Tech: 1
+- [Antimatter Reactor](../CORVETTE_ANTIMATTER_REACTOR.md) - `CORVETTE_ANTIMATTER_REACTOR` - Utility, Small, Tech: 1
+- [Antimatter Reactor](../CRUISER_ANTIMATTER_REACTOR.md) - `CRUISER_ANTIMATTER_REACTOR` - Utility, Small, Tech: 1
+- [Antimatter Reactor](../DESTROYER_ANTIMATTER_REACTOR.md) - `DESTROYER_ANTIMATTER_REACTOR` - Utility, Small, Tech: 1
+- [Antimatter Reactor](../JUGGERNAUT_ANTIMATTER_REACTOR.md) - `JUGGERNAUT_ANTIMATTER_REACTOR` - Utility, Small, Tech: 1
+- [Antimatter Reactor](../TITAN_ANTIMATTER_REACTOR.md) - `TITAN_ANTIMATTER_REACTOR` - Utility, Small, Tech: 1
+- [Ar'hael Class Bird of Prey](../required_data_rom_bop_arhael_1.md) - `required_data_rom_bop_arhael_1` - Utility, Small
+- [Ares-Class Heavy Cruiser](../required_data_fed_heavy_cruiser_ares_1.md) - `required_data_fed_heavy_cruiser_ares_1` - Utility, Small
+- [Argonaut-Class Artillery Cruiser](../required_data_fed_heavy_cruiser_achilles_2.md) - `required_data_fed_heavy_cruiser_achilles_2` - Utility, Small, Tech: 1
+- [Armour Plating](../utility_small_armor_1.md) - `utility_small_armor_1` - Utility, Small, Tech: 1
+- [Arrenhe Class Remote Interceptor](../required_data_rom_interceptor_arrenhe_1.md) - `required_data_rom_interceptor_arrenhe_1` - Utility, Small
+- [Artillery Tactics](../REQUIRED_FLEET_STRIKE_ARTILLERY.md) - `REQUIRED_FLEET_STRIKE_ARTILLERY` - Utility, Small
+- [Assault Cruiser](../required_data_assault_cruiser_1.md) - `required_data_assault_cruiser_1` - Utility, Small
+- [Assault Vessel](../required_data_fallen_assault_1.md) - `required_data_fallen_assault_1` - Utility, Small
+- [Astrographics Department](../flagship_module_astrographics_1.md) - `flagship_module_astrographics_1` - Utility, Small
+- [Autonomous Ship Intellect (Artillery)](../COMBAT_COMPUTER_ARTILLERY_AUTONOMOUS.md) - `COMBAT_COMPUTER_ARTILLERY_AUTONOMOUS` - Utility, Small
+- [Autonomous Ship Intellect (Line)](../COMBAT_COMPUTER_LINE_AUTONOMOUS.md) - `COMBAT_COMPUTER_LINE_AUTONOMOUS` - Utility, Small
+- [Autonomous Ship Intellect (Picket)](../COMBAT_COMPUTER_PICKET_AUTONOMOUS.md) - `COMBAT_COMPUTER_PICKET_AUTONOMOUS` - Utility, Small
+- [Autonomous Ship Intellect (Platform)](../COMBAT_COMPUTER_PLATFORM_AUTONOMOUS.md) - `COMBAT_COMPUTER_PLATFORM_AUTONOMOUS` - Utility, Small
+- [Autonomous Ship Intellect (Swarm)](../COMBAT_COMPUTER_SWARM_AUTONOMOUS.md) - `COMBAT_COMPUTER_SWARM_AUTONOMOUS` - Utility, Small
+- [Aware Armor](../utility_small_undine_armor_5.md) - `utility_small_undine_armor_5` - Utility, Small, Tech: 1
+- [B'Rel Advanced Prototype](../required_data_kdf_bop_brel_2.md) - `required_data_kdf_bop_brel_2` - Utility, Small, Tech: 1
+- [B'Rel Attack Wing](../required_data_kdf_attack_wing_bop_wing_1.md) - `required_data_kdf_attack_wing_bop_wing_1` - Utility, Small
+- [B'rel Class Bird of Prey](../required_data_kdf_bop_brel_1.md) - `required_data_kdf_bop_brel_1` - Utility, Small
+- [B'rel-A Modified Gunboat](../required_data_kdf_gunboat_brel_a_1.md) - `required_data_kdf_gunboat_brel_a_1` - Utility, Small
+- [B1 Series Bird of Prey](../required_data_kdf_bop_blasrika_1.md) - `required_data_kdf_bop_blasrika_1` - Utility, Small
+- [B2 Series Bird of Prey](../required_data_kdf_bop_blasrika_2.md) - `required_data_kdf_bop_blasrika_2` - Utility, Small, Tech: 1
+- [Battlecruiser](../required_data_steamrunner_1.md) - `required_data_steamrunner_1` - Utility, Small
+- [Battleship](../required_data_adv_cruiser_1.md) - `required_data_adv_cruiser_1` - Utility, Small
+- [Bio-Battleship](../required_data_undine_01_bio_battleship_1.md) - `required_data_undine_01_bio_battleship_1` - Utility, Small
+- [Bio-Cruiser](../required_data_undine_01_bio_cruiser_1.md) - `required_data_undine_01_bio_cruiser_1` - Utility, Small
+- [Bio-Destroyer](../required_data_undine_01_bio_destroyer_1.md) - `required_data_undine_01_bio_destroyer_1` - Utility, Small
+- [Bio-Drive](../BIO_DRIVE.md) - `BIO_DRIVE` - Utility, Small
+- [Bio-Drive](../GUARDIAN_DRIVE.md) - `GUARDIAN_DRIVE` - Utility, Small
+- [Bio-Frigate](../required_data_undine_01_bio_frigate_1.md) - `required_data_undine_01_bio_frigate_1` - Utility, Small
+- [Bio-Infester](../required_data_undine_01_bio_infester_1.md) - `required_data_undine_01_bio_infester_1` - Utility, Small
+- [Bio-Propulsion](../BIO_PROPULSION.md) - `BIO_PROPULSION` - Utility, Small
+- [Bio-Propulsion](../GUARDIAN_PROPULSION.md) - `GUARDIAN_PROPULSION` - Utility, Small
+- [Bio-Raider](../required_data_undine_01_bio_raider_1.md) - `required_data_undine_01_bio_raider_1` - Utility, Small
+- [Bio-Scout](../required_data_undine_01_bio_scout_1.md) - `required_data_undine_01_bio_scout_1` - Utility, Small
+- [Bio-Sensors](../BIO_SENSORS.md) - `BIO_SENSORS` - Utility, Small
+- [Bio-Sensors](../GUARDIAN_SENSORS.md) - `GUARDIAN_SENSORS` - Utility, Small
+- [Bio-Vanquisher](../required_data_undine_01_bio_vanquisher_1.md) - `required_data_undine_01_bio_vanquisher_1` - Utility, Small
+- [Bio-Warship](../required_data_undine_01_bio_warship_1.md) - `required_data_undine_01_bio_warship_1` - Utility, Small
+- [Bombard Tactics](../REQUIRED_FLEET_ADVANCED_BOMBARDMENT_LONG_RANGE.md) - `REQUIRED_FLEET_ADVANCED_BOMBARDMENT_LONG_RANGE` - Utility, Small
+- [Bombard Tactics](../REQUIRED_FLEET_BATTLESHIP_BOMBARDMENT_LONG_RANGE.md) - `REQUIRED_FLEET_BATTLESHIP_BOMBARDMENT_LONG_RANGE` - Utility, Small
+- [Bombard Tactics](../REQUIRED_FLEET_HEAVY_BOMBARDMENT_LONG_RANGE.md) - `REQUIRED_FLEET_HEAVY_BOMBARDMENT_LONG_RANGE` - Utility, Small
+- [Bomber Tactics](../REQUIRED_FLEET_FIGHTERS_BOMBERS.md) - `REQUIRED_FLEET_FIGHTERS_BOMBERS` - Utility, Small
+- [Bonaventure-Class Light Cruiser](../required_data_fed_light_cruiser_bonaventure_1.md) - `required_data_fed_light_cruiser_bonaventure_1` - Utility, Small
+- [Borg Central Plexus](../required_adaptation_borg_collective.md) - `required_adaptation_borg_collective` - Utility, Small, Tech: 1
+- [Borg Central Plexus](../required_adaptation_borg_cooperative.md) - `required_adaptation_borg_cooperative` - Utility, Small, Tech: 1
+- [Borg Central Plexus](../required_adaptation_unimatrix_zero.md) - `required_adaptation_unimatrix_zero` - Utility, Small, Tech: 1
+- [Borghel Class Bird of Prey](../required_data_kdf_bop_borghel_1.md) - `required_data_kdf_bop_borghel_1` - Utility, Small
+- [Borghel-A Modified Gunboat](../required_data_kdf_gunboat_borghel_a_1.md) - `required_data_kdf_gunboat_borghel_a_1` - Utility, Small
+- [California-Class Frigate](../required_data_fed_frigate_california_1.md) - `required_data_fed_frigate_california_1` - Utility, Small
+- [Carbon Reaction Fusion Reactor](../UTILITY_REACTOR_3_SMALL.md) - `UTILITY_REACTOR_3_SMALL` - Utility, Small, Tech: 1
+- [Cardenas-Class Heavy Explorer](../required_data_fed_explorer_cardenas_1.md) - `required_data_fed_explorer_cardenas_1` - Utility, Small
+- [Carpenter-Class Refit](../required_data_fed_advanced_cruiser_crossfield_2.md) - `required_data_fed_advanced_cruiser_crossfield_2` - Utility, Small, Tech: 1
+- [Carrier Tactics](../REQUIRED_FLEET_ADVANCED_CARRIER_LONG_RANGE.md) - `REQUIRED_FLEET_ADVANCED_CARRIER_LONG_RANGE` - Utility, Small
+- [Carrier Tactics](../REQUIRED_FLEET_CARRIER_CARRIER_LONG_RANGE.md) - `REQUIRED_FLEET_CARRIER_CARRIER_LONG_RANGE` - Utility, Small
+- [Carrier Tactics](../REQUIRED_FLEET_CRUISER_CARRIER_LONG_RANGE.md) - `REQUIRED_FLEET_CRUISER_CARRIER_LONG_RANGE` - Utility, Small
+- [Carrier Tactics](../REQUIRED_FLEET_HEAVY_CARRIER_LONG_RANGE.md) - `REQUIRED_FLEET_HEAVY_CARRIER_LONG_RANGE` - Utility, Small
+- [Centaur-Class Light Cruiser](../required_data_fed_light_cruiser_centaur_1.md) - `required_data_fed_light_cruiser_centaur_1` - Utility, Small
+- [Century-Class Explorer](../required_data_fed_explorer_century_1.md) - `required_data_fed_explorer_century_1` - Utility, Small
+- [Ch'Tang Exploratory Ship](../required_data_kdf_hero_ship_chtang_1.md) - `required_data_kdf_hero_ship_chtang_1` - Utility, Small
+- [Challenger-Class Frigate](../required_data_fed_frigate_challenger_1.md) - `required_data_fed_frigate_challenger_1` - Utility, Small
+- [Chapel](../utility_small_chapel_1.md) - `utility_small_chapel_1` - Utility, Small, Tech: 1
+- [Chemical Thrusters](../BATTLESHIP_SHIP_THRUSTER_1.md) - `BATTLESHIP_SHIP_THRUSTER_1` - Utility, Small
+- [Chemical Thrusters](../COLOSSUS_SHIP_THRUSTER_1.md) - `COLOSSUS_SHIP_THRUSTER_1` - Utility, Small
+- [Chemical Thrusters](../CRUISER_SHIP_THRUSTER_1.md) - `CRUISER_SHIP_THRUSTER_1` - Utility, Small
+- [Chemical Thrusters](../DESTROYER_SHIP_THRUSTER_1.md) - `DESTROYER_SHIP_THRUSTER_1` - Utility, Small
+- [Chemical Thrusters](../SHIP_THRUSTER_1.md) - `SHIP_THRUSTER_1` - Utility, Small
+- [Chemical Thrusters](../TITAN_SHIP_THRUSTER_1.md) - `TITAN_SHIP_THRUSTER_1` - Utility, Small
+- [Cheyenne-Class Explorer](../required_data_fed_explorer_cheyenne_1.md) - `required_data_fed_explorer_cheyenne_1` - Utility, Small
+- [Chintoka-Class Weapons Platform](../required_data_cardassian_01_weapons_platform_chintoka_1.md) - `required_data_cardassian_01_weapons_platform_chintoka_1` - Utility, Small
+- [Chromodynamic Shield Generator](../utility_small_generator_5.md) - `utility_small_generator_5` - Utility, Small, Tech: 1
+- [Chroniton Displacement Shielding](../utility_small_forcefield_7.md) - `utility_small_forcefield_7` - Utility, Small, Tech: 1
+- [Chroniton Reactor](../UTILITY_REACTOR_7_SMALL.md) - `UTILITY_REACTOR_7_SMALL` - Utility, Small, Tech: 1
+- [Class-C Shuttlecraft](../required_data_fed_shuttle_class_c_shuttle_1.md) - `required_data_fed_shuttle_class_c_shuttle_1` - Utility, Small
+- [Class-F Shuttlecraft](../required_data_fed_shuttle_class_f_shuttle_1.md) - `required_data_fed_shuttle_class_f_shuttle_1` - Utility, Small
+- [Close-Range Flagship Tactics](../REQUIRED_FLEET_HERO_CLOSE.md) - `REQUIRED_FLEET_HERO_CLOSE` - Utility, Small
+- [Cold Fusion Reactor](../BATTLESHIP_COLD_FUSION_REACTOR.md) - `BATTLESHIP_COLD_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Cold Fusion Reactor](../CORVETTE_COLD_FUSION_REACTOR.md) - `CORVETTE_COLD_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Cold Fusion Reactor](../CRUISER_COLD_FUSION_REACTOR.md) - `CRUISER_COLD_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Cold Fusion Reactor](../DESTROYER_COLD_FUSION_REACTOR.md) - `DESTROYER_COLD_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Cold Fusion Reactor](../JUGGERNAUT_COLD_FUSION_REACTOR.md) - `JUGGERNAUT_COLD_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Cold Fusion Reactor](../TITAN_COLD_FUSION_REACTOR.md) - `TITAN_COLD_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Columbia-Class Refit](../required_data_fed_explorer_nx_2.md) - `required_data_fed_explorer_nx_2` - Utility, Small, Tech: 1
+- [Combat Computer (Artillery)](../COMBAT_COMPUTER_ARTILLERY_BASIC.md) - `COMBAT_COMPUTER_ARTILLERY_BASIC` - Utility, Small
+- [Combat Computer (Line)](../COMBAT_COMPUTER_LINE_BASIC.md) - `COMBAT_COMPUTER_LINE_BASIC` - Utility, Small
+- [Combat Computer (Picket)](../COMBAT_COMPUTER_PICKET_BASIC.md) - `COMBAT_COMPUTER_PICKET_BASIC` - Utility, Small
+- [Combat Computer (Platform)](../COMBAT_COMPUTER_PLATFORM_BASIC.md) - `COMBAT_COMPUTER_PLATFORM_BASIC` - Utility, Small
+- [Combat Computer (Swarm)](../COMBAT_COMPUTER_SWARM_BASIC.md) - `COMBAT_COMPUTER_SWARM_BASIC` - Utility, Small
+- [Constellation-Class Multi-Mission-Ship](../required_data_fed_mmv_constellation_1.md) - `required_data_fed_mmv_constellation_1` - Utility, Small
+- [Constitution III-Class Exploration Cruiser](../required_data_fed_exploration_cruiser_neo_constitution_1.md) - `required_data_fed_exploration_cruiser_neo_constitution_1` - Utility, Small
+- [Constitution Second Stage Overhaul](../required_data_fed_heavy_cruiser_constitution_2.md) - `required_data_fed_heavy_cruiser_constitution_2` - Utility, Small, Tech: 1
+- [Constitution-Class](../required_data_fed_heavy_cruiser_kelvin_constitution_1.md) - `required_data_fed_heavy_cruiser_kelvin_constitution_1` - Utility, Small
+- [Constitution-Class Advanced Flagship](../required_data_fed_heavy_cruiser_constitution_3.md) - `required_data_fed_heavy_cruiser_constitution_3` - Utility, Small, Tech: 1
+- [Constitution-Class Flagship Cruiser](../required_data_fed_hero_ship_constitution_1.md) - `required_data_fed_hero_ship_constitution_1` - Utility, Small
+- [Constitution-Class Heavy Cruiser](../required_data_fed_heavy_cruiser_constitution_1.md) - `required_data_fed_heavy_cruiser_constitution_1` - Utility, Small
+- [Crossfield-Class Advanced Cruiser](../required_data_fed_advanced_cruiser_crossfield_1.md) - `required_data_fed_advanced_cruiser_crossfield_1` - Utility, Small
+- [Cruiser](../required_data_sovereign_1.md) - `required_data_sovereign_1` - Utility, Small
+- [Cube](../required_data_borg_cube_1.md) - `required_data_borg_cube_1` - Utility, Small
+- [Curry-Type Light Cruiser](../required_data_fed_light_cruiser_curry_type_1.md) - `required_data_fed_light_cruiser_curry_type_1` - Utility, Small
+- [D'Deridex Class Battleship](../required_data_rom_battleship_dderidex_1.md) - `required_data_rom_battleship_dderidex_1` - Utility, Small
+- [D'hanakh-Class Shrike Cruiser](../required_data_rom_shrike_cruiser_khanakh_1.md) - `required_data_rom_shrike_cruiser_khanakh_1` - Utility, Small
+- [D'Kazanak Class Battleship](../required_data_rom_battleship_dkazanak_1.md) - `required_data_rom_battleship_dkazanak_1` - Utility, Small
+- [D5-Type Raptor](../required_data_kdf_raptor_d5_1.md) - `required_data_kdf_raptor_d5_1` - Utility, Small
+- [D6-Type Raider](../required_data_kdf_raider_d6_1.md) - `required_data_kdf_raider_d6_1` - Utility, Small
+- [D7-Type Battlecruiser](../required_data_kdf_battlecruiser_d7_1.md) - `required_data_kdf_battlecruiser_d7_1` - Utility, Small
+- [Daedalus-Class mk I Scout](../required_data_fed_scout_freedom_2.md) - `required_data_fed_scout_freedom_2` - Utility, Small
+- [Daedalus-Class Scout](../required_data_fed_scout_daedalus_1.md) - `required_data_fed_scout_daedalus_1` - Utility, Small
+- [Danube-Class Runabout](../required_data_fed_runabout_danube_1.md) - `required_data_fed_runabout_danube_1` - Utility, Small
+- [Daqtagh Fighter](../required_data_kdf_attack_wing_daqtagh_1.md) - `required_data_kdf_attack_wing_daqtagh_1` - Utility, Small
+- [Dark Matter Reactor](../BATTLESHIP_DARK_MATTER_REACTOR.md) - `BATTLESHIP_DARK_MATTER_REACTOR` - Utility, Small, Tech: 1
+- [Dark Matter Reactor](../COLOSSUS_DARK_MATTER_REACTOR.md) - `COLOSSUS_DARK_MATTER_REACTOR` - Utility, Small, Tech: 1
+- [Dark Matter Reactor](../CORVETTE_DARK_MATTER_REACTOR.md) - `CORVETTE_DARK_MATTER_REACTOR` - Utility, Small, Tech: 1
+- [Dark Matter Reactor](../CRUISER_DARK_MATTER_REACTOR.md) - `CRUISER_DARK_MATTER_REACTOR` - Utility, Small, Tech: 1
+- [Dark Matter Reactor](../DESTROYER_DARK_MATTER_REACTOR.md) - `DESTROYER_DARK_MATTER_REACTOR` - Utility, Small, Tech: 1
+- [Dark Matter Reactor](../ION_CANNON_DARK_MATTER_REACTOR.md) - `ION_CANNON_DARK_MATTER_REACTOR` - Utility, Small, Tech: 1
+- [Dark Matter Reactor](../JUGGERNAUT_DARK_MATTER_REACTOR.md) - `JUGGERNAUT_DARK_MATTER_REACTOR` - Utility, Small, Tech: 1
+- [Dark Matter Reactor](../TITAN_DARK_MATTER_REACTOR.md) - `TITAN_DARK_MATTER_REACTOR` - Utility, Small, Tech: 1
+- [Dauntless-Class Slipstream Explorer](../required_data_fed_explorer_dauntless_1.md) - `required_data_fed_explorer_dauntless_1` - Utility, Small
+- [Debrune Class Starbird](../required_data_rom_starbird_debrune_1.md) - `required_data_rom_starbird_debrune_1` - Utility, Small
+- [Decius-Class Shrike Cruiser](../required_data_rom_shrike_cruiser_decius_1.md) - `required_data_rom_shrike_cruiser_decius_1` - Utility, Small
+- [Deep Space Station](../required_data_deep_space_starbase_1.md) - `required_data_deep_space_starbase_1` - Utility, Small
+- [Defiant-Class Heavy Escort](../required_data_fed_heavy_escort_defiant_1.md) - `required_data_fed_heavy_escort_defiant_1` - Utility, Small
+- [Defiant-Class Heavy Escort](../required_data_fed_hero_ship_defiant.md) - `required_data_fed_hero_ship_defiant` - Utility, Small
+- [Degra-Class Planet Destroyer](../required_data_xindi_planet_killer_degra_1.md) - `required_data_xindi_planet_killer_degra_1` - Utility, Small
+- [Deimos-Class Stealth Escort](../required_data_fed_stealth_escort_deimos_1.md) - `required_data_fed_stealth_escort_deimos_1` - Utility, Small
+- [Delta-Flyer Refit](../required_data_fed_shuttle_type_7_shuttle_1.md) - `required_data_fed_shuttle_type_7_shuttle_1` - Utility, Small
+- [Destroyer](../required_data_saber_1.md) - `required_data_saber_1` - Utility, Small
+- [Diamond](../required_data_borg_diamond_1.md) - `required_data_borg_diamond_1` - Utility, Small
+- [Diplomatic](../required_science_specialisation_diplomacy.md) - `required_science_specialisation_diplomacy` - Utility, Small
+- [Direct Mind-to-Computer Interface](../required_hero_computer_7.md) - `required_hero_computer_7` - Utility, Small, Tech: 1
+- [Discovery-Class](../required_data_fed_frigate_discovery_1.md) - `required_data_fed_frigate_discovery_1` - Utility, Small
+- [Displacement Cloak](../required_science_generic_cloak_2.md) - `required_science_generic_cloak_2` - Utility, Small, Tech: 1
+- [Dominion Super-Carrier](../required_data_super_battleship_1.md) - `required_data_super_battleship_1` - Utility, Small
+- [Duderstadt-Class Advanced Cruiser](../required_data_fed_advanced_cruiser_duderstadt_1.md) - `required_data_fed_advanced_cruiser_duderstadt_1` - Utility, Small
+- [Duj Heg-Class Sarophagus Ship](../required_data_kdf_ship_of_the_dead_duj_heg_1.md) - `required_data_kdf_ship_of_the_dead_duj_heg_1` - Utility, Small
+- [Duotronic Computer](../required_hero_computer_3.md) - `required_hero_computer_3` - Utility, Small, Tech: 1
+- [Duranium Superstructure](../flagship_module_duranium_1.md) - `flagship_module_duranium_1` - Utility, Small
+- [Dynamic Structural Integrity Field](../utility_small_forcefield_6.md) - `utility_small_forcefield_6` - Utility, Small, Tech: 1
+- [Ekoor Class War Cruiser](../required_data_cardassian_01_war_cruiser_ekoor_1.md) - `required_data_cardassian_01_war_cruiser_ekoor_1` - Utility, Small
+- [Emergency Forcefields](../utility_small_forcefield_1.md) - `utility_small_forcefield_1` - Utility, Small, Tech: 1
+- [Emmette-Class](../required_data_fed_frigate_emette_1.md) - `required_data_fed_frigate_emette_1` - Utility, Small
+- [Empty Slot](../SCIENCE_CLOAKING_EMPTY.md) - `SCIENCE_CLOAKING_EMPTY` - Utility, Small
+- [Empty Slot](../SHIP_AURA_EMPTY.md) - `SHIP_AURA_EMPTY` - Utility, Small
+- [Empty Slot](../STATION_LARGE_AURA_EMPTY.md) - `STATION_LARGE_AURA_EMPTY` - Utility, Small
+- [Empty Slot](../STATION_MEDIUM_AURA_EMPTY.md) - `STATION_MEDIUM_AURA_EMPTY` - Utility, Small
+- [Empty Slot](../STATION_SMALL_AURA_EMPTY.md) - `STATION_SMALL_AURA_EMPTY` - Utility, Small
+- [Endeavour-Class Refit](../required_data_fed_explorer_nx_3.md) - `required_data_fed_explorer_nx_3` - Utility, Small, Tech: 1
+- [Engineering](../required_science_specialisation_engineering.md) - `required_science_specialisation_engineering` - Utility, Small
+- [Engineering Station](../utility_small_engineering_station_1.md) - `utility_small_engineering_station_1` - Utility, Small, Tech: 1
+- [Engineering Station II](../utility_small_engineering_station_2.md) - `utility_small_engineering_station_2` - Utility, Small, Tech: 1
+- [Engineering Station III](../utility_small_engineering_station_3.md) - `utility_small_engineering_station_3` - Utility, Small, Tech: 1
+- [Engle-Class Light Transport](../required_data_fed_carrier_engle_1.md) - `required_data_fed_carrier_engle_1` - Utility, Small
+- [Enhanced Hardened Shields](../utility_small_hard_3.md) - `utility_small_hard_3` - Utility, Small, Tech: 1
+- [Escape Pods](../flagship_module_escape_1.md) - `flagship_module_escape_1` - Utility, Small
+- [Escape Pods](../required_science_escape_1.md) - `required_science_escape_1` - Utility, Small, Tech: 1
+- [Excalibur-Class Command Cruiser](../required_data_fed_command_cruiser_excalibur_1.md) - `required_data_fed_command_cruiser_excalibur_1` - Utility, Small
+- [Excelsior II-Class Advanced Cruiser](../required_data_fed_advanced_cruiser_obena_2.md) - `required_data_fed_advanced_cruiser_obena_2` - Utility, Small
+- [Excelsior-Class Advanced Cruiser](../required_data_fed_advanced_cruiser_excelsior_1.md) - `required_data_fed_advanced_cruiser_excelsior_1` - Utility, Small
+- [Excelsior-Class Flagship Cruiser](../required_data_fed_hero_ship_excelsior_1.md) - `required_data_fed_hero_ship_excelsior_1` - Utility, Small
+- [Failsafe System](../required_science_backup.md) - `required_science_backup` - Utility, Small
+- [Farragut-Class Multi-Mission-Ship](../required_data_fed_mmv_farragut_1.md) - `required_data_fed_mmv_farragut_1` - Utility, Small
+- [Federation-Class Exploration Cruiser](../required_data_fed_exploration_cruiser_federation_1.md) - `required_data_fed_exploration_cruiser_federation_1` - Utility, Small
+- [Fek'lhr-Class Strike Ship](../required_data_kdf_strike_ship_feklhr_1.md) - `required_data_kdf_strike_ship_feklhr_1` - Utility, Small
+- [Fighter Tactics](../REQUIRED_FLEET_FIGHTERS_FIGHTER.md) - `REQUIRED_FLEET_FIGHTERS_FIGHTER` - Utility, Small
+- [Fission Reactor](../BATTLESHIP_FISSION_REACTOR.md) - `BATTLESHIP_FISSION_REACTOR` - Utility, Small, Tech: 1
+- [Fission Reactor](../CORVETTE_FISSION_REACTOR.md) - `CORVETTE_FISSION_REACTOR` - Utility, Small, Tech: 1
+- [Fission Reactor](../CRUISER_FISSION_REACTOR.md) - `CRUISER_FISSION_REACTOR` - Utility, Small, Tech: 1
+- [Fission Reactor](../DESTROYER_FISSION_REACTOR.md) - `DESTROYER_FISSION_REACTOR` - Utility, Small, Tech: 1
+- [Fission Reactor](../JUGGERNAUT_FISSION_REACTOR.md) - `JUGGERNAUT_FISSION_REACTOR` - Utility, Small, Tech: 1
+- [Fission Reactor](../TITAN_FISSION_REACTOR.md) - `TITAN_FISSION_REACTOR` - Utility, Small, Tech: 1
+- [Fixed-Mount Gravitic Sensors](../required_sensor_starbase_2.md) - `required_sensor_starbase_2` - Utility, Small, Tech: 1
+- [Fixed-Mount Gravitic Sensors](../required_sensor_station_2.md) - `required_sensor_station_2` - Utility, Small, Tech: 1
+- [Fixed-Mount Inverse Tachyon Sensors](../required_sensor_starbase_3.md) - `required_sensor_starbase_3` - Utility, Small, Tech: 1
+- [Fixed-Mount Inverse Tachyon Sensors](../required_sensor_station_3.md) - `required_sensor_station_3` - Utility, Small, Tech: 1
+- [Fixed-Mount Multiphasic Sensors](../required_sensor_starbase_4.md) - `required_sensor_starbase_4` - Utility, Small, Tech: 1
+- [Fixed-Mount Multiphasic Sensors](../required_sensor_station_4.md) - `required_sensor_station_4` - Utility, Small, Tech: 1
+- [Fixed-Mount Radar System](../required_sensor_starbase_1.md) - `required_sensor_starbase_1` - Utility, Small
+- [Fixed-Mount Radar System](../required_sensor_station_1.md) - `required_sensor_station_1` - Utility, Small
+- [Flagship](../required_data_fallen_flagship_1.md) - `required_data_fallen_flagship_1` - Utility, Small
+- [Flagship](../required_science_specialisation_flagship.md) - `required_science_specialisation_flagship` - Utility, Small
+- [Flagship Tactics](../REQUIRED_FLEET_HERO_DEFAULT.md) - `REQUIRED_FLEET_HERO_DEFAULT` - Utility, Small
+- [Flanking Tactics](../REQUIRED_FLEET_ADVANCED_FLANK_MID_RANGE.md) - `REQUIRED_FLEET_ADVANCED_FLANK_MID_RANGE` - Utility, Small
+- [Flanking Tactics](../REQUIRED_FLEET_BATTLESHIP_FLANK_MID_RANGE.md) - `REQUIRED_FLEET_BATTLESHIP_FLANK_MID_RANGE` - Utility, Small
+- [Flanking Tactics](../REQUIRED_FLEET_CRUISER_FLANK_MID_RANGE.md) - `REQUIRED_FLEET_CRUISER_FLANK_MID_RANGE` - Utility, Small
+- [Flanking Tactics](../REQUIRED_FLEET_HEAVY_FLANK_MID_RANGE.md) - `REQUIRED_FLEET_HEAVY_FLANK_MID_RANGE` - Utility, Small
+- [Fluidic Amplification Reactor](../UTILITY_REACTOR_UNDINE_2_SMALL.md) - `UTILITY_REACTOR_UNDINE_2_SMALL` - Utility, Small, Tech: 1
+- [Fluidic Bio Reactor](../UTILITY_REACTOR_UNDINE_3_SMALL.md) - `UTILITY_REACTOR_UNDINE_3_SMALL` - Utility, Small, Tech: 1
+- [Fluidic Generator](../UTILITY_REACTOR_UNDINE_1_SMALL.md) - `UTILITY_REACTOR_UNDINE_1_SMALL` - Utility, Small, Tech: 1
+- [Form-Fitting Forcefields](../utility_small_forcefield_2.md) - `utility_small_forcefield_2` - Utility, Small, Tech: 1
+- [Freedom-Class Scout](../required_data_fed_scout_freedom_tng_1.md) - `required_data_fed_scout_freedom_tng_1` - Utility, Small
+- [Frontier-Class Scout](../required_data_fed_scout_freedom_1.md) - `required_data_fed_scout_freedom_1` - Utility, Small
+- [Fusion Reactor](../BATTLESHIP_FUSION_REACTOR.md) - `BATTLESHIP_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Fusion Reactor](../CORVETTE_FUSION_REACTOR.md) - `CORVETTE_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Fusion Reactor](../CRUISER_FUSION_REACTOR.md) - `CRUISER_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Fusion Reactor](../DESTROYER_FUSION_REACTOR.md) - `DESTROYER_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Fusion Reactor](../JUGGERNAUT_FUSION_REACTOR.md) - `JUGGERNAUT_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Fusion Reactor](../TITAN_FUSION_REACTOR.md) - `TITAN_FUSION_REACTOR` - Utility, Small, Tech: 1
+- [Fusion Reactor](../UTILITY_REACTOR_2_SMALL.md) - `UTILITY_REACTOR_2_SMALL` - Utility, Small, Tech: 1
+- [Fusion Reactor Array](../UTILITY_REACTOR_5_SMALL.md) - `UTILITY_REACTOR_5_SMALL` - Utility, Small, Tech: 1
+- [Gagarin-Class Tactical Explorer](../required_data_fed_explorer_gagarin_1.md) - `required_data_fed_explorer_gagarin_1` - Utility, Small
+- [Galaxy X-Type Refit](../required_data_fed_exploration_cruiser_galaxy_3.md) - `required_data_fed_exploration_cruiser_galaxy_3` - Utility, Small, Tech: 1
+- [Galaxy-Class Exploration Cruiser](../required_data_fed_exploration_cruiser_galaxy_1.md) - `required_data_fed_exploration_cruiser_galaxy_1` - Utility, Small
+- [Galaxy-Class Flagship Cruiser](../required_data_fed_hero_ship_galaxy_1.md) - `required_data_fed_hero_ship_galaxy_1` - Utility, Small
+- [Galen-Class Frigate](../required_data_fed_frigate_galen_1.md) - `required_data_fed_frigate_galen_1` - Utility, Small
+- [Galileo-Class Fighter](../required_data_fed_attack_wing_galileo_1.md) - `required_data_fed_attack_wing_galileo_1` - Utility, Small
+- [Gallant Wing Class Battleship](../required_data_rom_battleship_gallant_1.md) - `required_data_rom_battleship_gallant_1` - Utility, Small
+- [Galor-Class Battleship](../required_data_cardassian_01_galor_1.md) - `required_data_cardassian_01_galor_1` - Utility, Small
+- [Georgiou-Class Light Cruiser](../required_data_fed_light_cruiser_centaur_3.md) - `required_data_fed_light_cruiser_centaur_3` - Utility, Small, Tech: 1
+- [Gorn Hunter](../required_data_gorn_01_shuttle_1.md) - `required_data_gorn_01_shuttle_1` - Utility, Small
+- [Gorn Hunter Pack](../required_data_gorn_01_attack_ship_1.md) - `required_data_gorn_01_attack_ship_1` - Utility, Small
+- [Gral-Class Light Cruiser](../required_data_fed_light_cruiser_gral_1.md) - `required_data_fed_light_cruiser_gral_1` - Utility, Small
+- [Gravitic Sensor Array](../required_sensor_science_2.md) - `required_sensor_science_2` - Utility, Small, Tech: 1
+- [Graviton Field Emitter](../required_science_anti_cloak_1.md) - `required_science_anti_cloak_1` - Utility, Small, Tech: 1
+- [Gre'thor-Class Strike Ship](../required_data_kdf_strike_ship_grethor_1.md) - `required_data_kdf_strike_ship_grethor_1` - Utility, Small
+- [Gryphon-Class Fighter](../required_data_fed_attack_wing_gryphon_1.md) - `required_data_fed_attack_wing_gryphon_1` - Utility, Small
+- [Hardened Fields](../utility_small_hard_1.md) - `utility_small_hard_1` - Utility, Small, Tech: 1
+- [Hardened Shields](../utility_small_hard_2.md) - `utility_small_hard_2` - Utility, Small, Tech: 1
+- [Heavy Raider](../required_data_strike_1.md) - `required_data_strike_1` - Utility, Small
+- [Heavy Trellium Plating](../utility_small_armor_4.md) - `utility_small_armor_4` - Utility, Small, Tech: 1
+- [Hegh Jop Class Raptor](../required_data_kdf_raptor_hegh_1.md) - `required_data_kdf_raptor_hegh_1` - Utility, Small
+- [Hit & Run Tactics](../REQUIRED_FLEET_FRIGATE_HIT_AND_RUN.md) - `REQUIRED_FLEET_FRIGATE_HIT_AND_RUN` - Utility, Small
+- [Hit & Run Tactics](../REQUIRED_FLEET_SCOUT_HIT_AND_RUN.md) - `REQUIRED_FLEET_SCOUT_HIT_AND_RUN` - Utility, Small
+- [Hit and Run Tactics](../REQUIRED_FLEET_STRIKE_HIT_AND_RUN.md) - `REQUIRED_FLEET_STRIKE_HIT_AND_RUN` - Utility, Small
+- [Hold the Line Tactics](../REQUIRED_FLEET_CRUISER_HOLD_THE_LINE_MID_RANGE.md) - `REQUIRED_FLEET_CRUISER_HOLD_THE_LINE_MID_RANGE` - Utility, Small
+- [Hold the Line Tactics](../REQUIRED_FLEET_HEAVY_HOLD_THE_LINE_MID_RANGE.md) - `REQUIRED_FLEET_HEAVY_HOLD_THE_LINE_MID_RANGE` - Utility, Small
+- [Holographic Camouflage](../required_science_fed_cloak_1.md) - `required_science_fed_cloak_1` - Utility, Small, Tech: 1
+- [Holographic Cloaking](../required_science_rom_cloak_1.md) - `required_science_rom_cloak_1` - Utility, Small, Tech: 1
+- [Hom Cha'Par Class Bird of Prey](../required_data_kdf_bop_homcha_1.md) - `required_data_kdf_bop_homcha_1` - Utility, Small
+- [Hoover Class Explorer](../required_data_fed_explorer_hoover_1.md) - `required_data_fed_explorer_hoover_1` - Utility, Small
+- [Hutet-Class Super-Carrier](../required_data_super_battleship_2.md) - `required_data_super_battleship_2` - Utility, Small
+- [Hyper Drive I](../HYPER_DRIVE_1.md) - `HYPER_DRIVE_1` - Utility, Small, Tech: 1
+- [Hyper Drive II](../HYPER_DRIVE_2.md) - `HYPER_DRIVE_2` - Utility, Small
+- [Hyper Drive III](../HYPER_DRIVE_3.md) - `HYPER_DRIVE_3` - Utility, Small
+- [Hyper-Phasic Shield Generator](../utility_small_generator_4.md) - `utility_small_generator_4` - Utility, Small, Tech: 1
+- [Impulse Thrusters](../BATTLESHIP_SHIP_THRUSTER_4.md) - `BATTLESHIP_SHIP_THRUSTER_4` - Utility, Small
+- [Impulse Thrusters](../COLOSSUS_SHIP_THRUSTER_4.md) - `COLOSSUS_SHIP_THRUSTER_4` - Utility, Small
+- [Impulse Thrusters](../CRUISER_SHIP_THRUSTER_4.md) - `CRUISER_SHIP_THRUSTER_4` - Utility, Small
+- [Impulse Thrusters](../DESTROYER_SHIP_THRUSTER_4.md) - `DESTROYER_SHIP_THRUSTER_4` - Utility, Small
+- [Impulse Thrusters](../SHIP_THRUSTER_4.md) - `SHIP_THRUSTER_4` - Utility, Small
+- [Impulse Thrusters](../TITAN_SHIP_THRUSTER_4.md) - `TITAN_SHIP_THRUSTER_4` - Utility, Small
+- [Inquiry-Class Heavy Cruiser](../required_data_fed_adv_heavy_cruiser_inquiry_1.md) - `required_data_fed_adv_heavy_cruiser_inquiry_1` - Utility, Small
+- [Interceptor Tactics](../REQUIRED_FLEET_FRIGATE_INTERCEPT_MID_RANGE.md) - `REQUIRED_FLEET_FRIGATE_INTERCEPT_MID_RANGE` - Utility, Small
+- [Interceptor Tactics](../REQUIRED_FLEET_L_CRUISERS_INTERCEPT_MID_RANGE.md) - `REQUIRED_FLEET_L_CRUISERS_INTERCEPT_MID_RANGE` - Utility, Small
+- [Interceptor Tactics](../REQUIRED_FLEET_STRIKE_INTERCEPT_MID_RANGE.md) - `REQUIRED_FLEET_STRIKE_INTERCEPT_MID_RANGE` - Utility, Small
+- [Interceptor-Class Explorer](../required_data_fed_explorer_intrepid_class_3.md) - `required_data_fed_explorer_intrepid_class_3` - Utility, Small
+- [Interdictor](../required_data_fallen_interdictor_1.md) - `required_data_fallen_interdictor_1` - Utility, Small
+- [Interphase Cloaking Generator](../required_science_fed_cloak_2.md) - `required_science_fed_cloak_2` - Utility, Small, Tech: 1
+- [Intrepid-Class Explorer](../required_data_fed_explorer_intrepid_class_1.md) - `required_data_fed_explorer_intrepid_class_1` - Utility, Small
+- [Intrepid-Class Explorer](../required_data_fed_explorer_intrepid_class_4.md) - `required_data_fed_explorer_intrepid_class_4` - Utility, Small
+- [Intrepid-Type Light Cruiser](../required_data_fed_light_cruiser_intrepid_type_1.md) - `required_data_fed_light_cruiser_intrepid_type_1` - Utility, Small
+- [Inverse Tachyon Sensor Array](../required_sensor_science_3.md) - `required_sensor_science_3` - Utility, Small, Tech: 1
+- [Invisibility Barrier](../required_science_kdf_cloak_1.md) - `required_science_kdf_cloak_1` - Utility, Small, Tech: 1
+- [Ion Thrusters](../BATTLESHIP_SHIP_THRUSTER_2.md) - `BATTLESHIP_SHIP_THRUSTER_2` - Utility, Small
+- [Ion Thrusters](../COLOSSUS_SHIP_THRUSTER_2.md) - `COLOSSUS_SHIP_THRUSTER_2` - Utility, Small
+- [Ion Thrusters](../CRUISER_SHIP_THRUSTER_2.md) - `CRUISER_SHIP_THRUSTER_2` - Utility, Small
+- [Ion Thrusters](../DESTROYER_SHIP_THRUSTER_2.md) - `DESTROYER_SHIP_THRUSTER_2` - Utility, Small
+- [Ion Thrusters](../SHIP_THRUSTER_2.md) - `SHIP_THRUSTER_2` - Utility, Small
+- [Ion Thrusters](../TITAN_SHIP_THRUSTER_2.md) - `TITAN_SHIP_THRUSTER_2` - Utility, Small
+- [Isolinear Computer](../required_hero_computer_5.md) - `required_hero_computer_5` - Utility, Small, Tech: 1
+- [Iwo-Jima-Class Transport](../required_data_fed_carrier_iwo_jima_1.md) - `required_data_fed_carrier_iwo_jima_1` - Utility, Small
+- [Jach Class Battlecruiser](../required_data_kdf_battlecruiser_jach_1.md) - `required_data_kdf_battlecruiser_jach_1` - Utility, Small
+- [JeH'jhong Flagship](../required_data_kdf_flagship_jehjhong_1.md) - `required_data_kdf_flagship_jehjhong_1` - Utility, Small
+- [Jejha Class Warship](../required_data_kdf_warship_jejha_1.md) - `required_data_kdf_warship_jejha_1` - Utility, Small
+- [Jem'Hadar Fighter](../required_data_dominion_01_corvette_1.md) - `required_data_dominion_01_corvette_1` - Utility, Small
+- [Jev Cha'par Class Raptor](../required_data_kdf_raptor_jev_1.md) - `required_data_kdf_raptor_jev_1` - Utility, Small
+- [Jo'rek Class Bird of Prey](../required_data_rom_bop_jorek_1.md) - `required_data_rom_bop_jorek_1` - Utility, Small
+- [Jump Drive](../JUMP_DRIVE_1.md) - `JUMP_DRIVE_1` - Utility, Small, Tech: 1
+- [K't'inga Class Battlecruiser](../required_data_kdf_battlecruiser_ktinga_1.md) - `required_data_kdf_battlecruiser_ktinga_1` - Utility, Small
+- [K'vek Class Warship](../required_data_kdf_warship_kvek_1.md) - `required_data_kdf_warship_kvek_1` - Utility, Small
+- [K'Vort Class Raider](../required_data_kdf_raider_kvort_1.md) - `required_data_kdf_raider_kvort_1` - Utility, Small
+- [Kanassarum Class Warbird](../required_data_rom_warbird_kanassarum_1.md) - `required_data_rom_warbird_kanassarum_1` - Utility, Small
+- [Kaskara Class Starbird](../required_data_rom_starbird_kaskara_1.md) - `required_data_rom_starbird_kaskara_1` - Utility, Small
+- [Kelvin-Class Light Cruiser](../required_data_fed_light_cruiser_kelvin_1.md) - `required_data_fed_light_cruiser_kelvin_1` - Utility, Small
+- [Kessok Solar Reactor](../UTILITY_REACTOR_SOLAR_SMALL.md) - `UTILITY_REACTOR_SOLAR_SMALL` - Utility, Small, Tech: 1
+- [Kimal-Class Strike Cruiser](../required_data_cardassian_01_cruiser_kimal_1.md) - `required_data_cardassian_01_cruiser_kimal_1` - Utility, Small
+- [Kiri Kin Tha Vulcan Heavy Explorer](../required_data_fed_explorer_kiri_kin_tha_1.md) - `required_data_fed_explorer_kiri_kin_tha_1` - Utility, Small
+- [Kivra Shuttle](../required_data_kdf_shuttle_kivra_1.md) - `required_data_kdf_shuttle_kivra_1` - Utility, Small
+- [Klalath Class Raider](../required_data_kdf_raider_klalath_1.md) - `required_data_kdf_raider_klalath_1` - Utility, Small
+- [Kronos One HQ Upgrade](../required_data_kdf_warship_neghvar_2.md) - `required_data_kdf_warship_neghvar_2` - Utility, Small, Tech: 1
+- [Lakota-Type Refit](../required_data_fed_advanced_cruiser_excelsior_2.md) - `required_data_fed_advanced_cruiser_excelsior_2` - Utility, Small, Tech: 1
+- [Lamarr-Class Explorer](../required_data_fed_explorer_lamarr_1.md) - `required_data_fed_explorer_lamarr_1` - Utility, Small
+- [Learning Armour](../utility_small_undine_armor_4.md) - `utility_small_undine_armor_4` - Utility, Small, Tech: 1
+- [Letau-Class War Cruiser](../required_data_cardassian_01_war_cruiser_letau_1.md) - `required_data_cardassian_01_war_cruiser_letau_1` - Utility, Small
+- [Lexington-Type Refit](../required_data_fed_advanced_cruiser_excelsior_3.md) - `required_data_fed_advanced_cruiser_excelsior_3` - Utility, Small, Tech: 1
+- [Light Gravitic Sensors](../required_sensor_mobile_station_2.md) - `required_sensor_mobile_station_2` - Utility, Small, Tech: 1
+- [Light Inverse Tachyon Sensors](../required_sensor_mobile_station_3.md) - `required_sensor_mobile_station_3` - Utility, Small, Tech: 1
+- [Light Multiphasic Sensors](../required_sensor_mobile_station_4.md) - `required_sensor_mobile_station_4` - Utility, Small, Tech: 1
+- [Light Radar System](../required_sensor_mobile_station_1.md) - `required_sensor_mobile_station_1` - Utility, Small
+- [Living Armour Plating](../utility_small_borg_armor_1.md) - `utility_small_borg_armor_1` - Utility, Small, Tech: 1
+- [Loknar-Class Multi-Mission-Ship](../required_data_fed_mmv_loknar_1.md) - `required_data_fed_mmv_loknar_1` - Utility, Small
+- [Loknar-Class Multi-Mission-Ship](../required_data_fed_mmv_loknar_3.md) - `required_data_fed_mmv_loknar_3` - Utility, Small
+- [Luna-Class Exploration Cruiser](../required_data_fed_exploration_cruiser_luna_1.md) - `required_data_fed_exploration_cruiser_luna_1` - Utility, Small
+- [Magee-Class](../required_data_fed_frigate_magee_1.md) - `required_data_fed_frigate_magee_1` - Utility, Small
+- [Malachowski-Class Scout](../required_data_fed_scout_malachowski_1.md) - `required_data_fed_scout_malachowski_1` - Utility, Small
+- [Masking Cloak](../required_science_generic_cloak_1.md) - `required_science_generic_cloak_1` - Utility, Small, Tech: 1
+- [Me'Had'Raw Class Raptor](../required_data_kdf_raptor_mehadraw_1.md) - `required_data_kdf_raptor_mehadraw_1` - Utility, Small
+- [Medical](../required_science_specialisation_medical.md) - `required_science_specialisation_medical` - Utility, Small
+- [Memory Armour](../utility_small_undine_armor_3.md) - `utility_small_undine_armor_3` - Utility, Small, Tech: 1
+- [Mercy-Class Refit](../required_data_fed_mmv_farragut_2.md) - `required_data_fed_mmv_farragut_2` - Utility, Small, Tech: 1
+- [Metaphasic Sensor Sweep](../required_science_anti_cloak_2.md) - `required_science_anti_cloak_2` - Utility, Small, Tech: 1
+- [Minuteman-Class Transport](../required_data_fed_carrier_minuteman_1.md) - `required_data_fed_carrier_minuteman_1` - Utility, Small
+- [Miranda Second Generation Deep Space Explorer](../required_data_fed_explorer_miranda_2.md) - `required_data_fed_explorer_miranda_2` - Utility, Small, Tech: 1
+- [Miranda Third Generation Heavy Explorer](../required_data_fed_explorer_miranda_3.md) - `required_data_fed_explorer_miranda_3` - Utility, Small, Tech: 1
+- [Miranda-Class Explorer](../required_data_fed_explorer_miranda_1.md) - `required_data_fed_explorer_miranda_1` - Utility, Small
+- [Mixed Tactics](../REQUIRED_FLEET_ADVANCED_MIXED_MID_RANGE.md) - `REQUIRED_FLEET_ADVANCED_MIXED_MID_RANGE` - Utility, Small
+- [Mixed Tactics](../REQUIRED_FLEET_BATTLESHIP_MIXED_MID_RANGE.md) - `REQUIRED_FLEET_BATTLESHIP_MIXED_MID_RANGE` - Utility, Small
+- [Mixed Tactics](../REQUIRED_FLEET_CRUISER_MIXED_MID_RANGE.md) - `REQUIRED_FLEET_CRUISER_MIXED_MID_RANGE` - Utility, Small
+- [Mixed Tactics](../REQUIRED_FLEET_HEAVY_MIXED_MID_RANGE.md) - `REQUIRED_FLEET_HEAVY_MIXED_MID_RANGE` - Utility, Small
+- [Modi'in-Class Stealth Escort](../required_data_fed_stealth_escort_modin_1.md) - `required_data_fed_stealth_escort_modin_1` - Utility, Small
+- [Modular Armour Plating](../utility_small_armor_2.md) - `utility_small_armor_2` - Utility, Small, Tech: 1
+- [Multiphasic Cloaking](../required_science_rom_cloak_2.md) - `required_science_rom_cloak_2` - Utility, Small, Tech: 1
+- [Multiphasic Sensor Array](../required_sensor_science_4.md) - `required_sensor_science_4` - Utility, Small, Tech: 1
+- [Multitronic Computer](../required_hero_computer_4.md) - `required_hero_computer_4` - Utility, Small, Tech: 1
+- [Narendra-class Exploration Cruiser](../required_data_fed_exploration_cruiser_ambassador_2.md) - `required_data_fed_exploration_cruiser_ambassador_2` - Utility, Small, Tech: 1
+- [Nebula-Class Heavy Cruiser](../required_data_fed_heavy_cruiser_nebula_1.md) - `required_data_fed_heavy_cruiser_nebula_1` - Utility, Small
+- [Negh'Var Class Warship](../required_data_kdf_warship_neghvar_1.md) - `required_data_kdf_warship_neghvar_1` - Utility, Small
+- [Neptune-Class](../required_data_fed_frigate_emette_2.md) - `required_data_fed_frigate_emette_2` - Utility, Small, Tech: 1
+- [Neural Gel Computer](../required_hero_computer_6.md) - `required_hero_computer_6` - Utility, Small, Tech: 1
+- [New Orleans-Class Explorer](../required_data_fed_explorer_new_orleans_1.md) - `required_data_fed_explorer_new_orleans_1` - Utility, Small
+- [Niagara-Class Light Cruiser](../required_data_fed_light_cruiser_niagara_1.md) - `required_data_fed_light_cruiser_niagara_1` - Utility, Small
+- [Nimitz-Class Heavy Cruiser](../required_data_fed_heavy_cruiser_nimitz_1.md) - `required_data_fed_heavy_cruiser_nimitz_1` - Utility, Small
+- [Nimrod-Class Stealth Escort](../required_data_fed_stealth_escort_nimrod_1.md) - `required_data_fed_stealth_escort_nimrod_1` - Utility, Small
+- [No FTL Drive](../EMPTY_DRIVE.md) - `EMPTY_DRIVE` - Utility, Small
+- [Nor-Class Station](../required_data_nor_starbase_nor_1.md) - `required_data_nor_starbase_nor_1` - Utility, Small
+- [Norgh Class Battlecruiser](../required_data_kdf_battlecruiser_norgh_1.md) - `required_data_kdf_battlecruiser_norgh_1` - Utility, Small
+- [Norway-Class Multi-Mission-Ship](../required_data_fed_mmv_norway_1.md) - `required_data_fed_mmv_norway_1` - Utility, Small
+- [Nova-Class Scout](../required_data_fed_scout_nova_1.md) - `required_data_fed_scout_nova_1` - Utility, Small
+- [Nuclear Reactor](../UTILITY_REACTOR_1_SMALL.md) - `UTILITY_REACTOR_1_SMALL` - Utility, Small, Tech: 1
+- [NX-Beta Fighter](../required_data_fed_attack_wing_nx_beta_1.md) - `required_data_fed_attack_wing_nx_beta_1` - Utility, Small
+- [NX-Class Explorer](../required_data_fed_explorer_nx_1.md) - `required_data_fed_explorer_nx_1` - Utility, Small
+- [NX-Class Prototype Explorer](../required_data_fed_hero_ship_nx_1.md) - `required_data_fed_hero_ship_nx_1` - Utility, Small
+- [Obena-Class Advanced Cruiser](../required_data_fed_advanced_cruiser_obena_1.md) - `required_data_fed_advanced_cruiser_obena_1` - Utility, Small
+- [Oberth-Class Scout](../required_data_fed_scout_oberth_1.md) - `required_data_fed_scout_oberth_1` - Utility, Small
+- [Obsidian Class Battlecruiser](../required_data_cardassian_01_adv_cruiser_obsidian_1.md) - `required_data_cardassian_01_adv_cruiser_obsidian_1` - Utility, Small

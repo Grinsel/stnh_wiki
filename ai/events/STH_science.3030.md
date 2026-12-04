@@ -1,0 +1,133 @@
+# Dominion Sciences
+
+- **Type:** Event
+- **ID:** `STH_science.3030`
+- **Listed in:** [Events > STH_science](groups/sth-science.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.3030](https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.3030)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_science` (faction: generic, category: misc, 29 events)
+- **Title:** Dominion Sciences (text key `STH_science.3020.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Diplomatic:** Yes (diplomatic event window)
+- **Picture:** `generic_science_room` ([image](https://www.stnewhorizons.org/pictures/generic_science_room.webp))
+- **Source file:** `STH_naval_science_events.txt`
+
+## Description
+
+This department is responsible for setting a research focus which provides our scientists with important research bonus which last for a considerable time. However whilst we are focusing, we are unable to work on any other projects.
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Set country flag *"naval_science_diplomacy_engaged"*
+
+## Options (4)
+
+1. Focus on boosting physics research.
+2. Focus on boosting society research.
+3. Focus on boosting engineering research.
+4. Back.
+
+## Option 1 of 4: Focus on boosting physics research.
+
+Button text key: `STH_science.20.a`
+
+### Effects
+
+- Apply modifier **"Physics Research Focus"** for 720 days
+- Set country flag *"naval_science_researching"* (30 days)
+
+### Flags set
+
+`naval_science_researching`
+
+## Option 2 of 4: Focus on boosting society research.
+
+Button text key: `STH_science.20.b`
+
+### Effects
+
+- Apply modifier **"Society Research Focus"** for 720 days
+- Set country flag *"naval_science_researching"* (30 days)
+
+### Flags set
+
+`naval_science_researching`
+
+## Option 3 of 4: Focus on boosting engineering research.
+
+Button text key: `STH_science.20.c`
+
+### Effects
+
+- Apply modifier **"Engineering Research Focus"** for 720 days
+- Set country flag *"naval_science_researching"* (30 days)
+
+### Flags set
+
+`naval_science_researching`
+
+## Option 4 of 4: Back.
+
+Button text key: `STH_science.10.z`
+
+### Effects
+
+- ***Behind the scenes:***
+  - Trigger event [STH_science.3020](STH_science.3020.md)
+  - Remove country flag *"naval_science_diplomacy_engaged"*
+
+### Triggers events
+
+- [Dominion Sciences](STH_science.3020.md) (`STH_science.3020`)
+
+## After Effects
+
+Executed after the player has picked an option (whichever it is):
+
+- ***Behind the scenes:***
+  - Remove country flag *"naval_science_diplomacy_engaged"*
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Dominion Sciences](STH_science.3020.md) (`STH_science.3020`) - via option 3 "Set Research Focus."
+
+## Triggers (1)
+
+Events this event fires:
+
+- [Dominion Sciences](STH_science.3020.md) (`STH_science.3020`) - from option 4
+
+## Event Chain
+
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_tng.6`](STH_tng.6.md)
+- depth 1: [`STH_tng.1`](STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Dominion Sciences](STH_science.3020.md) (`STH_science.3020`)
+- depth 10: [Dominion Sciences](STH_science.3030.md) (`STH_science.3030`) <- **this event**
+
+## Flags set by this event
+
+`naval_science_diplomacy_engaged`, `naval_science_researching`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

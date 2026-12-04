@@ -1,0 +1,63 @@
+# Multi-Spectral Targeting Lasers
+
+- **Type:** Tradition
+- **ID:** `tr_assimilation_5`
+- **Listed in:** [Traditions > Assimilation Traditions](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_assimilation_5](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_assimilation_5)
+
+## Properties
+
+- **Tree:** Assimilation Traditions (`assimilation`)
+- **Role:** Tradition (`node`)
+- **Position:** level 2 of 2
+- **File:** `STH_borg.txt`
+- **Icon:** `tr_assimilation_5`
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - +33% Morale Damage
+  - +0.025 Country Capture Chance Add
+  - +0.025 Ship Capture Chance Add
+
+## Requirements
+
+Conditions to adopt this tradition (possible):
+
+- Has Active Tradition: Nanotube Talon Enhancements
+
+## Tradition tree: Assimilation Traditions
+
+Unlocks after (arrows into this tradition):
+
+- [Nanotube Talon Enhancements](tr_assimilation_3.md) (`tr_assimilation_3`)
+
+The whole tree:
+
+- Adoption bonus: [Assimilation Traditions](tr_assimilation_adopt.md) (`tr_assimilation_adopt`)
+- Level 1: [Age of the Collective](tr_assimilation_1.md) (`tr_assimilation_1`)
+- Level 1: [Nanotube Talon Enhancements](tr_assimilation_3.md) (`tr_assimilation_3`)
+- Level 2: [Mass Problem-Solving](tr_assimilation_2.md) (`tr_assimilation_2`) - after Age of the Collective
+- Level 2: [Servo-Armature Weapon Adaptations](tr_assimilation_4.md) (`tr_assimilation_4`) - after Nanotube Talon Enhancements
+- Level 2: [Multi-Spectral Targeting Lasers](tr_assimilation_5.md) (`tr_assimilation_5`) - after Nanotube Talon Enhancements
+- Completion bonus: [Assimilation Traditions Finished](tr_assimilation_finish.md) (`tr_assimilation_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 1000`
+
+## Mentioned in this entry (1)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Traditions (1)
+
+- [Nanotube Talon Enhancements](tr_assimilation_3.md) (`tr_assimilation_3`) - in: requirements
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

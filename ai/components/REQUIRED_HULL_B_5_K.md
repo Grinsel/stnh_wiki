@@ -1,0 +1,67 @@
+# Type-12 Reflective Kelindide Sheeting
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_B_5_K`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_5_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_5_K)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_b_5` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 5
+
+Reflective sheeting on this kelindide based hull provides a slight increase to the armour of the hull.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Perfectly Reflective Kelindide Sheeting](../tech/tech_engineering_kelindide_615.md) (`tech_engineering_kelindide_615`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +479 Alloys
+  - +24 Magnesite
+- **Upkeep:**
+  - +2.4 Alloys
+
+## Modifiers
+
+- **Modifier:**
+  - +2630 Armor
+
+## Upgrade path
+
+- **Upgrades to:** [Type-12 Dispersive Kelindide Sheeting](REQUIRED_HULL_B_6_K.md) (`REQUIRED_HULL_B_6_K`)
+- **Upgraded from:** [Type-12 Kelindide-Magnesite Hull](REQUIRED_HULL_B_4_K.md) (`REQUIRED_HULL_B_4_K`)
+- **Upgrade path from here:** Type-12 Reflective Kelindide Sheeting -> [Type-12 Dispersive Kelindide Sheeting](REQUIRED_HULL_B_6_K.md) (`REQUIRED_HULL_B_6_K`) -> [Type-12 Reactive Kelindide Sheeting](REQUIRED_HULL_B_7_K.md) (`REQUIRED_HULL_B_7_K`) -> [Type-12 Heavy Kelindide-Tetraburnium Hull](REQUIRED_HULL_B_8_K.md) (`REQUIRED_HULL_B_8_K`) -> [Type-12 Heavy Tetraburnium-Victurium Hull](REQUIRED_HULL_B_9_K.md) (`REQUIRED_HULL_B_9_K`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

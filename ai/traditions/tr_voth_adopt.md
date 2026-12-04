@@ -1,0 +1,43 @@
+# Distant Origins Traditions
+
+- **Type:** Tradition
+- **ID:** `tr_voth_adopt`
+- **Listed in:** [Traditions > Distant Origins Traditions](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_voth_adopt](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_voth_adopt)
+
+## Properties
+
+- **Tree:** Distant Origins Traditions (`voth`)
+- **Role:** Adoption bonus (`adopt`)
+- **Position:** adoption bonus
+- **File:** `STH_country.txt`
+- **Icon:** `tr_voth_1`
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - -10% Housing Usage
+
+## Tradition tree: Distant Origins Traditions
+
+The whole tree:
+
+- Adoption bonus: [Distant Origins Traditions](tr_voth_adopt.md) (`tr_voth_adopt`)
+- Level 1: [Voth Technology](tr_voth_1.md) (`tr_voth_1`)
+- Level 1: [Voth Warfare](tr_voth_3.md) (`tr_voth_3`)
+- Level 2: [Voth Culture](tr_voth_2.md) (`tr_voth_2`) - after Voth Technology
+- Level 2: [Voth Transwarp](tr_voth_4.md) (`tr_voth_4`) - after Voth Warfare
+- Level 2: [Ministry of Elders](tr_voth_5.md) (`tr_voth_5`) - after Voth Warfare
+- Completion bonus: [Distant Origins Finished](tr_voth_finish.md) (`tr_voth_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 10000`
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

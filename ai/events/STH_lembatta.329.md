@@ -1,0 +1,82 @@
+# The Garden in the Dark
+
+- **Type:** Event
+- **ID:** `STH_lembatta.329`
+- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.329](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.329)
+
+## Properties
+
+- **Event type:** Situation (`situation_event`)
+- **Namespace:** `STH_lembatta` (faction: generic, category: misc, 59 events)
+- **Title:** The Garden in the Dark (text key `STH_lembatta.329.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Location scope:** `target`
+- **Picture:** `sth_GFX_evt_lembatta_cluster2` ([image](https://www.stnewhorizons.org/pictures/Lembatta_Cluster2.webp))
+- **Source file:** `STH_lembatta_events.txt`
+
+## Description
+
+A faint biosignature leads the patrol to a maintenance habitat whose gardens have survived in darkness for decades. The plants are harmless at a distance, but their unusual resilience may be connected to the quarantine materials once routed through this sector.
+
+## Options (3)
+
+1. Study the garden's adaptive biology.
+2. Leave the habitat sealed and add it to the Accord archive.
+3. Send our resilient specialist to inspect the sealed habitat.
+
+## Option 1 of 3: Study the garden's adaptive biology.
+
+Button text key: `STH_lembatta.329.a`
+
+### Effects
+
+- **The owner:**
+  - **Small Scaling Research Reward:**
+    - Research Type: Society Research
+  - **Pick a random owned leader:**
+    - **Where:**
+      - Leader flag *"lembatta_accord_patrol_leader"* is set
+    - +75 Add Experience
+
+## Option 2 of 3: Leave the habitat sealed and add it to the Accord archive.
+
+Button text key: `STH_lembatta.329.b`
+
+### Effects
+
+- **The owner:**
+  - Small Scaling Unity Reward: **yes**
+  - **Pick a random owned leader:**
+    - **Where:**
+      - Leader flag *"lembatta_accord_patrol_leader"* is set
+    - +75 Add Experience
+
+## Option 3 of 3: Send our resilient specialist to inspect the sealed habitat.
+
+Button text key: `STH_lembatta.329.c`
+
+### Shows if
+
+The option is only shown if:
+
+- **The owner:**
+  - **For any owned leader where:**
+    - Leader flag *"lembatta_accord_patrol_leader"* is set
+    - Has trait **Resilient**
+
+### Effects
+
+- **The owner:**
+  - **Medium Scaling Research Reward:**
+    - Research Type: Society Research
+  - **Pick a random owned leader:**
+    - **Where:**
+      - Leader flag *"lembatta_accord_patrol_leader"* is set
+    - +150 Add Experience
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

@@ -1,0 +1,45 @@
+# Fleet Management Procedures
+
+- **Type:** Technology
+- **ID:** `tech_society_02233`
+- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02233](https://www.stnewhorizons.org/tech.html?focus=tech_society_02233)
+
+## Properties
+
+- **Area:** Society
+- **Category:** Statecraft
+- **Tier:** 10
+- **Research cost:** 33800
+- **Weight:** 35 (base weight for being offered as a research option)
+- **Rare:** No
+- **Dangerous:** No
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_society_02233`
+
+## Description
+
+As our empire grows, further bureaucracy is required to control the vast amount of logistics and supply in our fleets, stretching light-years across the galaxy.
+
+## Prerequisites (1)
+
+All of these must be researched first:
+
+- [Interstellar Warfare](tech_society_interstellar_410.md) (`tech_society_interstellar_410`)
+
+## Leads to
+
+None (no other technology requires this one).
+
+## Effects
+
+None listed.
+
+## Unlocks
+
+None.
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

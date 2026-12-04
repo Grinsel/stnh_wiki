@@ -1,0 +1,71 @@
+# Type-20 Hardened Hull
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_BIO_6_O`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BIO_6_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BIO_6_O)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_bio_6` (frame 1)
+- **File:** `STH_undine_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 7
+
+A hardened carapace forms over the living hull of the bioship, providing added protection against dangers.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Chitin Hull](../tech/tech_society_02496.md) (`tech_society_02496`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +12087 Food
+- **Upkeep:**
+  - +57.11 Food
+
+## Modifiers
+
+- **Modifier:**
+  - +5% Evasion
+  - +10% Ship Speed
+  - +54320 Hull Points
+  - +225.42 Ship Hull Regen Add Static
+- **Ship Modifier:**
+  - +147.14 Ship Hull Regen Add Static
+
+## Upgrade path
+
+- **Upgrades to:** [Type-20 Self-Polarising Hull](REQUIRED_HULL_BIO_7_O.md) (`REQUIRED_HULL_BIO_7_O`)
+- **Upgraded from:** [Type-20 Aware Hull](REQUIRED_HULL_BIO_5_O.md) (`REQUIRED_HULL_BIO_5_O`)
+- **Upgrade path from here:** Type-20 Hardened Hull -> [Type-20 Self-Polarising Hull](REQUIRED_HULL_BIO_7_O.md) (`REQUIRED_HULL_BIO_7_O`) -> [Type-20 Organic Diamond Hull](REQUIRED_HULL_BIO_8_O.md) (`REQUIRED_HULL_BIO_8_O`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

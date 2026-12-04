@@ -1,0 +1,48 @@
+# +6
+
+- **Type:** Deposit
+- **ID:** `d_food_6`
+- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_food_6](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_food_6)
+
+## Info
+
+- **Category:** None
+- **Null Deposit:** No
+- **For Colonizable:** No
+- **Icon:** `d_food_6`
+- **File:** `01_orbital_deposits.txt`
+
+## Description
+
++6
+
+## Resources
+
+Production (and cost to clear, for blockers):
+
+- Category: Mining Deposits
+- **Produces:**
+  - +6 Food
+
+## Resource links
+
+How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Produces:** [Food](../resources/food.md) (`food`) +6
+
+## Potential
+
+Conditions for the deposit to be possible on a planet (`potential`):
+
+- *Never*
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

@@ -1,0 +1,57 @@
+# Medium Temporal Torpedo
+
+- **Type:** Ship component
+- **ID:** `TORPEDO_C_TEMPORAL_TORPEDO_2`
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_TEMPORAL_TORPEDO_2](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_TEMPORAL_TORPEDO_2)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Torpedo (`torpedo`)
+- **Component set:** `TEMPORAL_TORPEDO_2_C`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_temporal_torpedo_2_torpedo` (frame 1)
+- **File:** `STH_weapons_torpedos.txt`
+
+## Description
+
+Technology Level: 2
+
+Anti-Armor and Anti-Shield Weapon
+
+Weapon Cost: Standard
+
+Warhead Explosive Yield:
+
+Medium Temporal Torpedo: 90 Isotons
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Temporal Weaponry](../tech/tech_engineering_rocketry_1674.md) (`tech_engineering_rocketry_1674`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +52 Alloys
+- **Upkeep:**
+  - +0.26 Energy Credits
+  - +0.07 Alloys
+
+## Tags
+
+- `weapon_type_explosive`
+- `weapon_type_chroniton`
+
+## Upgrade path
+
+- **Upgrades to:** [Medium Temporal Torpedo III](TORPEDO_C_TEMPORAL_TORPEDO_3.md) (`TORPEDO_C_TEMPORAL_TORPEDO_3`)
+- **Upgraded from:** [Medium Temporal Warhead](TORPEDO_C_TEMPORAL_TORPEDO_1.md) (`TORPEDO_C_TEMPORAL_TORPEDO_1`)
+- **Upgrade path from here:** Medium Temporal Torpedo -> [Medium Temporal Torpedo III](TORPEDO_C_TEMPORAL_TORPEDO_3.md) (`TORPEDO_C_TEMPORAL_TORPEDO_3`) -> [Medium Temporal Torpedo IV](TORPEDO_C_TEMPORAL_TORPEDO_4.md) (`TORPEDO_C_TEMPORAL_TORPEDO_4`) -> [Medium Temporal Torpedo V](TORPEDO_C_TEMPORAL_TORPEDO_5.md) (`TORPEDO_C_TEMPORAL_TORPEDO_5`) -> [Medium Chroniton Torpedo](TORPEDO_C_CHRONITON_TORPEDO_1.md) (`TORPEDO_C_CHRONITON_TORPEDO_1`) -> [Medium Chroniton Torpedo II](TORPEDO_C_CHRONITON_TORPEDO_2.md) (`TORPEDO_C_CHRONITON_TORPEDO_2`)
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,48 @@
+# Ferengi Commerce Authority
+
+- **Type:** Event
+- **ID:** `STH_ferengi_mechanics.301`
+- **Listed in:** [Events > STH_ferengi_mechanics](groups/sth-ferengi-mechanics.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.301](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.301)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_ferengi_mechanics` (faction: ferengi, category: misc, 27 events)
+- **Title:** Ferengi Commerce Authority (text key `STH_ferengi_mechanics.301.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_ferengiCommerceAuthority` ([image](https://www.stnewhorizons.org/pictures/ferengiCommerceAuthority.webp))
+- **Source file:** `STH_ferengi_mechanics.txt`
+
+## Description
+
+Fortunately the \[Root.GetSpeciesName\] people have proven relatively willing to accept the requirements of the state in increasing the taxation rate temporarily.
+
+## Options (1)
+
+1. Excellent.
+
+## Option 1 of 1: Excellent.
+
+Button text key: `STH_ferengi_mechanics.301.a`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`) - via option 1 "Propose minor taxation increase.", option 2 "Propose small taxation increase.", option 3 "Propose moderate taxation increase."
+
+## Event Chain
+
+Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 1.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
+- depth 1: [Ferengi Commerce Authority](STH_ferengi_mechanics.301.md) (`STH_ferengi_mechanics.301`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

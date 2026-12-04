@@ -1,0 +1,42 @@
+# sth_start.18
+
+- **Type:** Event
+- **ID:** `sth_start.18`
+- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.18](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.18)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `sth_start` (faction: generic, category: misc, 67 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_start.txt`
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- *Log: "sth_start.18"*
+- **If the following is true:**
+  - Is Borg Empire: **yes**
+- **Then do:**
+  - **Set Policy:**
+    - Policy: War Philosophy
+    - Option: Total War
+    - Cooldown: **no**
+  - **Set Policy:**
+    - Policy: Interference
+    - Option: Aggressive Interference
+    - Cooldown: **no**
+- **If the following is true:**
+  - Is Borg Empire: **yes**
+  - Is AI-controlled
+- **Then do:**
+  - Gain Unity +5000
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

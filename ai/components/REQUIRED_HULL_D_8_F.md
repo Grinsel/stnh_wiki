@@ -1,0 +1,66 @@
+# Type-6 Plasticised Tritanium Mesh
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_D_8_F`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_8_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_8_F)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_d_8` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 9
+
+Treating tritanium with plastics allows us to create an extremely light hull material with the strength of tritanium.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Plasticised Trititanium Mesh](../tech/tech_engineering_13099.md) (`tech_engineering_13099`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +150 Alloys
+- **Upkeep:**
+  - +0.27 Alloys
+  - +1.05 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - -5% Ship Upkeep
+  - +900 Hull Points
+
+## Upgrade path
+
+- **Upgraded from:** [Type-6 Duranide Alloy Hull](REQUIRED_HULL_D_7_F.md) (`REQUIRED_HULL_D_7_F`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

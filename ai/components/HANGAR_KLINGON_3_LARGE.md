@@ -1,0 +1,63 @@
+# Fer'Jai Interceptor
+
+- **Type:** Ship component
+- **ID:** `HANGAR_KLINGON_3_LARGE`
+- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_KLINGON_3_LARGE](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_KLINGON_3_LARGE)
+
+## Properties
+
+- **Type:** Strike Craft (`strike_craft`)
+- **Size:** Large (`LARGE`)
+- **Component set:** `hangar_klingon_3_large`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_LARGE_klingon_hangar_3` (frame 1)
+- **File:** `STH_fighters_components.txt`
+
+## Description
+
+Technology Level: 5
+
+An interceptor craft designed for quick strikes against lightly-armed enemies, the Empire uses the Fer'Jai in battles across the quadrant.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -140
+- **Damage:** 5-22
+- **Range:** 10
+- **Accuracy:** 0.89
+- **Tracking:** 0.465
+
+Further values in the data:
+
+- **Cooldown:** 2
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [B'rel Design Family Miniaturisation](../tech/tech_engineering_industry_1312.md) (`tech_engineering_industry_1312`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +265 Alloys
+- **Upkeep:**
+  - +1.4 Alloys
+  - +2.79 Trained Officers
+
+## Tags
+
+- `weapon_type_strike_craft`
+
+## Upgrade path
+
+- **Upgrades to:** [NuQ'Duj Assault Fighter](HANGAR_KLINGON_4_LARGE.md) (`HANGAR_KLINGON_4_LARGE`)
+- **Upgraded from:** [S'Kul Raider Wing](HANGAR_KLINGON_2_LARGE.md) (`HANGAR_KLINGON_2_LARGE`)
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

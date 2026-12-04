@@ -1,0 +1,323 @@
+# action.24
+
+- **Type:** Event
+- **ID:** `action.24`
+- **Listed in:** [Events > action](groups/action.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.24](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.24)
+
+## Properties
+
+- **Event type:** Ship (`ship_event`)
+- **Namespace:** `action` (faction: generic, category: misc, 78 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `on_action_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- The source exists
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class M-H (Torrid)**
+  - **The owner:**
+    - **Not:** Country flag *"desert_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"desert_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class M (Tropical)**
+  - **The owner:**
+    - **Not:** Country flag *"tropical_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"tropical_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class M (Arid)**
+  - **The owner:**
+    - **Not:** Country flag *"arid_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"arid_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class M-O (Temperate)**
+  - **The owner:**
+    - **Not:** Country flag *"continental_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"continental_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class O (Pelagic)**
+  - **The owner:**
+    - **Not:** Country flag *"ocean_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"ocean_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class L (Marginal)**
+  - **The owner:**
+    - **Not:** Country flag *"tundra_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"tundra_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class M-P (Polar)**
+  - **The owner:**
+    - **Not:** Country flag *"arctic_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"arctic_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class M (Alpine)**
+  - **The owner:**
+    - **Not:** Country flag *"alpine_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"alpine_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class M (Savanna)**
+  - **The owner:**
+    - **Not:** Country flag *"savannah_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"savannah_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class G (Primal)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_g_class_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_g_class_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **The Great Link**
+  - **The owner:**
+    - **Not:** Country flag *"pc_thegreatlink_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_thegreatlink_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class F (Geocrystalline)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_f_class_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_f_class_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class Y (Demon)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_y_class_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_y_class_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class X (Chthonian)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_x_class_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_x_class_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class E (Geoplastic)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_class_e_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_class_e_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class N (Cold Reducing)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_class_n_titan_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_class_n_titan_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class Z (Mechanical)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_machine_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_machine_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Cybrex**
+  - **The owner:**
+    - **Not:** Country flag *"pc_cybrex_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_cybrex_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class J (Gas Giant)**
+  - **The owner:**
+    - **Not:** Country flag *"gas_giant_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"gas_giant_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class I (Ice Giant)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_i_class_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_i_class_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class S (Gas Supergiant)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_s_class_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_s_class_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class U (Gas Ultragiant)**
+  - **The owner:**
+    - **Not:** Country flag *"pc_u_class_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"pc_u_class_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class D (Asteroid)**
+  - **The owner:**
+    - **Not:** Country flag *"asteroid_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"asteroid_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class A (Geoactive)**
+  - **The owner:**
+    - **Not:** Country flag *"molten_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"molten_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class D (Geomorteus)**
+  - **The owner:**
+    - **Not:** Country flag *"barren_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"barren_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class C (Geoinactive)**
+  - **The owner:**
+    - **Not:** Country flag *"barren_cold_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"barren_cold_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class Z (Irradiated)**
+  - **The owner:**
+    - **Not:** Country flag *"nuked_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"nuked_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class N (Hot Reducing)**
+  - **The owner:**
+    - **Not:** Country flag *"toxic_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"toxic_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class D (Dwarf Planet)**
+  - **The owner:**
+    - **Not:** Country flag *"frozen_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"frozen_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Shielded Planet**
+  - **The owner:**
+    - **Not:** Country flag *"shielded_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"shielded_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **AI planet**
+  - **The owner:**
+    - **Not:** Country flag *"ai_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"ai_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Infested planet**
+  - **The owner:**
+    - **Not:** Country flag *"infested_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"infested_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class UF (Fluidic Giant)**
+  - **The owner:**
+    - **Not:** Country flag *"fluidic_gas_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"fluidic_gas_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class BIO (Bio-World)**
+  - **The owner:**
+    - **Not:** Country flag *"bio_world_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"bio_world_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Proto Bio-Mass**
+  - **The owner:**
+    - **Not:** Country flag *"proto_bio_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"proto_bio_surveyed"*
+- **If the following is true:**
+  - **The source:**
+    - Planet class is **Class M (Gaia)**
+  - **The owner:**
+    - **Not:** Country flag *"gaia_surveyed"* is set
+- **Then do:**
+  - **The owner:**
+    - Set country flag *"gaia_surveyed"*
+
+## Flags set by this event
+
+`ai_surveyed`, `alpine_surveyed`, `arctic_surveyed`, `arid_surveyed`, `asteroid_surveyed`, `barren_cold_surveyed`, `barren_surveyed`, `bio_world_surveyed`, `continental_surveyed`, `desert_surveyed`, `fluidic_gas_surveyed`, `frozen_surveyed`, `gaia_surveyed`, `gas_giant_surveyed`, `infested_surveyed`, `molten_surveyed`, `nuked_surveyed`, `ocean_surveyed`, `pc_class_e_surveyed`, `pc_class_n_titan_surveyed`, `pc_cybrex_surveyed`, `pc_f_class_surveyed`, `pc_g_class_surveyed`, `pc_i_class_surveyed`, `pc_machine_surveyed`, `pc_s_class_surveyed`, `pc_thegreatlink_surveyed`, `pc_u_class_surveyed`, `pc_x_class_surveyed`, `pc_y_class_surveyed`, `proto_bio_surveyed`, `savannah_surveyed`, `shielded_surveyed`, `toxic_surveyed`, `tropical_surveyed`, `tundra_surveyed`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

@@ -1,0 +1,69 @@
+# Type-4 Paricium Memory Foam Alloy Hull
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_BORG_3_D`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_3_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_3_D)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_borg_3` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 2
+
+This hull is formed from duranium polyweave coated in a protective layer of paricium memory foam. The foam provides excellent shock resistance, while being permeable to the repair nanoprobes to maintain the regenerative ability of the hull.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Paricium Memory Foam Alloy](../tech/tech_engineering_materials_1514.md) (`tech_engineering_materials_1514`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +100 Alloys
+- **Upkeep:**
+  - +0.27 Alloys
+  - +0.54 Trained Officers
+
+## Modifiers
+
+- **Modifier:**
+  - +130 Hull Points
+  - +130 Armor
+  - +1.09 Ship Hull Regen Add Static
+
+## Upgrade path
+
+- **Upgrades to:** [Type-4 Duranium Buckyball Sheeting](REQUIRED_HULL_BORG_4_D.md) (`REQUIRED_HULL_BORG_4_D`)
+- **Upgraded from:** [Type-4 Duranium PolyWeave Hull](REQUIRED_HULL_BORG_2_D.md) (`REQUIRED_HULL_BORG_2_D`)
+- **Upgrade path from here:** Type-4 Paricium Memory Foam Alloy Hull -> [Type-4 Duranium Buckyball Sheeting](REQUIRED_HULL_BORG_4_D.md) (`REQUIRED_HULL_BORG_4_D`) -> [Type-4 Kelindide-Victurium Composite Hull](REQUIRED_HULL_BORG_5_D.md) (`REQUIRED_HULL_BORG_5_D`) -> [Type-4 Tetraburnium Nano-Weave Hull](REQUIRED_HULL_BORG_6_D.md) (`REQUIRED_HULL_BORG_6_D`) -> [Type-4 Tritanium Mesh Hull](REQUIRED_HULL_BORG_7_D.md) (`REQUIRED_HULL_BORG_7_D`) -> [Type-4 Tritanium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_8_D.md) (`REQUIRED_HULL_BORG_8_D`) -> [Type-4 Victurium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_9_D.md) (`REQUIRED_HULL_BORG_9_D`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

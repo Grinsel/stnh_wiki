@@ -1,0 +1,1361 @@
+# STH_hero_leader.10 (part 2 of 5)
+
+Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Years passed: 1
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set OR Country flag *"interstellar_union"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"gardner_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:HumanSpecies
+    - Name: William Gardner
+    - Gender: Male
+    - +52 Set Age
+    - +3 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Fleet Admiral
+      - Trait: Resilient
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Change Leader Portrait: Adm Gardner (Mirror)
+      - Set leader flag *"williamGardner"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"gardner_spawned"*
+  - *Log: "Gardner Spawned"*
+- **If the following is true:**
+  - Years passed: 1
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set OR Country flag *"interstellar_union"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"samuels_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"nathanSamuels"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:HumanSpecies
+    - Name: Nathan Samuels
+    - Gender: Male
+    - +40 Set Age
+    - +3 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Reformer
+      - Trait: Unifier
+    - **Effect:**
+      - Set leader flag *"fixPortrait"*
+      - Change Leader Portrait: CharSamuels
+      - Set leader flag *"nathanSamuels"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Change Background Job: Government Employee
+  - Set country flag *"samuels_spawned"*
+  - *Log: "Samuels Spawned"*
+- **If the following is true:**
+  - Years passed: 2
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"erikahernandez_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Erika Hernandez
+    - Gender: Female
+    - +30 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Gale-Speed
+      - Trait: Resilient
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Change Leader Portrait: Erika Hernandez
+      - Set leader flag *"erikahernandez"*
+      - Set leader flag *"sthero"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"erikahernandez_spawned"*
+  - *Log: "Hernandez Spawned"*
+- **If the following is true:**
+  - Years passed: 4
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"gregoryblack_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Gregory Black
+    - Gender: Male
+    - +45 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Rear Admiral
+      - Trait: Resilient
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Change Leader Portrait: CharAdmiralBlack
+      - Set leader flag *"admiralBlack"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"gregoryblack_spawned"*
+  - *Log: "Adm Black Spawned"*
+- **If the following is true:**
+  - Years passed: at least 6
+  - Years passed: at most 9
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"balthazar_edison_spawned"* is set
+- **Then do:**
+  - Trigger event [STH_hero_leader.43](STH_hero_leader.43.md) after 5 days
+  - Set country flag *"balthazar_edison_spawned"*
+  - *Log: "Balthazar Spawned"*
+- **If the following is true:**
+  - Years passed: at least 4
+  - Years passed: at most 10
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"harris_31_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Matthew Harris
+    - Gender: Male
+    - +50 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Section 31 Operative
+    - **Effect:**
+      - Change Background Job: Intelligence Officer
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"harris_31"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharHarris
+  - Set country flag *"harris_31_spawned"*
+  - *Log: "Harris 31 Spawned"*
+- **If the following is true:**
+  - Years passed: at least 6
+  - Years passed: at most 10
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - **Not:** Country flag *"majorhayes_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Joss Hayes
+    - Gender: Male
+    - +40 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:EarthLunaPlanet
+    - **Traits:**
+      - Trait: Army Logistician
+      - Trait: Invader
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"majorhayes"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: Major Hayes
+      - Set leader flag *"stnh_hero_leader"*
+  - Set country flag *"majorhayes_spawned"*
+  - *Log: "Major Haynes Spawned"*
+- **If the following is true:**
+  - Years passed: 15
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "vulcanSpecies" exists
+  - **Not:** Country flag *"tpol_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"tpol"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Legendary Leader
+    - Species: Event Target:VulcanSpecies
+    - Name: T'Pol
+    - Gender: Female
+    - +76 Set Age
+    - +3 Skill
+    - Randomize Traits: **no**
+    - Custom Catch Phrase: My experience with Humans is limited, but I've come to learn that they are quite resourceful.
+    - Custom Description: Born 2088 on Vulcan, T'Pol became the first non-human officer to serve in United Earth's Starfleet, her brilliant scientific mind aiding the crew of the NX-01 on many occassions.
+    - Background Planet: Event Target:VulcanPlanet
+    - **Traits:**
+      - Trait: Hero
+      - Trait: Meticulous
+    - **Effect:**
+      - Change Background Job: Chief Science Officer
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Change Leader Portrait: T'Pol
+      - Set leader flag *"sthero1"*
+      - Set leader flag *"tpol"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Hero Recruit Message: **yes**
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2088
+  - Set country flag *"tpol_spawned"*
+  - *Log: "Tpol Spawned"*
+- **If the following is true:**
+  - Years passed: 15
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"trip_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"tripTucker"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Legendary Leader
+    - Species: Event Target:HumanSpecies
+    - Name: Charles 'Trip' Tucker III
+    - Gender: Male
+    - +37 Set Age
+    - +3 Skill
+    - Randomize Traits: **no**
+    - Custom Catch Phrase: Where's Isaac Newton when you need him?
+    - Custom Description: Charles Tucker III, known affectionately as 'Trip' Tucker,was a 22nd-century Human male Starfleet officer. He served for ten years as the chief engineer and Second officer of Earth's first warp 5-capable starship.
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Heroic Engineer
+      - Trait: Miracle Worker
+    - **Effect:**
+      - Change Background Job: Chief Engineer Officer
+      - Recruitable: **yes**
+      - Set leader flag *"tripTucker"*
+      - Set leader flag *"fixPortrait"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Change Leader Portrait: Trip Tucker III
+      - Hero Recruit Message: **yes**
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2121
+  - Set country flag *"trip_spawned"*
+  - *Log: "Trip Spawned"*
+- **If the following is true:**
+  - Years passed: 16
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"reed_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"malcolmReed"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Malcolm Reed
+    - Gender: Male
+    - +44 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Ethic: Militarist
+    - Custom Catch Phrase: You're good at building things. I'm good at blowing them up.
+    - Custom Description: Malcolm Reed was born on September 2, on Earth, in the early 22nd century, into an English family with a strong naval tradition.
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Hero
+      - Trait: Logician
+    - **Effect:**
+      - Change Background Job: Chief Tactical Officer
+      - Recruitable: **yes**
+      - Set leader flag *"malcolmReed"*
+      - Set leader flag *"sthero"*
+      - Set leader flag *"fixPortrait"*
+      - Change Leader Portrait: Malcolm Reed
+      - Hero Recruit Message: **yes**
+      - Set leader flag *"stnh_hero_leader"*
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2117
+  - Set country flag *"reed_spawned"*
+  - *Log: "Reed Spawned"*
+- **If the following is true:**
+  - Years passed: 18
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"mayweather_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"travis_mayweather"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Travis Mayweather
+    - Gender: Male
+    - +28 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Custom Description: Travis Mayweather was a Human Starfleet officer who served as the primary watch helmsman during the historic voyage of Enterprise NX-01.
+    - **Traits:**
+      - Trait: Scout
+      - Trait: Gale-Speed
+    - **Effect:**
+      - Change Background Job: Starfleet Pilot
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Change Leader Portrait: Travis Mayweather
+      - Set leader flag *"travis_mayweather"*
+      - Hero Recruit Message: **yes**
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2126
+  - Set country flag *"mayweather_spawned"*
+  - *Log: "Mayweather Spawned"*
+- **If the following is true:**
+  - Years passed: at least 20
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"sato_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"hoshiSato"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:HumanSpecies
+    - Name: Hoshi Sato
+    - Gender: Female
+    - +36 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Custom Description: Hoshi Sato was a noted Human linguist. Beginning in 2151, Sato served as the NX-01's translator, protocol officer, and communications officer, and she was eventually responsible for the creation of the linguacode universal linguistics matrix in the following decade.
+    - Background Planet: Event Target:EarthPlanet
+    - **Traits:**
+      - Trait: Communications Officer
+      - Trait: Careful
+    - **Effect:**
+      - Change Background Job: Communications Officer
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Change Leader Portrait: Hoshi Sato
+      - Set leader flag *"hoshiSato"*
+      - Set leader flag *"sthero1"*
+      - Hero Recruit Message: **yes**
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2129
+  - Set country flag *"sato_spawned"*
+  - *Log: "Hoshi Spawned"*
+- **If the following is true:**
+  - Years passed: 27
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"zoom_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"zoom"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:HumanSpecies
+    - Name: Zoom
+    - Gender: Male
+    - +33 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Intellectual
+      - Trait: Communications Officer
+    - **Effect:**
+      - Change Background Job: Starfleet Pilot
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Change Leader Portrait: Zoom
+      - Set leader flag *"zoom"*
+      - Set leader flag *"sthero1"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"zoom_spawned"*
+  - *Log: "Zoom Spawned"*
+- **If the following is true:**
+  - Years passed: 72
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"georgiou_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"philippaGeorgiou"* is set
+- **Then do:**
+  - Trigger event [STH_hero_leader.20](STH_hero_leader.20.md) after 5 days
+  - Set country flag *"georgiou_spawned"*
+  - *Log: "Georgiou Spawned"*
+- **If the following is true:**
+  - Years passed: 88
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"pike_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"christopherPike"* is set
+- **Then do:**
+  - Trigger event [STH_hero_leader.21](STH_hero_leader.21.md) after 5 days
+  - Set country flag *"pike_spawned"*
+  - *Log: "Pike Spawned"*
+- **If the following is true:**
+  - Years passed: 103
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"kirk_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"jamesKirk"* is set
+- **Then do:**
+  - Trigger event [STH_hero_leader.22](STH_hero_leader.22.md) after 5 days
+  - Set country flag *"kirk_spawned"*
+  - *Log: "Kirk Spawned"*
+- **If the following is true:**
+  - Years passed: 180
+  - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
+  - Target "humanSpecies" exists
+  - **Not:** Country flag *"picard_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"jeanlucPicard"* is set
+- **Then do:**
+  - Trigger event [STH_hero_leader.23](STH_hero_leader.23.md) after 5 days
+  - Set country flag *"picard_spawned"*
+  - *Log: "Picard Spawned"*
+- **If the following is true:**
+  - Years passed: 60
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Is a Vulcan story empire
+    - Is Member World: **yes**
+  - Country flag *"sth_hero_has_vul_pops"* is set
+  - Target "vulcanSpecies" exists
+  - **Not:** Country flag *"sarek_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:VulcanSpecies
+    - Name: Sarek
+    - Gender: Male
+    - +60 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Ethic: Pacifist
+    - Custom Description: The son of Skon, Sarek was born in 2165 on Vulcan and became a renowned Federation Ambassador and diplomat.
+    - Background Planet: Event Target:VulcanPlanet
+    - **Traits:**
+      - Trait: Intellectual
+      - Trait: Righteous
+    - **Effect:**
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2165
+      - Change Leader Portrait: CharSarek
+      - Change Background Job: Senior Ambassador
+      - Recruitable: **yes**
+      - Set leader flag *"sarek"*
+      - Hero Recruit Message: **yes**
+      - Set leader flag *"leader_boost"*
+      - Set leader flag *"stnh_hero_leader"*
+  - Set country flag *"sarek_spawned"*
+  - *Log: "Sarek Spawned"*
+- **If the following is true:**
+  - Years passed: 100
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Is a Vulcan story empire
+    - Is Member World: **yes**
+  - Country flag *"sth_hero_has_vul_pops"* is set
+  - Target "vulcanSpecies" exists
+  - **Not:** Country flag *"spock_spawned"* is set
+  - **None of the following:**
+    - **For any owned leader where:**
+      - Leader flag *"spock"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Legendary Leader
+    - Species: Event Target:VulcanSpecies
+    - Name: Spock
+    - Gender: Male
+    - +20 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Ethic: Pacifist
+    - Custom Description: Born in ShiKahr, Vulcan Spock became one of the most distinguished and respected figures in the history of the United Federation of Planets.
+    - Custom Catch Phrase: Born in ShiKahr, Vulcan Spock became one of the most distinguished and respected figures in the history of the United Federation of Planets.
+    - Background Planet: Event Target:VulcanPlanet
+    - **Traits:**
+      - Trait: Meticulous
+      - Trait: Spark of Genius
+      - Trait: Hero
+      - Trait: Spock, son of Sarek
+    - **Effect:**
+      - Change Leader Portrait: CharSpock 01
+      - Change Background Job: Chief Science Officer
+      - Recruitable: **yes**
+      - Set leader flag *"fixPortrait"*
+      - Set leader flag *"spock"*
+      - Hero Recruit Message: **yes**
+      - Set leader flag *"sthero1"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Set leader flag *"scientist"*
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2230
+  - **If the following is true:**
+    - **Not:** Target "humanVulcanSpecies" exists
+  - **Then do:**
+    - **Random Pool Leader:**
+      - **Where:**
+        - Leader flag *"spock"* is set
+      - Change Species: Event Target:VulcanSpecies
+      - Change Leader Portrait: CharSpock 01
+    - **Pick a random owned leader:**
+      - **Where:**
+        - Leader flag *"spock"* is set
+      - Change Species: Event Target:VulcanSpecies
+      - Change Leader Portrait: CharSpock 01
+  - Set country flag *"spock_spawned"*
+  - *Log: "Spock Spawned"*
+- **If the following is true:**
+  - Years passed: 102
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Is a Vulcan story empire
+    - Is Member World: **yes**
+  - Country flag *"sth_hero_has_vul_pops"* is set
+  - Target "vulcanSpecies" exists
+  - **Not:** Country flag *"tpring_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:VulcanSpecies
+    - Name: T'Pring
+    - Gender: Female
+    - +24 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Ethic: Pacifist
+    - Custom Description: Born on Vulcan to a noble house served as an administrator and treatment specialist at the Vulcan rehabilitation colony before becoming a Matriarch at the Temple of Kolinahr.
+    - Background Planet: Event Target:VulcanPlanet
+    - **Traits:**
+      - Trait: Intellectual
+      - Trait: Ambassador
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"tpring"*
+      - Change Leader Portrait: CharTpring
+      - Change Background Job: Government Employee
+      - Hero Recruit Message: **yes**
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2232
+  - Set country flag *"tpring_spawned"*
+  - *Log: "TPring Spawned"*
+- **If the following is true:**
+  - Years passed: 143
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Is a Vulcan story empire
+    - Is Member World: **yes**
+  - Country flag *"sth_hero_has_vul_pops"* is set
+  - Target "vulcanSpecies" exists
+  - **Not:** Country flag *"tuvok_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:VulcanSpecies
+    - Name: Tuvok
+    - Gender: Male
+    - +30 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Ethic: Pacifist
+    - Custom Description: Tuvok was born on Vulcan and has had a distinguished career in Starfleet, serving on multiple vessels and prominently as Tactical Officer on the USS Voyager.
+    - Background Planet: Event Target:VulcanPlanet
+    - **Traits:**
+      - Trait: Fleet Logistician
+      - Trait: Cautious
+      - Trait: Security Chief
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"tuvok"*
+      - Change Leader Portrait: MirrorTuvok
+      - Set leader flag *"stnh_hero_leader"*
+      - Change Background Job: Chief Tactical Officer
+      - Hero Recruit Message: **yes**
+      - Set leader flag *"stnh_hero_leader"*
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2264
+  - Set country flag *"tuvok_spawned"*
+  - *Log: "Tuvok Spawned"*
+- **If the following is true:**
+  - Years passed: 148
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Is a Vulcan story empire
+    - Is Member World: **yes**
+  - **Not:** Country flag *"saavik_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Legendary Leader
+    - Species: Event Target:VulcanSpecies
+    - Name: Saavik
+    - Gender: Female
+    - +35 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Roamer
+      - Trait: Cautious
+      - Trait: Archaeologist
+    - **Effect:**
+      - Recruitable: **yes**
+      - Change Background Job: Chief Science Officer
+      - Set leader flag *"saavik"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharSaavik
+      - Set leader flag *"stnh_hero_leader"*
+      - Set leader flag *"scientist"*
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2264
+  - Set country flag *"saavik_spawned"*
+  - *Log: "Saavik Spawned"*
+  - **If the following is true:**
+    - **Not:** Target "humanVulcanSpecies" exists
+  - **Then do:**
+    - **Random Pool Leader:**
+      - **Where:**
+        - Leader flag *"spock"* is set
+      - Change Species: Event Target:VulcanSpecies
+      - Change Leader Portrait: CharSpock 01
+    - **Pick a random owned leader:**
+      - **Where:**
+        - Leader flag *"spock"* is set
+      - Change Species: Event Target:VulcanSpecies
+      - Change Leader Portrait: CharSpock 01
+- **If the following is true:**
+  - Years passed: 55
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Is a Vulcan story empire
+    - Is Member World: **yes**
+  - **Not:** Country flag *"terral_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:VulcanSpecies
+    - Name: Terral
+    - Gender: Male
+    - +59 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Fleet Logistician
+      - Trait: Cautious
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"terral"*
+      - Change Leader Portrait: CharTerral
+      - Hero Recruit Message: **yes**
+  - Set country flag *"terral_spawned"*
+  - *Log: "Terral Spawned"*
+- **If the following is true:**
+  - Years passed: 204
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Is a Vulcan story empire
+    - Is Member World: **yes**
+  - **Not:** Country flag *"solok_spawned"* is set
+  - Country flag *"sth_hero_has_vul_pops"* is set
+  - Target "vulcanSpecies" exists
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:VulcanSpecies
+    - Name: Solok
+    - Gender: Male
+    - +27 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Fleet Logistician
+      - Trait: Cautious
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"solok"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"solok_spawned"*
+  - *Log: "Solok Spawned"*
+- **If the following is true:**
+  - Years passed: 108
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Country flag *"edosian_commission"* is set
+    - Is Member World: **yes**
+  - **Not:** Country flag *"arex_spawned"* is set
+  - **Any Owned Pop Group:**
+    - Species class is **Humanoid**
+  - Target "edosianSpecies" exists
+- **Then do:**
+  - **Create a new leader:**
+    - Class: General
+    - Species: Event Target:EdosianSpecies
+    - Name: Arex
+    - Gender: Male
+    - +22 Set Age
+    - +1 Skill
+    - Background Planet: Event Target:EdosPlanet
+    - **Traits:**
+      - Trait: Adaptable
+      - Trait: Careful
+      - Trait: Defender
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"lt_arex"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"arex_spawned"*
+  - *Log: "Arex Spawned"*
+- **If the following is true:**
+  - Years passed: at least 170
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Country flag *"betazoid_houses"* is set
+    - Is Member World: **yes**
+  - **Not:** Country flag *"l_troi_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:BetazoidSpecies
+    - Name: Lwaxana Troi
+    - Gender: Female
+    - +27 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:BetazedPlanet
+    - **Traits:**
+      - Trait: Intellectual
+      - Trait: Righteous
+      - Trait: Expertise: Psionics
+      - Trait: Ambassador
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"lwaxanatroi"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: Lwaxana Troi
+      - Change Background Job: Senior Ambassador
+      - Set leader flag *"stnh_hero_leader"*
+  - Set country flag *"l_troi_spawned"*
+  - *Log: "Lwaxana Spawned"*
+- **If the following is true:**
+  - Years passed: 216
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Country flag *"betazoid_houses"* is set
+    - Is Member World: **yes**
+  - **Not:** Country flag *"elbrun_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:BetazoidSpecies
+    - Name: Tam Elbrun
+    - Gender: Male
+    - +23 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:BetazedPlanet
+    - **Traits:**
+      - Trait: Careful
+      - Trait: Expertise: Psionics
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"tamelbrun"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"elbrun_spawned"*
+  - *Log: "Tam Elbrun Spawned"*
+- **If the following is true:**
+  - Years passed: at least 207
+  - Is Any Starfleet Empire: **yes**
+  - **For any country where:**
+    - Country flag *"betazoid_houses"* is set
+    - Is Member World: **yes**
+  - **Not:** Country flag *"d_troi_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:BetazoidSpecies
+    - Name: Deanna Troi
+    - Gender: Female
+    - +21 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Ethic: Xenophile
+    - Custom Catch Phrase: I never met a chocolate I didn't like.
+    - Custom Description: Deanna Troi, was born on Betazed to a Betazoid mother and human father, gifting her with empathic abilities that allowed her to become one of the best councillors and diplomatic officers in the fleet.
+    - Background Planet: Event Target:BetazedPlanet
+    - **Traits:**
+      - Trait: Counselor
+      - Trait: Expertise: Psionics
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"deannatroi"*
+      - Change Leader Portrait: Deanna Troi
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Starfleet Recruit
+      - Set leader flag *"stnh_hero_leader"*
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2336
+  - Set country flag *"d_troi_spawned"*
+  - *Log: "Deanna Spawned"*
+  - **If the following is true:**
+    - **Not:** Target "humanBetazoidSpecies" exists
+  - **Then do:**
+    - **Random Pool Leader:**
+      - **Where:**
+        - Leader flag *"deannatroi"* is set
+      - Change Species: Event Target:BetazoidSpecies
+      - Change Leader Portrait: Deanna Troi
+- **If the following is true:**
+  - Years passed: 8
+  - Country flag *"terra_prime"* is set
+  - Is Member World: **no**
+  - Country flag *"sth_hero_has_fed_pops"* is set
+  - Target "terraPrime" exists
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Daniel Greaves
+    - Gender: Male
+    - +35 Set Age
+    - +4 Skill
+    - **Traits:**
+      - Trait: Ruthless
+      - Trait: Aggressive
+      - Trait: Hero
+    - **Effect:**
+      - Change Leader Portrait: Daniel Greaves
+      - Set leader flag *"fixPortrait"*
+      - Recruitable: **yes**
+      - Set leader flag *"danielgreaves"*
+      - Hero Recruit Message: **yes**
+      - Set leader flag *"stnh_hero_leader"*
+- **If the following is true:**
+  - Years passed: 240
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"tamarian_unity"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "tamarianSpecies" exists
+  - **Not:** Country flag *"kayshon_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: General
+    - Species: Event Target:TamarianSpecies
+    - Name: Kayshon
+    - Gender: Male
+    - +27 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Defender
+      - Trait: Careful
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"kayshon"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"kayshon_spawned"*
+  - *Log: "Kayshon Spawned"*
+- **If the following is true:**
+  - Years passed: 223
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"aurelian_parliaments"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Avian**
+  - Target "aurelianSpecies" exists
+  - **Not:** Country flag *"migleemo_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:AurelianSpecies
+    - Name: Gabers Migleemo
+    - Gender: Male
+    - +37 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Counselor
+      - Trait: Careful
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"migleemo"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharMigleemo
+      - Change Background Job: Starfleet Recruit
+  - Set country flag *"migleemo_spawned"*
+  - *Log: "Dr Migleemo Spawned"*
+- **If the following is true:**
+  - Years passed: 75
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"andorian_empire"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "andorianSpecies" exists
+  - **None of these:**
+    - Country flag *"shukar_spawned"* is set
+    - **For any owned leader where:**
+      - Leader flag *"shukar"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:AndorianSpecies
+    - Name: Shukar
+    - Gender: Male
+    - +24 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:AndoriaPlanet
+    - **Traits:**
+      - Trait: Eager
+      - Trait: Fleet Logistician
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"shukar"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"shukar_spawned"*
+  - *Log: "Shukar Spawned"*
+- **If the following is true:**
+  - Years passed: 81
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"andorian_empire"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "andorianSpecies" exists
+  - **Not:** Country flag *"shras_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:AndorianSpecies
+    - Name: Shras Endilev
+    - Gender: Male
+    - +23 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:AndoriaPlanet
+    - **Traits:**
+      - Trait: Architectural Interest
+      - Trait: Diplomat
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"shras"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"shras_spawned"*
+  - *Log: "Shras Endilev Spawned"*
+- **If the following is true:**
+  - Years passed: 102
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"andorian_empire"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "aenarSpecies" exists
+  - **Not:** Country flag *"hemmer_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:AenarSpecies
+    - Name: Hemmer
+    - Gender: Male
+    - +33 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:AndoriaPlanet
+    - **Traits:**
+      - Trait: Miracle Worker
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"hemmer"*
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Chief Supply Officer
+  - **The newly created leader:**
+    - Remember this as target *"Hemmer"*
+  - Set country flag *"hemmer_spawned"*
+  - *Log: "Hemmer Spawned"*
+- **If the following is true:**
+  - Years passed: 106
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"andorian_empire"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "andorianSpecies" exists
+  - **Not:** Country flag *"thelin_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:AndorianSpecies
+    - Name: Thelin Th'Valrass
+    - Gender: Male
+    - +24 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Eager
+      - Trait: Fleet Logistician
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"thelin"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"thelin_spawned"*
+  - *Log: "Thelin th'Valrass Spawned"*
+- **If the following is true:**
+  - Years passed: 175
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"andorian_empire"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "acamarianSpecies" exists
+  - **Not:** Country flag *"marouk_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:AcamarianSpecies
+    - Name: Marouk
+    - Gender: Female
+    - +26 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Diplomat
+      - Trait: Iron Fist
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"marouk"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"marouk_spawned"*
+  - *Log: "Marouk Spawned"*
+- **If the following is true:**
+  - Years passed: 181
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"zakdorn_alliance"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "zakdornSpecies" exists
+  - **Not:** Country flag *"sirnakolrami_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:AcamarianSpecies
+    - Name: Marouk
+    - Gender: Female
+    - +26 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Diplomat
+      - Trait: Iron Fist
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"marouk"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"sirnakolrami_spawned"*
+  - *Log: "Kolrami Spawned"*
+- **If the following is true:**
+  - Years passed: 171
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"zakdorn_alliance"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "zakdornSpecies" exists
+  - **Not:** Country flag *"klimdokachin_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:ZakdornSpecies
+    - Name: Klim Dokachin
+    - Gender: Male
+    - +34 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Retired Fleet Officer
+      - Trait: Righteous
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"klimdokachin"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"klimdokachin_spawned"*
+  - *Log: "Dokachin Spawned"*
+- **If the following is true:**
+  - Years passed: 115
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"caitian_union"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Felinoid**
+  - Target "caitianSpecies" exists
+  - **Not:** Country flag *"shibolenemress_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:CaitianSpecies
+    - Name: Shibolene M'Ress
+    - Gender: Female
+    - +21 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:CaitPlanet
+    - **Traits:**
+      - Trait: Carefree
+      - Trait: Roamer
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"shibolenemress"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"shibolenemress_spawned"*
+  - *Log: "MRess Spawned"*
+- **If the following is true:**
+  - Years passed: 90
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"xahean_council"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "xaheanSpecies" exists
+  - **Not:** Country flag *"disco_po_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:XaheanSpecies
+    - Name: Me Hani Ika Hali Ka Po
+    - Gender: Female
+    - +23 Set Age
+    - +2 Skill
+    - Background Planet: Event Target:XaheaPlanet
+    - **Traits:**
+      - Trait: Intellectual
+      - Trait: Spark of Genius
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - Set leader flag *"disco_po"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"disco_po_spawned"*
+  - *Log: "Po Spawned"*
+- **If the following is true:**
+  - Years passed: at least 223
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"ferengi_alliance"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "ferengiSpecies" exists
+  - **None of these:**
+    - Country flag *"nog_spawned"* is set
+    - **For any owned leader where:**
+      - Leader flag *"nog"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:FerengiSpecies
+    - Name: Nog
+    - Gender: Male
+    - +20 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:FerenginarPlanet
+    - **Traits:**
+      - Trait: Scout
+      - Trait: Nervous
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"nog"*
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Starfleet Recruit
+      - Set leader flag *"stnh_hero_leader"*
+      - Change Leader Portrait: CharNog
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2353
+  - Set country flag *"nog_spawned"*
+  - *Log: "Nog Spawned"*
+- **If the following is true:**
+  - Years passed: 170
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"ferengi_alliance"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "ferengiSpecies" exists
+  - **Not:** Country flag *"ishka_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:FerengiSpecies
+    - Name: Ishka
+    - Gender: Female
+    - +22 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:FerenginarPlanet
+    - **Traits:**
+      - Trait: Trading Background
+      - Trait: Agrarian Upbringing
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"ishka"*
+      - Hero Recruit Message: **yes**
+      - Set leader flag *"stnh_hero_leader"*
+  - Set country flag *"ishka_spawned"*
+  - *Log: "Moogie Spawned"*
+- **If the following is true:**
+  - Years passed: at least 201
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"ferengi_alliance"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "ferengiSpecies" exists
+  - **None of these:**
+    - Country flag *"quark_spawned"* is set
+    - **For any owned leader where:**
+      - Leader flag *"quark"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:FerengiSpecies
+    - Name: Quark
+    - Gender: Male
+    - +20 Set Age
+    - +2 Skill
+    - Background Ethic: Materialist
+    - Custom Catch Phrase: Every once in a while, declare peace. It confuses the hell out of your enemies.
+    - Custom Description: Quark was born on Ferenginar to Keldar and Ishka; he had one younger brother, Rom.
+    - Background Planet: Event Target:FerenginarPlanet
+    - **Traits:**
+      - Trait: Trading Background
+      - Trait: Energy Tycoon
+    - **Effect:**
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2333
+      - Recruitable: **yes**
+      - Set leader flag *"quark"*
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Ship Chef
+      - Change Leader Portrait: CharQuark
+      - Set leader flag *"stnh_hero_leader"*
+  - Set country flag *"quark_spawned"*
+  - *Log: "Quark Spawned"*
+- **If the following is true:**
+  - Years passed: at least 205
+  - Is Any Starfleet Empire: **yes**
+  - **Any one of:**
+    - **For any country where:**
+      - Country flag *"ferengi_alliance"* is set
+      - Is Member World: **yes**
+    - **Any Owned Pop Group:**
+      - Species class is **Humanoid**
+  - Target "ferengiSpecies" exists
+  - **None of these:**
+    - Country flag *"rom_spawned"* is set
+    - **For any owned leader where:**
+      - Leader flag *"rom"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:FerengiSpecies
+    - Name: Rom
+    - Gender: Male
+    - +20 Set Age
+    - +2 Skill
+    - Background Ethic: Materialist
+    - Randomize Traits: **no**
+    - Background Planet: Event Target:FerenginarPlanet
+    - **Traits:**
+      - Trait: Eager
+      - Trait: Expertise: Computing
+    - **Effect:**
+      - Recruitable: **no**
+      - Recruitable: **yes**
+      - **Change Leader Birthday:**
+        - BIRTHDAY: 2336
+      - Set leader flag *"stengineer"*
+      - Set leader flag *"rom"*
+      - Hero Recruit Message: **yes**
+      - Set leader flag *"stnh_hero_leader"*
+      - Change Leader Portrait: CharRom
+  - Set country flag *"rom_spawned"*
+  - *Log: "Rom Spawned"*
+
+Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

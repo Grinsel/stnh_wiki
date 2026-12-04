@@ -1,0 +1,41 @@
+# Corporate Recollection
+
+- **Type:** Government
+- **ID:** `gov_synth_corporate_virtual`
+- **Listed in:** [Governments](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_synth_corporate_virtual](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_synth_corporate_virtual)
+
+## Properties
+
+- **Ruler title:** Executor (`RT_EXECUTOR`)
+- **Ruler title (female):** Executor (`RT_EXECUTOR_FEMALE`)
+- **File:** `04_machine_age_governments.txt`
+
+## Description
+
+This corporation deals in buying memories, permanently erasing them from the client's brain. Vivid and intense recollections are worth more than mundane ones. The corporation then scans the data for useful intel before finally integrating it into synth mind creation process. Corporate governments are massive commercial enterprises that have wholly supplanted the state's role.
+
+## Requirements
+
+An empire gets this government form when all of these conditions are met (possible):
+
+- Has authority type **Corporate**
+- Country flag *"synth_virtual"* is set
+
+## Weight
+
+Priority when several government forms qualify (higher wins):
+
+- Base priority: 10000
+
+## Mentioned in this entry (1)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Authorities (1)
+
+- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
+
+---
+
+[Governments index](index.md) | [All areas](../index.md)

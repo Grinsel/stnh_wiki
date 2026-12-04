@@ -1,0 +1,42 @@
+# Behemoth Egg
+
+- **Type:** Megastructure
+- **ID:** `behemoth_fleet_egg`
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=behemoth_fleet_egg](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=behemoth_fleet_egg)
+
+## Description
+
+A giant organic structure laid by a Class IV Behemoth.
+
+## Stats
+
+- **Origin:** Vanilla Stellaris definition (hidden on the wiki page unless "Show unused" is on)
+- **Build Time:** 1 days
+- **Entity:** `kaiju_01_egg_entity`
+- **Construction entity:** `kaiju_01_egg_entity`
+- **Upgrade From:** none in the data
+- **Portrait:** `GFX_megastructure_behemoth_egg_background`
+- **File:** `21_behemoth_egg.txt`
+
+## Prerequisites
+
+No technology prerequisites in the data.
+
+## Resources (cost, upkeep, production)
+
+- Category: Megastructures
+
+## Potential (when it appears as an option)
+
+- *Never*
+
+## Possible (conditions to build)
+
+- **Hidden Trigger:**
+  - starbase exists
+- Is Inside Border: From
+
+---
+
+[Megastructures index](index.md) | [All areas](../index.md)

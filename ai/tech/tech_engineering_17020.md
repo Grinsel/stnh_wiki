@@ -1,0 +1,45 @@
+# Chroniton Displacement Shielding
+
+- **Type:** Technology
+- **ID:** `tech_engineering_17020`
+- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_17020](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_17020)
+
+## Properties
+
+- **Area:** Engineering
+- **Category:** Industry
+- **Tier:** 10
+- **Research cost:** 33800
+- **Weight:** 0 (base weight for being offered as a research option)
+- **Rare:** Yes
+- **Dangerous:** No
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_engineering_annoraxian`
+
+## Description
+
+Chroniton Shielding allows a vessel to phase themselves out of time providing near impenetrable shield.
+
+## Prerequisites
+
+None (starting technology or no tech requirement).
+
+## Leads to
+
+None (no other technology requires this one).
+
+## Effects
+
+None listed.
+
+## Unlocks
+
+No unlocks are listed in the wiki data.
+
+The in-game tooltip of this technology has a hand-written unlock entry (game script `prereqfor_desc`, kind `custom`). Its title and text are not part of the wiki data, so they cannot be shown here.
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

@@ -1,0 +1,70 @@
+# Type-5 Impulse Manifold
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_THRUSTER_A_5_E`
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_A_5_E](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_A_5_E)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_thruster`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_thruster_a_5` (frame 1)
+- **File:** `STH_thruster_components.txt`
+
+## Description
+
+Thrusters
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 5
+
+Maximum Sublight Speed: 0.298c
+
+Impulse engine comprised of a fifth generation or higher Avidyne thruster, fitted with a specialised impulse exhaust manifold. The manifold geometry is made possible by a new aperiodic tiling quasicrystal material, and designed to help resolve the performance kinks of the Avidyne engine. Unfortunately, it is still known to be twitchy at 4/5 impulse speed and higher.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -50
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Improved Impulse Manifold](../tech/tech_engineering_improved_635.md) (`tech_engineering_improved_635`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +41 Alloys
+- **Upkeep:**
+  - +0.07 Alloys
+  - +0.25 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +26 Evasion
+  - +80% Ship Base Speed
+
+## Upgrade path
+
+- **Upgrades to:** [Type-5 Impulse Manifold Mk. VI](REQUIRED_THRUSTER_A_6_E.md) (`REQUIRED_THRUSTER_A_6_E`)
+- **Upgraded from:** [Type-5 Avidyne Impulse Thrusters](REQUIRED_THRUSTER_A_4_E.md) (`REQUIRED_THRUSTER_A_4_E`)
+- **Upgrade path from here:** Type-5 Impulse Manifold -> [Type-5 Impulse Manifold Mk. VI](REQUIRED_THRUSTER_A_6_E.md) (`REQUIRED_THRUSTER_A_6_E`) -> [Type-5 Compound Impulse Manifold](REQUIRED_THRUSTER_A_7_E.md) (`REQUIRED_THRUSTER_A_7_E`) -> [Type-5 Hyper-Impulse Engine](REQUIRED_THRUSTER_A_8_E.md) (`REQUIRED_THRUSTER_A_8_E`)
+
+## Same component set
+
+403 other components belong to set `required_thruster` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

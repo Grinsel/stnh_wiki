@@ -1,0 +1,67 @@
+# Alpha Hunting Party
+
+- **Type:** Ship component
+- **ID:** `required_aura_cruiser_hirogen_marines_3`
+- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_hirogen_marines_3](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_hirogen_marines_3)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Medium (`medium`)
+- **Component set:** `required_aura_cruiser`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_aura_cruiser_hirogen_marines_3` (frame 1)
+- **File:** `STH_ship_auras_components.txt`
+
+## Description
+
+This cruiser module manages, transmits and coordinates numerous shielding frequencies of nearby vessels, thus strengthening their protection.
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 8
+
+This module allows for the inclusion of a special regiment of marines aboard the vessel who offer a chance whilst in combat to board an enemy ship causing damage.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -160
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Alpha Hunting Party](../tech/tech_society_hir_marines_3.md) (`tech_society_hir_marines_3`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +180 Trained Officers
+- **Upkeep:**
+  - +0.4 Trained Officers
+  - +1.59 Energy Credits
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +0.4 Ship Capture Chance Add
+  - +0.4 Ship Steal Defeated Ship Chance
+  - +5 Ship Capture Amount Add
+
+## Upgrade path
+
+- **Upgraded from:** [Beta Hunting Party](required_aura_cruiser_hirogen_marines_2.md) (`required_aura_cruiser_hirogen_marines_2`)
+
+## Same component set
+
+36 other components belong to set `required_aura_cruiser` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,97 @@
+# Events > STH_prodigy
+
+89 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [STH_prodigy.1](../STH_prodigy.1.md) - `STH_prodigy.1` - Ship event, 0 options, hidden, triggered only, fires once
+- [USS Protostar Survives Proto-Warp jump](../STH_prodigy.2.md) - `STH_prodigy.2` - Ship event, 1 option, triggered only, fires once
+- [USS Protostar Destroyed](../STH_prodigy.3.md) - `STH_prodigy.3` - Ship event, 1 option, triggered only, fires once
+- [USS Protostar vanishes in Protowarp Flight](../STH_prodigy.4.md) - `STH_prodigy.4` - Ship event, 1 option, triggered only, fires once
+- [Protostar crashes on Solum](../STH_prodigy.5.md) - `STH_prodigy.5` - Country event, 1 option, triggered only, fires once
+- [Message from the Vau N'Akat](../STH_prodigy.6.md) - `STH_prodigy.6` - Country event, 4 options, triggered only, fires once
+- [Protostar Escapes to far off Asteroid](../STH_prodigy.7.md) - `STH_prodigy.7` - Country event, 1 option, triggered only, fires once
+- [Protostar Explodes](../STH_prodigy.8.md) - `STH_prodigy.8` - Country event, 1 option, triggered only, fires once
+- [Protostar sent back to \[Root.GetName\]](../STH_prodigy.9.md) - `STH_prodigy.9` - Country event, 1 option, triggered only, fires once
+- [The Protostar arrives](../STH_prodigy.10.md) - `STH_prodigy.10` - Country event, 1 option, triggered only, fires once
+- [Fleets compromised by the Construct](../STH_prodigy.11.md) - `STH_prodigy.11` - Country event, 1 option, triggered only, fires once
+- [Ships fall prey to the Construct](../STH_prodigy.12.md) - `STH_prodigy.12` - Country event, 2 options, triggered only, fires once
+- [Lost and Found](../STH_prodigy.20.md) - `STH_prodigy.20` - Country event, 2 options, triggered only, fires once
+- [Lost and Found](../STH_prodigy.21.md) - `STH_prodigy.21` - Country event, 5 options, triggered only, fires once
+- [Fugitive Zero](../STH_prodigy.22.md) - `STH_prodigy.22` - Country event, 2 options, triggered only, fires once
+- [Rok-Tahk and Jankom Pog](../STH_prodigy.23.md) - `STH_prodigy.23` - Country event, 2 options, triggered only, fires once
+- [Lost and Found Part 2](../STH_prodigy.24.md) - `STH_prodigy.24` - Country event, 1 option, triggered only, fires once
+- [Lost and Found Part 2](../STH_prodigy.25.md) - `STH_prodigy.25` - Country event, 1 option, triggered only, fires once
+- [Lost and Found Part 2](../STH_prodigy.26.md) - `STH_prodigy.26` - Country event, 1 option, triggered only, fires once
+- [Prodigy Begins!](../STH_prodigy.30.md) - `STH_prodigy.30` - Country event, 1 option, triggered only, fires once
+- [Prodigy Ends!](../STH_prodigy.31.md) - `STH_prodigy.31` - Country event, 1 option, triggered only, fires once
+- [Prodigy Begins!](../STH_prodigy.40.md) - `STH_prodigy.40` - Situation event, 1 option, triggered only, fires once
+- [Murf](../STH_prodigy.41.md) - `STH_prodigy.41` - Situation event, 1 option, triggered only, fires once
+- [Kobayashi](../STH_prodigy.45.md) - `STH_prodigy.45` - Situation event, 1 option, triggered only, fires once
+- [Kobayashi](../STH_prodigy.46.md) - `STH_prodigy.46` - Situation event, 1 option, triggered only, fires once
+- [Kobayashi, 42 attempts later!](../STH_prodigy.47.md) - `STH_prodigy.47` - Situation event, 2 options, triggered only, fires once
+- [Dream Catcher](../STH_prodigy.50.md) - `STH_prodigy.50` - Situation event, 1 option, triggered only, fires once
+- [Dream Catcher](../STH_prodigy.51.md) - `STH_prodigy.51` - Situation event, 2 options, triggered only, fires once
+- [Crew of the USS Protostar Lost](../STH_prodigy.52.md) - `STH_prodigy.52` - Situation event, 1 option, triggered only
+- [Dream Catcher](../STH_prodigy.53.md) - `STH_prodigy.53` - Situation event, 2 options, triggered only, fires once
+- [Dream Catcher](../STH_prodigy.54.md) - `STH_prodigy.54` - Situation event, 1 option, triggered only, fires once
+- [Dream Catcher](../STH_prodigy.55.md) - `STH_prodigy.55` - Situation event, 1 option, triggered only, fires once
+- [Time Amok](../STH_prodigy.60.md) - `STH_prodigy.60` - Situation event, 1 option, triggered only, fires once
+- [Time Amok](../STH_prodigy.61.md) - `STH_prodigy.61` - Situation event, 1 option, triggered only, fires once
+- [Time Amok](../STH_prodigy.62.md) - `STH_prodigy.62` - Situation event, 1 option, triggered only, fires once
+- [Time Amok](../STH_prodigy.63.md) - `STH_prodigy.63` - Situation event, 2 options, triggered only, fires once
+- [Protostar Destroyed](../STH_prodigy.64.md) - `STH_prodigy.64` - Situation event, 1 option, triggered only
+- [Time Amok](../STH_prodigy.65.md) - `STH_prodigy.65` - Situation event, 1 option, triggered only, fires once
+- [Murf's Metamurfphosis](../STH_prodigy.66.md) - `STH_prodigy.66` - Situation event, 2 options, triggered only, fires once
+- [Murf's Metamurfphosis](../STH_prodigy.67.md) - `STH_prodigy.67` - Situation event, 1 option, triggered only, fires once
+- [All the World's a Stage](../STH_prodigy.70.md) - `STH_prodigy.70` - Situation event, 2 options, triggered only, fires once
+- [All the World's a Stage](../STH_prodigy.71.md) - `STH_prodigy.71` - Situation event, 2 options, triggered only, fires once
+- [All the World's a Stage](../STH_prodigy.72.md) - `STH_prodigy.72` - Situation event, 1 option, triggered only, fires once
+- [All the World's a Stage](../STH_prodigy.73.md) - `STH_prodigy.73` - Situation event, 1 option, triggered only, fires once
+- [All the World's a Stage](../STH_prodigy.74.md) - `STH_prodigy.74` - Situation event, 1 option, triggered only, fires once
+- [All the World's a Stage](../STH_prodigy.75.md) - `STH_prodigy.75` - Situation event, 1 option, triggered only, fires once
+- [Let Sleeping Borg Lie](../STH_prodigy.80.md) - `STH_prodigy.80` - Situation event, 2 options, triggered only, fires once
+- [Let Sleeping Borg Lie](../STH_prodigy.81.md) - `STH_prodigy.81` - Situation event, 2 options, triggered only, fires once
+- [Let Sleeping Borg Lie](../STH_prodigy.82.md) - `STH_prodigy.82` - Situation event, 2 options, triggered only, fires once
+- [Let Sleeping Borg Lie](../STH_prodigy.83.md) - `STH_prodigy.83` - Situation event, 1 option, triggered only, fires once
+- [Let Sleeping Borg Lie](../STH_prodigy.84.md) - `STH_prodigy.84` - Situation event, 1 option, triggered only, fires once
+- [The Collective](../STH_prodigy.85.md) - `STH_prodigy.85` - Situation event, 2 options, triggered only, fires once
+- [The Collective](../STH_prodigy.86.md) - `STH_prodigy.86` - Situation event, 2 options, triggered only, fires once
+- [Let Sleeping Borg Lie](../STH_prodigy.87.md) - `STH_prodigy.87` - Situation event, 1 option, triggered only, fires once
+- [Let Sleeping Borg Lie](../STH_prodigy.88.md) - `STH_prodigy.88` - Situation event, 1 option, triggered only, fires once
+- [Last Flight of the Protostar](../STH_prodigy.90.md) - `STH_prodigy.90` - Situation event, 2 options, triggered only, fires once
+- [Last Flight of the Protostar](../STH_prodigy.91.md) - `STH_prodigy.91` - Situation event, 1 option, triggered only, fires once
+- [Last Flight of the Protostar](../STH_prodigy.92.md) - `STH_prodigy.92` - Situation event, 1 option, triggered only, fires once
+- [Last Flight of the Protostar](../STH_prodigy.93.md) - `STH_prodigy.93` - Situation event, 1 option, triggered only, fires once
+- [Proto-Warp Signal Detected](../STH_prodigy.100.md) - `STH_prodigy.100` - Country event, 1 option, triggered only, fires once
+- [Supernova](../STH_prodigy.101.md) - `STH_prodigy.101` - Country event, 1 option, triggered only, fires once
+- [Supernova](../STH_prodigy.102.md) - `STH_prodigy.102` - Country event, 1 option, triggered only, fires once
+- [Drednok Defeated](../STH_prodigy.103.md) - `STH_prodigy.103` - Country event, 1 option, triggered only, fires once
+- [STH_prodigy.11043.name](../STH_prodigy.104.md) - `STH_prodigy.104` - Country event, 1 option, triggered only, fires once
+- [Supernova](../STH_prodigy.105.md) - `STH_prodigy.105` - Country event, 1 option, triggered only, fires once
+- [Jankom Pog to the rescue](../STH_prodigy.106.md) - `STH_prodigy.106` - Country event, 1 option, triggered only, fires once
+- [Jankom Pog Defeated](../STH_prodigy.107.md) - `STH_prodigy.107` - Country event, 1 option, triggered only, fires once
+- [Supernova](../STH_prodigy.108.md) - `STH_prodigy.108` - Country event, 1 option, triggered only, fires once
+- [Zero Successful](../STH_prodigy.109.md) - `STH_prodigy.109` - Country event, 1 option, triggered only, fires once
+- [Zero Unsuccessful.](../STH_prodigy.110.md) - `STH_prodigy.110` - Country event, 1 option, triggered only, fires once
+- [Supernova](../STH_prodigy.111.md) - `STH_prodigy.111` - Country event, 1 option, triggered only, fires once
+- [The Diviner Defeated](../STH_prodigy.112.md) - `STH_prodigy.112` - Country event, 1 option, triggered only, fires once
+- [The Diviner Victorious](../STH_prodigy.113.md) - `STH_prodigy.113` - Country event, 1 option, triggered only, fires once
+- [Supernova](../STH_prodigy.114.md) - `STH_prodigy.114` - Country event, 1 option, triggered only, fires once
+- [Escalation Avoided](../STH_prodigy.115.md) - `STH_prodigy.115` - Country event, 1 option, triggered only, fires once
+- [Situation Escalates](../STH_prodigy.116.md) - `STH_prodigy.116` - Country event, 1 option, triggered only, fires once
+- [Supernova Part II](../STH_prodigy.117.md) - `STH_prodigy.117` - Country event, 2 options, triggered only, fires once
+- [Supernova Part II](../STH_prodigy.118.md) - `STH_prodigy.118` - Country event, 1 option, triggered only, fires once
+- [Supernova Part II](../STH_prodigy.119.md) - `STH_prodigy.119` - Country event, 1 option, triggered only
+- [STH_prodigy.120](../STH_prodigy.120.md) - `STH_prodigy.120` - Country event, 0 options, hidden, triggered only
+- [The Protostar is safe](../STH_prodigy.121.md) - `STH_prodigy.121` - Country event, 1 option, triggered only, fires once
+- [The Protostar has been destroyed](../STH_prodigy.122.md) - `STH_prodigy.122` - Country event, 1 option, triggered only, fires once
+- [Harsh Words from Solum](../STH_prodigy.123.md) - `STH_prodigy.123` - Country event, 1 option, triggered only, fires once
+- [War with the Vau N'Akat](../STH_prodigy.124.md) - `STH_prodigy.124` - Country event, 1 option, triggered only, fires once
+- [A message of Peace from Solum](../STH_prodigy.125.md) - `STH_prodigy.125` - Country event, 1 option, triggered only, fires once
+- [STH_prodigy.126](../STH_prodigy.126.md) - `STH_prodigy.126` - Country event, 0 options, hidden, triggered only
+- [Prodigy](../STH_prodigy.127.md) - `STH_prodigy.127` - Country event, 7 options, triggered only
+- [STH_prodigy.200](../STH_prodigy.200.md) - `STH_prodigy.200` - Fleet event, 0 options, hidden, triggered only
+- [STH_prodigy.201](../STH_prodigy.201.md) - `STH_prodigy.201` - Country event, 0 options, hidden, triggered only

@@ -1,0 +1,52 @@
+# System Malfunction
+
+- **Type:** Event
+- **ID:** `STH_archaeology_events.17`
+- **Listed in:** [Events > STH_archaeology_events](groups/sth-archaeology-events.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_archaeology_events&selectedEvent=STH_archaeology_events.17](https://www.stnewhorizons.org/events.html?namespace=STH_archaeology_events&selectedEvent=STH_archaeology_events.17)
+
+## Properties
+
+- **Event type:** Fleet (`fleet_event`)
+- **Namespace:** `STH_archaeology_events` (faction: generic, category: misc, 31 events)
+- **Title:** System Malfunction (text key `STH_archaeology_events.17.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_undergroundTunnels` ([image](https://www.stnewhorizons.org/pictures/undergroundTunnels.webp))
+- **Source file:** `STH_archaeology_events.txt`
+
+## Description
+
+System fluctuations have been identified and repaired by a member of crew, giving some insight into the cause of these errors.
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **The source:**
+  - Set Site Progress Locked: **yes**
+
+## Options (1)
+
+1. Understood.
+
+## Option 1 of 1: Understood.
+
+Button text key: `STH_archaeology_events.17.a`
+
+### Effects
+
+- **The source:**
+  - +1 Add Stage Clues
+
+## After Effects
+
+Executed after the player has picked an option (whichever it is):
+
+- **The source:**
+  - Set Site Progress Locked: **no**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

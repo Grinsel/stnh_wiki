@@ -1,0 +1,68 @@
+# Type-5 Multitronic Computer
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_standard_skirmisher_4` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 4
+
+Theoretical Peak Performance: 75 Sextillion calculations per second
+
+Multitronic computers utilise very sophisticated technology based on next-level deep neural webs. This allows for a computer that can think and reason, and eventually, even assist in strategy development, ship management and research.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -45
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Multitronic Computers](../tech/tech_physics_multitronic_11.md) (`tech_physics_multitronic_11`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +63 Alloys
+- **Upkeep:**
+  - +0.14 Alloys
+  - +0.56 Energy Credits
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +5 Accuracy
+  - +11 Tracking
+
+## Upgrade path
+
+- **Upgraded from:** [Type-5 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

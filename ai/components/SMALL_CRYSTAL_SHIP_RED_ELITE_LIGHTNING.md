@@ -1,0 +1,36 @@
+# Small Shard Thrower
+
+- **Type:** Ship component
+- **ID:** `SMALL_CRYSTAL_SHIP_RED_ELITE_LIGHTNING`
+- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CRYSTAL_SHIP_RED_ELITE_LIGHTNING](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CRYSTAL_SHIP_RED_ELITE_LIGHTNING)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Small (`small`)
+- **Hidden flag in the data:** Yes
+- **Icon:** `GFX_ship_part_red_crystal_weapon_1` (frame 1)
+- **File:** `00_weapons_critters_crystals.txt`
+
+## Description
+
+The Red Shard Thrower mimics the weaponized emissions of the Ruby-class Crystalline Entities to inflict considerable damage.
+
+## Prerequisites
+
+None (no technology required).
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +10 Minerals
+
+## Tags
+
+- `weapon_type_kinetic`
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

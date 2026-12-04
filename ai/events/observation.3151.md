@@ -1,0 +1,51 @@
+# \[From.GetSpeciesAdj\] Societal Shift
+
+- **Type:** Event
+- **ID:** `observation.3151`
+- **Listed in:** [Events > observation](groups/observation.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.3151](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.3151)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `observation` (faction: generic, category: misc, 105 events)
+- **Title:** \[From.GetSpeciesAdj\] Societal Shift (text key `observation.3139.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Location scope:** `from`
+- **Picture:** `GFX_evt_friendly_enlightenment` ([image](https://www.stnewhorizons.org/pictures/friendly_enlightenment.webp))
+- **Source file:** `observation_events.txt`
+
+## Description
+
+Our efforts to shift the societal values of the \[From.GetName\] in a direction favored by us have produced favorable results.
+
+We have opened the minds of the \[From.target.GetSpeciesNamePlural\] to a spiritual realm they never knew was there. They finally have something to believe in, and their society is all the richer for it.
+
+## Options (1)
+
+1. They will thank us one day.
+
+## Option 1 of 1: They will thank us one day.
+
+Button text key: `observation.3139.a`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`observation.3150`](observation.3150.md) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 2 events linked by triggering. Chain start: [`observation.3150`](observation.3150.md); this event is at depth 1.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [`observation.3150`](observation.3150.md)
+- depth 1: [\[From.GetSpeciesAdj\] Societal Shift](observation.3151.md) (`observation.3151`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

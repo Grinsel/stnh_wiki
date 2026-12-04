@@ -1,0 +1,71 @@
+# Type-20 Transdimensional Drive
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_WARP_BIO_3_O`
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](groups/utility.small.component-set-required-warp.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BIO_3_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BIO_3_O)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_warp`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_warp_bio_3` (frame 1)
+- **File:** `STH_warp_undine_components.txt`
+
+## Description
+
+Warp Engine
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 2
+
+The singularities onboard the bioships can now touch the fluidic dimensions from whence they came, allowing for faster travel across the dark non fluidic wastelands.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** 7710
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Parallel-Dimensional Travel](../tech/tech_physics_01344.md) (`tech_physics_01344`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +7303 Food
+- **Upkeep:**
+  - +73.03 Food
+
+## Modifiers
+
+- **Modifier:**
+  - +13% Shields
+  - +13% Weapon Damage
+- **Ship Modifier:**
+  - +125% Ship Interstellar Speed
+  - +25% Ship Ftl Jumpdrive Range Mult
+  - +1 Ship Disengage Opportunities Add
+
+## Upgrade path
+
+- **Upgrades to:** [Type-20 Extradimensional Drive](REQUIRED_WARP_BIO_4_O.md) (`REQUIRED_WARP_BIO_4_O`)
+- **Upgraded from:** [Type-20 Interdimensional Drive](REQUIRED_WARP_BIO_2_O.md) (`REQUIRED_WARP_BIO_2_O`)
+- **Upgrade path from here:** Type-20 Transdimensional Drive -> [Type-20 Extradimensional Drive](REQUIRED_WARP_BIO_4_O.md) (`REQUIRED_WARP_BIO_4_O`) -> [Type-20 Fluidic Space Shunt](REQUIRED_WARP_BIO_5_O.md) (`REQUIRED_WARP_BIO_5_O`) -> [Type-20 Rapid Fluidic Space Shunt](REQUIRED_WARP_BIO_6_O.md) (`REQUIRED_WARP_BIO_6_O`) -> [Type-20 Extra Rapid Fluidic Space Shunt](REQUIRED_WARP_BIO_7_O.md) (`REQUIRED_WARP_BIO_7_O`) -> [Type-20 Oscillating Fluidic Space Shunt](REQUIRED_WARP_BIO_8_O.md) (`REQUIRED_WARP_BIO_8_O`) -> [Type-20 Experimental Fluidic Space Shunt](REQUIRED_WARP_BIO_9_O.md) (`REQUIRED_WARP_BIO_9_O`)
+
+## Same component set
+
+699 other components belong to set `required_warp` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

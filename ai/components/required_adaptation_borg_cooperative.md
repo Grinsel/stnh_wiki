@@ -1,0 +1,53 @@
+# Borg Central Plexus
+
+- **Type:** Ship component
+- **ID:** `required_adaptation_borg_cooperative`
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_adaptation_borg_cooperative](https://www.stnewhorizons.org/ships.html?tab=components&select=required_adaptation_borg_cooperative)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_adaptation`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_adaptation_borg_blue` (frame 1)
+- **File:** `STH_borg_components.txt`
+
+## Component description
+
+Real time subspace communications allow the rapid communication and processing of data between vessels of the Cooperative, resulting in defensive adaptations against a wide variety of threats.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Borg Adaption Protocols](../tech/tech_physics_borg_adaption.md) (`tech_physics_borg_adaption`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +50 Alloys
+  - +75 Trained Officers
+- **Upkeep:**
+  - +0.5 Alloys
+  - +0.75 Trained Officers
+
+## Same component set (3)
+
+Other components in set `required_adaptation`:
+
+- [Borg Central Plexus](required_adaptation_borg_collective.md) (`required_adaptation_borg_collective`) - Small
+- [Borg Central Plexus](required_adaptation_unimatrix_zero.md) (`required_adaptation_unimatrix_zero`) - Small
+- [`required_adaptation_borg_null`](required_adaptation_borg_null.md) - Small
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,43 @@
+# Modernised Rituals
+
+- **Type:** Technology
+- **ID:** `tech_society_12678`
+- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12678](https://www.stnewhorizons.org/tech.html?focus=tech_society_12678)
+
+## Properties
+
+- **Area:** Society
+- **Category:** New Worlds
+- **Tier:** 2
+- **Research cost:** 1500
+- **Weight:** 0 (base weight for being offered as a research option)
+- **Rare:** Yes
+- **Dangerous:** No
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_society_statecraft_912`
+
+## Description
+
+The ancient rituals must be adapted to suit a modern world, with technology working alongside the rituals to ensure the meaning and understanding of our past is not forgotten.
+
+## Prerequisites
+
+None (starting technology or no tech requirement).
+
+## Leads to
+
+None (no other technology requires this one).
+
+## Effects
+
+None listed.
+
+## Unlocks
+
+None.
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

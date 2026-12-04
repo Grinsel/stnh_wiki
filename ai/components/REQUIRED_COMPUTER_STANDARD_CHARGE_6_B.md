@@ -1,0 +1,71 @@
+# Type-2 Neural Gel Computer
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_STANDARD_CHARGE_6_B`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_CHARGE_6_B](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_CHARGE_6_B)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_standard_charge_6` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 8
+
+Theoretical Peak Performance: 105 Sextillion calculations per second
+
+A new type of computer component designed from bio-neural gel packs help store more information and operate at faster speeds than our previous isolinear computers designs, thereby increasing our tactical simulations to our starship weapon systems by a sizable amount.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -40
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Organic Circuitry](../tech/tech_physics_organic_18.md) (`tech_physics_organic_18`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +55 Alloys
+- **Upkeep:**
+  - +0.11 Alloys
+  - +0.44 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +15% Ship Speed
+- **Ship Modifier:**
+  - +9 Accuracy
+  - +19 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-2 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_CHARGE_7_B.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_7_B`)
+- **Upgraded from:** [Type-2 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_5_B.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_5_B`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,150 @@
+# De Declaratem
+
+- **Type:** Event
+- **ID:** `STH_deDeclaratem_event.2`
+- **Listed in:** [Events > STH_deDeclaratem_event](groups/sth-dedeclaratem-event.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_deDeclaratem_event&selectedEvent=STH_deDeclaratem_event.2](https://www.stnewhorizons.org/events.html?namespace=STH_deDeclaratem_event&selectedEvent=STH_deDeclaratem_event.2)
+
+## Properties
+
+- **Event type:** Ship (`ship_event`)
+- **Namespace:** `STH_deDeclaratem_event` (faction: generic, category: anomaly, 15 events)
+- **Title:** De Declaratem (text key `STH_deDeclaratem_event.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Location scope:** `FROM`
+- **Picture:** `sth_GFX_evt_deDeclaratem1` ([image](https://www.stnewhorizons.org/pictures/deDeclaratem1.webp))
+- **Source file:** `STH_anomaly_deDeclaratem.txt`
+
+## Description (3 variants)
+
+The event text has 3 variants; a variant with a condition is only used when its condition is met.
+
+## Description variant 1 of 3
+
+Captain \[Root.GetLeaderName\] leads an away team to the UESP Manhire. While sensors were unable to detect lifesigns due to the interference from \[deDeclaratemBlackHole.GetName\], it is soon apparent that the crew are long dead.
+
+The ship appears to have been rigged to maintain a low level warp field, which was sufficient when coupled with conventional thrusters to preserve the vessel in a long spiral around the singularity. The subroutines written to oversee the process while the crew retreated to cryo-stasis pods appear to have a number of flaws which resulted in power distribution shifting from the pods to the warp drive, killing those inside.
+
+The descendents of the Manhire's crew can take some solace in knowing the true fate of the vessel, which after repairs is fully functional.
+
+**Condition** (this text is used if):
+
+- **The owner:**
+  - Is an Earth story empire OR Species class is **Humanoid**
+
+## Description variant 2 of 3
+
+Captain \[Root.GetLeaderName\] leads an away team to the UESP Manhire. While sensors were unable to detect lifesigns due to the interference from \[deDeclaratemBlackHole.GetName\], it is soon apparent that the crew are long dead.
+
+The ship appears to have been rigged to maintain a low level warp field, which was sufficient when coupled with conventional thrusters to preserve the vessel in a long spiral around the singularity. The subroutines written to oversee the process while the crew retreated to cryo-stasis pods appear to have a number of flaws which resulted in power distribution shifting from the pods to the warp drive, killing those inside.
+
+The \[Root.Owner.GetName\] has agreed to pass the crew's remains to the nearest \[humanCountry.GetName\] outpost.
+
+After moderate repairs, the vessel appears to be fully functional.
+
+**Condition** (this text is used if):
+
+- **None of the following:**
+  - **The owner:**
+    - Is an Earth story empire OR Species class is **Humanoid**
+- **For any country where:**
+  - Is an Earth story empire OR Species class is **Humanoid**
+  - **Not:** Is the same as The root scope -> The owner
+  - Has communications with The root scope -> The owner
+
+## Description variant 3 of 3
+
+Captain \[Root.GetLeaderName\] leads an away team to the UESP Manhire. While sensors were unable to detect lifesigns due to the interference from \[deDeclaratemBlackHole.GetName\], it is soon apparent that the crew are long dead.
+
+The ship appears to have been rigged to maintain a low level warp field, which was sufficient when coupled with conventional thrusters to preserve the vessel in a long spiral around the singularity. The subroutines written to oversee the process while the crew retreated to cryo-stasis pods appear to have a number of flaws which resulted in power distribution shifting from the pods to the warp drive, killing those inside.
+
+After moderate repairs, the vessel appears to be fully functional.
+
+**Condition** (this text is used if):
+
+- **None of the following:**
+  - **The owner:**
+    - Is an Earth story empire OR Species class is **Humanoid**
+- **Any one of:**
+  - **For any country where:**
+    - Is an Earth story empire OR Species class is **Humanoid**
+    - **Not:** Is the same as The root scope -> The owner
+    - **Not:** Has communications with The root scope -> The owner
+  - **None of the following:**
+    - **For any country where:**
+      - Is an Earth story empire OR Species class is **Humanoid**
+
+## Options (1)
+
+1. Understood.
+
+## Option 1 of 1: Understood.
+
+Button text key: `STH_deDeclaratem_event.2.a`
+
+### Effects
+
+- ***Behind the scenes:***
+  - **The star system:**
+    - **Random System Ambient Object:**
+      - **Where:**
+        - Has Ambient Object Flag: Xcv247
+      - Destroy Ambient Object: This
+  - **The owner:**
+    - **Create a new fleet:**
+      - Name: UESP Manhire
+      - **Effect:**
+        - Transfer ownership to: The root scope -> The owner
+        - **Create a new ship:**
+          - Name: UESP Manhire XCV-247
+          - Design: Declaration
+          - Prefix: **no**
+        - Set Location: Root
+    - **Small Scaling Research Reward:**
+      - Research Type: Physics Research
+
+## After Effects
+
+Executed after the player has picked an option (whichever it is):
+
+- ***Behind the scenes:***
+  - **The owner:**
+    - Trigger event [STH_deDeclaratem_event.9](STH_deDeclaratem_event.9.md) after 7 days (random delay up to 3 days)
+
+## Triggered By (2)
+
+Events that fire this event:
+
+- [De Declaratem](STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`) - via option 1 "Board the vessel."
+- [De Declaratem](STH_deDeclaratem_event.11.md) (`STH_deDeclaratem_event.11`) - via option 1 "Board the vessel."
+
+## Triggers (1)
+
+Events this event fires:
+
+- [Research Opportunities](STH_deDeclaratem_event.9.md) (`STH_deDeclaratem_event.9`) - from the event's own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 12 events linked by triggering. Chain start: [De Declaratem](STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`); this event is at depth 1.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [De Declaratem](STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`)
+- depth 1: [De Declaratem](STH_deDeclaratem_event.2.md) (`STH_deDeclaratem_event.2`) <- **this event**
+- depth 1: [De Declaratem](STH_deDeclaratem_event.3.md) (`STH_deDeclaratem_event.3`)
+- depth 1: [De Declaratem](STH_deDeclaratem_event.4.md) (`STH_deDeclaratem_event.4`)
+- depth 1: [De Declaratem](STH_deDeclaratem_event.5.md) (`STH_deDeclaratem_event.5`)
+- depth 1: [De Declaratem](STH_deDeclaratem_event.6.md) (`STH_deDeclaratem_event.6`)
+- depth 1: [De Declaratem](STH_deDeclaratem_event.7.md) (`STH_deDeclaratem_event.7`)
+- depth 1: [De Declaratem](STH_deDeclaratem_event.8.md) (`STH_deDeclaratem_event.8`)
+- depth 2: [Research Opportunities](STH_deDeclaratem_event.9.md) (`STH_deDeclaratem_event.9`)
+- depth 2: [Captain \[UESPManhireCaptain.GetName\]'s Thanks](STH_deDeclaratem_event.10.md) (`STH_deDeclaratem_event.10`)
+- depth 2: [De Declaratem](STH_deDeclaratem_event.12.md) (`STH_deDeclaratem_event.12`)
+- depth 2: [De Declaratem](STH_deDeclaratem_event.11.md) (`STH_deDeclaratem_event.11`)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

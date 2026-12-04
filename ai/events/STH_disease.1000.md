@@ -1,0 +1,310 @@
+# STH_disease.1000
+
+- **Type:** Event
+- **ID:** `STH_disease.1000`
+- **Listed in:** [Events > STH_disease](groups/sth-disease.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_disease&selectedEvent=STH_disease.1000](https://www.stnewhorizons.org/events.html?namespace=STH_disease&selectedEvent=STH_disease.1000)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_disease` (faction: generic, category: misc, 46 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_disease_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Has Normal Events: **yes**
+- Is a normal country
+- Is Undine Empire: **no**
+- Is not a Machine Empire
+- Has All Plague Cures: **no**
+- Years passed: more than 30
+- **Any Planet Within Border:**
+  - **The star system:**
+    - **None of the following:**
+      - **Any System Planet:**
+        - Is the same as The root scope -> The capital planet
+  - Is a colony
+  - **None of these:**
+    - **Any Targeting Situation:**
+      - Is Situation Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+    - Has Carrier Flag: Homeworld
+  - Pops on planet: more than 300
+- **Not:** Country flag *"disease_cooldown"* is set
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Set country flag *"disease_cooldown"* (3800 days)
+- **Random Planet Within Border:**
+  - **Where:**
+    - **The star system:**
+      - **None of the following:**
+        - **Any System Planet:**
+          - Is the same as The root scope -> The capital planet
+    - Is a colony
+    - Is owned by The root scope
+    - Pops on planet: more than 300
+    - **None of these:**
+      - **Any Targeting Situation:**
+        - Is Situation Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+      - Has Carrier Flag: Homeworld
+  - Remember this as target *"plagueLocation"*
+  - Set Carrier Flag: PlagueLocation
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Is Robot Pop Group: **no**
+      - Can Get Diseases: **yes**
+    - Remember this as target *"plaguePop"*
+    - **Randomly choose one of:**
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is not organic
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -5`
+              - **The root scope:**
+                - Has researched **Tanerian Plague Treatment**
+            - **Modifier:**
+              - `add = -10`
+              - **The root scope:**
+                - Has researched **Tanerian Plague Cure**
+            - Apply modifier **"Tanerian Plague"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Tanerian Plague
+          - **1:**
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is not organic
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -5`
+              - **The root scope:**
+                - Has researched **Laurentian Plague Treatment**
+            - **Modifier:**
+              - `add = -10`
+              - **The root scope:**
+                - Has researched **Laurentian Plague Cure**
+            - Apply modifier **"Laurentian Plague"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Laurentian Plague
+          - **1:**
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is not organic
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -5`
+              - **The root scope:**
+                - Has researched **Seripian Flu Treatment**
+            - **Modifier:**
+              - `add = -10`
+              - **The root scope:**
+                - Has researched **Seripian Flu Vaccine**
+            - Apply modifier **"Seripian Flu"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Seripian Flu
+          - **1:**
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is not organic
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -5`
+              - **The root scope:**
+                - Has researched **Centauran Flu Treatment**
+            - **Modifier:**
+              - `add = -10`
+              - **The root scope:**
+                - Has researched **Centauran Flu Vaccine**
+            - Apply modifier **"Centauran Flu"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Centauran Flu
+          - **1:**
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is not organic
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -5`
+              - **The root scope:**
+                - Has researched **Ynorian Pox Treatment**
+            - **Modifier:**
+              - `add = -10`
+              - **The root scope:**
+                - Has researched **Ynorian Pox Vaccine**
+            - Apply modifier **"Ynorian Pox"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Ynorian Pox
+          - **1:**
+      - **10:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is not organic
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -5`
+              - **The root scope:**
+                - Has researched **Kentaran Pox Treatment**
+            - **Modifier:**
+              - `add = -10`
+              - **The root scope:**
+                - Has researched **Kentaran Pox Vaccine**
+            - Apply modifier **"Kentaran Pox"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Kentaran Pox
+          - **1:**
+      - **8:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is Lithovore Species: **no**
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -4`
+              - **The root scope:**
+                - Has researched **Rhombic Paguphage Treatment**
+            - **Modifier:**
+              - `add = -8`
+              - **The root scope:**
+                - Has researched **Rhombic Paguphage Cure**
+            - Apply modifier **"Rhombic Paguphage"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Rhombic Paguphage
+          - **1:**
+      - **8:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is Lithovore Species: **no**
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -4`
+              - **The root scope:**
+                - Has researched **Monoclinic Paguphage Treatment**
+            - **Modifier:**
+              - `add = -8`
+              - **The root scope:**
+                - Has researched **Monoclinic Paguphage Cure**
+            - Apply modifier **"Monoclinic Paguphage"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Monoclinic Paguphage
+          - **1:**
+      - **8:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is Lithovore Species: **no**
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -4`
+              - **The root scope:**
+                - Has researched **Arxolite Corruption Treatment**
+            - **Modifier:**
+              - `add = -8`
+              - **The root scope:**
+                - Has researched **Arxolite Corruption Cure**
+            - Apply modifier **"Arxolite Corruption"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Arxolite Corruption
+          - **1:**
+      - **8:**
+        - **Modifier:**
+          - `factor = 0`
+          - **The species:**
+            - Is Lithovore Species: **no**
+        - **Randomly choose one of:**
+          - **10:**
+            - **Modifier:**
+              - `add = -4`
+              - **The root scope:**
+                - Has researched **Manxilite Corruption Treatment**
+            - **Modifier:**
+              - `add = -8`
+              - **The root scope:**
+                - Has researched **Manxilite Corruption Cure**
+            - Apply modifier **"Manxilite Corruption"** for 5 years
+            - **The root scope:**
+              - **Start Situation:**
+                - Type: \[This.GetPlagueName\] Outbreak on \[Target.GetName\]
+                - **Target:** event_target:plagueLocation
+                - **Effect:**
+                  - Set Situation Flag: Has Manxilite Corruption
+          - **1:**
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_decade_pulse_country`
+
+## Flags set by this event
+
+`disease_cooldown`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

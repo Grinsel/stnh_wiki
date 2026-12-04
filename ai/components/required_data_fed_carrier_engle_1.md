@@ -1,0 +1,71 @@
+# Engle-Class Light Transport
+
+- **Type:** Ship component
+- **ID:** `required_data_fed_carrier_engle_1`
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_carrier_engle_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_carrier_engle_1)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_data_fed_carrier_engle`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_data_fed_carrier_engle_1` (frame 1)
+- **File:** `STH_unique_data_components.txt`
+
+## Description
+
+Archetype: Starfleet Transport
+
+Archetype: Transport Cruisers are specialised light cruisers designed to ensure important resources are deployed from point A to point B.
+
+Engle-Class Light Transport
+
+Length (m): 254
+
+Max Tech Level: 5
+
+Warp Core Size: F
+
+Computer Size: F
+
+Shield Size: F
+
+Thruster Size: F
+
+Hull Size: F
+
+Ship Class: Named after Joe Engle, a test pilot from 20th Century Earth, the Engle class had it's nacelles astride the saucer.
+
+Refit: %N/C%
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -1
+
+## Prerequisites
+
+None (no technology required).
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +5 Alloys
+- **Upkeep:**
+  - +0.02 Alloys
+  - +0.05 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +5% Weapon Damage
+- **Ship Modifier:**
+  - +15 Tracking
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

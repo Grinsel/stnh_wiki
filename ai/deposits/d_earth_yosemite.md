@@ -1,0 +1,33 @@
+# Yosemite
+
+- **Type:** Deposit
+- **ID:** `d_earth_yosemite`
+- **Listed in:** [Deposits > No category (part 2 of 2)](groups/no-category.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_earth_yosemite](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_earth_yosemite)
+
+## Info
+
+- **Category:** None
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_earth_yosemite`
+- **File:** `sth_deposits.txt`
+
+## Description
+
+Yosemite National Park is an area located on the North American continent on Earth. The park is well-known for its scenic beauty.
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +1 Stability
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

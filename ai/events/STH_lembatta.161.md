@@ -1,0 +1,69 @@
+# Opportunity: Acheron Relay Observatory
+
+- **Type:** Event
+- **ID:** `STH_lembatta.161`
+- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.161](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.161)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_lembatta` (faction: generic, category: misc, 59 events)
+- **Title:** Opportunity: Acheron Relay Observatory (text key `STH_lembatta.161.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_lembatta_cluster` ([image](https://www.stnewhorizons.org/pictures/Lembatta_Cluster.webp))
+- **Source file:** `STH_lembatta_events.txt`
+
+## Description
+
+With the Acheron Beacon decoded, its surviving lattice can be restored as a permanent observatory. A construction ship can make the installation safe and turn the first discovery of the expedition into a lasting scientific record.
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - **Not:** Country flag *"lembatta_acheron_observatory_unlocked"* is set
+- **Then do:**
+  - **Random Galaxy Planet:**
+    - **Where:**
+      - Has Carrier Flag: Lembatta Outer Buoy
+    - **Enable special project:**
+      - Name: Construct the Acheron Relay Observatory
+      - Location: This
+      - Owner: Root
+  - Set country flag *"lembatta_acheron_observatory_unlocked"*
+
+## Options (1)
+
+1. Understood.
+
+## Option 1 of 1: Understood.
+
+Button text key: `sth_understood`
+
+## Triggered By (2)
+
+Events that fire this event:
+
+- [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`) - via its own effects (not a specific option)
+- [Lembatta Expedition Log](STH_lembatta.160.md) (`STH_lembatta.160`) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 14 events linked by triggering. Chain start: [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`); this event is at depth 1.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`)
+- depth 1: [Opportunity: Acheron Relay Observatory](STH_lembatta.161.md) (`STH_lembatta.161`) <- **this event**
+
+## Flags set by this event
+
+`lembatta_acheron_observatory_unlocked`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

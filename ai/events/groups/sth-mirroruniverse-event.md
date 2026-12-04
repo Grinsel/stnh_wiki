@@ -1,0 +1,106 @@
+# Events > STH_MirrorUniverse_event
+
+98 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [STH_MirrorUniverse_event.2](../STH_MirrorUniverse_event.2.md) - `STH_MirrorUniverse_event.2` - Country event, 0 options, hidden, triggered only
+- [STH_MirrorUniverse_event.3](../STH_MirrorUniverse_event.3.md) - `STH_MirrorUniverse_event.3` - Country event, 0 options, hidden, triggered only
+- [Rebellion!](../STH_MirrorUniverse_event.4.md) - `STH_MirrorUniverse_event.4` - Country event, 2 options, triggered only
+- [Last Hope](../STH_MirrorUniverse_event.5.md) - `STH_MirrorUniverse_event.5` - Country event, 2 options, triggered only
+- [Last Hope](../STH_MirrorUniverse_event.6.md) - `STH_MirrorUniverse_event.6` - Country event, 1 option, triggered only
+- [Failed Capture](../STH_MirrorUniverse_event.7.md) - `STH_MirrorUniverse_event.7` - Ship event, 1 option, triggered only
+- [Failed Capture](../STH_MirrorUniverse_event.8.md) - `STH_MirrorUniverse_event.8` - Country event, 1 option, triggered only
+- [Interrogation](../STH_MirrorUniverse_event.9.md) - `STH_MirrorUniverse_event.9` - Ship event, 2 options, triggered only
+- [An Unlikely Bargain](../STH_MirrorUniverse_event.10.md) - `STH_MirrorUniverse_event.10` - Ship event, 1 option, triggered only
+- [No Deal](../STH_MirrorUniverse_event.11.md) - `STH_MirrorUniverse_event.11` - Ship event, 1 option, triggered only
+- [No Deal](../STH_MirrorUniverse_event.12.md) - `STH_MirrorUniverse_event.12` - Ship event, 1 option, triggered only
+- [Shattered](../STH_MirrorUniverse_event.13.md) - `STH_MirrorUniverse_event.13` - Ship event, 1 option, triggered only
+- [Fractured](../STH_MirrorUniverse_event.14.md) - `STH_MirrorUniverse_event.14` - Ship event, 1 option, triggered only
+- [Shattered Hopes](../STH_MirrorUniverse_event.15.md) - `STH_MirrorUniverse_event.15` - Country event, 1 option, triggered only
+- [Shattered Hopes](../STH_MirrorUniverse_event.16.md) - `STH_MirrorUniverse_event.16` - Ship event, 1 option, triggered only
+- [Restored Faith](../STH_MirrorUniverse_event.17.md) - `STH_MirrorUniverse_event.17` - Ship event, 3 options, triggered only
+- [Dented Morale](../STH_MirrorUniverse_event.18.md) - `STH_MirrorUniverse_event.18` - Ship event, 1 option, triggered only
+- [Disobeyed Orders](../STH_MirrorUniverse_event.19.md) - `STH_MirrorUniverse_event.19` - Ship event, 1 option, triggered only
+- [Renegade Mutiny](../STH_MirrorUniverse_event.20.md) - `STH_MirrorUniverse_event.20` - Country event, 2 options, triggered only
+- [Renegade Victory](../STH_MirrorUniverse_event.21.md) - `STH_MirrorUniverse_event.21` - Country event, 1 option, triggered only
+- [Renegade Defeat](../STH_MirrorUniverse_event.22.md) - `STH_MirrorUniverse_event.22` - Country event, 1 option, triggered only
+- [Renegade Victory](../STH_MirrorUniverse_event.23.md) - `STH_MirrorUniverse_event.23` - Country event, 1 option, triggered only
+- [Renegade Defeat](../STH_MirrorUniverse_event.24.md) - `STH_MirrorUniverse_event.24` - Country event, 1 option, triggered only
+- [Loyalist Mutiny](../STH_MirrorUniverse_event.25.md) - `STH_MirrorUniverse_event.25` - Country event, 2 options, triggered only
+- [Loyalist Victory](../STH_MirrorUniverse_event.26.md) - `STH_MirrorUniverse_event.26` - Country event, 1 option, triggered only
+- [Loyalist Defeat](../STH_MirrorUniverse_event.27.md) - `STH_MirrorUniverse_event.27` - Country event, 1 option, triggered only
+- [Loyalist Victory](../STH_MirrorUniverse_event.28.md) - `STH_MirrorUniverse_event.28` - Country event, 1 option, triggered only
+- [Loyalist Defeat](../STH_MirrorUniverse_event.29.md) - `STH_MirrorUniverse_event.29` - Country event, 1 option, triggered only
+- [Alien Hijack](../STH_MirrorUniverse_event.30.md) - `STH_MirrorUniverse_event.30` - Country event, 2 options, triggered only
+- [Alien Victory](../STH_MirrorUniverse_event.31.md) - `STH_MirrorUniverse_event.31` - Country event, 1 option, triggered only
+- [Alien Defeat](../STH_MirrorUniverse_event.32.md) - `STH_MirrorUniverse_event.32` - Country event, 1 option, triggered only
+- [Alien Victory](../STH_MirrorUniverse_event.33.md) - `STH_MirrorUniverse_event.33` - Country event, 1 option, triggered only
+- [Alien Defeat](../STH_MirrorUniverse_event.34.md) - `STH_MirrorUniverse_event.34` - Country event, 1 option, triggered only
+- [New Intelligence](../STH_MirrorUniverse_event.35.md) - `STH_MirrorUniverse_event.35` - Country event, 1 option, triggered only
+- [Upgrade Denied](../STH_MirrorUniverse_event.36.md) - `STH_MirrorUniverse_event.36` - Ship event, 1 option, triggered only
+- [Rebel Resolve](../STH_MirrorUniverse_event.37.md) - `STH_MirrorUniverse_event.37` - Ship event, 1 option, triggered only
+- [Future Imperfect](../STH_MirrorUniverse_event.38.md) - `STH_MirrorUniverse_event.38` - Ship event, 2 options, triggered only
+- [Crush the Rebellion](../STH_MirrorUniverse_event.39.md) - `STH_MirrorUniverse_event.39` - Ship event, 1 option, triggered only
+- [Rebellion Crushed](../STH_MirrorUniverse_event.40.md) - `STH_MirrorUniverse_event.40` - Ship event, 1 option, triggered only
+- [Rebellion Crushed](../STH_MirrorUniverse_event.41.md) - `STH_MirrorUniverse_event.41` - Ship event, 1 option, triggered only
+- [High Aspirations](../STH_MirrorUniverse_event.42.md) - `STH_MirrorUniverse_event.42` - Ship event, 2 options, triggered only
+- [Bright Future Ahead](../STH_MirrorUniverse_event.43.md) - `STH_MirrorUniverse_event.43` - Ship event, 1 option, triggered only
+- [Upgrade Denied](../STH_MirrorUniverse_event.44.md) - `STH_MirrorUniverse_event.44` - Ship event, 1 option, triggered only
+- [Failed Insurrection](../STH_MirrorUniverse_event.45.md) - `STH_MirrorUniverse_event.45` - Ship event, 1 option, triggered only
+- [New Leadership](../STH_MirrorUniverse_event.46.md) - `STH_MirrorUniverse_event.46` - Ship event, 1 option, triggered only
+- [Failed Future](../STH_MirrorUniverse_event.47.md) - `STH_MirrorUniverse_event.47` - Country event, 1 option, triggered only
+- [Preserved Future](../STH_MirrorUniverse_event.48.md) - `STH_MirrorUniverse_event.48` - Country event, 1 option, triggered only
+- [High Aspirations](../STH_MirrorUniverse_event.50.md) - `STH_MirrorUniverse_event.50` - Country event, 2 options, triggered only, fires once
+- [The Mirror Darkens](../STH_MirrorUniverse_event.51.md) - `STH_MirrorUniverse_event.51` - Ship event, 1 option, triggered only
+- [Alliance Proposal](../STH_MirrorUniverse_event.52.md) - `STH_MirrorUniverse_event.52` - Ship event, 0 options, hidden, triggered only, fires once
+- [The Mirror Darkens](../STH_MirrorUniverse_event.53.md) - `STH_MirrorUniverse_event.53` - Country event, 2 options, triggered only
+- [The Mirror Darkens](../STH_MirrorUniverse_event.54.md) - `STH_MirrorUniverse_event.54` - Country event, 1 option, triggered only
+- [Formation of the Alliance](../STH_MirrorUniverse_event.60.md) - `STH_MirrorUniverse_event.60` - Country event, 0 options, hidden, triggered only
+- [Unequal Partners](../STH_MirrorUniverse_event.62.md) - `STH_MirrorUniverse_event.62` - Country event, 4 options, triggered only
+- [Rise of the Vulcans](../STH_MirrorUniverse_event.63.md) - `STH_MirrorUniverse_event.63` - Country event, 1 option, triggered only
+- [Rise of the Andorians](../STH_MirrorUniverse_event.64.md) - `STH_MirrorUniverse_event.64` - Country event, 1 option, triggered only
+- [Rise of the Tellarites](../STH_MirrorUniverse_event.65.md) - `STH_MirrorUniverse_event.65` - Country event, 1 option, triggered only
+- [Aggressive Negotiations](../STH_MirrorUniverse_event.67.md) - `STH_MirrorUniverse_event.67` - Country event, 1 option, triggered only
+- [\[terran_mirrorMirror_colony_country.GetName\]](../STH_MirrorUniverse_event.68.md) - `STH_MirrorUniverse_event.68` - Ship event, 3 options, triggered only
+- [Transporter Accident](../STH_MirrorUniverse_event.69.md) - `STH_MirrorUniverse_event.69` - Ship event, 2 options, triggered only
+- [Confrontation](../STH_MirrorUniverse_event.70.md) - `STH_MirrorUniverse_event.70` - Ship event, 2 options, triggered only
+- [Attempted Mutiny](../STH_MirrorUniverse_event.71.md) - `STH_MirrorUniverse_event.71` - Ship event, 1 option, triggered only
+- [Disobeying Orders](../STH_MirrorUniverse_event.72.md) - `STH_MirrorUniverse_event.72` - Ship event, 1 option, triggered only
+- [Transporter Success](../STH_MirrorUniverse_event.73.md) - `STH_MirrorUniverse_event.73` - Ship event, 1 option, triggered only
+- [Another Transporter Accident](../STH_MirrorUniverse_event.74.md) - `STH_MirrorUniverse_event.74` - Ship event, 1 option, triggered only
+- [Necessary Measures](../STH_MirrorUniverse_event.75.md) - `STH_MirrorUniverse_event.75` - Ship event, 1 option, triggered only
+- [Escaped!](../STH_MirrorUniverse_event.76.md) - `STH_MirrorUniverse_event.76` - Ship event, 1 option, triggered only
+- [Orders](../STH_MirrorUniverse_event.77.md) - `STH_MirrorUniverse_event.77` - Ship event, 2 options, triggered only
+- [Orders](../STH_MirrorUniverse_event.78.md) - `STH_MirrorUniverse_event.78` - Ship event, 2 options, triggered only
+- [No Revolution](../STH_MirrorUniverse_event.79.md) - `STH_MirrorUniverse_event.79` - Ship event, 1 option, triggered only
+- [Revolution](../STH_MirrorUniverse_event.80.md) - `STH_MirrorUniverse_event.80` - Ship event, 1 option, triggered only
+- [No Mercy](../STH_MirrorUniverse_event.81.md) - `STH_MirrorUniverse_event.81` - Country event, 1 option, triggered only
+- [Enslaved Diplomacy](../STH_MirrorUniverse_event.82.md) - `STH_MirrorUniverse_event.82` - Ship event, 1 option, triggered only
+- [STH_MirrorUniverse_event.83](../STH_MirrorUniverse_event.83.md) - `STH_MirrorUniverse_event.83` - Country event, 0 options, hidden, triggered only
+- [Civil War!](../STH_MirrorUniverse_event.84.md) - `STH_MirrorUniverse_event.84` - Country event, 1 option, triggered only
+- [Civil War!](../STH_MirrorUniverse_event.86.md) - `STH_MirrorUniverse_event.86` - Country event, 1 option, triggered only
+- [Civil War!](../STH_MirrorUniverse_event.87.md) - `STH_MirrorUniverse_event.87` - Country event, 1 option, triggered only
+- [Civil War!](../STH_MirrorUniverse_event.88.md) - `STH_MirrorUniverse_event.88` - Country event, 1 option, triggered only
+- [STH_MirrorUniverse_event.90](../STH_MirrorUniverse_event.90.md) - `STH_MirrorUniverse_event.90` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_MirrorUniverse_event.91](../STH_MirrorUniverse_event.91.md) - `STH_MirrorUniverse_event.91` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_MirrorUniverse_event.200](../STH_MirrorUniverse_event.200.md) - `STH_MirrorUniverse_event.200` - Country event, 0 options, hidden, triggered only
+- [STH_MirrorUniverse_event.201](../STH_MirrorUniverse_event.201.md) - `STH_MirrorUniverse_event.201` - Country event, 0 options, hidden, triggered only
+- [Alliance Proposal](../STH_MirrorUniverse_event.501.md) - `STH_MirrorUniverse_event.501` - Country event, 2 options, triggered only
+- [Alliance Proposal](../STH_MirrorUniverse_event.502.md) - `STH_MirrorUniverse_event.502` - Country event, 2 options, triggered only
+- [Alliance Proposal](../STH_MirrorUniverse_event.503.md) - `STH_MirrorUniverse_event.503` - Country event, 2 options, triggered only
+- [Alliance Proposal](../STH_MirrorUniverse_event.504.md) - `STH_MirrorUniverse_event.504` - Country event, 2 options, triggered only
+- [Alliance Proposal](../STH_MirrorUniverse_event.505.md) - `STH_MirrorUniverse_event.505` - Country event, 1 option, triggered only
+- [Formation of the Alliance](../STH_MirrorUniverse_event.506.md) - `STH_MirrorUniverse_event.506` - Country event, 1 option, triggered only
+- [Rejection](../STH_MirrorUniverse_event.507.md) - `STH_MirrorUniverse_event.507` - Country event, 1 option, triggered only
+- [Rejection](../STH_MirrorUniverse_event.508.md) - `STH_MirrorUniverse_event.508` - Country event, 1 option, triggered only
+- [Formation of the Alliance](../STH_MirrorUniverse_event.509.md) - `STH_MirrorUniverse_event.509` - Country event, 1 option, triggered only
+- [Formation of the Alliance](../STH_MirrorUniverse_event.510.md) - `STH_MirrorUniverse_event.510` - Country event, 1 option, triggered only
+- [STH_MirrorUniverse_event.550](../STH_MirrorUniverse_event.550.md) - `STH_MirrorUniverse_event.550` - Country event, 0 options, hidden, triggered only
+- [STH_MirrorUniverse_event.551](../STH_MirrorUniverse_event.551.md) - `STH_MirrorUniverse_event.551` - Country event, 0 options, hidden, triggered only
+- [STH_MirrorUniverse_event.552](../STH_MirrorUniverse_event.552.md) - `STH_MirrorUniverse_event.552` - Country event, 0 options, hidden, triggered only
+- [STH_MirrorUniverse_event.553](../STH_MirrorUniverse_event.553.md) - `STH_MirrorUniverse_event.553` - Country event, 0 options, hidden, triggered only
+- [STH_MirrorUniverse_event.999](../STH_MirrorUniverse_event.999.md) - `STH_MirrorUniverse_event.999` - Country event, 0 options, hidden, triggered only
+- [STH_MirrorUniverse_event.1001](../STH_MirrorUniverse_event.1001.md) - `STH_MirrorUniverse_event.1001` - Country event, 0 options, hidden, triggered only

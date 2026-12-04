@@ -1,0 +1,58 @@
+# Crew Bunks
+
+- **Type:** Ship component
+- **ID:** `utility_aux_crew_2`
+- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_crew_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_crew_2)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Aux (`aux`)
+- **Component set:** `utility_aux_crew_2`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_utility_aux_crew_2` (frame 1)
+- **File:** `STH_aux_components.txt`
+
+## Description
+
+Technology Level: 1
+
+Common crew bunks, usually stacked four to a room. Facilities are shared by each bunkroom.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -10
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Merchant Marines](../tech/tech_society_02248.md) (`tech_society_02248`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +30 Trained Officers
+- **Upkeep:**
+  - +0.12 Trained Officers
+
+## Modifiers
+
+- **Modifier:**
+  - +4.5 Ship Hull Regen Add Static
+  - +4.5 Ship Armor Regen Add Static
+  - +0% Armor
+
+## Upgrade path
+
+- **Upgrades to:** [Crew Quarters](utility_aux_crew_3.md) (`utility_aux_crew_3`)
+- **Upgraded from:** [Crew Pods](utility_aux_crew_1.md) (`utility_aux_crew_1`)
+- **Upgrade path from here:** Crew Bunks -> [Crew Quarters](utility_aux_crew_3.md) (`utility_aux_crew_3`) -> [Crew Suites](utility_aux_crew_4.md) (`utility_aux_crew_4`)
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

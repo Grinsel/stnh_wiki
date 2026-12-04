@@ -1,0 +1,56 @@
+# Scorpion Attack Fighter
+
+- **Type:** Technology
+- **ID:** `tech_engineering_industry_1317`
+- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1317](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1317)
+
+## Properties
+
+- **Area:** Engineering
+- **Category:** Industry
+- **Tier:** 8
+- **Research cost:** 21400
+- **Weight:** 68 (base weight for being offered as a research option)
+- **Rare:** No
+- **Dangerous:** No
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_engineering_industry_1317`
+
+## Description
+
+The Scorpion-class is a type of small attack fighter. They utilise disruptor turrets and standard photon torpedoes, as well as shields and cloaking devices in order to sow confusion in enemy fleets.
+
+## Prerequisites (2)
+
+All of these must be researched first:
+
+- [Kahleh Light Fighter](tech_engineering_industry_1316.md) (`tech_engineering_industry_1316`)
+- [The Sword and the Scimitar](tech_engineering_03664.md) (`tech_engineering_03664`)
+
+## Leads to
+
+None (no other technology requires this one).
+
+## Effects
+
+None listed.
+
+## Unlocks
+
+None.
+
+## Required by other wiki entries (3)
+
+These entries need this technology (they list it as a prerequisite):
+
+### Ship components (3)
+
+- [Scorpion Attack Fighter](../components/HANGAR_ROMULAN_4_LARGE.md) (`HANGAR_ROMULAN_4_LARGE`)
+- [Scorpion Attack Fighter](../components/HANGAR_ROMULAN_4_MEDIUM.md) (`HANGAR_ROMULAN_4_MEDIUM`)
+- [Scorpion Attack Fighter](../components/HANGAR_ROMULAN_4_SMALL.md) (`HANGAR_ROMULAN_4_SMALL`)
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

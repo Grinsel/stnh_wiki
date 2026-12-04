@@ -1,0 +1,89 @@
+# Nemesis - Leader rescued!
+
+- **Type:** Event
+- **ID:** `STH_nemesis.41`
+- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.41](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.41)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_nemesis` (faction: generic, category: misc, 49 events)
+- **Title:** Nemesis - Leader rescued! (text key `STH_nemesis.41.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** Yes
+- **Picture:** `sth_GFX_evt_borgBattle2` ([image](https://www.stnewhorizons.org/pictures/borgBattle2.webp))
+- **Source file:** `STH_nemesis_events.txt`
+
+## Description
+
+In a daring rescue the crew of \[nemesis_ship.GetName\] were able to trace the transporter signal and locate and rescue \[nemesis_leader.GetName\] from the clutches of Shinzon and the Reman guards holding them captive. The extraction team were able to cause a small amount of damage to the Scimitar before escaping via a number of light attack ships. With \[nemesis_leader.GetName\] safely back onboard the \[nemesis_ship.GetName\] is free to rendezvous with the fleet at \[nemesis_battle.GetName\].
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Pick a random owned ship:**
+  - **Where:**
+    - Ship flag *"nemesis_ship"* is set
+  - Remember this as target *"nemesis_ship"*
+- **Pick a random owned leader:**
+  - **Where:**
+    - Leader flag *"nemesis_leader"* is set
+  - Remember this as target *"nemesis_leader"*
+  - +100 Add Experience
+- **Random Galaxy Planet:**
+  - **Where:**
+    - Has Carrier Flag: Nemesis Battle
+  - Remember this as target *"nemesis_battle"*
+  - **The star system:**
+    - Remember this as target *"nemesis_battle_system"*
+    - Set star flag *"nemesis_battle_system"*
+
+## Options (1)
+
+1. Set course for \[nemesis_battle.GetName\].
+
+## Option 1 of 1: Set course for \[nemesis_battle.GetName\].
+
+Button text key: `STH_nemesis.41.a`
+
+### Effects
+
+- **Enable special project:**
+  - Name: Escape from darkness
+  - Location: Event Target:Nemesis Battle
+- Set country flag *"nemesis_captain_alive"*
+
+### Flags set
+
+`nemesis_captain_alive`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Nemesis](STH_nemesis.40.md) (`STH_nemesis.40`) - via option 1 "Attempt the rescue."
+
+## Event Chain
+
+Part of a chain of 7 events linked by triggering. Chain start: [Waiting in the Raptors Nest](STH_nemesis.36.md) (`STH_nemesis.36`); this event is at depth 5.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [Waiting in the Raptors Nest](STH_nemesis.36.md) (`STH_nemesis.36`)
+- depth 1: [Out of the Shadows](STH_nemesis.37.md) (`STH_nemesis.37`)
+- depth 2: [Nemesis](STH_nemesis.38.md) (`STH_nemesis.38`)
+- depth 3: [Nemesis](STH_nemesis.39.md) (`STH_nemesis.39`)
+- depth 4: [Nemesis](STH_nemesis.40.md) (`STH_nemesis.40`)
+- depth 5: [Nemesis - Leader rescued!](STH_nemesis.41.md) (`STH_nemesis.41`) <- **this event**
+- depth 5: [Nemesis - Rescue Failed](STH_nemesis.42.md) (`STH_nemesis.42`)
+
+## Flags set by this event
+
+`nemesis_battle_system`, `nemesis_captain_alive`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

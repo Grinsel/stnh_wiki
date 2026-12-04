@@ -1,0 +1,8 @@
+# Generated plain-text mirror for AI assistants (update/ai/generate_ai_pages.mjs).
+# Committed and shipped by the UPDATE*.bat files. The generator writes LF; keep it
+# LF in the index and in every checkout (also with core.autocrlf=true on Windows),
+# so git neither converts nor warns for the ~22k files.
+/ai/** text eol=lf
+/llms.txt text eol=lf
+/robots.txt text eol=lf
+/sitemap.xml text eol=lf

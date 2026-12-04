@@ -1,0 +1,40 @@
+# STH_hero_ship_design.1001
+
+- **Type:** Event
+- **ID:** `STH_hero_ship_design.1001`
+- **Listed in:** [Events > STH_hero_ship_design](groups/sth-hero-ship-design.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship_design&selectedEvent=STH_hero_ship_design.1001](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship_design&selectedEvent=STH_hero_ship_design.1001)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_hero_ship_design` (faction: generic, category: misc, 23 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_hero_ship_design.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- The source's source exists
+- **The source's source:**
+  - Ship flag *"hero_ship_enterprise"* is set OR Ship flag *"hero_ship_enterpriseB"* is set OR Ship flag *"hero_ship_enterpriseC"* is set OR Ship flag *"hero_ship_enterpriseD"* is set OR Ship flag *"hero_ship_enterpriseE"* is set
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Remove country flag *"flag_ship_owned"*
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_ship_destroyed_victim`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

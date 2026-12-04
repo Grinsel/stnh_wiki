@@ -1,0 +1,60 @@
+# Trade District
+
+- **Type:** District
+- **ID:** `district_farming_spec_commercial_trade`
+- **Listed in:** [Districts](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_farming_spec_commercial_trade](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_farming_spec_commercial_trade)
+
+## Properties
+
+- **Build Time:** 480 days
+- **Capped by Modifier:** No
+- **Minimum for deposits on planet:** 5
+- **File:** `sth_specialization_districts.txt`
+
+## Description
+
+Filled with commercial premises and trading incentives, trade districts are hotbeds of commerce.
+
+## Prerequisites
+
+No technology required.
+
+## Resources
+
+Cost to build, upkeep and production:
+
+- Category: Districts
+- **Cost:**
+  - +250 Minerals
+- **Upkeep:**
+  - **Trigger:**
+    - **The owner:**
+      - Is player-controlled
+  - +2 Luxuries
+
+## Resource links
+
+How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Upkeep:** [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) -2
+- **Modifies resources (1):**
+  - +15% Output of [Trade](../resources/trade.md) (`trade`) (`planet_jobs_trade_produces_mult`, planet modifier)
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +15% Trade Production
+
+## Potential
+
+Conditions for the district to be available on a planet (`potential`):
+
+- The owner exists
+- **The owner:**
+  - Has Synthetic Drone Species: **no**
+- Has active modifier **Commercial World**
+
+---
+
+[Districts index](index.md) | [All areas](../index.md)

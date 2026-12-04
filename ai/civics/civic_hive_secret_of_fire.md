@@ -1,0 +1,41 @@
+# Secret of Fire
+
+- **Type:** Civic
+- **ID:** `civic_hive_secret_of_fire`
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_secret_of_fire](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_secret_of_fire)
+
+## Properties
+
+- **Kind:** Civic
+- **Pickable at game start:** Yes
+- **Can be changed after game start (modification):** No
+- **File:** `01_special_civics.txt`
+- **Icon:** `civic_hive_revanchist_fervor`
+
+## Potential
+
+Conditions for this civic to be offered at all (potential):
+
+- **Country Type:**
+  - Value: Primitive
+- **Authority:**
+  - Value: Hive Mind
+
+## Random weight
+
+Weight when a random or AI empire picks civics (not shown on the interactive page):
+
+- Base priority: 5
+
+## Mentioned in this entry (1)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Authorities (1)
+
+- [Hive Mind](../authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
+
+---
+
+[Civics and origins index](index.md) | [All areas](../index.md)

@@ -1,0 +1,243 @@
+# Ship components > Weapon > Small
+
+235 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Weapon](weapon.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [Autocannon](../AUTOCANNON_1.md) - `AUTOCANNON_1` - Weapon, Small
+- [Dimensional Striker](../DIMENSIONAL_HORROR_SMALL_WEAPON.md) - `DIMENSIONAL_HORROR_SMALL_WEAPON` - Weapon, Small
+- [Energy Siphon](../SPACE_WHALE_WEAPON.md) - `SPACE_WHALE_WEAPON` - Weapon, Small
+- [Light Andorian Phaser](../SMALL_ANDORIAN_PHASER_1.md) - `SMALL_ANDORIAN_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Andorian Phaser II](../SMALL_ANDORIAN_PHASER_2.md) - `SMALL_ANDORIAN_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Andorian Phaser III](../SMALL_ANDORIAN_PHASER_3.md) - `SMALL_ANDORIAN_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Andorian Phaser IV](../SMALL_ANDORIAN_PHASER_4.md) - `SMALL_ANDORIAN_PHASER_4` - Weapon, Small, Tech: 1
+- [Light Andorian Phaser V](../SMALL_ANDORIAN_PHASER_5.md) - `SMALL_ANDORIAN_PHASER_5` - Weapon, Small, Tech: 1
+- [Light Andorian Phaser VI](../SMALL_ANDORIAN_PHASER_6.md) - `SMALL_ANDORIAN_PHASER_6` - Weapon, Small, Tech: 1
+- [Light Anti-Photon Beam](../SMALL_BEAM_ANTI_1.md) - `SMALL_BEAM_ANTI_1` - Weapon, Small, Tech: 1
+- [Light Anti-Photon Beam II](../SMALL_BEAM_ANTI_2.md) - `SMALL_BEAM_ANTI_2` - Weapon, Small, Tech: 1
+- [Light Anti-Photon Beam III](../SMALL_BEAM_ANTI_3.md) - `SMALL_BEAM_ANTI_3` - Weapon, Small, Tech: 1
+- [Light Anti-Photon Beam IV](../SMALL_BEAM_ANTI_4.md) - `SMALL_BEAM_ANTI_4` - Weapon, Small, Tech: 1
+- [Light Anti-Proton Beam](../SMALL_SPREAD_ANTI_1.md) - `SMALL_SPREAD_ANTI_1` - Weapon, Small, Tech: 1
+- [Light Antimatter Gauss Cannon II](../SMALL_RAILGUN_ANTI_2.md) - `SMALL_RAILGUN_ANTI_2` - Weapon, Small, Tech: 1
+- [Light Antimatter Gun](../SMALL_RAILGUN_ANTI_1.md) - `SMALL_RAILGUN_ANTI_1` - Weapon, Small, Tech: 1
+- [Light Antimatter Railgun III](../SMALL_RAILGUN_ANTI_3.md) - `SMALL_RAILGUN_ANTI_3` - Weapon, Small, Tech: 1
+- [Light Antimatter Spread](../SMALL_SPREAD_ANTI_2.md) - `SMALL_SPREAD_ANTI_2` - Weapon, Small, Tech: 1
+- [Light Assault Phaser](../SMALL_ASSAULT_PHASER_1.md) - `SMALL_ASSAULT_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Bach'Hich Disruptor III](../SMALL_KANG_DISRUPTOR_3.md) - `SMALL_KANG_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Bio-Antiproton Beam](../SMALL_BIO_ANTI_4.md) - `SMALL_BIO_ANTI_4` - Weapon, Small, Tech: 1
+- [Light Bio-Proton Beam](../SMALL_BIO_ANTI_3.md) - `SMALL_BIO_ANTI_3` - Weapon, Small, Tech: 1
+- [Light Bio-Pulse Weapon](../SMALL_BIO_ANTI_1.md) - `SMALL_BIO_ANTI_1` - Weapon, Small, Tech: 1
+- [Light Breaching Tetryonic Cannon](../SMALL_TUNNELING_TETRYON_1.md) - `SMALL_TUNNELING_TETRYON_1` - Weapon, Small, Tech: 1
+- [Light Breaching Tetryonic Cannon II](../SMALL_TUNNELING_TETRYON_2.md) - `SMALL_TUNNELING_TETRYON_2` - Weapon, Small, Tech: 1
+- [Light Breaching Tetryonic Cannon III](../SMALL_TUNNELING_TETRYON_3.md) - `SMALL_TUNNELING_TETRYON_3` - Weapon, Small, Tech: 1
+- [Light Breaching Tetryonic Cannon IV](../SMALL_TUNNELING_TETRYON_4.md) - `SMALL_TUNNELING_TETRYON_4` - Weapon, Small, Tech: 1
+- [Light Charged Polaron Beam](../SMALL_PHASED_POLARON_1.md) - `SMALL_PHASED_POLARON_1` - Weapon, Small, Tech: 1
+- [Light Charged Polaron Beam II](../SMALL_PHASED_POLARON_2.md) - `SMALL_PHASED_POLARON_2` - Weapon, Small, Tech: 1
+- [Light Charged Polaron Beam III](../SMALL_PHASED_POLARON_3.md) - `SMALL_PHASED_POLARON_3` - Weapon, Small, Tech: 1
+- [Light Charged Polaron Beam IV](../SMALL_PHASED_POLARON_4.md) - `SMALL_PHASED_POLARON_4` - Weapon, Small, Tech: 1
+- [Light Charged Polaron Beam V](../SMALL_PHASED_POLARON_5.md) - `SMALL_PHASED_POLARON_5` - Weapon, Small, Tech: 1
+- [Light Chroniton Cannon](../SMALL_CHRONITON_TETRYON_1.md) - `SMALL_CHRONITON_TETRYON_1` - Weapon, Small, Tech: 1
+- [Light Chroniton Cannon II](../SMALL_CHRONITON_TETRYON_2.md) - `SMALL_CHRONITON_TETRYON_2` - Weapon, Small, Tech: 1
+- [Light Chroniton Cannon III](../SMALL_CHRONITON_TETRYON_3.md) - `SMALL_CHRONITON_TETRYON_3` - Weapon, Small, Tech: 1
+- [Light Chroniton Cannon IV](../SMALL_CHRONITON_TETRYON_4.md) - `SMALL_CHRONITON_TETRYON_4` - Weapon, Small, Tech: 1
+- [Light Chroniton Cannon V](../SMALL_CHRONITON_TETRYON_5.md) - `SMALL_CHRONITON_TETRYON_5` - Weapon, Small, Tech: 1
+- [Light Chroniton Cannon VI](../SMALL_CHRONITON_TETRYON_6.md) - `SMALL_CHRONITON_TETRYON_6` - Weapon, Small, Tech: 1
+- [Light Coherent Phaser](../SMALL_SHUTTLECRAFT_PHASER_1.md) - `SMALL_SHUTTLECRAFT_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Coherent Phaser II](../SMALL_SHUTTLECRAFT_PHASER_2.md) - `SMALL_SHUTTLECRAFT_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Coherent Phaser III](../SMALL_SHUTTLECRAFT_PHASER_3.md) - `SMALL_SHUTTLECRAFT_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Compressed Assault Phaser](../SMALL_ASSAULT_PHASER_2.md) - `SMALL_ASSAULT_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Compressed Plasma Cannon](../SMALL_COMPRESSED_PLASMA_1.md) - `SMALL_COMPRESSED_PLASMA_1` - Weapon, Small, Tech: 1
+- [Light Compressed Plasma Cannon II](../SMALL_COMPRESSED_PLASMA_2.md) - `SMALL_COMPRESSED_PLASMA_2` - Weapon, Small, Tech: 1
+- [Light Compressed Plasma Cannon III](../SMALL_COMPRESSED_PLASMA_3.md) - `SMALL_COMPRESSED_PLASMA_3` - Weapon, Small, Tech: 1
+- [Light Compressed Plasma Cannon IV](../SMALL_COMPRESSED_PLASMA_4.md) - `SMALL_COMPRESSED_PLASMA_4` - Weapon, Small, Tech: 1
+- [Light Compression Wave Assault Phaser](../SMALL_ASSAULT_PHASER_3.md) - `SMALL_ASSAULT_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Crescent-Wave Disruptor VI](../SMALL_KANG_DISRUPTOR_6.md) - `SMALL_KANG_DISRUPTOR_6` - Weapon, Small, Tech: 1
+- [Light Cresting-Wave Disruptor VI](../SMALL_WAVE_DISRUPTOR_PHASER_6.md) - `SMALL_WAVE_DISRUPTOR_PHASER_6` - Weapon, Small, Tech: 1
+- [Light Cutting Beam](../SMALL_BORG_ANTI_1.md) - `SMALL_BORG_ANTI_1` - Weapon, Small, Tech: 1
+- [Light Disruptor Autocannon Grid](../SMALL_BARRAGE_DISRUPTOR_4.md) - `SMALL_BARRAGE_DISRUPTOR_4` - Weapon, Small, Tech: 1
+- [Light Disruptor Barbette](../SMALL_BARRAGE_DISRUPTOR_2.md) - `SMALL_BARRAGE_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Disruptor Barrage](../SMALL_BARRAGE_DISRUPTOR_1.md) - `SMALL_BARRAGE_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Disruptor Cannon](../SMALL_BASIC_DISRUPTOR_1.md) - `SMALL_BASIC_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Disruptor Gatling](../SMALL_BARRAGE_DISRUPTOR_3.md) - `SMALL_BARRAGE_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Excited Dark Matter Beam](../SMALL_METREON_ANTI_5.md) - `SMALL_METREON_ANTI_5` - Weapon, Small, Tech: 1
+- [Light Extradimensional Antiproton Weapon](../SMALL_BIO_ANTI_6.md) - `SMALL_BIO_ANTI_6` - Weapon, Small, Tech: 1
+- [Light Fluidic Antiproton Weapon](../SMALL_BIO_ANTI_5.md) - `SMALL_BIO_ANTI_5` - Weapon, Small, Tech: 1
+- [Light Focused Bio-Pulse Weapon](../SMALL_BIO_ANTI_2.md) - `SMALL_BIO_ANTI_2` - Weapon, Small, Tech: 1
+- [Light Focused Dark Matter Beam](../SMALL_METREON_ANTI_4.md) - `SMALL_METREON_ANTI_4` - Weapon, Small, Tech: 1
+- [Light Focused Polaron Beam](../SMALL_FOCUS_POLARON_1.md) - `SMALL_FOCUS_POLARON_1` - Weapon, Small, Tech: 1
+- [Light Focused Polaron Beam II](../SMALL_FOCUS_POLARON_2.md) - `SMALL_FOCUS_POLARON_2` - Weapon, Small, Tech: 1
+- [Light Focused Polaron Beam III](../SMALL_FOCUS_POLARON_3.md) - `SMALL_FOCUS_POLARON_3` - Weapon, Small, Tech: 1
+- [Light Gravimetric Disruptor IV](../SMALL_KANG_DISRUPTOR_4.md) - `SMALL_KANG_DISRUPTOR_4` - Weapon, Small, Tech: 1
+- [Light Gravimetric Disruptor V](../SMALL_KANG_DISRUPTOR_5.md) - `SMALL_KANG_DISRUPTOR_5` - Weapon, Small, Tech: 1
+- [Light Graviton-Phaser](../SMALL_MODULAR_PHASER_1.md) - `SMALL_MODULAR_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Graviton-Phaser II](../SMALL_MODULAR_PHASER_2.md) - `SMALL_MODULAR_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Graviton-Phaser III](../SMALL_MODULAR_PHASER_3.md) - `SMALL_MODULAR_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Graviton-Phaser V](../SMALL_MODULAR_PHASER_4.md) - `SMALL_MODULAR_PHASER_4` - Weapon, Small, Tech: 1
+- [Light Harmonics Disruptor](../SMALL_PHASE_DISRUPTOR_2.md) - `SMALL_PHASE_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Higher-Subspace Radiation Weapon](../SMALL_SUBSPACE_ANTI_3.md) - `SMALL_SUBSPACE_ANTI_3` - Weapon, Small, Tech: 1
+- [Light Hyper-Thermic Charge](../SMALL_HYPER_TETRYON_1.md) - `SMALL_HYPER_TETRYON_1` - Weapon, Small, Tech: 1
+- [Light Hyper-Thermic Charge II](../SMALL_HYPER_TETRYON_2.md) - `SMALL_HYPER_TETRYON_2` - Weapon, Small, Tech: 1
+- [Light Hyper-Thermic Charge III](../SMALL_HYPER_TETRYON_3.md) - `SMALL_HYPER_TETRYON_3` - Weapon, Small, Tech: 1
+- [Light Hyper-Thermic Charge IV](../SMALL_HYPER_TETRYON_4.md) - `SMALL_HYPER_TETRYON_4` - Weapon, Small, Tech: 1
+- [Light Hyper-Thermic Charge V](../SMALL_HYPER_TETRYON_5.md) - `SMALL_HYPER_TETRYON_5` - Weapon, Small, Tech: 1
+- [Light Hyper-Thermic Charge VI](../SMALL_HYPER_TETRYON_6.md) - `SMALL_HYPER_TETRYON_6` - Weapon, Small, Tech: 1
+- [Light Lower-Subspace Radiation Weapon](../SMALL_SUBSPACE_ANTI_2.md) - `SMALL_SUBSPACE_ANTI_2` - Weapon, Small, Tech: 1
+- [Light Metreon Energy Weapon](../SMALL_METREON_ANTI_1.md) - `SMALL_METREON_ANTI_1` - Weapon, Small, Tech: 1
+- [Light Metreon Fountain](../SMALL_METREON_ANTI_6.md) - `SMALL_METREON_ANTI_6` - Weapon, Small, Tech: 1
+- [Light Metreon Plasma Beam](../SMALL_METREON_ANTI_2.md) - `SMALL_METREON_ANTI_2` - Weapon, Small, Tech: 1
+- [Light Metreon Plasma Launcher](../SMALL_METREON_ANTI_3.md) - `SMALL_METREON_ANTI_3` - Weapon, Small, Tech: 1
+- [Light Modulated Phaser](../SMALL_MODULATED_PHASER_1.md) - `SMALL_MODULATED_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Modulated Phaser II](../SMALL_MODULATED_PHASER_2.md) - `SMALL_MODULATED_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Modulated Phaser III](../SMALL_MODULATED_PHASER_3.md) - `SMALL_MODULATED_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Modulated Phaser IV](../SMALL_MODULATED_PHASER_4.md) - `SMALL_MODULATED_PHASER_4` - Weapon, Small, Tech: 1
+- [Light Modulated Tetryonic Cannon](../SMALL_MODULATED_TETRYON_1.md) - `SMALL_MODULATED_TETRYON_1` - Weapon, Small, Tech: 1
+- [Light Modulated Tetryonic Cannon II](../SMALL_MODULATED_TETRYON_2.md) - `SMALL_MODULATED_TETRYON_2` - Weapon, Small, Tech: 1
+- [Light Modulated Tetryonic Cannon III](../SMALL_MODULATED_TETRYON_3.md) - `SMALL_MODULATED_TETRYON_3` - Weapon, Small, Tech: 1
+- [Light Modulated Tetryonic Cannon IV](../SMALL_MODULATED_TETRYON_4.md) - `SMALL_MODULATED_TETRYON_4` - Weapon, Small, Tech: 1
+- [Light Multiphased Phaser](../SMALL_COHERENT_PHASER_1.md) - `SMALL_COHERENT_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Multiphased Phaser II](../SMALL_COHERENT_PHASER_2.md) - `SMALL_COHERENT_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Multiphased Phaser III](../SMALL_COHERENT_PHASER_3.md) - `SMALL_COHERENT_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Multiphased Phaser IV](../SMALL_COHERENT_PHASER_4.md) - `SMALL_COHERENT_PHASER_4` - Weapon, Small, Tech: 1
+- [Light Multiphased Phaser V](../SMALL_COHERENT_PHASER_5.md) - `SMALL_COHERENT_PHASER_5` - Weapon, Small, Tech: 1
+- [Light Neutral Particle Beam](../SMALL_NEUTRAL_POLARON_1.md) - `SMALL_NEUTRAL_POLARON_1` - Weapon, Small, Tech: 1
+- [Light Neutral Particle Beam II](../SMALL_NEUTRAL_POLARON_2.md) - `SMALL_NEUTRAL_POLARON_2` - Weapon, Small, Tech: 1
+- [Light Neutral Particle Beam III](../SMALL_NEUTRAL_POLARON_3.md) - `SMALL_NEUTRAL_POLARON_3` - Weapon, Small, Tech: 1
+- [Light Neutral Particle Beam IV](../SMALL_NEUTRAL_POLARON_4.md) - `SMALL_NEUTRAL_POLARON_4` - Weapon, Small, Tech: 1
+- [Light Neutral Particle Beam V](../SMALL_NEUTRAL_POLARON_5.md) - `SMALL_NEUTRAL_POLARON_5` - Weapon, Small, Tech: 1
+- [Light Neutronic Beam II](../SMALL_REVERSE_POLARON_2.md) - `SMALL_REVERSE_POLARON_2` - Weapon, Small, Tech: 1
+- [Light Neutronic Beam III](../SMALL_REVERSE_POLARON_3.md) - `SMALL_REVERSE_POLARON_3` - Weapon, Small, Tech: 1
+- [Light Neutronic Beam IV](../SMALL_REVERSE_POLARON_4.md) - `SMALL_REVERSE_POLARON_4` - Weapon, Small, Tech: 1
+- [Light Particle Phaser](../SMALL_VULCAN_PHASER_1.md) - `SMALL_VULCAN_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Particle Phaser II](../SMALL_VULCAN_PHASER_2.md) - `SMALL_VULCAN_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Particle Phaser III](../SMALL_VULCAN_PHASER_3.md) - `SMALL_VULCAN_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Particle Phaser IV](../SMALL_VULCAN_PHASER_4.md) - `SMALL_VULCAN_PHASER_4` - Weapon, Small, Tech: 1
+- [Light Particle Phaser V](../SMALL_VULCAN_PHASER_5.md) - `SMALL_VULCAN_PHASER_5` - Weapon, Small, Tech: 1
+- [Light Particle Phaser VI](../SMALL_VULCAN_PHASER_6.md) - `SMALL_VULCAN_PHASER_6` - Weapon, Small, Tech: 1
+- [Light Phase Cannon](../SMALL_PULSE_PHASER_2.md) - `SMALL_PULSE_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Phase Disruptor](../SMALL_PHASE_DISRUPTOR_1.md) - `SMALL_PHASE_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Phased Disruptor Cannon II](../SMALL_BASIC_DISRUPTOR_2.md) - `SMALL_BASIC_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Phased Disruptor Cannon III](../SMALL_BASIC_DISRUPTOR_3.md) - `SMALL_BASIC_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Phased Polaron Beam](../SMALL_REVERSE_POLARON_5.md) - `SMALL_REVERSE_POLARON_5` - Weapon, Small, Tech: 1
+- [Light Phaser](../SMALL_BASIC_PHASER_1.md) - `SMALL_BASIC_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Phaser II](../SMALL_BASIC_PHASER_2.md) - `SMALL_BASIC_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Phaser III](../SMALL_BASIC_PHASER_3.md) - `SMALL_BASIC_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Photonic Disruptor](../SMALL_PHASE_DISRUPTOR_3.md) - `SMALL_PHASE_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Plasma Arc](../SMALL_ARC_PLASMA_1.md) - `SMALL_ARC_PLASMA_1` - Weapon, Small, Tech: 1
+- [Light Plasma Arc II](../SMALL_ARC_PLASMA_2.md) - `SMALL_ARC_PLASMA_2` - Weapon, Small, Tech: 1
+- [Light Plasma Arc Thrower III](../SMALL_ARC_PLASMA_3.md) - `SMALL_ARC_PLASMA_3` - Weapon, Small, Tech: 1
+- [Light Plasma Arc Thrower IV](../SMALL_ARC_PLASMA_4.md) - `SMALL_ARC_PLASMA_4` - Weapon, Small, Tech: 1
+- [Light Plasma Arc Thrower V](../SMALL_ARC_PLASMA_5.md) - `SMALL_ARC_PLASMA_5` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor](../SMALL_ANTIPROTON_DISRUPTOR_1.md) - `SMALL_ANTIPROTON_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Beam](../SMALL_PLASMA_BEAM_DISRUPTOR_1.md) - `SMALL_PLASMA_BEAM_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Beam II](../SMALL_PLASMA_BEAM_DISRUPTOR_2.md) - `SMALL_PLASMA_BEAM_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Beam III](../SMALL_PLASMA_BEAM_DISRUPTOR_3.md) - `SMALL_PLASMA_BEAM_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Beam IV](../SMALL_PLASMA_BEAM_DISRUPTOR_4.md) - `SMALL_PLASMA_BEAM_DISRUPTOR_4` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Cannon](../SMALL_PLASMA_CANNON_DISRUPTOR_1.md) - `SMALL_PLASMA_CANNON_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Cannon II](../SMALL_PLASMA_CANNON_DISRUPTOR_2.md) - `SMALL_PLASMA_CANNON_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Cannon III](../SMALL_PLASMA_CANNON_DISRUPTOR_3.md) - `SMALL_PLASMA_CANNON_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Cannon IV](../SMALL_PLASMA_CANNON_DISRUPTOR_4.md) - `SMALL_PLASMA_CANNON_DISRUPTOR_4` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor Cannon V](../SMALL_PLASMA_CANNON_DISRUPTOR_5.md) - `SMALL_PLASMA_CANNON_DISRUPTOR_5` - Weapon, Small, Tech: 1
+- [Light Plasma Disruptor II](../SMALL_ANTIPROTON_DISRUPTOR_2.md) - `SMALL_ANTIPROTON_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Plasma Pulse Cannon](../SMALL_PULSAR_PLASMA_1.md) - `SMALL_PULSAR_PLASMA_1` - Weapon, Small, Tech: 1
+- [Light Plasma Pulse Cannon II](../SMALL_PULSAR_PLASMA_2.md) - `SMALL_PULSAR_PLASMA_2` - Weapon, Small, Tech: 1
+- [Light Plasma Pulse Cannon III](../SMALL_PULSAR_PLASMA_3.md) - `SMALL_PULSAR_PLASMA_3` - Weapon, Small, Tech: 1
+- [Light Plasma Pulse Cannon IV](../SMALL_PULSAR_PLASMA_4.md) - `SMALL_PULSAR_PLASMA_4` - Weapon, Small, Tech: 1
+- [Light Polaron Beam](../SMALL_REVERSE_POLARON_1.md) - `SMALL_REVERSE_POLARON_1` - Weapon, Small, Tech: 1
+- [Light Positronic Disruptor III](../SMALL_ANTIPROTON_DISRUPTOR_3.md) - `SMALL_ANTIPROTON_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Positronic Disruptor IV](../SMALL_ANTIPROTON_DISRUPTOR_4.md) - `SMALL_ANTIPROTON_DISRUPTOR_4` - Weapon, Small, Tech: 1
+- [Light Pulse Cannon](../SMALL_PULSE_PHASER_1.md) - `SMALL_PULSE_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Pulse Disruptor Cannon](../SMALL_PULSE_DISRUPTOR_1.md) - `SMALL_PULSE_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Pulse Disruptor Cannon II](../SMALL_PULSE_DISRUPTOR_2.md) - `SMALL_PULSE_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Pulse Disruptor Cannon III](../SMALL_PULSE_DISRUPTOR_3.md) - `SMALL_PULSE_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Pulse Disruptor Cannon IV](../SMALL_PULSE_DISRUPTOR_4.md) - `SMALL_PULSE_DISRUPTOR_4` - Weapon, Small, Tech: 1
+- [Light Pulse Disruptor Cannon V](../SMALL_PULSE_DISRUPTOR_5.md) - `SMALL_PULSE_DISRUPTOR_5` - Weapon, Small, Tech: 1
+- [Light Pulse Phaser III](../SMALL_PULSE_PHASER_3.md) - `SMALL_PULSE_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Pulse Phaser IV](../SMALL_PULSE_PHASER_4.md) - `SMALL_PULSE_PHASER_4` - Weapon, Small, Tech: 1
+- [Light Pulse Phaser V](../SMALL_PULSE_PHASER_5.md) - `SMALL_PULSE_PHASER_5` - Weapon, Small, Tech: 1
+- [Light Quantum Resonance Charge](../SMALL_QUANTUM_TETRYON_1.md) - `SMALL_QUANTUM_TETRYON_1` - Weapon, Small, Tech: 1
+- [Light Quantum Resonance Charge II](../SMALL_QUANTUM_TETRYON_2.md) - `SMALL_QUANTUM_TETRYON_2` - Weapon, Small, Tech: 1
+- [Light Quantum Resonance Charge III](../SMALL_QUANTUM_TETRYON_3.md) - `SMALL_QUANTUM_TETRYON_3` - Weapon, Small, Tech: 1
+- [Light Quantum Resonance Charge IV](../SMALL_QUANTUM_TETRYON_4.md) - `SMALL_QUANTUM_TETRYON_4` - Weapon, Small, Tech: 1
+- [Light Quantum Resonance Charge V](../SMALL_QUANTUM_TETRYON_5.md) - `SMALL_QUANTUM_TETRYON_5` - Weapon, Small, Tech: 1
+- [Light Quantum Resonance Charge VI](../SMALL_QUANTUM_TETRYON_6.md) - `SMALL_QUANTUM_TETRYON_6` - Weapon, Small, Tech: 1
+- [Light Quantum-Wave Disruptor VI](../SMALL_ANTIPROTON_DISRUPTOR_6.md) - `SMALL_ANTIPROTON_DISRUPTOR_6` - Weapon, Small, Tech: 1
+- [Light Radiation Disruptor V](../SMALL_ANTIPROTON_DISRUPTOR_5.md) - `SMALL_ANTIPROTON_DISRUPTOR_5` - Weapon, Small, Tech: 1
+- [Light Reinforced Cutting Beam III](../SMALL_BORG_ANTI_3.md) - `SMALL_BORG_ANTI_3` - Weapon, Small, Tech: 1
+- [Light Reinforced Cutting Beam IV](../SMALL_BORG_ANTI_4.md) - `SMALL_BORG_ANTI_4` - Weapon, Small, Tech: 1
+- [Light Resonance Cutting Beam V](../SMALL_BORG_ANTI_5.md) - `SMALL_BORG_ANTI_5` - Weapon, Small, Tech: 1
+- [Light Resonance Cutting Beam VI](../SMALL_BORG_ANTI_6.md) - `SMALL_BORG_ANTI_6` - Weapon, Small, Tech: 1
+- [Light Resonance Cutting Beam VII](../SMALL_BORG_ANTI_7.md) - `SMALL_BORG_ANTI_7` - Weapon, Small, Tech: 1
+- [Light Spiral-Wave Disruptor IV](../SMALL_WAVE_DISRUPTOR_PHASER_4.md) - `SMALL_WAVE_DISRUPTOR_PHASER_4` - Weapon, Small, Tech: 1
+- [Light Spiral-Wave Disruptor V](../SMALL_WAVE_DISRUPTOR_PHASER_5.md) - `SMALL_WAVE_DISRUPTOR_PHASER_5` - Weapon, Small, Tech: 1
+- [Light Subspace Disruption Field Projector](../SMALL_SUBSPACE_ANTI_4.md) - `SMALL_SUBSPACE_ANTI_4` - Weapon, Small, Tech: 1
+- [Light Subspace Fracture Projector](../SMALL_SUBSPACE_ANTI_6.md) - `SMALL_SUBSPACE_ANTI_6` - Weapon, Small, Tech: 1
+- [Light Subspace Radiation Weapon](../SMALL_SUBSPACE_ANTI_1.md) - `SMALL_SUBSPACE_ANTI_1` - Weapon, Small, Tech: 1
+- [Light Subspace Surge Projector](../SMALL_SUBSPACE_ANTI_5.md) - `SMALL_SUBSPACE_ANTI_5` - Weapon, Small, Tech: 1
+- [Light Superluminal Neutronic Beam](../SMALL_REVERSE_POLARON_6.md) - `SMALL_REVERSE_POLARON_6` - Weapon, Small, Tech: 1
+- [Light Sustained Cutting Beam II](../SMALL_BORG_ANTI_2.md) - `SMALL_BORG_ANTI_2` - Weapon, Small, Tech: 1
+- [Light Tetryonic Burst Barbette](../SMALL_BURST_TETRYON_1.md) - `SMALL_BURST_TETRYON_1` - Weapon, Small, Tech: 1
+- [Light Tetryonic Burst Barbette II](../SMALL_BURST_TETRYON_2.md) - `SMALL_BURST_TETRYON_2` - Weapon, Small, Tech: 1
+- [Light Tetryonic Burst Barbette III](../SMALL_BURST_TETRYON_3.md) - `SMALL_BURST_TETRYON_3` - Weapon, Small, Tech: 1
+- [Light Tetryonic Burst Barbette IV](../SMALL_BURST_TETRYON_4.md) - `SMALL_BURST_TETRYON_4` - Weapon, Small, Tech: 1
+- [Light Tetryonic Cannon](../SMALL_BASIC_TETRYON_1.md) - `SMALL_BASIC_TETRYON_1` - Weapon, Small, Tech: 1
+- [Light Tetryonic Cannon II](../SMALL_BASIC_TETRYON_2.md) - `SMALL_BASIC_TETRYON_2` - Weapon, Small, Tech: 1
+- [Light Tetryonic Cannon III](../SMALL_BASIC_TETRYON_3.md) - `SMALL_BASIC_TETRYON_3` - Weapon, Small, Tech: 1
+- [Light Tetryonic Disruptor](../SMALL_KANG_DISRUPTOR_1.md) - `SMALL_KANG_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Tetryonic Disruptor Cannon](../SMALL_TETRYONIC_DISRUPTOR_1.md) - `SMALL_TETRYONIC_DISRUPTOR_1` - Weapon, Small, Tech: 1
+- [Light Tetryonic Disruptor Cannon II](../SMALL_TETRYONIC_DISRUPTOR_2.md) - `SMALL_TETRYONIC_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Tetryonic Disruptor Cannon III](../SMALL_TETRYONIC_DISRUPTOR_3.md) - `SMALL_TETRYONIC_DISRUPTOR_3` - Weapon, Small, Tech: 1
+- [Light Tetryonic Disruptor Cannon IV](../SMALL_TETRYONIC_DISRUPTOR_4.md) - `SMALL_TETRYONIC_DISRUPTOR_4` - Weapon, Small, Tech: 1
+- [Light Tetryonic Disruptor Cannon V](../SMALL_TETRYONIC_DISRUPTOR_5.md) - `SMALL_TETRYONIC_DISRUPTOR_5` - Weapon, Small, Tech: 1
+- [Light Tetryonic Disruptor II](../SMALL_KANG_DISRUPTOR_2.md) - `SMALL_KANG_DISRUPTOR_2` - Weapon, Small, Tech: 1
+- [Light Tunneling Phaser](../SMALL_TUNNELING_PHASER_1.md) - `SMALL_TUNNELING_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Tunneling Phaser II](../SMALL_TUNNELING_PHASER_2.md) - `SMALL_TUNNELING_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Tunneling Phaser III](../SMALL_TUNNELING_PHASER_3.md) - `SMALL_TUNNELING_PHASER_3` - Weapon, Small, Tech: 1
+- [Light Tunneling Phaser IV](../SMALL_TUNNELING_PHASER_4.md) - `SMALL_TUNNELING_PHASER_4` - Weapon, Small, Tech: 1
+- [Light Tunneling Plasma Cannon](../SMALL_PHASED_PLASMA_1.md) - `SMALL_PHASED_PLASMA_1` - Weapon, Small, Tech: 1
+- [Light Tunneling Plasma Cannon II](../SMALL_PHASED_PLASMA_2.md) - `SMALL_PHASED_PLASMA_2` - Weapon, Small, Tech: 1
+- [Light Tunneling Plasma Cannon III](../SMALL_PHASED_PLASMA_3.md) - `SMALL_PHASED_PLASMA_3` - Weapon, Small, Tech: 1
+- [Light Tunneling Plasma Cannon IV](../SMALL_PHASED_PLASMA_4.md) - `SMALL_PHASED_PLASMA_4` - Weapon, Small, Tech: 1
+- [Light Tunneling Proton Beam](../SMALL_PROTON_ANTI_1.md) - `SMALL_PROTON_ANTI_1` - Weapon, Small, Tech: 1
+- [Light Tunneling Proton Beam II](../SMALL_PROTON_ANTI_2.md) - `SMALL_PROTON_ANTI_2` - Weapon, Small, Tech: 1
+- [Light Tunneling Proton Beam III](../SMALL_PROTON_ANTI_3.md) - `SMALL_PROTON_ANTI_3` - Weapon, Small, Tech: 1
+- [Light Tunneling Proton Beam IV](../SMALL_PROTON_ANTI_4.md) - `SMALL_PROTON_ANTI_4` - Weapon, Small, Tech: 1
+- [Light Warp Plasma Arc Thrower VI](../SMALL_ARC_PLASMA_6.md) - `SMALL_ARC_PLASMA_6` - Weapon, Small, Tech: 1
+- [Light Wave Disruptor](../SMALL_WAVE_DISRUPTOR_PHASER_1.md) - `SMALL_WAVE_DISRUPTOR_PHASER_1` - Weapon, Small, Tech: 1
+- [Light Wave Disruptor II](../SMALL_WAVE_DISRUPTOR_PHASER_2.md) - `SMALL_WAVE_DISRUPTOR_PHASER_2` - Weapon, Small, Tech: 1
+- [Light Wave Disruptor III](../SMALL_WAVE_DISRUPTOR_PHASER_3.md) - `SMALL_WAVE_DISRUPTOR_PHASER_3` - Weapon, Small, Tech: 1
+- [Red Eye Beam](../RED_EYE_BEAM_SMALL.md) - `RED_EYE_BEAM_SMALL` - Weapon, Small, Tech: 1
+- [Ripper Autocannon](../AUTOCANNON_2.md) - `AUTOCANNON_2` - Weapon, Small
+- [Small Advanced Railgun](../SMALL_MASS_DRIVER_4.md) - `SMALL_MASS_DRIVER_4` - Weapon, Small
+- [Small Amoeba Weapon](../SMALL_SPACE_AMOEBA_WEAPON.md) - `SMALL_SPACE_AMOEBA_WEAPON` - Weapon, Small
+- [Small Blue Laser](../SMALL_BLUE_LASER.md) - `SMALL_BLUE_LASER` - Weapon, Small
+- [Small Coilgun](../SMALL_MASS_DRIVER_2.md) - `SMALL_MASS_DRIVER_2` - Weapon, Small
+- [Small Cutting Laser](../SMALL_MINING_LASER.md) - `SMALL_MINING_LASER` - Weapon, Small
+- [Small Disruptor](../SMALL_DISRUPTOR_1.md) - `SMALL_DISRUPTOR_1` - Weapon, Small
+- [Small Gamma Laser](../SMALL_GAMMA_LASER.md) - `SMALL_GAMMA_LASER` - Weapon, Small
+- [Small Gauss Cannon](../SMALL_MASS_DRIVER_5.md) - `SMALL_MASS_DRIVER_5` - Weapon, Small
+- [Small Ion Disruptor](../SMALL_DISRUPTOR_2.md) - `SMALL_DISRUPTOR_2` - Weapon, Small
+- [Small Mass Driver](../SMALL_MASS_DRIVER_1.md) - `SMALL_MASS_DRIVER_1` - Weapon, Small
+- [Small Matter Disintegrator](../SMALL_ED_WEAPON.md) - `SMALL_ED_WEAPON` - Weapon, Small
+- [Small Modular Phaser 5](../SMALL_MODULAR_PHASER_5.md) - `SMALL_MODULAR_PHASER_5` - Weapon, Small, Tech: 1
+- [Small Phased Disruptor](../SMALL_DISRUPTOR_3.md) - `SMALL_DISRUPTOR_3` - Weapon, Small
+- [Small Plasma Accelerator](../SMALL_PLASMA_2.md) - `SMALL_PLASMA_2` - Weapon, Small
+- [Small Plasma Beam Disruptor 5](../SMALL_PLASMA_BEAM_DISRUPTOR_5.md) - `SMALL_PLASMA_BEAM_DISRUPTOR_5` - Weapon, Small, Tech: 1
+- [Small Plasma Cannon](../SMALL_PLASMA_3.md) - `SMALL_PLASMA_3` - Weapon, Small
+- [Small Plasma Thrower](../SMALL_PLASMA_1.md) - `SMALL_PLASMA_1` - Weapon, Small
+- [Small Railgun](../SMALL_MASS_DRIVER_3.md) - `SMALL_MASS_DRIVER_3` - Weapon, Small
+- [Small Red Laser](../SMALL_RED_LASER.md) - `SMALL_RED_LASER` - Weapon, Small
+- [Small Scourge Acid Blast](../SMALL_SCOURGE_PROJECTILE_WEAPON.md) - `SMALL_SCOURGE_PROJECTILE_WEAPON` - Weapon, Small
+- [Small Shard Thrower](../SMALL_CRYSTAL_SHIP_BLUE_ELITE_LIGHTNING.md) - `SMALL_CRYSTAL_SHIP_BLUE_ELITE_LIGHTNING` - Weapon, Small
+- [Small Shard Thrower](../SMALL_CRYSTAL_SHIP_BLUE_LIGHTNING.md) - `SMALL_CRYSTAL_SHIP_BLUE_LIGHTNING` - Weapon, Small
+- [Small Shard Thrower](../SMALL_CRYSTAL_SHIP_GREEN_ELITE_LIGHTNING.md) - `SMALL_CRYSTAL_SHIP_GREEN_ELITE_LIGHTNING` - Weapon, Small
+- [Small Shard Thrower](../SMALL_CRYSTAL_SHIP_GREEN_LIGHTNING.md) - `SMALL_CRYSTAL_SHIP_GREEN_LIGHTNING` - Weapon, Small
+- [Small Shard Thrower](../SMALL_CRYSTAL_SHIP_RED_ELITE_LIGHTNING.md) - `SMALL_CRYSTAL_SHIP_RED_ELITE_LIGHTNING` - Weapon, Small
+- [Small Shard Thrower](../SMALL_CRYSTAL_SHIP_RED_LIGHTNING.md) - `SMALL_CRYSTAL_SHIP_RED_LIGHTNING` - Weapon, Small
+- [Small Shard Thrower](../SMALL_CRYSTAL_SHIP_YELLOW_ELITE_LIGHTNING.md) - `SMALL_CRYSTAL_SHIP_YELLOW_ELITE_LIGHTNING` - Weapon, Small
+- [Small Shard Thrower](../SMALL_CRYSTAL_SHIP_YELLOW_LIGHTNING.md) - `SMALL_CRYSTAL_SHIP_YELLOW_LIGHTNING` - Weapon, Small
+- [Small UV Laser](../SMALL_EVENT_UV_LASER.md) - `SMALL_EVENT_UV_LASER` - Weapon, Small
+- [Small UV Laser](../SMALL_UV_LASER.md) - `SMALL_UV_LASER` - Weapon, Small
+- [Small X-Ray Laser](../SMALL_XRAY_LASER.md) - `SMALL_XRAY_LASER` - Weapon, Small
+- [Stormfire Autocannon](../AUTOCANNON_3.md) - `AUTOCANNON_3` - Weapon, Small

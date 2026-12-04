@@ -1,0 +1,71 @@
+# Agri Drone
+
+- **Type:** Job
+- **ID:** `primitive_hive_farmer`
+- **Listed in:** [Jobs > simple_drone](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_hive_farmer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_hive_farmer)
+
+## Info
+
+- **Category:** `simple_drone`
+- **Capped by Modifier:** Yes
+- **Icon:** `job_primitive_farmer`
+- **File:** `05_primitive_jobs.txt`
+
+## Description
+
+Food production overseen by a continent spanning hive-mind is a marvel of logistics and agronomy, every section of the designated agricultural area is used to its fullest.
+
+## Resources
+
+What this job produces and consumes:
+
+- Category: Farming Jobs
+- **Produces:**
+  - +3 Food
+
+## Resource links
+
+How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Produces:** [Food](../resources/food.md) (`food`) +3
+
+## Possible (pre-triggers)
+
+Basic conditions a pop must meet to take this job (`possible_pre_triggers`):
+
+- Has an owner
+- Is not being purged
+- Is not being assimilated
+- Is sapient
+
+## Possible
+
+Further conditions for a pop to work this job (`possible`):
+
+- **The owner:**
+  - Is a primitive civilization
+  - Country flag *"steam_age"* is set OR Country flag *"machine_age"* is set OR Country flag *"industrial_age"* is set OR Country flag *"atomic_age"* is set OR Country flag *"early_space_age"* is set
+
+## Weight
+
+How strongly pops are drawn to this job (`weight`):
+
+- Base priority: 5
+- Mult: Value:Job Weights Modifier
+- `JOB = true`
+- `primitive_hive_farmer = true`
+- `RESOURCE = true`
+- `food = true`
+
+## Provided by (1)
+
+Buildings, districts and deposits whose modifiers add this job (`job_primitive_hive_farmer_add`):
+
+### Buildings (1)
+
+- [Primitive Farms](../buildings/building_hive_primitive_farm.md) (`building_hive_primitive_farm`): +1000 (planet modifier)
+
+---
+
+[Jobs index](index.md) | [All areas](../index.md)

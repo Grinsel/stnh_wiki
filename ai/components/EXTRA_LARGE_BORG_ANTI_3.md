@@ -1,0 +1,57 @@
+# Very Heavy Reinforced Cutting Beam III
+
+- **Type:** Ship component
+- **ID:** `EXTRA_LARGE_BORG_ANTI_3`
+- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BORG_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BORG_ANTI_3)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Extra Large (`extra_large`)
+- **Component set:** `BORG_ANTI_3_SPINAL`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_borg_anti_3_extra_large` (frame 1)
+- **File:** `STH_weapons_beam_heavies.txt`
+
+## Description
+
+Technology Level: 3
+
+Anti-Armor Weapon
+
+Weapon Cost: Prohibitive!
+
+Energy Weapon Maximum Output:
+
+Very Heavy Reinforced Cutting Beam III: 2690 Gigawatts
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Reinforced Cutting Beam](../tech/tech_physics_particles_705.md) (`tech_physics_particles_705`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +479 Alloys
+- **Upkeep:**
+  - +2.4 Energy Credits
+  - +0.6 Alloys
+
+## Tags
+
+- `weapon_type_energy`
+- `s_slot`
+
+## Upgrade path
+
+- **Upgrades to:** [Very Heavy Reinforced Cutting Beam IV](EXTRA_LARGE_BORG_ANTI_4.md) (`EXTRA_LARGE_BORG_ANTI_4`)
+- **Upgraded from:** [Very Heavy Sustained Cutting Beam II](EXTRA_LARGE_BORG_ANTI_2.md) (`EXTRA_LARGE_BORG_ANTI_2`)
+- **Upgrade path from here:** Very Heavy Reinforced Cutting Beam III -> [Very Heavy Reinforced Cutting Beam IV](EXTRA_LARGE_BORG_ANTI_4.md) (`EXTRA_LARGE_BORG_ANTI_4`) -> [Very Heavy Resonance Cutting Beam V](EXTRA_LARGE_BORG_ANTI_5.md) (`EXTRA_LARGE_BORG_ANTI_5`) -> [Very Heavy Resonance Cutting Beam VI](EXTRA_LARGE_BORG_ANTI_6.md) (`EXTRA_LARGE_BORG_ANTI_6`) -> [Very Heavy Resonance Cutting Beam VII](EXTRA_LARGE_BORG_ANTI_7.md) (`EXTRA_LARGE_BORG_ANTI_7`)
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

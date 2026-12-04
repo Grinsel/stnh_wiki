@@ -1,0 +1,63 @@
+# Light Pulse Disruptor Cannon IV
+
+- **Type:** Ship component
+- **ID:** `SMALL_PULSE_DISRUPTOR_4`
+- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PULSE_DISRUPTOR_4](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PULSE_DISRUPTOR_4)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Small (`small`)
+- **Component set:** `PULSE_DISRUPTOR_4`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_pulse_disruptor_4_small` (frame 1)
+- **File:** `STH_weapons_cannons.txt`
+
+## Description
+
+Technology Level: 9
+
+Anti-Shield Weapon
+
+Weapon Cost: Inexpensive
+
+Energy Weapon Maximum Output:
+
+Light Pulse Disruptor Cannon IV: 24 Gigawatts
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Tetryonic Disruptor Matrix](../tech/tech_physics_particles_558.md) (`tech_physics_particles_558`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +15 Alloys
+  - +4.23 Tallonian Crystal
+- **Upkeep:**
+  - +0.18 Energy Credits
+  - +0.05 Alloys
+
+## Tags
+
+- `weapon_type_kinetic`
+- `weapon_type_energy`
+
+## Upgrade path
+
+- **Upgraded from:** [Light Pulse Disruptor Cannon III](SMALL_PULSE_DISRUPTOR_3.md) (`SMALL_PULSE_DISRUPTOR_3`)
+
+## Same component set (2)
+
+Other components in set `PULSE_DISRUPTOR_4`:
+
+- [Heavy Pulse Disruptor Cannon IV](LARGE_PULSE_DISRUPTOR_4.md) (`LARGE_PULSE_DISRUPTOR_4`) - Large
+- [Medium Pulse Disruptor Cannon IV](MEDIUM_PULSE_DISRUPTOR_4.md) (`MEDIUM_PULSE_DISRUPTOR_4`) - Medium
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

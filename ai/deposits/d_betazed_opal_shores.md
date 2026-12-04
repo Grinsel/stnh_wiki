@@ -1,0 +1,33 @@
+# Opal Shores
+
+- **Type:** Deposit
+- **ID:** `d_betazed_opal_shores`
+- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_betazed_opal_shores](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_betazed_opal_shores)
+
+## Info
+
+- **Category:** None
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_betazed_opal_shores`
+- **File:** `sth_deposits.txt`
+
+## Description
+
+Named after the colouration of the water due to the undersea flora, the Opal Shores offer unrivalled beaches and water activities.
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +1 Max Districts
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

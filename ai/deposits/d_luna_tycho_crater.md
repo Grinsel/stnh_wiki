@@ -1,0 +1,33 @@
+# Tycho Crater
+
+- **Type:** Deposit
+- **ID:** `d_luna_tycho_crater`
+- **Listed in:** [Deposits > No category (part 2 of 2)](groups/no-category.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_luna_tycho_crater](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_luna_tycho_crater)
+
+## Info
+
+- **Category:** None
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_luna_tycho_crater`
+- **File:** `sth_deposits.txt`
+
+## Description
+
+Tycho is a prominent lunar impact crater located in the southern lunar highlands, named after the Danish astronomer Tycho Brahe. It is estimated to be 108 million years old.
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +1 Max Districts
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

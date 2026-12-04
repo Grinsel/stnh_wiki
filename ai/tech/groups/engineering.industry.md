@@ -1,0 +1,382 @@
+# Technologies > Engineering > Industry
+
+374 entries.
+
+Grouped by research area and category; within a group sorted by tier, then name. Each line: name, ID, tier, research cost, flags.
+
+Up: [Technologies > Engineering](engineering.md) | [Technologies index](../index.md) | [All areas](../../index.md)
+
+- [Agrarian Utopias](../tech_housing_agrarian_idyll.md) - `tech_housing_agrarian_idyll` - tier 0, cost 0
+- [Ancient Cavitation Collapser](../tech_archaeo_lasers.md) - `tech_archaeo_lasers` - tier 0, cost 0
+- [Ancient Driller Drones](../tech_archaeo_strike_crafts.md) - `tech_archaeo_strike_crafts` - tier 0, cost 0
+- [Ancient Macro Batteries](../tech_archaeo_mass_drivers.md) - `tech_archaeo_mass_drivers` - tier 0, cost 0
+- [Anti-Gravity Engineering](../tech_housing_2.md) - `tech_housing_2` - tier 0, cost 0
+- [Artificial Personality Matrix](../tech_synthetic_leaders.md) - `tech_synthetic_leaders` - tier 0, cost 0
+- [Bio Reactor](../tech_bio_reactor.md) - `tech_bio_reactor` - tier 0, cost 0
+- [Borghel-Class Bird-of-Prey](../tech_borghel_prey.md) - `tech_borghel_prey` - tier 0, cost 0
+- [Capacity Boosters](../tech_capacity_boosters.md) - `tech_capacity_boosters` - tier 0, cost 0
+- [Civilian Infrastructure](../tech_civilian_infrastructure.md) - `tech_civilian_infrastructure` - tier 0, cost 0
+- [Climate Control Network](../tech_massive_glacier.md) - `tech_massive_glacier` - tier 0, cost 0
+- [Climate Restoration](../tech_climate_restoration.md) - `tech_climate_restoration` - tier 0, cost 0
+- [Coordinated System Defenses Initiative](../tech_engineering_industry_1278.md) - `tech_engineering_industry_1278` - tier 0, cost 0
+- [Dangerous Wildlife Removal](../tech_dangerous_wildlife.md) - `tech_dangerous_wildlife` - tier 0, cost 0
+- [Dark Matter Drawing](../tech_mine_dark_matter.md) - `tech_mine_dark_matter` - tier 0, cost 0
+- [Deep Crust Engineering](../tech_volcano.md) - `tech_volcano` - tier 0, cost 0
+- [Dimensional Breach Anchored Defenses](../tech_engineering_12901.md) - `tech_engineering_12901` - tier 0, cost 0
+- [Emmette-Type Frigate](../tech_emette_frigate.md) - `tech_emette_frigate` - tier 0, cost 0
+- [Exotic Gas Extraction](../tech_mine_exotic_gases.md) - `tech_mine_exotic_gases` - tier 0, cost 0
+- [Exotic Gas Refining](../tech_exotic_gases.md) - `tech_exotic_gases` - tier 0, cost 0
+- [Far From Home](../tech_engineering_industry_1399.md) - `tech_engineering_industry_1399` - tier 0, cost 0
+- [Geocentric Orbit Construction](../tech_space_construction.md) - `tech_space_construction` - tier 0, cost 0
+- [Ground Defense Planning](../tech_ground_defense_planning.md) - `tech_ground_defense_planning` - tier 0, cost 0
+- [Industrial Agriculture](../tech_industrial_farming.md) - `tech_industrial_farming` - tier 0, cost 0
+- [Life among Death](../tech_undine_bio_ship.md) - `tech_undine_bio_ship` - tier 0, cost 0
+- [Living Metal](../tech_mine_living_metal.md) - `tech_mine_living_metal` - tier 0, cost 0
+- [Machine Template System](../tech_robomodding.md) - `tech_robomodding` - tier 0, cost 0
+- [Machine Template System](../tech_robomodding_m.md) - `tech_robomodding_m` - tier 0, cost 0
+- [Mechanized Mining](../tech_mechanized_mining.md) - `tech_mechanized_mining` - tier 0, cost 0
+- [Mega-Engineering](../tech_mega_engineering.md) - `tech_mega_engineering` - tier 0, cost 0
+- [Memories of Power Lost](../tech_engineering_industry_1299.md) - `tech_engineering_industry_1299` - tier 0, cost 0
+- [Mote Stabilization](../tech_mine_volatile_motes.md) - `tech_mine_volatile_motes` - tier 0, cost 0
+- [Numistic Data Modeling](../tech_prescient_data_modeling.md) - `tech_prescient_data_modeling` - tier 0, cost 0
+- [Ocean Ecology Management](../tech_toxic_kelp.md) - `tech_toxic_kelp` - tier 0, cost 0
+- [Our Glory, Manifest](../tech_engineering_industry_1300.md) - `tech_engineering_industry_1300` - tier 0, cost 0
+- [Patrol Frigate Blueprints](../tech_patrol_frigate.md) - `tech_patrol_frigate` - tier 0, cost 0
+- [Penal Colonies](../tech_penal_colonies.md) - `tech_penal_colonies` - tier 0, cost 0
+- [Planetary Resurfacing](../tech_mountain_range.md) - `tech_mountain_range` - tier 0, cost 0
+- [Production Ready Dilithium incubator](../tech_xahean_dilithium.md) - `tech_xahean_dilithium` - tier 0, cost 0
+- [Psionic Theory](../tech_psionic_theory.md) - `tech_psionic_theory` - tier 0, cost 0
+- [Rare Crystal Manufacturing](../tech_rare_crystals.md) - `tech_rare_crystals` - tier 0, cost 0
+- [Rare Crystal Mining](../tech_mine_rare_crystals.md) - `tech_mine_rare_crystals` - tier 0, cost 0
+- [Rea Class Bird-of-Prey](../tech_rea_prey.md) - `tech_rea_prey` - tier 0, cost 0
+- [Resort Worlds](../tech_resort_colonies.md) - `tech_resort_colonies` - tier 0, cost 0
+- [Romulan Navy Design Priinciples](../tech_rom_design.md) - `tech_rom_design` - tier 0, cost 0
+- [Selected Lineages](../tech_selected_lineages.md) - `tech_selected_lineages` - tier 0, cost 0
+- [Selective Defoliants](../tech_dense_jungle.md) - `tech_dense_jungle` - tier 0, cost 0
+- [Soil Remediation](../tech_quicksand_basin.md) - `tech_quicksand_basin` - tier 0, cost 0
+- [Starbase Construction](../tech_starbase_1.md) - `tech_starbase_1` - tier 0, cost 0
+- [Starfleet Design Principles](../tech_starfleet_design.md) - `tech_starfleet_design` - tier 0, cost 0
+- [Starship Construction (Beam Weapons)](../tech_engineering_starship-class_717.md) - `tech_engineering_starship-class_717` - tier 0, cost 0
+- [Starship Construction (Cannon Weapons)](../tech_engineering_bird-of-prey_716.md) - `tech_engineering_bird-of-prey_716` - tier 0, cost 0
+- [Subterranean Colonization](../tech_deep_sinkhole.md) - `tech_deep_sinkhole` - tier 0, cost 0
+- [The Guardian at our Borders](../tech_engineering_industry_1298.md) - `tech_engineering_industry_1298` - tier 0, cost 0
+- [The Versatility of the Probe](../tech_engineering_02891.md) - `tech_engineering_02891` - tier 0, cost 0
+- [Thrall-Worlds](../tech_slave_colonies.md) - `tech_slave_colonies` - tier 0, cost 0
+- [Unimatrix Defense Grid](../tech_engineering_12900.md) - `tech_engineering_12900` - tier 0, cost 0
+- [Volatile Material Plants](../tech_volatile_motes.md) - `tech_volatile_motes` - tier 0, cost 0
+- [Warriors of Kahless Design Principles](../tech_kdf_design.md) - `tech_kdf_design` - tier 0, cost 0
+- [Weather Control Systems](../tech_housing_1.md) - `tech_housing_1` - tier 0, cost 0
+- [Xeno-Hydraulic Mastery](../tech_noxious_swamp.md) - `tech_noxious_swamp` - tier 0, cost 0
+- [Zro Distillation](../tech_mine_zro.md) - `tech_mine_zro` - tier 0, cost 0
+- [Battleships](../tech_battleships.md) - `tech_battleships` - tier 1, cost 550, rare
+- [Cosmic Storm Defense](../tech_engineering_storm_protection.md) - `tech_engineering_storm_protection` - tier 1, cost 0
+- [Cruisers](../tech_cruisers.md) - `tech_cruisers` - tier 1, cost 550, rare
+- [Destroyer Blueprints](../tech_engineering_destroyer_541.md) - `tech_engineering_destroyer_541` - tier 1, cost 550
+- [Destroyers](../tech_destroyers.md) - `tech_destroyers` - tier 1, cost 550, rare
+- [DuQwl Light Raider](../tech_engineering_industry_1310.md) - `tech_engineering_industry_1310` - tier 1, cost 550
+- [Duranium Plating](../tech_engineering_22101.md) - `tech_engineering_22101` - tier 1, cost 550
+- [Explorer Prototype](../tech_engineering_03530.md) - `tech_engineering_03530` - tier 1, cost 550, rare
+- [Explorer Prototype](../tech_engineering_03531.md) - `tech_engineering_03531` - tier 1, cost 550, rare
+- [Explorer Prototype](../tech_engineering_03532.md) - `tech_engineering_03532` - tier 1, cost 550, rare
+- [Flagships](../tech_hero_ships.md) - `tech_hero_ships` - tier 1, cost 550, rare
+- [Interceptor Blueprints](../tech_engineering_03653.md) - `tech_engineering_03653` - tier 1, cost 550
+- [Jian Short-Range Defender](../tech_engineering_industry_1314.md) - `tech_engineering_industry_1314` - tier 1, cost 550
+- [Klingon Great Houses](../tech_engineering_great_houses_hq.md) - `tech_engineering_great_houses_hq` - tier 1, cost 3,200, rare
+- [Light Cruiser Blueprints](../tech_engineering_03503.md) - `tech_engineering_03503` - tier 1, cost 550
+- [Raptor Blueprints](../tech_engineering_03602.md) - `tech_engineering_03602` - tier 1, cost 550
+- [Short-Range Jem'Hadar Fighter](../tech_engineering_industry_1318.md) - `tech_engineering_industry_1318` - tier 1, cost 550
+- [Short-Range Pursuit Craft](../tech_engineering_industry_1306.md) - `tech_engineering_industry_1306` - tier 1, cost 550
+- [Shuttlepod](../tech_engineering_industry_1302.md) - `tech_engineering_industry_1302` - tier 1, cost 550
+- [The Agility of the Cone](../tech_engineering_02931.md) - `tech_engineering_02931` - tier 1, cost 550
+- [The Might of the Destroyer](../tech_engineering_undine_destroyer.md) - `tech_engineering_undine_destroyer` - tier 1, cost 550
+- [The NX Project](../tech_engineering_03504.md) - `tech_engineering_03504` - tier 1, cost 550
+- [Titans](../tech_titans.md) - `tech_titans` - tier 1, cost 550, rare
+- [Traffic Command](../tech_engineering_12885.md) - `tech_engineering_12885` - tier 1, cost 550
+- [Transorbital Fighter Craft](../tech_strike_craft_1.md) - `tech_strike_craft_1` - tier 1, cost 550
+- [Transorbital Fighters](../tech_engineering_02924.md) - `tech_engineering_02924` - tier 1, cost 550, rare
+- [Transwarp Flag](../tech_transwarp_test.md) - `tech_transwarp_test` - tier 1, cost 550, rare
+- [XCV Tech](../tech_xcv330_1.md) - `tech_xcv330_1` - tier 1, cost 550, rare
+- [Advanced B-Series Bird-of-Prey](../tech_engineering_13604.md) - `tech_engineering_13604` - tier 2, cost 1,500
+- [Advanced Destroyer Construction Methods](../tech_engineering_02838.md) - `tech_engineering_02838` - tier 2, cost 1,500, rare
+- [Advanced Destroyer Construction Methods](../tech_engineering_02839.md) - `tech_engineering_02839` - tier 2, cost 1,500, rare
+- [Advanced Destroyer Construction Methods](../tech_engineering_02840.md) - `tech_engineering_02840` - tier 2, cost 1,500, rare
+- [Columbia Class Refit](../tech_engineering_nx_01_refit.md) - `tech_engineering_nx_01_refit` - tier 2, cost 2,250, rare
+- [Cosmic Storm Defense II](../tech_engineering_storm_protection_2.md) - `tech_engineering_storm_protection_2` - tier 2, cost 0
+- [Cruiser Blueprints](../tech_engineering_cruiser_542.md) - `tech_engineering_cruiser_542` - tier 2, cost 1,500
+- [Deep Space Construction](../tech_engineering_12846.md) - `tech_engineering_12846` - tier 2, cost 1,500
+- [Engineering Starship Construction Program](../tech_engineering_advanced_712.md) - `tech_engineering_advanced_712` - tier 2, cost 1,500, rare
+- [Getting from here to there](../tech_engineering_nx_01.md) - `tech_engineering_nx_01` - tier 2, cost 2,200, rare
+- [Light Cruiser Advanced Prototype](../tech_engineering_03507.md) - `tech_engineering_03507` - tier 2, cost 1,500
+- [Long-Range Explorer Advanced Prototype](../tech_engineering_03505.md) - `tech_engineering_03505` - tier 2, cost 1,500
+- [Mobile Air Defenses](../tech_engineering_02925.md) - `tech_engineering_02925` - tier 2, cost 1,500
+- [Multi-Mission Cruiser Blueprints](../tech_engineering_03506.md) - `tech_engineering_03506` - tier 2, cost 1,500
+- [Next-Level Destroyer Prototype](../tech_engineering_advanced_547.md) - `tech_engineering_advanced_547` - tier 2, cost 1,500
+- [Raptor Prototype](../tech_engineering_03615.md) - `tech_engineering_03615` - tier 2, cost 1,500, rare
+- [Raptor Prototype](../tech_engineering_03616.md) - `tech_engineering_03616` - tier 2, cost 1,500, rare
+- [Raptor Prototype](../tech_engineering_03617.md) - `tech_engineering_03617` - tier 2, cost 1,500, rare
+- [Starship Class Specialisation Program](../tech_ship_program.md) - `tech_ship_program` - tier 2, cost 1,500
+- [Support Starship Construction Program](../tech_engineering_advanced_713.md) - `tech_engineering_advanced_713` - tier 2, cost 1,500, rare
+- [Tactical Starship Construction Program](../tech_engineering_advanced_711.md) - `tech_engineering_advanced_711` - tier 2, cost 1,500, rare
+- [The D5 Project](../tech_engineering_03603.md) - `tech_engineering_03603` - tier 2, cost 1,500
+- [The Geometry of the Pyramid](../tech_engineering_02892.md) - `tech_engineering_02892` - tier 2, cost 1,500
+- [Warbird Blueprints](../tech_engineering_03654.md) - `tech_engineering_03654` - tier 2, cost 1,500
+- [Advanced Cruiser Blueprints](../tech_engineering_03510.md) - `tech_engineering_03510` - tier 3, cost 3,200
+- [Advanced Cruiser Construction Methods](../tech_engineering_02843.md) - `tech_engineering_02843` - tier 3, cost 3,200, rare
+- [Advanced Cruiser Construction Methods](../tech_engineering_02844.md) - `tech_engineering_02844` - tier 3, cost 3,200, rare
+- [Advanced Cruiser Construction Methods](../tech_engineering_02845.md) - `tech_engineering_02845` - tier 3, cost 3,200, rare
+- [Advanced Starship Construction](../tech_engineering_12821.md) - `tech_engineering_12821` - tier 3, cost 3,200
+- [Cell Ship Reinforced Interlocks](../tech_engineering_12914.md) - `tech_engineering_12914` - tier 3, cost 3,200
+- [Heavy Cruiser Blueprints](../tech_engineering_03509.md) - `tech_engineering_03509` - tier 3, cost 3,200
+- [Lander Pod Squadrons](../tech_engineering_22334.md) - `tech_engineering_22334` - tier 3, cost 3,200
+- [Large Scale Space Manufacturing](../tech_starbase_3.md) - `tech_starbase_3` - tier 3, cost 3,200
+- [Light Cruiser Prototype](../tech_engineering_03527.md) - `tech_engineering_03527` - tier 3, cost 3,200, rare
+- [Light Cruiser Prototype](../tech_engineering_03528.md) - `tech_engineering_03528` - tier 3, cost 3,200, rare
+- [Light Cruiser Prototype](../tech_engineering_03529.md) - `tech_engineering_03529` - tier 3, cost 3,200, rare
+- [Metal Extraction Technology](../tech_engineering_decision_1354.md) - `tech_engineering_decision_1354` - tier 3, cost 3,200
+- [Modular Space Engineering](../tech_engineering_12887.md) - `tech_engineering_12887` - tier 3, cost 3,200
+- [Multi-Mission Cruiser Advanced Prototype](../tech_engineering_03508.md) - `tech_engineering_03508` - tier 3, cost 3,200
+- [NX Beta Blueprints](../tech_engineering_nxbeta.md) - `tech_engineering_nxbeta` - tier 3, cost 3,200, rare
+- [NX Discovery Plans](../tech_engineering_nxdiscovery.md) - `tech_engineering_nxdiscovery` - tier 3, cost 3,200, rare
+- [Privatised Trade Stations](../tech_engineering_12811.md) - `tech_engineering_12811` - tier 3, cost 3,200
+- [Raider Blueprints](../tech_engineering_03604.md) - `tech_engineering_03604` - tier 3, cost 3,200
+- [S'Kul Heavy Raider](../tech_engineering_industry_1311.md) - `tech_engineering_industry_1311` - tier 3, cost 3,200
+- [Starbird Blueprints](../tech_engineering_03655.md) - `tech_engineering_03655` - tier 3, cost 3,200
+- [The Determination of the Cruiser](../tech_engineering_undine_cruiser.md) - `tech_engineering_undine_cruiser` - tier 3, cost 3,200
+- [The Imperial Throne](../tech_engineering_22342.md) - `tech_engineering_22342` - tier 3, cost 3,200
+- [The Ship of the Dead](../tech_engineering_22422.md) - `tech_engineering_22422` - tier 3, cost 3,200, rare
+- [Uraei Network](../tech_engineering_22351.md) - `tech_engineering_22351` - tier 3, cost 3,200, rare
+- [Advanced Interceptor Prototype](../tech_engineering_03657.md) - `tech_engineering_03657` - tier 4, cost 5,500
+- [Advanced Starbird Prototype](../tech_engineering_03658.md) - `tech_engineering_03658` - tier 4, cost 5,500
+- [Advanced Warbird Prototype](../tech_engineering_03656.md) - `tech_engineering_03656` - tier 4, cost 5,500
+- [Age of Discovery](../tech_engineering_22312.md) - `tech_engineering_22312` - tier 4, cost 5,500
+- [Ares Project](../tech_engineering_12508.md) - `tech_engineering_12508` - tier 4, cost 5,500
+- [Battlecruiser Blueprints](../tech_engineering_03605.md) - `tech_engineering_03605` - tier 4, cost 5,500
+- [Battlecruiser Blueprints](../tech_engineering_battlecruiser_543.md) - `tech_engineering_battlecruiser_543` - tier 4, cost 5,500
+- [Braving the Dark](../tech_society_statecraft_924.md) - `tech_society_statecraft_924` - tier 4, cost 5,500
+- [Civilian Fleet](../tech_engineering_industry_1201.md) - `tech_engineering_industry_1201` - tier 4, cost 5,500
+- [Class F Shuttlecraft](../tech_engineering_industry_1303.md) - `tech_engineering_industry_1303` - tier 4, cost 5,500
+- [Constitution & Federation Class Heavy Cruisers](../tech_engineering_03513.md) - `tech_engineering_03513` - tier 4, cost 5,500
+- [Gladius Space Superiority Fighter](../tech_engineering_industry_1315.md) - `tech_engineering_industry_1315` - tier 4, cost 5,500
+- [Gral-Class Tellarite Cruiser](../tech_engineering_03550.md) - `tech_engineering_03550` - tier 4, cost 5,500, rare
+- [Heavy Cruiser Prototype](../tech_engineering_03536.md) - `tech_engineering_03536` - tier 4, cost 5,500, rare
+- [Heavy Cruiser Prototype](../tech_engineering_03537.md) - `tech_engineering_03537` - tier 4, cost 5,500, rare
+- [Heavy Cruiser Prototype](../tech_engineering_03538.md) - `tech_engineering_03538` - tier 4, cost 5,500, rare
+- [Imperial Space Militia](../tech_engineering_13607.md) - `tech_engineering_13607` - tier 4, cost 5,500
+- [Interceptor Prototype](../tech_engineering_03666.md) - `tech_engineering_03666` - tier 4, cost 5,500, rare
+- [Interceptor Prototype](../tech_engineering_03667.md) - `tech_engineering_03667` - tier 4, cost 5,500, rare
+- [Interceptor Prototype](../tech_engineering_03668.md) - `tech_engineering_03668` - tier 4, cost 5,500, rare
+- [Jem'Hadar Assault Craft](../tech_engineering_industry_1319.md) - `tech_engineering_industry_1319` - tier 4, cost 5,500
+- [Large Scale Infrastructure Construction](../tech_engineering_12836.md) - `tech_engineering_12836` - tier 4, cost 5,500
+- [Miniaturised Warp Core](../tech_engineering_industry_1258.md) - `tech_engineering_industry_1258` - tier 4, cost 5,500
+- [Multi-Mission Vessel Prototype](../tech_engineering_03533.md) - `tech_engineering_03533` - tier 4, cost 5,500, rare
+- [Multi-Mission Vessel Prototype](../tech_engineering_03534.md) - `tech_engineering_03534` - tier 4, cost 5,500, rare
+- [Multi-Mission Vessel Prototype](../tech_engineering_03535.md) - `tech_engineering_03535` - tier 4, cost 5,500, rare
+- [Next Generation Starship Technologies](../tech_engineering_03512.md) - `tech_engineering_03512` - tier 4, cost 5,500
+- [Praetor Class Battleship](../tech_engineering_praetor_class.md) - `tech_engineering_praetor_class` - tier 4, cost 5,500
+- [Private Enterprise](../tech_engineering_22209.md) - `tech_engineering_22209` - tier 4, cost 5,500
+- [Safety among the Alien](../tech_engineering_02864.md) - `tech_engineering_02864` - tier 4, cost 5,500, rare
+- [Starbird Prototype](../tech_engineering_03672.md) - `tech_engineering_03672` - tier 4, cost 5,500, rare
+- [Starbird Prototype](../tech_engineering_03673.md) - `tech_engineering_03673` - tier 4, cost 5,500, rare
+- [Starbird Prototype](../tech_engineering_03674.md) - `tech_engineering_03674` - tier 4, cost 5,500, rare
+- [T'Pol-Class Vulcan Cruiser](../tech_engineering_03549.md) - `tech_engineering_03549` - tier 4, cost 5,500, rare
+- [Talas-Class Andorian Cruiser](../tech_engineering_03548.md) - `tech_engineering_03548` - tier 4, cost 5,500, rare
+- [The Perfection of the Sphere](../tech_engineering_industry_1251.md) - `tech_engineering_industry_1251` - tier 4, cost 5,500
+- [Vystan Stealth Fighter](../tech_engineering_industry_1307.md) - `tech_engineering_industry_1307` - tier 4, cost 5,500
+- [Warbird Prototype](../tech_engineering_03669.md) - `tech_engineering_03669` - tier 4, cost 5,500, rare
+- [Warbird Prototype](../tech_engineering_03670.md) - `tech_engineering_03670` - tier 4, cost 5,500, rare
+- [Warbird Prototype](../tech_engineering_03671.md) - `tech_engineering_03671` - tier 4, cost 5,500, rare
+- [A Quality of Mercy](../tech_engineering_farragut_1.md) - `tech_engineering_farragut_1` - tier 5, cost 8,400
+- [Advanced Battlecruiser Construction Methods](../tech_engineering_02848.md) - `tech_engineering_02848` - tier 5, cost 8,400, rare
+- [Advanced Battlecruiser Construction Methods](../tech_engineering_02849.md) - `tech_engineering_02849` - tier 5, cost 8,400, rare
+- [Advanced Battlecruiser Construction Methods](../tech_engineering_02850.md) - `tech_engineering_02850` - tier 5, cost 8,400, rare
+- [Advanced Battlecruiser Prototype](../tech_engineering_03606.md) - `tech_engineering_03606` - tier 5, cost 8,400
+- [Advanced Construction Methods](../tech_engineering_industry_1286.md) - `tech_engineering_industry_1286` - tier 5, cost 8,400, rare
+- [Advanced Cruiser Prototype](../tech_engineering_03539.md) - `tech_engineering_03539` - tier 5, cost 8,400, rare
+- [Advanced Cruiser Prototype](../tech_engineering_03540.md) - `tech_engineering_03540` - tier 5, cost 8,400, rare
+- [Advanced Cruiser Prototype](../tech_engineering_03541.md) - `tech_engineering_03541` - tier 5, cost 8,400, rare
+- [Age of Discovery](../tech_engineering_12353.md) - `tech_engineering_12353` - tier 5, cost 8,400, rare
+- [B'rel Design Family Miniaturisation](../tech_engineering_industry_1312.md) - `tech_engineering_industry_1312` - tier 5, cost 8,400
+- [Battleship Blueprints](../tech_engineering_03659.md) - `tech_engineering_03659` - tier 5, cost 8,400
+- [Battleship Blueprints](../tech_engineering_battleship_544.md) - `tech_engineering_battleship_544` - tier 5, cost 8,400
+- [Civilian Ships Retooling](../tech_engineering_22315.md) - `tech_engineering_22315` - tier 5, cost 8,400
+- [Core Cracking](../tech_pk_cracker.md) - `tech_pk_cracker` - tier 5, cost 0, rare
+- [Engineering Corps](../tech_engineering_engineering_567.md) - `tech_engineering_engineering_567` - tier 5, cost 8,400, rare
+- [Field Refits](../tech_engineering_22316.md) - `tech_engineering_22316` - tier 5, cost 8,400
+- [Fortified Core Layers](../tech_engineering_fortified_561.md) - `tech_engineering_fortified_561` - tier 5, cost 8,400, rare
+- [Helix Diffusion Algorithm](../tech_engineering_12915.md) - `tech_engineering_12915` - tier 5, cost 8,400
+- [Inner Solar Defense Perimeter](../tech_engineering_defense_556.md) - `tech_engineering_defense_556` - tier 5, cost 8,400
+- [Klingon Warriors Lore Tellers](../tech_klingon_society.md) - `tech_klingon_society` - tier 5, cost 8,400, rare
+- [Next Generation Rapid Deployment Gunboat](../tech_engineering_03607.md) - `tech_engineering_03607` - tier 5, cost 8,400
+- [Orbital Station Commercial Zoning](../tech_engineering_industry_1285.md) - `tech_engineering_industry_1285` - tier 5, cost 8,400, rare
+- [Planetary Scale Construction](../tech_starbase_4.md) - `tech_starbase_4` - tier 5, cost 8,400
+- [Repurposed Civilian Courier Ships](../tech_engineering_industry_1263.md) - `tech_engineering_industry_1263` - tier 5, cost 8,400, rare
+- [Romulus Historical Society](../tech_romulan_society.md) - `tech_romulan_society` - tier 5, cost 8,400, rare
+- [Second Generation Starship Technologies](../tech_engineering_03514.md) - `tech_engineering_03514` - tier 5, cost 8,400
+- [Standardised Construction Workbee](../tech_engineering_industry_1229.md) - `tech_engineering_industry_1229` - tier 5, cost 8,400, rare
+- [Starfleet Historical Society](../tech_starfleet_society.md) - `tech_starfleet_society` - tier 5, cost 8,400, rare
+- [Static Defense Optimisation](../tech_engineering_industry_1289.md) - `tech_engineering_industry_1289` - tier 5, cost 8,400, rare
+- [The Grand Experiment](../tech_engineering_03515.md) - `tech_engineering_03515` - tier 5, cost 8,400
+- [The Intricacy of the Diamond](../tech_engineering_industry_1252.md) - `tech_engineering_industry_1252` - tier 5, cost 8,400
+- [The Wrath of the Unknown](../tech_engineering_undine_bioship_2.md) - `tech_engineering_undine_bioship_2` - tier 5, cost 8,400
+- [Third Generation Starship Technologies](../tech_engineering_03516.md) - `tech_engineering_03516` - tier 5, cost 8,400
+- [Advanced Battleship Construction Methods](../tech_engineering_02853.md) - `tech_engineering_02853` - tier 6, cost 12,000, rare
+- [Advanced Battleship Construction Methods](../tech_engineering_02853a.md) - `tech_engineering_02853a` - tier 6, cost 12,000, rare
+- [Advanced Battleship Construction Methods](../tech_engineering_02854.md) - `tech_engineering_02854` - tier 6, cost 12,000, rare
+- [Advanced Battleship Construction Methods](../tech_engineering_02855.md) - `tech_engineering_02855` - tier 6, cost 12,000, rare
+- [Advanced Cruiser Prototype](../tech_engineering_22321.md) - `tech_engineering_22321` - tier 6, cost 12,000
+- [Advanced Field Prototypes](../tech_engineering_22319.md) - `tech_engineering_22319` - tier 6, cost 12,000
+- [Advanced Raider Prototype](../tech_engineering_03609.md) - `tech_engineering_03609` - tier 6, cost 12,000
+- [Advanced Romulan Ship Design](../tech_engineering_03660.md) - `tech_engineering_03660` - tier 6, cost 12,000
+- [Deep-Space Ready Fighter Craft](../tech_engineering_industry_1259.md) - `tech_engineering_industry_1259` - tier 6, cost 12,000
+- [Exploration Cruiser Blueprints](../tech_engineering_03517.md) - `tech_engineering_03517` - tier 6, cost 12,000
+- [Heavy Bird-of-Prey Design](../tech_engineering_03661.md) - `tech_engineering_03661` - tier 6, cost 12,000
+- [Hideki Assault Vessel](../tech_engineering_industry_1308.md) - `tech_engineering_industry_1308` - tier 6, cost 12,000
+- [Jem'Hadar Heavy Patrol Boat](../tech_engineering_industry_1320.md) - `tech_engineering_industry_1320` - tier 6, cost 12,000
+- [Kahleh Light Fighter](../tech_engineering_industry_1316.md) - `tech_engineering_industry_1316` - tier 6, cost 12,000
+- [Krause Inspired Design Aesthetics](../tech_engineering_shangri_la.md) - `tech_engineering_shangri_la` - tier 6, cost 12,000
+- [Loknar Class Multi-Mission Vessel](../tech_engineering_loknar_1.md) - `tech_engineering_loknar_1` - tier 6, cost 12,000, rare
+- [Observing the Dark](../tech_society_statecraft_925.md) - `tech_society_statecraft_925` - tier 6, cost 12,000
+- [Planetary Scale Construction](../tech_engineering_22106.md) - `tech_engineering_22106` - tier 6, cost 12,000
+- [Proxima Class Experimental Battleship](../tech_engineering_proxima_1.md) - `tech_engineering_proxima_1` - tier 6, cost 12,000, rare
+- [Raider Prototype](../tech_engineering_03618.md) - `tech_engineering_03618` - tier 6, cost 12,000, rare
+- [Raider Prototype](../tech_engineering_03619.md) - `tech_engineering_03619` - tier 6, cost 12,000, rare
+- [Raider Prototype](../tech_engineering_03620.md) - `tech_engineering_03620` - tier 6, cost 12,000, rare
+- [Space Superiority Fighters](../tech_engineering_02926.md) - `tech_engineering_02926` - tier 6, cost 12,000, rare
+- [Superior Starship Construction](../tech_engineering_12824.md) - `tech_engineering_12824` - tier 6, cost 12,000
+- [Vengeance reverse engineering](../tech_engineering_22345.md) - `tech_engineering_22345` - tier 6, cost 12,000, rare
+- [Warship Blueprints](../tech_engineering_03608.md) - `tech_engineering_03608` - tier 6, cost 12,000
+- [Advanced Heavy Raider Construction Methods](../tech_engineering_02858.md) - `tech_engineering_02858` - tier 7, cost 16,300, rare
+- [Advanced Heavy Raider Construction Methods](../tech_engineering_02859.md) - `tech_engineering_02859` - tier 7, cost 16,300, rare
+- [Advanced Heavy Raider Construction Methods](../tech_engineering_02860.md) - `tech_engineering_02860` - tier 7, cost 16,300, rare
+- [Advanced Modular Station Designs](../tech_engineering_12916.md) - `tech_engineering_12916` - tier 7, cost 16,300
+- [Advanced Starbase Construction Methods](../tech_starbase_5.md) - `tech_starbase_5` - tier 7, cost 16,300
+- [Battlecruiser Prototype](../tech_engineering_03621.md) - `tech_engineering_03621` - tier 7, cost 16,300, rare
+- [Battlecruiser Prototype](../tech_engineering_03622.md) - `tech_engineering_03622` - tier 7, cost 16,300, rare
+- [Battlecruiser Prototype](../tech_engineering_03623.md) - `tech_engineering_03623` - tier 7, cost 16,300, rare
+- [Battleship Prototype](../tech_engineering_03675.md) - `tech_engineering_03675` - tier 7, cost 16,300, rare
+- [Battleship Prototype](../tech_engineering_03676.md) - `tech_engineering_03676` - tier 7, cost 16,300, rare
+- [Battleship Prototype](../tech_engineering_03677.md) - `tech_engineering_03677` - tier 7, cost 16,300, rare
+- [Border Patrol Scout](../tech_engineering_akyaz.md) - `tech_engineering_akyaz` - tier 7, cost 16,300, rare
+- [Central Structural Integrity Field](../tech_engineering_central_565.md) - `tech_engineering_central_565` - tier 7, cost 16,300
+- [Civilian Industries](../tech_engineering_22322.md) - `tech_engineering_22322` - tier 7, cost 16,300
+- [Galaxy Project Design Principles](../tech_engineering_13519.md) - `tech_engineering_13519` - tier 7, cost 16,300
+- [Heavy Raider Blueprints](../tech_engineering_heavy_545.md) - `tech_engineering_heavy_545` - tier 7, cost 16,300
+- [Kiri Kin Tha Heavy Vulcan Explorer](../tech_engineering_03551.md) - `tech_engineering_03551` - tier 7, cost 16,300, rare
+- [Mega-Engineering](../tech_engineering_industry_1207.md) - `tech_engineering_industry_1207` - tier 7, cost 16,300
+- [Proxima Class Refit Blueprints](../tech_engineering_proxima_2.md) - `tech_engineering_proxima_2` - tier 7, cost 16,300, rare
+- [Section 31 Heavy Escort](../tech_engineering_nimrod.md) - `tech_engineering_nimrod` - tier 7, cost 16,300, rare
+- [Starship Automation Protocols](../tech_engineering_ship_automation.md) - `tech_engineering_ship_automation` - tier 7, cost 16,300
+- [The D'Deridex Project](../tech_engineering_03662.md) - `tech_engineering_03662` - tier 7, cost 16,300
+- [The Extermination of the Impure](../tech_engineering_undine_exterminator.md) - `tech_engineering_undine_exterminator` - tier 7, cost 16,300
+- [The Galaxy Project](../tech_engineering_03518.md) - `tech_engineering_03518` - tier 7, cost 16,300
+- [The Mutating Death](../tech_engineering_undine_infest.md) - `tech_engineering_undine_infest` - tier 7, cost 16,300, rare
+- [The Power of the Fluidic](../tech_engineering_undine_battleship.md) - `tech_engineering_undine_battleship` - tier 7, cost 16,300
+- [The Solidity of the Cube](../tech_engineering_industry_1253.md) - `tech_engineering_industry_1253` - tier 7, cost 16,300
+- [The Vor'Cha Project](../tech_engineering_03610.md) - `tech_engineering_03610` - tier 7, cost 16,300
+- [Type 7 Shuttlecraft](../tech_engineering_13551.md) - `tech_engineering_13551` - tier 7, cost 16,300
+- [A Resilient Cube](../tech_engineering_industry_1254.md) - `tech_engineering_industry_1254` - tier 8, cost 21,400
+- [Alternate Universe Constitution Class](../tech_engineering_kelvincon.md) - `tech_engineering_kelvincon` - tier 8, cost 21,400, rare
+- [Assault Cruiser Blueprints](../tech_engineering_assault_546.md) - `tech_engineering_assault_546` - tier 8, cost 21,400
+- [Danube-Class Runabout](../tech_engineering_13553.md) - `tech_engineering_13553` - tier 8, cost 21,400
+- [Delta Flyer Prototype](../tech_engineering_industry_1305.md) - `tech_engineering_industry_1305` - tier 8, cost 21,400
+- [Dreadnaught Planet Killer Section](../tech_engineering_pk_section.md) - `tech_engineering_pk_section` - tier 8, cost 21,400
+- [Eden in the Deep Heavens](../tech_engineering_industry_1301.md) - `tech_engineering_industry_1301` - tier 8, cost 21,400
+- [Elite Fighters](../tech_engineering_02927.md) - `tech_engineering_02927` - tier 8, cost 21,400, rare
+- [Fourth Generation Starship Technologies](../tech_engineering_13521.md) - `tech_engineering_13521` - tier 8, cost 21,400
+- [Heavy Escort Blueprints](../tech_engineering_03520.md) - `tech_engineering_03520` - tier 8, cost 21,400
+- [Heavy Weapon Platform](../tech_engineering_deep_558.md) - `tech_engineering_deep_558` - tier 8, cost 21,400
+- [Home among the Solid](../tech_engineering_02865.md) - `tech_engineering_02865` - tier 8, cost 21,400
+- [Large Scale Shipyards](../tech_engineering_12805.md) - `tech_engineering_12805` - tier 8, cost 21,400
+- [Lexington Class Refit](../tech_engineering_lexington.md) - `tech_engineering_lexington` - tier 8, cost 21,400, rare
+- [Loknar Class Refit](../tech_engineering_loknar_2.md) - `tech_engineering_loknar_2` - tier 8, cost 21,400, rare
+- [Mariposas Medical Frontier](../tech_engineering_mariposas.md) - `tech_engineering_mariposas` - tier 8, cost 21,400
+- [Mass-Scale Nanobot Reconstruction](../tech_engineering_mass-scale_566.md) - `tech_engineering_mass-scale_566` - tier 8, cost 21,400, rare
+- [Next-Level Starship Construction](../tech_engineering_12827.md) - `tech_engineering_12827` - tier 8, cost 21,400
+- [NuQ'Duj Assault Fighter](../tech_engineering_industry_1313.md) - `tech_engineering_industry_1313` - tier 8, cost 21,400
+- [Pegasus Class Refit](../tech_engineering_pegasus.md) - `tech_engineering_pegasus` - tier 8, cost 21,400, rare
+- [Peregrine Assault Fighter](../tech_engineering_industry_1304.md) - `tech_engineering_industry_1304` - tier 8, cost 21,400
+- [Raven Class Refit](../tech_engineering_raven.md) - `tech_engineering_raven` - tier 8, cost 21,400, rare
+- [Reman Design Principles Incorporation](../tech_engineering_03663.md) - `tech_engineering_03663` - tier 8, cost 21,400
+- [Scorpion Attack Fighter](../tech_engineering_industry_1317.md) - `tech_engineering_industry_1317` - tier 8, cost 21,400
+- [Small Starship Retooling Phase](../tech_engineering_13523.md) - `tech_engineering_13523` - tier 8, cost 21,400
+- [Solar Forming](../tech_engineering_kessok_solarforming.md) - `tech_engineering_kessok_solarforming` - tier 8, cost 21,400
+- [Solar-Scale Construction](../tech_engineering_22108.md) - `tech_engineering_22108` - tier 8, cost 21,400
+- [Spokane Class Refit](../tech_engineering_spokane.md) - `tech_engineering_spokane` - tier 8, cost 21,400, rare
+- [Streamlined Hull Design](../tech_engineering_13522.md) - `tech_engineering_13522` - tier 8, cost 21,400
+- [Supercarrier Blueprints](../tech_engineering_industry_1222.md) - `tech_engineering_industry_1222` - tier 8, cost 21,400
+- [The Bite of the Predator](../tech_engineering_ekoor.md) - `tech_engineering_ekoor` - tier 8, cost 21,400
+- [The Negh'Var Project](../tech_engineering_03611.md) - `tech_engineering_03611` - tier 8, cost 21,400
+- [The New Next Generation](../tech_engineering_lower_decks.md) - `tech_engineering_lower_decks` - tier 8, cost 21,400
+- [The Sword and the Scimitar](../tech_engineering_03664.md) - `tech_engineering_03664` - tier 8, cost 21,400
+- [Advanced Pursuit Craft](../tech_engineering_industry_1309.md) - `tech_engineering_industry_1309` - tier 9, cost 27,200
+- [Advanced Warship Prototype](../tech_engineering_03613.md) - `tech_engineering_03613` - tier 9, cost 27,200, rare
+- [Alpha Jem'Hadar Fighter](../tech_engineering_industry_1321.md) - `tech_engineering_industry_1321` - tier 9, cost 27,200
+- [Dedicated Fighter Wing](../tech_engineering_industry_1260.md) - `tech_engineering_industry_1260` - tier 9, cost 27,200
+- [Division 14](../tech_engineering_osler.md) - `tech_engineering_osler` - tier 9, cost 27,200, rare
+- [Fist of Kahless](../tech_engineering_03612.md) - `tech_engineering_03612` - tier 9, cost 27,200
+- [Future-Tech Overhaul](../tech_engineering_03524.md) - `tech_engineering_03524` - tier 9, cost 27,200
+- [Galactic-Scale Construction](../tech_engineering_22109.md) - `tech_engineering_22109` - tier 9, cost 27,200, rare
+- [Next Generation Excelsior Project](../tech_engineering_12352.md) - `tech_engineering_12352` - tier 9, cost 27,200, rare
+- [Omega](../tech_engineering_12902.md) - `tech_engineering_12902` - tier 9, cost 27,200
+- [Omega Probe Design](../tech_engineering_12904.md) - `tech_engineering_12904` - tier 9, cost 27,200
+- [Omega Scout Design](../tech_engineering_12903.md) - `tech_engineering_12903` - tier 9, cost 27,200
+- [Outer Solar Defense Perimeter](../tech_engineering_spaceport_562.md) - `tech_engineering_spaceport_562` - tier 9, cost 27,200
+- [Texas Class Automation](../tech_engineering_texas.md) - `tech_engineering_texas` - tier 9, cost 27,200
+- [The Dark Jewels of the Union](../tech_engineering_kulinor.md) - `tech_engineering_kulinor` - tier 9, cost 27,200
+- [The Revenge of the Vanquisher](../tech_engineering_undine_vanquish.md) - `tech_engineering_undine_vanquish` - tier 9, cost 27,200
+- [Typhon Class Carrier](../tech_engineering_12355.md) - `tech_engineering_12355` - tier 9, cost 27,200, rare
+- [Vigilant Class Refit](../tech_engineering_vigilant.md) - `tech_engineering_vigilant` - tier 9, cost 27,200, rare
+- [Warship Prototype](../tech_engineering_03624.md) - `tech_engineering_03624` - tier 9, cost 27,200, rare
+- [Warship Prototype](../tech_engineering_03625.md) - `tech_engineering_03625` - tier 9, cost 27,200, rare
+- [Warship Prototype](../tech_engineering_03626.md) - `tech_engineering_03626` - tier 9, cost 27,200, rare
+- [Achilles Class Blueprints](../tech_engineering_achilles.md) - `tech_engineering_achilles` - tier 10, cost 33,800, rare
+- [Advance Son'a Ship construction](../tech_engineering_sona.md) - `tech_engineering_sona` - tier 10, cost 33,800
+- [Advanced Exploration Cruiser Prototype](../tech_engineering_03525.md) - `tech_engineering_03525` - tier 10, cost 33,800, rare
+- [Annoraxian Timeship designs](../tech_engineering_annoraxian.md) - `tech_engineering_annoraxian` - tier 10, cost 33,800, rare
+- [Century Class Advanced Explorer](../tech_engineering_century.md) - `tech_engineering_century` - tier 10, cost 33,800, rare
+- [Chroniton Displacement Jump Drive](../tech_engineering_17017.md) - `tech_engineering_17017` - tier 10, cost 33,800, rare
+- [Chroniton Displacement Shielding](../tech_engineering_17016.md) - `tech_engineering_17016` - tier 10, cost 33,800, rare
+- [Chroniton Displacement Shielding](../tech_engineering_17020.md) - `tech_engineering_17020` - tier 10, cost 33,800, rare
+- [Chroniton Reactor Core](../tech_engineering_17018.md) - `tech_engineering_17018` - tier 10, cost 33,800, rare
+- [Conquering the Dark](../tech_engineering_12917.md) - `tech_engineering_12917` - tier 10, cost 33,800
+- [Exploration Cruiser Prototype](../tech_engineering_03542.md) - `tech_engineering_03542` - tier 10, cost 33,800, rare
+- [Exploration Cruiser Prototype](../tech_engineering_03543.md) - `tech_engineering_03543` - tier 10, cost 33,800, rare
+- [Exploration Cruiser Prototype](../tech_engineering_03544.md) - `tech_engineering_03544` - tier 10, cost 33,800, rare
+- [Heat Recyclers](../tech_engineering_industry_1261.md) - `tech_engineering_industry_1261` - tier 10, cost 33,800
+- [Heavy Escort Prototype](../tech_engineering_03545.md) - `tech_engineering_03545` - tier 10, cost 33,800, rare
+- [Heavy Escort Prototype](../tech_engineering_03546.md) - `tech_engineering_03546` - tier 10, cost 33,800, rare
+- [Heavy Escort Prototype](../tech_engineering_03547.md) - `tech_engineering_03547` - tier 10, cost 33,800, rare
+- [High density chroniton manipulation](../tech_krenim_bombardment.md) - `tech_krenim_bombardment` - tier 10, cost 33,800, rare
+- [Hull Integrity](../tech_engineering_industry_1228.md) - `tech_engineering_industry_1228` - tier 10, cost 33,800, rare
+- [Intergalactic Expansion](../tech_engineering_02920.md) - `tech_engineering_02920` - tier 10, cost 33,800
+- [Jem'Hadar Fleet Carrier Prototype](../tech_engineering_industry_1266.md) - `tech_engineering_industry_1266` - tier 10, cost 33,800, rare
+- [Kemocite Fuel Reactor](../tech_engineering_17022.md) - `tech_engineering_17022` - tier 10, cost 33,800, rare
+- [Last Line of Defense](../tech_engineering_deimos.md) - `tech_engineering_deimos` - tier 10, cost 33,800
+- [Long Range Slipstream Prototype](../tech_engineering_dauntless.md) - `tech_engineering_dauntless` - tier 10, cost 33,800, rare
+- [Metaphasic Radiation Bombardment](../tech_engineering_metaphasic_1.md) - `tech_engineering_metaphasic_1` - tier 10, cost 33,800
+- [Metaphasic Radiation Bombardment](../tech_engineering_metaphasic_3.md) - `tech_engineering_metaphasic_3` - tier 10, cost 33,800
+- [Metaphasic Radiation Collection](../tech_engineering_metaphasic_2.md) - `tech_engineering_metaphasic_2` - tier 10, cost 33,800
+- [Metaphasic Radiation Core](../tech_engineering_metaphasic_core.md) - `tech_engineering_metaphasic_core` - tier 10, cost 33,800
+- [Omega Diamond Design](../tech_engineering_12905.md) - `tech_engineering_12905` - tier 10, cost 33,800
+- [Omega Pyramid Design](../tech_engineering_12910.md) - `tech_engineering_12910` - tier 10, cost 33,800
+- [Omega Sphere Design](../tech_engineering_12912.md) - `tech_engineering_12912` - tier 10, cost 33,800
+- [Perfected Starbase Construction Methods](../tech_starbase_6.md) - `tech_starbase_6` - tier 10, cost 33,800
+- [SC-Type Fighter](../tech_engineering_13554.md) - `tech_engineering_13554` - tier 10, cost 33,800, rare
+- [Synapses Interceptors](../tech_engineering_industry_1262.md) - `tech_engineering_industry_1262` - tier 10, cost 33,800
+- [Synchronised Firing Patterns](../tech_engineering_synchronized_560.md) - `tech_engineering_synchronized_560` - tier 10, cost 33,800
+- [Temporal Manpulation Technologies](../tech_engineering_17019.md) - `tech_engineering_17019` - tier 10, cost 33,800, rare
+- [Treats from the Delta Quadrant](../tech_engineering_yoyager_a.md) - `tech_engineering_yoyager_a` - tier 10, cost 20,800
+- [Ultimate Interceptor Design](../tech_engineering_03665.md) - `tech_engineering_03665` - tier 10, cost 33,800, rare
+- [Ultimate Raptor Design](../tech_engineering_03614.md) - `tech_engineering_03614` - tier 10, cost 33,800, rare
+- [Ultimate Warbird Design](../tech_engineering_13666.md) - `tech_engineering_13666` - tier 10, cost 33,800, rare
+- [Unity of the Hive](../tech_engineering_industry_1255.md) - `tech_engineering_industry_1255` - tier 10, cost 33,800
+- [Xindi Kemocite Overload Beam](../tech_engineering_17026.md) - `tech_engineering_17026` - tier 10, cost 33,800, rare
+- [Xindi Weapon Ship](../tech_engineering_xindi_cracker.md) - `tech_engineering_xindi_cracker` - tier 10, cost 33,800, rare
+- [Yellowstone Runabout](../tech_engineering_22341.md) - `tech_engineering_22341` - tier 10, cost 33,800, rare
+- [Advanced Heavy Escort Prototype](../tech_engineering_03526.md) - `tech_engineering_03526` - tier 11, cost 33,800, rare
+- [Aquarius-Class Auxiliary Craft](../tech_starfleet_aquarius.md) - `tech_starfleet_aquarius` - tier 11, cost 33,800, rare
+- [Discover a future worth fighting for](../tech_engineering_32c_design.md) - `tech_engineering_32c_design` - tier 11, cost 41,200
+- [Future-Tech Starship Design](../tech_engineering_03599.md) - `tech_engineering_03599` - tier 11, cost 30,200, rare
+- [Romulan D'Kazanak Class Warbird](../tech_engineering_industry_1329.md) - `tech_engineering_industry_1329` - tier 11, cost 41,200
+- [The Future Generation Ships](../tech_engineering_12354.md) - `tech_engineering_12354` - tier 11, cost 41,200, rare
+- [The Light in the Darkness](../tech_engineering_sagan.md) - `tech_engineering_sagan` - tier 11, cost 27,200

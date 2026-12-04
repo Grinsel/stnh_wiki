@@ -1,0 +1,116 @@
+# Duotronic Computers
+
+- **Type:** Technology
+- **ID:** `tech_physics_duotronic_4`
+- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_duotronic_4](https://www.stnewhorizons.org/tech.html?focus=tech_physics_duotronic_4)
+
+## Properties
+
+- **Area:** Physics
+- **Category:** Computing
+- **Tier:** 3
+- **Research cost:** 3200
+- **Weight:** 300 (base weight for being offered as a research option)
+- **Rare:** No
+- **Dangerous:** No
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_physics_duotronic_4`
+
+## Description
+
+Duotronics, a form of 23rd century computer technology designed by the Federation Doctor Richard Daystrom, followed after circuitry that used components such as resistors and transistors.
+
+## Prerequisites (2)
+
+All of these must be researched first:
+
+- [Optical Computers](tech_physics_optical_2.md) (`tech_physics_optical_2`)
+- [Advanced Quantum Theory](tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
+
+## Leads to (1)
+
+Technologies that list this one as a prerequisite:
+
+- [Multitronic Computers](tech_physics_multitronic_11.md) (`tech_physics_multitronic_11`)
+
+## Effects (1)
+
+Effects "via component" are modifiers of that ship component (the wiki data collects them from the components that require this technology). They apply through the component, not as a bonus of the technology itself.
+
+### Ships
+
+- +15% Sublight Speed (`ship_speed_mult` = `0.15`) - carried by each of these 8 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 8 times this value):
+  - [Type-2 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_B.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_B`)
+  - [Type-3 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_C`)
+  - [Type-4 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_D`)
+  - [Type-5 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_E.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_E`)
+  - [Type-6 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_F.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_F`)
+  - [Type-7 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_G.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_G`)
+  - [Type-8 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_H.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_H`)
+  - [Type-9 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_I.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_I`)
+
+## Unlocks
+
+No unlocks are listed in the wiki data.
+
+The in-game tooltip of this technology has a hand-written unlock entry (game script `prereqfor_desc`, kind `custom`). Its title and text are not part of the wiki data, so they cannot be shown here. The wiki entries that require this technology are listed under "Required by other wiki entries" below.
+
+## Required by other wiki entries (41)
+
+These entries need this technology (they list it as a prerequisite):
+
+### Ship components (41)
+
+- [Type-2 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_B.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_B`)
+- [Type-3 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_C`)
+- [Type-4 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_D`)
+- [Type-5 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_E.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_E`)
+- [Type-6 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_F.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_F`)
+- [Type-7 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_G.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_G`)
+- [Type-8 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_H.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_H`)
+- [Type-9 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_I.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_I`)
+- [Type-2 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_B.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_B`)
+- [Type-3 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_C.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_C`)
+- [Type-4 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_D.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_D`)
+- [Type-5 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_E.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_E`)
+- [Type-6 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_F.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_F`)
+- [Type-7 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_G`)
+- [Type-8 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_H.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_H`)
+- [Type-9 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_I.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_I`)
+- [Type-10 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_J.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_J`)
+- [Type-12 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_PICKET_3_K.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_K`)
+- [Type-3 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_C.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_C`)
+- [Type-5 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E`)
+- [Type-6 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_F.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_F`)
+- [Type-7 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_G.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_G`)
+- [Type-8 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_H.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_H`)
+- [Type-9 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_I.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_I`)
+- [Type-10 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_J.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_J`)
+- [Type-12 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_K.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_K`)
+- [Type-14 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_L.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_L`)
+- [Type-16 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_M.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_M`)
+- [Type-18 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_N.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_N`)
+- [Type-20 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_O`)
+- [Type-6 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_F.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_F`)
+- [Type-7 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_G.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_G`)
+- [Type-8 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_H.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_H`)
+- [Type-9 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_I.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_I`)
+- [Type-10 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_J.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_J`)
+- [Type-12 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_K`)
+- [Type-14 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_L.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_L`)
+- [Type-16 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_M.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_M`)
+- [Type-18 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_N`)
+- [Type-20 Duotronic Computer](../components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_O.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_O`)
+- [Duotronic Computer](../components/required_hero_computer_3.md) (`required_hero_computer_3`)
+
+## Faction availability
+
+The data marks this technology for these factions:
+
+- Machine: Available (condition: `uses_trigger`)
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

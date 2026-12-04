@@ -1,0 +1,434 @@
+# STH_hero_leader_tng.40
+
+- **Type:** Event
+- **ID:** `STH_hero_leader_tng.40`
+- **Listed in:** [Events > STH_hero_leader_tng](groups/sth-hero-leader-tng.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.40](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.40)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_hero_leader_tng` (faction: generic, category: misc, 13 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_tng_scenario_hero_leader_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Country flag *"klingon_empire"* is set
+- Is Member World: **no**
+- **Any Owned Pop Species:**
+  - Species class is **Humanoid**
+- Target "klingonSpecies" exists
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Years passed: at least 3
+  - **Not:** Country flag *"korLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: Kor
+    - Gender: Male
+    - +69 Set Age
+    - +3 Skill
+    - **Traits:**
+      - Trait: Honoured Elder
+      - Trait: Resilient
+      - Trait: Order of Kahless
+      - Trait: Hero
+      - Trait: House of Kor
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"korLeader"*
+      - Remember this globally as target *"korLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_kor"*
+      - Set leader flag *"leader_klingon_house_selected"*
+  - **The newly created leader:**
+    - Remember this as target *"Kor"*
+  - Set country flag *"korLeader_spawned"*
+  - *Log: "Kor Spawned"*
+  - **If the following is true:**
+    - Is AI-controlled
+  - **Then do:**
+    - **Pick a random owned fleet:**
+      - **Where:**
+        - **Not:** The leader exists
+      - Assign leader: Target "korLeader"
+- **If the following is true:**
+  - Years passed: at least 2
+  - **Not:** Country flag *"kangLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: Kang
+    - Gender: Male
+    - +72 Set Age
+    - +3 Skill
+    - **Traits:**
+      - Trait: Honoured Elder
+      - Trait: Resilient
+      - Trait: Order of Kahless
+      - Trait: House of Kang
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"kangLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_kang"*
+      - Set leader flag *"leader_klingon_house_selected"*
+  - **The newly created leader:**
+    - Remember this as target *"Kang"*
+  - Set country flag *"kangLeader_spawned"*
+  - *Log: "Kang Spawned"*
+  - **If the following is true:**
+    - Is AI-controlled
+  - **Then do:**
+    - **Pick a random owned fleet:**
+      - **Where:**
+        - **Not:** The leader exists
+      - Assign leader: Target "Kang"
+- **If the following is true:**
+  - Years passed: at least 6
+  - **Not:** Country flag *"kolothLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: Koloth
+    - Gender: Male
+    - +74 Set Age
+    - +3 Skill
+    - **Traits:**
+      - Trait: Honoured Elder
+      - Trait: Order of Kahless
+      - Trait: House of Koloth
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"kolothLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_koloth"*
+      - Set leader flag *"leader_klingon_house_selected"*
+      - Remember this globally as target *"kolothLeader"*
+  - **The newly created leader:**
+    - Remember this as target *"Koloth"*
+  - Set country flag *"kolothLeader_spawned"*
+  - *Log: "Koloth Spawned"*
+- **If the following is true:**
+  - Years passed: at least 50
+  - **Not:** Country flag *"gowronLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:KlingonSpecies
+    - Name: Gowron
+    - Gender: Male
+    - +30 Set Age
+    - +3 Skill
+    - **Traits:**
+      - Trait: Glory Seeker
+      - Trait: House of Gowron
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"gowronLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_gowron"*
+      - Set leader flag *"leader_klingon_house_selected"*
+      - Remember this globally as target *"gowronLeader"*
+      - Change Leader Portrait: CharGowron
+  - Set country flag *"gowronLeader_spawned"*
+  - *Log: "Gowron Spawned"*
+- **If the following is true:**
+  - Years passed: at least 20
+  - **Not:** Country flag *"kmpecLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:KlingonSpecies
+    - Name: K'Mpec
+    - Gender: Male
+    - +19 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Army Veteran
+      - Trait: House of K'mpec
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"kmpecLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_kmpec"*
+      - Set leader flag *"leader_klingon_house_selected"*
+      - Remember this globally as target *"kmpecLeader"*
+      - Change Leader Portrait: CharKmpec
+  - Set country flag *"kmpecLeader_spawned"*
+  - *Log: "Kmpec Spawned"*
+  - Trigger event [STH_tng.55](STH_tng.55.md) after 7200 days (random delay up to 60 days)
+- **If the following is true:**
+  - Years passed: at least 24
+  - **Not:** Country flag *"noggraLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:KlingonSpecies
+    - Name: Noggra
+    - Gender: Male
+    - +26 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Retired Fleet Officer
+      - Trait: House of Noggra
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"noggraLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_noggra"*
+      - Set leader flag *"leader_klingon_house_selected"*
+      - Remember this globally as target *"noggraLeader"*
+  - Set country flag *"noggraLeader_spawned"*
+  - *Log: "Noggra Spawned"*
+- **If the following is true:**
+  - Years passed: 57
+  - **Not:** Country flag *"durasLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: Duras
+    - Gender: Male
+    - +20 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Squadron Leader
+      - Trait: Lawless
+      - Trait: Resilient
+      - Trait: House of Duras
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"durasLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_duras"*
+      - Set leader flag *"leader_klingon_house_selected"*
+  - Set country flag *"durasLeader_spawned"*
+  - *Log: "Duras Spawned"*
+- **If the following is true:**
+  - Years passed: 64
+  - **Not:** Country flag *"kurnLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: Kurn
+    - Gender: Male
+    - +26 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Fleet Logistician
+      - Trait: Resilient
+      - Trait: House of Mogh
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"kurnLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"stnh_hero_leader"*
+      - Set leader flag *"leader_klingon_house_mogh"*
+      - Set leader flag *"leader_klingon_house_selected"*
+  - Set country flag *"kurnLeader_spawned"*
+  - *Log: "Kurn Spawned"*
+- **If the following is true:**
+  - Years passed: at least 49
+  - **Not:** Country flag *"martokLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: Martok
+    - Gender: Male
+    - +30 Set Age
+    - +4 Skill
+    - **Traits:**
+      - Trait: Fleet Logistician
+      - Trait: Security Chief
+      - Trait: House of Martok
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"martokLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharMartok
+      - Set leader flag *"leader_klingon_house_martok"*
+      - Set leader flag *"leader_klingon_house_selected"*
+      - Remember this globally as target *"martokLeader"*
+      - Set leader flag *"stnh_hero_leader"*
+  - Set country flag *"martokLeader_spawned"*
+  - *Log: "Martok Spawned"*
+- **If the following is true:**
+  - Years passed: at least 49
+  - **Not:** Country flag *"nudaqLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:KlingonSpecies
+    - Name: Nu'Daq
+    - Gender: Male
+    - +30 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: By the Book
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"martokLeader"*
+      - Kdf Hero Recruit Message: **yes**
+  - Set country flag *"nudaqLeader_spawned"*
+  - *Log: "Nu'Daq Spawned"*
+- **If the following is true:**
+  - Years passed: at least 58
+  - **Not:** Country flag *"lursaLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: Lursa
+    - Gender: Female
+    - +26 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Fleet Logistician
+      - Trait: Aggressive
+      - Trait: House of Duras
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"lursaLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_duras"*
+      - Set leader flag *"leader_klingon_house_selected"*
+      - Remember this globally as target *"lursaLeader"*
+      - Change Leader Portrait: CharLursa
+      - Set leader flag *"stnh_hero_leader"*
+  - Set country flag *"lursaLeader_spawned"*
+  - *Log: "Lursa Spawned"*
+- **If the following is true:**
+  - Years passed: at least 61
+  - **Not:** Country flag *"betorLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: B'Etor
+    - Gender: Female
+    - +23 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Carefree
+      - Trait: Bloodthirsty
+      - Trait: House of Duras
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"betorLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Set leader flag *"leader_klingon_house_duras"*
+      - Set leader flag *"leader_klingon_house_selected"*
+      - Remember this globally as target *"betorLeader"*
+      - Set leader flag *"stnh_hero_leader"*
+      - Change Leader Portrait: CharBetor
+  - Set country flag *"betorLeader_spawned"*
+  - *Log: "B'Etor Spawned"*
+- **If the following is true:**
+  - Years passed: at least 66
+  - **Not:** Country flag *"grilkaLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:KlingonSpecies
+    - Name: Grilka
+    - Gender: Female
+    - +28 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Meticulous
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"grilkaLeader"*
+      - Kdf Hero Recruit Message: **yes**
+      - Remember this globally as target *"grilkaLeader"*
+  - Set country flag *"grilkaLeader_spawned"*
+  - *Log: "Grilka Spawned"*
+- **If the following is true:**
+  - Years passed: at least 82
+  - **Not:** Country flag *"korinLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: K'Orin
+    - Gender: Male
+    - +35 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Fleet Logistician
+      - Trait: Glory Seeker
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"korinLeader"*
+      - Kdf Hero Recruit Message: **yes**
+  - Set country flag *"korinLeader_spawned"*
+  - *Log: "K'orin Spawned"*
+- **If the following is true:**
+  - Years passed: at least 95
+  - **Not:** Country flag *"maahLeader_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:KlingonSpecies
+    - Name: Ma'Ah
+    - Gender: Male
+    - +29 Set Age
+    - +1 Skill
+    - **Traits:**
+      - Trait: Fleet Logistician
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"maahLeader"*
+      - Kdf Hero Recruit Message: **yes**
+  - Set country flag *"maahLeader_spawned"*
+  - *Log: "Maah Spawned"*
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`STH_hero_leader_tng.1`](STH_hero_leader_tng.1.md) - via its own effects (not a specific option)
+
+## Triggers (1)
+
+Events this event fires:
+
+- [Leadership Challenge](STH_tng.55.md) (`STH_tng.55`) - from the event's own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 5.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader.10`](STH_hero_leader.10.md)
+- depth 2: [Mysterious Signal Detected](STH_cause_effect.102.md) (`STH_cause_effect.102`)
+- depth 3: [`STH_hero_leader_tng.10`](STH_hero_leader_tng.10.md)
+- depth 4: [`STH_hero_leader_tng.1`](STH_hero_leader_tng.1.md)
+- depth 5: [`STH_hero_leader_tng.40`](STH_hero_leader_tng.40.md) <- **this event**
+
+## Flags set by this event
+
+`betorLeader`, `betorLeader_spawned`, `durasLeader`, `durasLeader_spawned`, `gowronLeader`, `gowronLeader_spawned`, `grilkaLeader`, `grilkaLeader_spawned`, `kangLeader`, `kangLeader_spawned`, `kmpecLeader`, `kmpecLeader_spawned`, `kolothLeader`, `kolothLeader_spawned`, `korinLeader`, `korinLeader_spawned`, `korLeader`, `korLeader_spawned`, `kurnLeader`, `kurnLeader_spawned`, `leader_klingon_house_duras`, `leader_klingon_house_gowron`, `leader_klingon_house_kang`, `leader_klingon_house_kmpec`, `leader_klingon_house_koloth`, `leader_klingon_house_kor`, `leader_klingon_house_martok`, `leader_klingon_house_mogh`, `leader_klingon_house_noggra`, `leader_klingon_house_selected`, `lursaLeader`, `lursaLeader_spawned`, `maahLeader`, `maahLeader_spawned`, `martokLeader`, `martokLeader_spawned`, `noggraLeader`, `noggraLeader_spawned`, `nudaqLeader_spawned`, `stnh_hero_leader`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

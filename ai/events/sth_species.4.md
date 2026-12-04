@@ -1,0 +1,287 @@
+# sth_species.4
+
+- **Type:** Event
+- **ID:** `sth_species.4`
+- **Listed in:** [Events > sth_species](groups/sth-species.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_species&selectedEvent=sth_species.4](https://www.stnewhorizons.org/events.html?namespace=sth_species&selectedEvent=sth_species.4)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `sth_species` (faction: generic, category: misc, 15 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_species_mechanics.txt`
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Country flag *"husnock_ascendency"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"husspecies"*
+  - **If the following is true:**
+    - Target "husspecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Husspecies
+    - **Target "husspecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Husnock Ascendency
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"kobali_republic"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Necroid**
+    - Remember this as target *"kobspecies"*
+  - **If the following is true:**
+    - Target "kobspecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Kobspecies
+    - **Target "kobspecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Kobali Republic
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"turei_commonwealth"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"turspecies"*
+  - **If the following is true:**
+    - Target "turspecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Turspecies
+    - **Target "turspecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Turei Commonwealth
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"kazon_sects"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"kazspecies"*
+  - **If the following is true:**
+    - Target "kazspecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Kazspecies
+    - **Target "kazspecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Kazon Sects
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"malon_sanctity"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"malspecies"*
+  - **If the following is true:**
+    - Target "malspecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Malspecies
+    - **Target "malspecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Malon Sanctity
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"lyran_star_empire"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"lynspecies"*
+  - **If the following is true:**
+    - Target "lynspecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Lynspecies
+    - **Target "lynspecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Lyran Star Empire
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"gorn_empire"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Reptilian**
+    - Remember this as target *"gorpecies"*
+  - **If the following is true:**
+    - Target "gorpecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Gorpecies
+    - **Target "gorpecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Gorn Empire
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"hydran_kingdom"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Amphibian**
+    - Remember this as target *"hydrspecies"*
+  - **If the following is true:**
+    - Target "hydrspecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Hydrspecies
+    - **Target "hydrspecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Hydran Kingdom
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"breen_confederacy"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"brespecies"*
+  - **If the following is true:**
+    - Target "brespecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:Brespecies
+    - **Target "brespecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Breen Confederacy
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"flaxian_hegemony"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"flaSpecies"*
+  - **If the following is true:**
+    - Target "flaSpecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:FlaSpecies
+    - **Target "flaSpecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Flaxian Hegemony
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"cheronite_nation"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"cheSpecies"*
+  - **If the following is true:**
+    - Target "cheSpecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:CheSpecies
+    - **Target "cheSpecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Cheronite Nation
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"saurian_league"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Saurian**
+    - Remember this as target *"sauSpecies"*
+  - **If the following is true:**
+    - Target "sauSpecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:SauSpecies
+    - **Target "sauSpecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Saurian League
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"deltan_union"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"delSpecies"*
+  - **If the following is true:**
+    - Target "delSpecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:DelSpecies
+    - **Target "delSpecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Deltan Union
+        - Type: Full Citizenship
+- **If the following is true:**
+  - Country flag *"kraylor_republic"* is set
+  - Is AI-controlled
+- **Then do:**
+  - **Random Owned Pop Group:**
+    - **Where:**
+      - Species class is **Humanoid**
+    - Remember this as target *"kraSpecies"*
+  - **If the following is true:**
+    - Target "kraSpecies" exists
+  - **Then do:**
+    - **Change Dominant Species:**
+      - Species: Event Target:KraSpecies
+    - **Target "kraSpecies":**
+      - **Set Citizenship Type:**
+        - Empire: Event Target:Kraylor Republic
+        - Type: Full Citizenship
+
+## Triggered By (2)
+
+Events that fire this event:
+
+- [`sth_species.1`](sth_species.1.md) - via its own effects (not a specific option)
+- [`sth_species.999`](sth_species.999.md) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 10 events linked by triggering. Chain start: [`sth_species.1`](sth_species.1.md); this event is at depth 1.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [`sth_species.1`](sth_species.1.md)
+- depth 1: [`sth_species.2`](sth_species.2.md)
+- depth 1: [`sth_species.3`](sth_species.3.md)
+- depth 1: [`sth_species.4`](sth_species.4.md) <- **this event**
+- depth 1: [`sth_species.5`](sth_species.5.md)
+- depth 1: [`sth_species.6`](sth_species.6.md)
+- depth 1: [`sth_species.7`](sth_species.7.md)
+- depth 1: [`sth_species.8`](sth_species.8.md)
+- depth 1: [`sth_species.9`](sth_species.9.md)
+- depth 2: [`sth_species.999`](sth_species.999.md)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

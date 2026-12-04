@@ -1,0 +1,65 @@
+# Light Plasma Disruptor Cannon II
+
+- **Type:** Ship component
+- **ID:** `SMALL_PLASMA_CANNON_DISRUPTOR_2`
+- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PLASMA_CANNON_DISRUPTOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PLASMA_CANNON_DISRUPTOR_2)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Small (`small`)
+- **Component set:** `PLASMA_CANNON_DISRUPTOR_2`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_plasma_cannon_disruptor_2_small` (frame 1)
+- **File:** `STH_weapons_cannons.txt`
+
+## Description
+
+Technology Level: 5
+
+Anti-Armor Weapon
+
+Weapon Cost: Inexpensive
+
+Energy Weapon Maximum Output:
+
+Light Plasma Disruptor Cannon II: 8.5 Gigawatts
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Reinforced Plasma Disruptor Cannon](../tech/tech_physics_plasma_230.md) (`tech_physics_plasma_230`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +18 Alloys
+  - +0.87 Tallonian Crystal
+- **Upkeep:**
+  - +0.11 Energy Credits
+  - +0.03 Alloys
+
+## Tags
+
+- `weapon_type_kinetic`
+- `weapon_type_energy`
+
+## Upgrade path
+
+- **Upgrades to:** [Light Plasma Disruptor Cannon III](SMALL_PLASMA_CANNON_DISRUPTOR_3.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_3`)
+- **Upgraded from:** [Light Plasma Disruptor Cannon](SMALL_PLASMA_CANNON_DISRUPTOR_1.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_1`)
+- **Upgrade path from here:** Light Plasma Disruptor Cannon II -> [Light Plasma Disruptor Cannon III](SMALL_PLASMA_CANNON_DISRUPTOR_3.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_3`) -> [Light Plasma Disruptor Cannon IV](SMALL_PLASMA_CANNON_DISRUPTOR_4.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_4`)
+
+## Same component set (2)
+
+Other components in set `PLASMA_CANNON_DISRUPTOR_2`:
+
+- [Heavy Plasma Disruptor Cannon II](LARGE_PLASMA_CANNON_DISRUPTOR_2.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_2`) - Large
+- [Medium Plasma Disruptor Cannon II](MEDIUM_PLASMA_CANNON_DISRUPTOR_2.md) (`MEDIUM_PLASMA_CANNON_DISRUPTOR_2`) - Medium
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,46 @@
+# preftl.10
+
+- **Type:** Event
+- **ID:** `preftl.10`
+- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.10](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.10)
+
+## Properties
+
+- **Event type:** Situation (`situation_event`)
+- **Namespace:** `preftl` (faction: generic, category: misc, 111 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `first_contact_dlc_situation_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- **None of these:**
+  - Has Situation Flag: Technological Breakthrough
+  - Has Situation Flag: Technological Setback
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Randomly choose one of:**
+  - **33:**
+    - **Set Timed Situation Flag:**
+      - Flag: Technological Breakthrough
+      - `months = 12`
+  - **33:**
+    - **Set Timed Situation Flag:**
+      - Flag: Technological Breakthrough
+      - `months = 6`
+  - **33:**
+    - **Set Timed Situation Flag:**
+      - Flag: Technological Breakthrough
+      - `months = 3`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

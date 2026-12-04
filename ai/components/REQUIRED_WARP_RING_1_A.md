@@ -1,0 +1,70 @@
+# Type-1 Coleopteric Warp Engine
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_WARP_RING_1_A`
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_RING_1_A](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_RING_1_A)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_warp`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_warp_ring_1` (frame 1)
+- **File:** `STH_warp_components.txt`
+
+## Description
+
+Warp Engine
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 0
+
+Maximum Sustainable Warp Factor: 2.4
+
+Warp Core Output: 5 Kolem
+
+The Coleopteric Warp Engine utilises a ring-like outboard coil manifold rather than common linear warp nacelles and due to easily accessible nature of this engine, it is cheaper to mass produce than our Warp III engines, however, it will come at cost of our power generation.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** 111
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Coleopteric Warp Engine](../tech/tech_physics_coleopteric_67.md) (`tech_physics_coleopteric_67`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +7 Alloys
+  - +20 Dilithium
+- **Upkeep:**
+  - +0.13 Dilithium
+
+## Modifiers
+
+- **Modifier:**
+  - +1% Shields
+
+## Upgrade path
+
+- **Upgrades to:** [Type-1 Advanced Mk. II Coleopteric Warp Engine](REQUIRED_WARP_RING_2_A.md) (`REQUIRED_WARP_RING_2_A`)
+- **Upgrade path from here:** Type-1 Coleopteric Warp Engine -> [Type-1 Advanced Mk. II Coleopteric Warp Engine](REQUIRED_WARP_RING_2_A.md) (`REQUIRED_WARP_RING_2_A`) -> [Type-1 Superior Mk. III Coleopteric Warp Engine](REQUIRED_WARP_RING_3_A.md) (`REQUIRED_WARP_RING_3_A`) -> [Type-1 Interlocking Mk. IV Coleopteric Warp Engine](REQUIRED_WARP_RING_4_A.md) (`REQUIRED_WARP_RING_4_A`) -> [Type-1 Triple-Ring Mk. V Coleopteric Warp Engine](REQUIRED_WARP_RING_5_A.md) (`REQUIRED_WARP_RING_5_A`) -> [Type-1 Dynamic Arc Mk. VI Coleopteric Warp Engine](REQUIRED_WARP_RING_6_A.md) (`REQUIRED_WARP_RING_6_A`) -> [Type-1 Multi-Ring Mk. VII Coleopteric Warp Engine](REQUIRED_WARP_RING_7_A.md) (`REQUIRED_WARP_RING_7_A`) -> [Type-1 Multi-Ring Mk. VIII Coleopteric Warp Engine](REQUIRED_WARP_RING_8_A.md) (`REQUIRED_WARP_RING_8_A`)
+
+## Same component set
+
+699 other components belong to set `required_warp` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

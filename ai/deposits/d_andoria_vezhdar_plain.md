@@ -1,0 +1,33 @@
+# Vezhdar Plain
+
+- **Type:** Deposit
+- **ID:** `d_andoria_vezhdar_plain`
+- **Listed in:** [Deposits > No category (part 2 of 2)](groups/no-category.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_andoria_vezhdar_plain](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_andoria_vezhdar_plain)
+
+## Info
+
+- **Category:** None
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_andoria_vezhdar_plain`
+- **File:** `sth_deposits.txt`
+
+## Description
+
+The Vezhdar Plain is a large, featureless geographical area on Andor.
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +1 Max Districts
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

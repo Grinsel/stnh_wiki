@@ -1,0 +1,80 @@
+# required_data_fed_shuttle_type_7_shuttle_2
+
+- **Type:** Ship component
+- **ID:** `required_data_fed_shuttle_type_7_shuttle_2`
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_shuttle_type_7_shuttle_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_shuttle_type_7_shuttle_2)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_data_fed_shuttle_type_7_shuttle`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_data_fed_shuttle_type_7_shuttle_2` (frame 1)
+- **File:** `STH_unique_data_components.txt`
+
+## Description
+
+Archetype: Shuttle
+
+Archetype: A shuttlecraft or shuttle or glider, was a type of auxiliary space vessel typically attached to a starship or a starbase. Most shuttles were short-range transports, possessing only impulse drive or a limited warp capability.
+
+Type-7 Shuttlecraft
+
+Max Tech Level: 9
+
+Warp Core Size: B
+
+Computer Size: B
+
+Shield Size: B
+
+Thruster Size: B
+
+Hull Size: B
+
+Ship Class: The Type 7 shuttle was a short to medium range auxiliary craft. Some shuttles were equipped with warp drive and were useful for interstellar travel.
+
+Refit: %N/C%
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -1
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Delta Flyer Prototype](../tech/tech_engineering_industry_1305.md) (`tech_engineering_industry_1305`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +2 Alloys
+- **Upkeep:**
+  - +0.01 Alloys
+  - +0.02 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +55% Ship Base Speed
+  - +25% Evasion
+
+## Upgrade path
+
+- **Upgraded from:** [Delta-Flyer Refit](required_data_fed_shuttle_type_7_shuttle_1.md) (`required_data_fed_shuttle_type_7_shuttle_1`)
+
+## Same component set (1)
+
+Other components in set `required_data_fed_shuttle_type_7_shuttle`:
+
+- [Delta-Flyer Refit](required_data_fed_shuttle_type_7_shuttle_1.md) (`required_data_fed_shuttle_type_7_shuttle_1`) - Small
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

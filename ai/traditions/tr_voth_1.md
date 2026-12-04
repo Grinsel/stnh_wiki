@@ -1,0 +1,57 @@
+# Voth Technology
+
+- **Type:** Tradition
+- **ID:** `tr_voth_1`
+- **Listed in:** [Traditions > Distant Origins Traditions](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_voth_1](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_voth_1)
+
+## Properties
+
+- **Tree:** Distant Origins Traditions (`voth`)
+- **Role:** Tradition (`node`)
+- **Position:** level 1 of 2
+- **File:** `STH_country.txt`
+- **Icon:** `tr_voth_1`
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - +15% Research Speed
+
+## Tradition tree: Distant Origins Traditions
+
+No predecessor inside the tree (first row).
+
+Leads to (arrows out of this tradition):
+
+- [Voth Culture](tr_voth_2.md) (`tr_voth_2`)
+
+The whole tree:
+
+- Adoption bonus: [Distant Origins Traditions](tr_voth_adopt.md) (`tr_voth_adopt`)
+- Level 1: [Voth Technology](tr_voth_1.md) (`tr_voth_1`)
+- Level 1: [Voth Warfare](tr_voth_3.md) (`tr_voth_3`)
+- Level 2: [Voth Culture](tr_voth_2.md) (`tr_voth_2`) - after Voth Technology
+- Level 2: [Voth Transwarp](tr_voth_4.md) (`tr_voth_4`) - after Voth Warfare
+- Level 2: [Ministry of Elders](tr_voth_5.md) (`tr_voth_5`) - after Voth Warfare
+- Completion bonus: [Distant Origins Finished](tr_voth_finish.md) (`tr_voth_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 10000`
+
+## Referenced by (1)
+
+Governance entries (governments, civics, authorities, policies, edicts, councilors, traditions, ascension perks) whose data mention this entry:
+
+### Traditions (1)
+
+- [Voth Culture](tr_voth_2.md) (`tr_voth_2`) - in: requirements
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

@@ -1,0 +1,1583 @@
+# STH_hero_age.1000
+
+- **Type:** Event
+- **ID:** `STH_hero_age.1000`
+- **Listed in:** [Events > STH_hero_age](groups/sth-hero-age.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&selectedEvent=STH_hero_age.1000](https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&selectedEvent=STH_hero_age.1000)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_hero_age` (faction: generic, category: misc, 38 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_hero_leader_age_mechanics.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Has Unique Leader Portraits: **yes**
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"admiralBlack"* is set
+  - Change Leader Portrait: Admiral Black (Mirror)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"williamGardner"* is set
+  - Change Leader Portrait: Adm Gardner (Mirror)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tellargav"* is set
+  - Change Leader Portrait: CharGav
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"voqLeader"* is set
+  - Change Leader Portrait: CharVoq
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"voqLeader"* is set
+  - Change Leader Portrait: CharVoq
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"androidData"* is set
+  - Change Leader Portrait: CharData
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"androidLore"* is set
+  - Change Leader Portrait: CharLore
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tomalak"* is set
+  - Change Leader Portrait: CharTomalak
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"vlas"* is set
+  - Change Leader Portrait: CharVlas
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"martokLeader"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 80
+  - **Then do:**
+    - Change Leader Portrait: CharMartok
+  - **If the following is true:**
+    - Leader Age: at least 81
+  - **Then do:**
+    - Change Leader Portrait: CharMartok Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"gowronLeader"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 80
+  - **Then do:**
+    - Change Leader Portrait: CharGowron
+  - **If the following is true:**
+    - Leader Age: at least 81
+  - **Then do:**
+    - Change Leader Portrait: CharGowron Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"voqLeader"* is set
+  - Change Leader Portrait: CharVoq
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"lrellLeader"* is set
+  - Change Leader Portrait: CharLRell
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"gorkonLeader"* is set
+  - Change Leader Portrait: CharGorkon
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"ChangLeader"* is set
+  - Change Leader Portrait: CharChang
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"lursaLeader"* is set
+  - Change Leader Portrait: CharLursa
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"betorLeader"* is set
+  - Change Leader Portrait: CharBetor
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"gwyndala"* is set
+  - Change Leader Portrait: CharGwyndala
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"jaresh-inyo"* is set
+  - Change Leader Portrait: ChaJaresh
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tkuvmaLeader"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 50
+  - **Then do:**
+    - Change Leader Portrait: Chartkuvma
+  - **If the following is true:**
+    - Leader Age: at least 51
+  - **Then do:**
+    - Change Leader Portrait: Chartkuvma 2
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"erikahernandez"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 55
+  - **Then do:**
+    - Change Leader Portrait: Erika Hernandez
+  - **If the following is true:**
+    - Leader Age: at least 56
+  - **Then do:**
+    - Change Leader Portrait: CharErikaHernandez Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"jonathanArcher"* is set
+  - Change Leader Portrait: Jon Archer
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"daystrom"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 57
+  - **Then do:**
+    - Change Leader Portrait: Richard Daystrom
+  - **If the following is true:**
+    - Leader Age: at least 56
+  - **Then do:**
+    - Change Leader Portrait: CharRichardDaystrom Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tpol"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 110
+  - **Then do:**
+    - Change Leader Portrait: T'Pol
+  - **If the following is true:**
+    - Leader Age: at least 111
+    - Leader Age: fewer than 150
+  - **Then do:**
+    - Change Leader Portrait: T'Pol (Mirror)
+  - **If the following is true:**
+    - Leader Age: at least 151
+  - **Then do:**
+    - Change Leader Portrait: T'Pol (Old)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"soval"* is set
+  - Change Leader Portrait: CharSoval
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tripTucker"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: Trip Tucker III (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Trip Tucker III
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"malcolmReed"* is set
+  - **If the following is true:**
+    - Leader Age: at least 54
+  - **Then do:**
+    - Change Leader Portrait: Malcolm Reed (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Malcolm Reed
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"hoshiSato"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: Hoshi Sato (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Hoshi Sato
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"travis_mayweather"* is set
+  - **If the following is true:**
+    - +5 Has Total Skill
+    - **None of these:**
+      - Has trait **Fleet Captain**
+      - Has trait **Fleet Admiral**
+      - Has trait **Rear Admiral**
+  - **Then do:**
+    - Gain trait: **Fleet Captain**
+  - **If the following is true:**
+    - +7 Has Total Skill
+    - Has trait **Fleet Captain**
+  - **Then do:**
+    - Lose trait: **Fleet Captain**
+    - Gain trait: **Commodore**
+  - **If the following is true:**
+    - Has Total Skill: at least 8
+  - **Then do:**
+    - Lose trait: **Commodore**
+    - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"majorhayes"* is set
+  - Change Leader Portrait: Major Hayes
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"maxwellForrest"* is set
+  - Change Leader Portrait: Admiral Forrest
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"paulstahmets"* is set
+  - **If the following is true:**
+    - Leader Age: at least 61
+  - **Then do:**
+    - Change Leader Portrait: Paul Stamets (Old)
+  - **If the following is true:**
+    - Leader Age: at most 60
+  - **Then do:**
+    - Change Leader Portrait: Paul Stamets
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"sarek"* is set
+  - **If the following is true:**
+    - Leader Age: more than 159
+  - **Then do:**
+    - Change Leader Portrait: CharSarek Old
+  - **If the following is true:**
+    - Leader Age: at least 101
+    - Leader Age: at most 158
+  - **Then do:**
+    - Change Leader Portrait: CharSarek 2
+  - **If the following is true:**
+    - Leader Age: at most 100
+  - **Then do:**
+    - Change Leader Portrait: CharSarek
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"spock"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 25
+  - **Then do:**
+    - Change Leader Portrait: CharSpock 01
+  - **If the following is true:**
+    - Leader Age: at least 26
+    - Leader Age: fewer than 40
+  - **Then do:**
+    - Change Leader Portrait: CharSpock 02
+  - **If the following is true:**
+    - Leader Age: at least 41
+    - Leader Age: fewer than 140
+  - **Then do:**
+    - Change Leader Portrait: CharSpock 05
+  - **If the following is true:**
+    - Leader Age: at least 141
+    - **Not:** Leader Class: Official
+  - **Then do:**
+    - Change Leader Portrait: CharSpock 03
+  - **If the following is true:**
+    - Leader Age: at least 141
+    - Leader Class: Official
+  - **Then do:**
+    - Change Leader Portrait: CharSpock 04
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"saavik"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 70
+  - **Then do:**
+    - Change Leader Portrait: CharSaavik
+  - **If the following is true:**
+    - Leader Age: at least 71
+    - Leader Age: fewer than 140
+  - **Then do:**
+    - Change Leader Portrait: CharSaavik 2
+  - **If the following is true:**
+    - Leader Age: at least 141
+  - **Then do:**
+    - Change Leader Portrait: CharSaavik Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tuvok"* is set
+  - **If the following is true:**
+    - Leader Age: more than 141
+  - **Then do:**
+    - Change Leader Portrait: CharTuvok Old
+  - **If the following is true:**
+    - Leader Age: at most 140
+  - **Then do:**
+    - Change Leader Portrait: MirrorTuvok
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"terral"* is set
+  - Change Leader Portrait: CharTerral
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"danielgreaves"* is set
+  - Change Leader Portrait: Daniel Greaves
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nathanSamuels"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharSamuels Old
+  - **If the following is true:**
+    - Leader Age: at most 59
+  - **Then do:**
+    - Change Leader Portrait: CharSamuels
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"christopherPike"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: Pike (Old)
+  - **If the following is true:**
+    - Leader Age: at most 59
+  - **Then do:**
+    - Change Leader Portrait: Christoper Pike
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"mburnham"* is set
+  - **If the following is true:**
+    - Leader Age: at least 57
+  - **Then do:**
+    - Change Leader Portrait: Michael Burnham (Old)
+  - **If the following is true:**
+    - Leader Age: at most 56
+    - Leader Age: at least 36
+  - **Then do:**
+    - Change Leader Portrait: CharBurnham 2
+  - **If the following is true:**
+    - Leader Age: at most 35
+  - **Then do:**
+    - Change Leader Portrait: Michael Burnham
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"sylviatilly"* is set
+  - **If the following is true:**
+    - Leader Age: at least 52
+  - **Then do:**
+    - Change Leader Portrait: Sylvia Tilly (Old)
+  - **If the following is true:**
+    - Leader Age: at most 51
+  - **Then do:**
+    - Change Leader Portrait: Sylvia Tilly
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"april"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: Robert April (Old)
+    - **If the following is true:**
+      - +6 Has Total Skill
+      - **None of these:**
+        - Has trait **Fleet Admiral**
+        - Has trait **Rear Admiral**
+    - **Then do:**
+      - Gain trait: **Rear Admiral**
+  - **If the following is true:**
+    - Leader Age: at most 55
+  - **Then do:**
+    - Change Leader Portrait: Robert April
+    - **If the following is true:**
+      - +6 Has Total Skill
+      - **None of these:**
+        - Has trait **Fleet Admiral**
+        - Has trait **Rear Admiral**
+    - **Then do:**
+      - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"BalthazarEdison"* is set
+  - Change Leader Portrait: CharBalthazar
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"williamGardner"* is set
+  - Change Leader Portrait: Adm Gardner (Mirror)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"admiralBlack"* is set
+  - Change Leader Portrait: CharAdmiralBlack
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"KeylaDetmer"* is set
+  - **If the following is true:**
+    - Leader Age: at least 56
+  - **Then do:**
+    - Change Leader Portrait: CharDetmer Old
+  - **If the following is true:**
+    - Leader Age: at most 55
+  - **Then do:**
+    - Change Leader Portrait: CharDetmer
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"JoannOwosekun"* is set
+  - **If the following is true:**
+    - Leader Age: at least 56
+  - **Then do:**
+    - Change Leader Portrait: CharOwo Old
+  - **If the following is true:**
+    - Leader Age: at most 55
+  - **Then do:**
+    - Change Leader Portrait: CharOwo
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"genrhys"* is set
+  - **If the following is true:**
+    - Leader Age: at least 57
+  - **Then do:**
+    - Change Leader Portrait: CharRhys Old
+  - **If the following is true:**
+    - Leader Age: at most 56
+  - **Then do:**
+    - Change Leader Portrait: CharRhys
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"rabryce"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharBryce Old
+  - **If the following is true:**
+    - Leader Age: at most 59
+  - **Then do:**
+    - Change Leader Portrait: CharBryce
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"katrinacornwell"* is set
+  - Change Leader Portrait: Katrina Cornwell
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"brettanderson"* is set
+  - **If the following is true:**
+    - Leader Age: at least 50
+  - **Then do:**
+    - Change Leader Portrait: CharBrettAnderson Old
+  - **If the following is true:**
+    - Leader Age: at most 49
+  - **Then do:**
+    - Change Leader Portrait: Brett Anderson
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"philippaGeorgiou"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: Philippa Georgiou (Old)
+  - **If the following is true:**
+    - Leader Age: at most 55
+  - **Then do:**
+    - Change Leader Portrait: Philippa Georgiou
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"jamesKirk"* is set
+  - **If the following is true:**
+    - Leader Age: at least 61
+  - **Then do:**
+    - Change Leader Portrait: James T Kirk (Old)
+  - **If the following is true:**
+    - Leader Age: at least 50
+    - Leader Age: at most 60
+  - **Then do:**
+    - Change Leader Portrait: James T Kirk
+  - **If the following is true:**
+    - Leader Age: at least 36
+    - Leader Age: at most 49
+  - **Then do:**
+    - Change Leader Portrait: CharKirk 03
+  - **If the following is true:**
+    - Leader Age: at most 35
+  - **Then do:**
+    - Change Leader Portrait: CharKirk 02
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nyotauhura"* is set
+  - **If the following is true:**
+    - Leader Age: at least 63
+  - **Then do:**
+    - Change Leader Portrait: Uhura (Old)
+  - **If the following is true:**
+    - Leader Age: at least 35
+    - Leader Age: at most 62
+  - **Then do:**
+    - Change Leader Portrait: Uhura
+  - **If the following is true:**
+    - Leader Age: at most 34
+    - Leader Age: at least 25
+  - **Then do:**
+    - Change Leader Portrait: CharUhura 2
+  - **If the following is true:**
+    - Leader Age: at most 24
+  - **Then do:**
+    - Change Leader Portrait: CharUhura 1
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"scotty"* is set
+  - **If the following is true:**
+    - Leader Age: at least 59
+  - **Then do:**
+    - Change Leader Portrait: Scotty (Old)
+  - **If the following is true:**
+    - Leader Age: at least 35
+    - Leader Age: at most 58
+  - **Then do:**
+    - Change Leader Portrait: Scotty
+  - **If the following is true:**
+    - Leader Age: at most 34
+  - **Then do:**
+    - Change Leader Portrait: CharScotty 1
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"hughculber"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: Dr Culber (Old)
+  - **If the following is true:**
+    - Leader Age: at most 59
+  - **Then do:**
+    - Change Leader Portrait: Dr Culber
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"mirrorlorca"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: CharLorca Old
+  - **If the following is true:**
+    - Leader Age: at most 57
+  - **Then do:**
+    - Change Leader Portrait: Gabriel Lorca
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"drMbenga"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: Dr M'Benga (Old)
+  - **If the following is true:**
+    - Leader Age: at most 57
+  - **Then do:**
+    - Change Leader Portrait: Dr M'Benga
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nurseChapel"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: Nurse Chapel (Old)
+    - **If the following is true:**
+      - **Not:** Leader flag *"drChapel"* is set
+    - **Then do:**
+      - Set leader flag *"drChapel"*
+      - Lose trait: **Nurse**
+      - Gain trait: **Doctor**
+  - **If the following is true:**
+    - Leader Age: at most 60
+    - Leader Age: at least 40
+  - **Then do:**
+    - Change Leader Portrait: CharChapel Tos
+  - **If the following is true:**
+    - Leader Age: fewer than 39
+  - **Then do:**
+    - Change Leader Portrait: Nurse Chapel
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"georgeSKirk"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: CharSKirk Old
+  - **If the following is true:**
+    - Leader Age: at most 57
+  - **Then do:**
+    - Change Leader Portrait: CharSKirk
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"ericaOrtegas"* is set
+  - **If the following is true:**
+    - Leader Age: at least 59
+  - **Then do:**
+    - Change Leader Portrait: Erika Ortegas (Old)
+  - **If the following is true:**
+    - Leader Age: at most 58
+  - **Then do:**
+    - Change Leader Portrait: Erika Ortegas
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"mariebatel"* is set
+  - **If the following is true:**
+    - Leader Age: at least 57
+  - **Then do:**
+    - Change Leader Portrait: Marie Batel (Old)
+  - **If the following is true:**
+    - Leader Age: at most 56
+  - **Then do:**
+    - Change Leader Portrait: Marie Batel
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"rudolphransom"* is set
+  - **If the following is true:**
+    - Leader Age: at least 62
+  - **Then do:**
+    - Change Leader Portrait: CharRRansom Old
+  - **If the following is true:**
+    - Leader Age: at most 61
+  - **Then do:**
+    - Change Leader Portrait: CharRRansom
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"una_chin_riley"* is set
+  - **If the following is true:**
+    - Leader Age: at least 70
+  - **Then do:**
+    - Change Leader Portrait: Una Chin-Riley (Old)
+  - **If the following is true:**
+    - Leader Age: at most 69
+  - **Then do:**
+    - Change Leader Portrait: Una Chin-Riley
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"edwardjellico"* is set
+  - **If the following is true:**
+    - Leader Age: at least 52
+  - **Then do:**
+    - Change Leader Portrait: CharJellico Old
+  - **If the following is true:**
+    - Leader Age: at most 51
+  - **Then do:**
+    - Change Leader Portrait: CharJellico
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"brucemaddox"* is set
+  - **If the following is true:**
+    - Leader Age: at least 49
+  - **Then do:**
+    - Change Leader Portrait: CharMaddox Old
+  - **If the following is true:**
+    - Leader Age: at most 50
+  - **Then do:**
+    - Change Leader Portrait: Dr Maddox
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"AlonzoFreeman"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: CharAFreeman Old
+  - **If the following is true:**
+    - Leader Age: at most 57
+  - **Then do:**
+    - Change Leader Portrait: Alonzo Freeman
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"carolfreeman"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: CharFreeman Old
+  - **If the following is true:**
+    - Leader Age: at most 57
+  - **Then do:**
+    - Change Leader Portrait: Carol Freeman
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"soniagomez"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: CharGomez Old
+  - **If the following is true:**
+    - Leader Age: at most 57
+  - **Then do:**
+    - Change Leader Portrait: Gomez
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"jackransom"* is set
+  - **If the following is true:**
+    - Leader Age: at least 59
+  - **Then do:**
+    - Change Leader Portrait: CharRansom Old
+  - **If the following is true:**
+    - Leader Age: at most 58
+  - **Then do:**
+    - Change Leader Portrait: Jack Ransom
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"bradboimler"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: CharBoimler Old
+  - **If the following is true:**
+    - Leader Age: at least 34
+    - Leader Age: at most 5
+  - **Then do:**
+    - Change Leader Portrait: CharBoimler2
+  - **If the following is true:**
+    - Leader Age: at most 33
+  - **Then do:**
+    - Change Leader Portrait: Brad Boimler
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"beckettmariner"* is set
+  - **If the following is true:**
+    - Leader Age: at least 62
+  - **Then do:**
+    - Change Leader Portrait: CharMariner Old
+  - **If the following is true:**
+    - Leader Age: at most 61
+  - **Then do:**
+    - Change Leader Portrait: Beckett Mariner
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"liamshaw"* is set
+  - **If the following is true:**
+    - Leader Age: at least 61
+  - **Then do:**
+    - Change Leader Portrait: CharLiamShaw Old
+  - **If the following is true:**
+    - Leader Age: at most 60
+  - **Then do:**
+    - Change Leader Portrait: LIam Shaw
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"leahbrahms"* is set
+  - **If the following is true:**
+    - Leader Age: at least 63
+  - **Then do:**
+    - Change Leader Portrait: Leah Brahms (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Leah Brahms
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"elizabethshelby"* is set
+  - **If the following is true:**
+    - Leader Age: at least 65
+  - **Then do:**
+    - Change Leader Portrait: Shelby (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Elizabeth Shelby
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"barclay"* is set
+  - **If the following is true:**
+    - Leader Age: at least 54
+  - **Then do:**
+    - Change Leader Portrait: CharRegBarclay Old
+  - **Otherwise:**
+    - Change Leader Portrait: Reg Barclay
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"lhstyles"* is set
+  - **If the following is true:**
+    - Leader Age: at least 65
+  - **Then do:**
+    - Change Leader Portrait: CharStyles Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharStyles
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"eddington"* is set
+  - **If the following is true:**
+    - Leader Age: at least 54
+  - **Then do:**
+    - Change Leader Portrait: CharEddington Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharEddington
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"cartwright"* is set
+  - Change Leader Portrait: Cartwright
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"raffaelamusiker"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharRaffi Old
+  - **Otherwise:**
+    - Change Leader Portrait: Raffi Musiker
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"russ"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharRuss Old
+  - **Otherwise:**
+    - Change Leader Portrait: Russ
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"rutherford"* is set
+  - Change Leader Portrait: Sam Rutherford
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"dahjAsha"* is set
+  - Change Leader Portrait: CharDahjAsha
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"sojiAsha"* is set
+  - Change Leader Portrait: CharSojiAsha
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"decker"* is set
+  - Change Leader Portrait: CharDecker
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"sulu"* is set
+  - **If the following is true:**
+    - Leader Age: at least 61
+  - **Then do:**
+    - Change Leader Portrait: Hikaru Sulu (Old)
+  - **If the following is true:**
+    - Leader Age: at least 39
+    - Leader Age: at most 60
+  - **Then do:**
+    - Change Leader Portrait: CharSulu 1
+  - **If the following is true:**
+    - Leader Age: at most 38
+  - **Then do:**
+    - Change Leader Portrait: Hikaru Sulu
+  - **If the following is true:**
+    - **The owner:**
+      - Country flag *"terran_empire"* is set
+  - **Then do:**
+    - Change Leader Portrait: CharHikaruSulu MU
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"demora_sulu"* is set
+  - **If the following is true:**
+    - Leader Age: at least 57
+  - **Then do:**
+    - Change Leader Portrait: CharDSulu Old
+  - **If the following is true:**
+    - Leader Age: at most 56
+  - **Then do:**
+    - Change Leader Portrait: CharDSulu
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"drPulaski"* is set
+  - Change Leader Portrait: Dr Pulaski
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"carolmarcus"* is set
+  - **If the following is true:**
+    - Leader Age: at least 50
+  - **Then do:**
+    - Change Leader Portrait: CharCarolMarcus Old
+  - **If the following is true:**
+    - Leader Age: at most 49
+  - **Then do:**
+    - Change Leader Portrait: Dr Carol Marcus
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"ariksoong"* is set
+  - Change Leader Portrait: AI Soong
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nooniensoong"* is set
+  - Change Leader Portrait: AI Soong
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"zimmerman"* is set
+  - **If the following is true:**
+    - Leader Age: at least 65
+  - **Then do:**
+    - Change Leader Portrait: CharZimmerman Old
+  - **Otherwise:**
+    - Change Leader Portrait: Lewis Zimmerman
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"sidneylaforge"* is set
+  - **If the following is true:**
+    - Leader Age: at least 65
+  - **Then do:**
+    - Change Leader Portrait: CharSLaForge Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharSLaForge
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"alandralaforge"* is set
+  - **If the following is true:**
+    - Leader Age: at least 65
+  - **Then do:**
+    - Change Leader Portrait: CharALaForge Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharALaForge
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nog"* is set
+  - Change Leader Portrait: CharNog
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"quark"* is set
+  - Change Leader Portrait: CharQuark
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"rom"* is set
+  - Change Leader Portrait: CharRom
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nechayev"* is set
+  - Change Leader Portrait: Nechayev
+  - **If the following is true:**
+    - Has Total Skill: at least 6
+    - **Not:** Has trait **Rear Admiral**
+  - **Then do:**
+    - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"shakaaredon"* is set
+  - **If the following is true:**
+    - Leader Age: at least 61
+  - **Then do:**
+    - Change Leader Portrait: CharShakaar Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharShakaar
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"laanNoonien"* is set
+  - **If the following is true:**
+    - Leader Age: at least 62
+  - **Then do:**
+    - Change Leader Portrait: Laan Noonien Singh (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Laan Noonien Singh
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"leyton"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: CharLeyton Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharLeyton
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"paval_chekov"* is set
+  - **If the following is true:**
+    - Leader Age: at least 53
+  - **Then do:**
+    - Change Leader Portrait: Pavel Chekov (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: CharChekov 01
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"owenparis"* is set
+  - **If the following is true:**
+    - Leader Age: at least 53
+  - **Then do:**
+    - Change Leader Portrait: Owen Paris (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Owen Paris
+  - **If the following is true:**
+    - Has Total Skill: at least 5
+    - **None of these:**
+      - Has trait **Fleet Admiral**
+      - Has trait **Rear Admiral**
+  - **Then do:**
+    - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tomparis"* is set
+  - **If the following is true:**
+    - Leader Age: at least 56
+  - **Then do:**
+    - Change Leader Portrait: Tom Paris (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Tom Paris
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"milesobrien"* is set
+  - **If the following is true:**
+    - Leader Age: at least 53
+  - **Then do:**
+    - Change Leader Portrait: Miles O'Brien (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Miles O'Brien (Mirror)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"landrey"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharLandry Old
+  - **Otherwise:**
+    - Change Leader Portrait: Ellen Landry
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"williamross"* is set
+  - **If the following is true:**
+    - Leader Age: at least 59
+  - **Then do:**
+    - Change Leader Portrait: William Ross (Old)
+  - **If the following is true:**
+    - Leader Age: at most 58
+  - **Then do:**
+    - Change Leader Portrait: William Ross
+  - **If the following is true:**
+    - Has Total Skill: at least 5
+    - **None of these:**
+      - Has trait **Fleet Admiral**
+      - Has trait **Rear Admiral**
+  - **Then do:**
+    - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"johnharriman"* is set
+  - **If the following is true:**
+    - Leader Age: at least 54
+  - **Then do:**
+    - Change Leader Portrait: John Harriman (Old)
+    - **If the following is true:**
+      - Has Total Skill: at least 5
+      - **None of these:**
+        - Has trait **Fleet Admiral**
+        - Has trait **Rear Admiral**
+    - **Then do:**
+      - Gain trait: **Rear Admiral**
+  - **Otherwise:**
+    - Change Leader Portrait: John Harriman
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"kiranerys"* is set
+  - **If the following is true:**
+    - Leader Age: at least 59
+  - **Then do:**
+    - Change Leader Portrait: KIra Nerys (Old)
+  - **If the following is true:**
+    - Leader Age: at most 59
+    - Leader Age: at least 40
+  - **Then do:**
+    - Change Leader Portrait: CharKiraNerys2
+  - **If the following is true:**
+    - Leader Age: at most 39
+  - **Then do:**
+    - Change Leader Portrait: Kira Nerys
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"kaiwinn"* is set
+  - **If the following is true:**
+    - Leader flag *"bajoranKai"* is set
+  - **Then do:**
+    - Change Leader Portrait: Kai Winn
+  - **If the following is true:**
+    - Leader flag *"bajoranVedek"* is set
+  - **Then do:**
+    - Change Leader Portrait: CharKaiWinn2
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"drmccoy"* is set
+  - **If the following is true:**
+    - Leader Age: at least 61
+  - **Then do:**
+    - Change Leader Portrait: Dr Bones (Old)
+  - **If the following is true:**
+    - Leader Age: at most 60
+    - Leader Age: at least 37
+  - **Then do:**
+    - Change Leader Portrait: CharBones 02
+  - **If the following is true:**
+    - Leader Age: at most 36
+  - **Then do:**
+    - Change Leader Portrait: Dr Mcoy
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tendi"* is set
+  - Change Leader Portrait: CharTendi
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"willriker"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 30
+  - **Then do:**
+    - Change Leader Portrait: Will Riker (No Beard)
+  - **If the following is true:**
+    - Leader Age: at least 30
+    - Leader Age: fewer than 57
+  - **Then do:**
+    - Change Leader Portrait: Will Riker
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: Will Riker (Old)
+  - **If the following is true:**
+    - Is Stnh Commander: **yes**
+    - Has Total Skill: at least 8
+    - Has trait **Rear Admiral**
+  - **Then do:**
+    - Lose trait: **Rear Admiral**
+    - Gain trait: **Fleet Admiral**
+  - **If the following is true:**
+    - Is Stnh Commander: **yes**
+    - Has Total Skill: at least 7
+    - **None of these:**
+      - Has trait **Rear Admiral**
+      - Has trait **Fleet Admiral**
+  - **Then do:**
+    - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"quark"* is set
+  - Change Leader Portrait: CharQuark
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"zek"* is set
+  - Change Leader Portrait: CharZek
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"julianbashir"* is set
+  - **If the following is true:**
+    - Leader Age: at least 59
+  - **Then do:**
+    - Change Leader Portrait: Julian Bashir (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Julian Bashir
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"lwaxanatroi"* is set
+  - **If the following is true:**
+    - Leader Age: at least 56
+  - **Then do:**
+    - Change Leader Portrait: Lwaxana Troi (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Lwaxana Troi
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"deannatroi"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: Deanna Troi (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Deanna Troi
+  - **If the following is true:**
+    - Has Total Skill: at least 5
+    - **Not:** Has trait **Diplomat**
+  - **Then do:**
+    - Gain trait: **Diplomat**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"drcrusher"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: Dr Crusher (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Beverley Crusher
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"rachaelgarrett"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: Garrett (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Garrett (Terra Prime)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tpring"* is set
+  - **If the following is true:**
+    - Leader Age: at least 135
+  - **Then do:**
+    - Change Leader Portrait: CharTpring Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharTpring
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"ljakaar"* is set
+  - **If the following is true:**
+    - Leader Age: more than 111
+  - **Then do:**
+    - Change Leader Portrait: Akaar (Old)
+  - **If the following is true:**
+    - Leader Age: at most 110
+  - **Then do:**
+    - Change Leader Portrait: Akaar
+  - **If the following is true:**
+    - Has Total Skill: at least 5
+    - **None of these:**
+      - Has trait **Fleet Admiral**
+      - Has trait **Rear Admiral**
+  - **Then do:**
+    - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"rikerdad"* is set
+  - **If the following is true:**
+    - Leader Age: at least 65
+  - **Then do:**
+    - Change Leader Portrait: Kyle Riker (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Kyle Riker
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"worfLeader"* is set
+  - **If the following is true:**
+    - Leader Age: at least 70
+  - **Then do:**
+    - Change Leader Portrait: CharWorf Old
+  - **If the following is true:**
+    - Leader Age: at least 38
+    - Leader Age: at most 70
+  - **Then do:**
+    - Change Leader Portrait: CharWorf2
+  - **If the following is true:**
+    - Leader Age: at most 37
+  - **Then do:**
+    - Change Leader Portrait: CharWorf
+  - **If the following is true:**
+    - **Not:** Has trait **House of Martok**
+  - **Then do:**
+    - Gain trait: **House of Martok**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"kathrynJaneway"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 36
+  - **Then do:**
+    - Change Leader Portrait: Kathryn Janeway
+  - **If the following is true:**
+    - Leader Age: at least 37
+    - Leader Age: fewer than 57
+  - **Then do:**
+    - Change Leader Portrait: CharJaneway 01
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: Kathryn Janeway (Old)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"hughBorg"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: HughBorg Old
+  - **Otherwise:**
+    - Change Leader Portrait: HughBorg
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"harrykim"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: Harry Kim (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Harry Kim
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"btorres"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: Torres (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: B'Lanna Torres
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"chakotay"* is set
+  - **If the following is true:**
+    - Leader Age: at least 57
+  - **Then do:**
+    - Change Leader Portrait: Chakotay (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Chakotay
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"chrisRios"* is set
+  - **If the following is true:**
+    - Leader Age: at least 59
+  - **Then do:**
+    - Change Leader Portrait: CharRios Old
+  - **Otherwise:**
+    - Change Leader Portrait: Cris Rios
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"benjaminsisko"* is set
+  - Change Leader Portrait: Ben Sisko (Young)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nooniensoong"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: Soong (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Noonien Soong
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"tashayar"* is set
+  - **If the following is true:**
+    - Leader Age: at least 54
+  - **Then do:**
+    - Change Leader Portrait: Tasha Yar (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Tasha Yar
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"wesleycrusher"* is set
+  - **If the following is true:**
+    - Leader Age: at least 49
+  - **Then do:**
+    - Change Leader Portrait: MirrorWesleyCrusher Old
+  - **Otherwise:**
+    - Change Leader Portrait: Wesley Crusher
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"sevenofnine"* is set
+  - Rename to **"Seven"**
+  - **If the following is true:**
+    - Leader Age: at most 33
+  - **Then do:**
+    - Change Leader Portrait: CharSevenofNine 02
+  - **If the following is true:**
+    - Leader Age: at least 34
+    - Leader Age: at most 39
+  - **Then do:**
+    - Change Leader Portrait: CharSevenofNine 01
+  - **If the following is true:**
+    - Leader Age: at least 40
+    - Leader Age: at most 64
+  - **Then do:**
+    - Change Leader Portrait: CharSevenofNine
+  - **If the following is true:**
+    - Leader Age: at least 65
+  - **Then do:**
+    - Change Leader Portrait: CharSevenofNine Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"christinevale"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: CharVale Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharVale
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nurseOgawa"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: CharOgawa Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharOgawa
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"nakamura"* is set
+  - **If the following is true:**
+    - Leader Age: at least 58
+  - **Then do:**
+    - Change Leader Portrait: CharNakamura Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharNakamura
+  - **If the following is true:**
+    - Has Total Skill: at least 5
+    - **None of these:**
+      - Has trait **Fleet Admiral**
+      - Has trait **Rear Admiral**
+  - **Then do:**
+    - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"dougherty"* is set
+  - **If the following is true:**
+    - Leader Age: at least 55
+  - **Then do:**
+    - Change Leader Portrait: CharDougherty Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharDougherty
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"morgan_bateson"* is set
+  - **If the following is true:**
+    - Leader Age: at least 62
+  - **Then do:**
+    - Change Leader Portrait: CharBateson Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharBateson
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"kassidyyates"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharYates Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharYates
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"rolaren"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharRoLaren Old
+  - **Otherwise:**
+    - Change Leader Portrait: Ro Laren
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"erik_pressman"* is set
+  - **If the following is true:**
+    - Leader Age: at least 63
+  - **Then do:**
+    - Change Leader Portrait: CharPressman Old
+  - **If the following is true:**
+    - Leader Age: at least 40
+    - Leader Age: at most 62
+  - **Then do:**
+    - Change Leader Portrait: CharPressman 01
+  - **If the following is true:**
+    - Leader Age: at most 39
+  - **Then do:**
+    - Change Leader Portrait: CharPressman
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"curzondax"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharCurzonDax Old
+  - **Otherwise:**
+    - Change Leader Portrait: CharCurzonDax
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"ezridax"* is set
+  - **If the following is true:**
+    - Leader Age: at least 62
+  - **Then do:**
+    - Change Leader Portrait: Ezri Dax (Old)
+  - **Otherwise:**
+    - Change Leader Portrait: Ezri Dax
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"jadziadax"* is set
+  - **If the following is true:**
+    - Leader Age: at least 60
+  - **Then do:**
+    - Change Leader Portrait: CharJadziaDax Old
+  - **Otherwise:**
+    - Change Leader Portrait: Jadzia Dax
+- **Pick a random owned leader:**
+  - **Where:**
+    - Leader flag *"jeanlucPicard"* is set
+  - **If the following is true:**
+    - Leader Age: fewer than 39
+  - **Then do:**
+    - Change Leader Portrait: Picard / Shinzon
+  - **If the following is true:**
+    - Leader Age: at least 39
+    - Leader Age: fewer than 80
+  - **Then do:**
+    - Change Leader Portrait: Picard
+  - **If the following is true:**
+    - Leader Age: at least 80
+  - **Then do:**
+    - Change Leader Portrait: Picard (Old)
+  - **If the following is true:**
+    - Is Stnh Commander: **yes**
+    - Has Total Skill: at least 8
+    - Has trait **Rear Admiral**
+  - **Then do:**
+    - Lose trait: **Rear Admiral**
+    - Gain trait: **Fleet Admiral**
+  - **If the following is true:**
+    - Is Stnh Commander: **yes**
+    - Has Total Skill: at least 7
+    - **None of these:**
+      - Has trait **Rear Admiral**
+      - Has trait **Fleet Admiral**
+  - **Then do:**
+    - Gain trait: **Rear Admiral**
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"laforge"* is set
+  - **If the following is true:**
+    - Leader Age: at most 35
+  - **Then do:**
+    - Change Leader Portrait: Geordi LaForge (Visor)
+  - **Otherwise:**
+    - Change Leader Portrait: Geordi LaForge (Implants)
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"drphlox"* is set
+  - **If the following is true:**
+    - Leader Age: at most 85
+  - **Then do:**
+    - Change Leader Portrait: CharPhlox
+  - **Otherwise:**
+    - Change Leader Portrait: CharPhlox Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"garak"* is set
+  - **If the following is true:**
+    - Leader Age: at most 85
+  - **Then do:**
+    - Change Leader Portrait: CharGarak
+  - **Otherwise:**
+    - Change Leader Portrait: CharGarak Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"dukat"* is set
+  - **If the following is true:**
+    - Leader Age: at most 79
+  - **Then do:**
+    - Change Leader Portrait: CharDukat
+  - **Otherwise:**
+    - Change Leader Portrait: CharDukat Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"enabrantain"* is set
+  - **If the following is true:**
+    - Leader Age: at most 76
+  - **Then do:**
+    - Change Leader Portrait: CharEnabran
+  - **Otherwise:**
+    - Change Leader Portrait: CharEnabran Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"macet"* is set
+  - **If the following is true:**
+    - Leader Age: at most 74
+  - **Then do:**
+    - Change Leader Portrait: CharMacet
+  - **Otherwise:**
+    - Change Leader Portrait: CharMacet Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"damar"* is set
+  - **If the following is true:**
+    - Leader Age: at most 65
+  - **Then do:**
+    - Change Leader Portrait: CharDamar
+  - **Otherwise:**
+    - Change Leader Portrait: CharDamar Old
+- **For every owned leader:**
+  - **Where:**
+    - Leader flag *"madred"* is set
+  - **If the following is true:**
+    - Leader Age: at most 66
+  - **Then do:**
+    - Change Leader Portrait: CharMadred
+  - **Otherwise:**
+    - Change Leader Portrait: CharMadred Old
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_yearly_pulse_country`
+
+## Flags set by this event
+
+`drChapel`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

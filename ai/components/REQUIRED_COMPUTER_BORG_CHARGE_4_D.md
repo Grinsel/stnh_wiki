@@ -1,0 +1,69 @@
+# Type-4 Interlinked Computational Array IV
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_BORG_CHARGE_4_D`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_CHARGE_4_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_CHARGE_4_D)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_borg_charge_4` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 5
+
+Updated computer cores which are able to interface with all nanoprobes present on the vessel. The nanoprobes take over performing simple calculations, allowing the advanced processing units of the computer core to handle difficult computations.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -55
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Neural Intramolecular Processors](../tech/tech_physics_computing_24.md) (`tech_physics_computing_24`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +146 Trained Officers
+- **Upkeep:**
+  - +0.7 Trained Officers
+
+## Modifiers
+
+- **Modifier:**
+  - +15% Ship Speed
+- **Ship Modifier:**
+  - +4 Accuracy
+  - +9 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-4 Interlinked Computational Array V](REQUIRED_COMPUTER_BORG_CHARGE_5_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_5_D`)
+- **Upgraded from:** [Type-4 Interlinked Computational Array III](REQUIRED_COMPUTER_BORG_CHARGE_3_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_3_D`)
+- **Upgrade path from here:** Type-4 Interlinked Computational Array IV -> [Type-4 Interlinked Computational Array V](REQUIRED_COMPUTER_BORG_CHARGE_5_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_5_D`) -> [Type-4 Vinculum Basic](REQUIRED_COMPUTER_BORG_CHARGE_6_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_D`) -> [Type-4 Interlinked Vinculum](REQUIRED_COMPUTER_BORG_CHARGE_7_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_D`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

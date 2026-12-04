@@ -1,0 +1,48 @@
+# Diplomat Escort - Failure
+
+- **Type:** Event
+- **ID:** `STH_militaryship.103`
+- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.103](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.103)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_militaryship` (faction: generic, category: misc, 92 events)
+- **Title:** Diplomat Escort - Failure (text key `STH_militaryship.103.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_heroDiplomacy1` ([image](https://www.stnewhorizons.org/pictures/heroDiplomacy1.webp))
+- **Source file:** `STH_military_ship_events.txt`
+
+## Description
+
+Initial talks with \[militarymission_escort_country1.GetName\] did not go well and despite many hours of talks from both sides our diplomatic team have deemed the endeavour a failure leaving parties on both sides disappointed and relationships strained, this has been a complete failure from the team sent by the \[Root.GetName\].
+
+## Options (1)
+
+1. Oh dear.
+
+## Option 1 of 1: Oh dear.
+
+Button text key: `STH_militaryship.103.a`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Diplomat Escort](STH_militaryship.102.md) (`STH_militaryship.102`) - via option 1 "Terrible news."
+
+## Event Chain
+
+Part of a chain of 14 events linked by triggering. Chain start: [Diplomat Escort](STH_militaryship.102.md) (`STH_militaryship.102`); this event is at depth 1.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [Diplomat Escort](STH_militaryship.102.md) (`STH_militaryship.102`)
+- depth 1: [Diplomat Escort - Failure](STH_militaryship.103.md) (`STH_militaryship.103`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

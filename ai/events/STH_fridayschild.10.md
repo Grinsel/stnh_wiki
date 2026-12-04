@@ -1,0 +1,84 @@
+# Friday's Child Secured the Topaline
+
+- **Type:** Event
+- **ID:** `STH_fridayschild.10`
+- **Listed in:** [Events > STH_fridayschild](groups/sth-fridayschild.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fridayschild&selectedEvent=STH_fridayschild.10](https://www.stnewhorizons.org/events.html?namespace=STH_fridayschild&selectedEvent=STH_fridayschild.10)
+
+## Properties
+
+- **Event type:** Ship (`ship_event`)
+- **Namespace:** `STH_fridayschild` (faction: generic, category: anomaly, 9 events)
+- **Title:** Friday's Child Secured the Topaline (text key `STH_fridayschild.10.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** Yes
+- **Picture:** `sth_GFX_evt_fridays_child` ([image](https://www.stnewhorizons.org/pictures/fridays_child.webp))
+- **Source file:** `STH_anomaly_FridaysChild.txt`
+
+## Description
+
+Good news in from \[planet_capella.GetName\] it looks like our delegation led by \[fridays_child_leader.GetName\] were able to please the notoriously agressive Capellans and secure a notable quantity of Topaline to bring back to \[Root.GetName\].
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Random Galaxy Planet:**
+  - **Where:**
+    - Has Carrier Flag: Planet Capella
+  - Remember this as target *"planet_capella"*
+- **Pick a random country:**
+  - **Where:**
+    - Country flag *"fridays_child_rival"* is set
+  - Remember this as target *"fridays_child_rival"*
+- **The leader:**
+  - Remember this as target *"fridays_child_leader"*
+  - Set leader flag *"fridays_child_leader"*
+
+## Options (1)
+
+1. Excellent.
+
+## Option 1 of 1: Excellent.
+
+Button text key: `STH_fridayschild.10.a`
+
+### Effects
+
+- **The owner:**
+  - Large Fixed Topaline Reward: **yes**
+- **The leader:**
+  - +100 Add Experience
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Friday's Child](STH_fridayschild.2.md) (`STH_fridayschild.2`) - via option 2 "Secure the Topaline."
+
+## Event Chain
+
+Part of a chain of 11 events linked by triggering. Chain start: [`STH_fridayschild.1`](STH_fridayschild.1.md); this event is at depth 2.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [`STH_fridayschild.1`](STH_fridayschild.1.md)
+- depth 1: [Friday's Child](STH_fridayschild.2.md) (`STH_fridayschild.2`)
+- depth 2: [Friday's Child Secured the Topaline](STH_fridayschild.10.md) (`STH_fridayschild.10`) <- **this event**
+- depth 2: [Friday's Child](STH_fridayschild.3.md) (`STH_fridayschild.3`)
+- depth 2: [Friday's Child The Coup](STH_fridayschild.4.md) (`STH_fridayschild.4`)
+- depth 2: [Friday's Child Lost the Topaline](STH_fridayschild.9.md) (`STH_fridayschild.9`)
+- depth 3: [`STH_fridayschild.5`](STH_fridayschild.5.md)
+- depth 4: [Saved the Child](STH_fridayschild.6.md) (`STH_fridayschild.6`)
+- depth 4: [Failed to save the Child](STH_fridayschild.7.md) (`STH_fridayschild.7`)
+- depth 5: [Young Capellan Hero](STH_hero_leader.35.md) (`STH_hero_leader.35`)
+- depth 6: [Capellan graduates with honours](STH_hero_leader.36.md) (`STH_hero_leader.36`)
+
+## Flags set by this event
+
+`fridays_child_leader`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

@@ -1,0 +1,68 @@
+# Man-O-War
+
+- **Type:** Ship type
+- **ID:** `man_war`
+- **Listed in:** [Ship types > Military](groups/military.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=man_war](https://www.stnewhorizons.org/ships.html?tab=ships&select=man_war)
+
+## Properties
+
+- **Class:** Military (`shipclass_military`)
+- **Formation priority:** 4
+- **Acceleration:** 0.2
+- **Rotation speed:** 0.15
+- **Collision radius:** 100
+- **Size multiplier:** 120
+- **Fleet slot size:** 32
+- **Combat disengage chance:** 2
+- **Is space station:** No
+- **Is civilian:** No
+- **Is designable:** No
+- **Can have federation design:** No
+- **Default design enabled:** Yes
+- **Graphical cultures (1):** `voth_01`
+- **File:** `STH_1_ship_sizes.txt`
+
+## Stats
+
+- **HP:** 45000
+- **Speed:** 140
+- **Build Time:** 6900 days
+
+## Prerequisites (1)
+
+Technologies required to build this ship type:
+
+- [Eden in the Deep Heavens](../tech/tech_engineering_industry_1301.md) (`tech_engineering_industry_1301`)
+
+## Resources
+
+- Category: Ships
+- **Upkeep:**
+  - +11.45 Energy Credits
+  - +5.73 Alloys
+
+## Modifiers
+
+- **Modifier:**
+  - -90% Evasion
+  - +5000 Armor
+  - +100% Weapon Damage
+
+## Section Slots (2)
+
+Slots where ship sections are attached (slot name, model locator):
+
+- stern (locator `part1`)
+- mid (locator `part1`)
+
+## 3D Model
+
+The interactive page has a 3D viewer for this ship type.
+
+- Factions with a 3D model (1): `voth_01` (mod)
+- Default model: `voth_01/man_war`
+
+---
+
+[Ship types index](index.md) | [All areas](../index.md)

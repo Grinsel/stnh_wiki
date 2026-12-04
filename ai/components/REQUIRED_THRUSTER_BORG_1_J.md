@@ -1,0 +1,69 @@
+# Type-10 Omni-Directional Impulse
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_THRUSTER_BORG_1_J`
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BORG_1_J](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BORG_1_J)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_thruster`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_thruster_borg_1` (frame 1)
+- **File:** `STH_thruster_components.txt`
+
+## Description
+
+Thrusters
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 0
+
+Maximum Sublight Speed: 0.054c
+
+A network of micro impulse exhaust thrusters cover the entire hull of a vessel, allowing movement in any direction without having to turn, and an almost absolute control of inertia. The decentralised plasma generator node network means that exhaust plasma is equally available for every exhaust.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -185
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Omni-Directional Impulse](../tech/tech_borg_thruster.md) (`tech_borg_thruster`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +494 Alloys
+- **Upkeep:**
+  - +1.78 Alloys
+  - +7.11 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +14 Evasion
+  - +20% Ship Base Speed
+
+## Upgrade path
+
+- **Upgrades to:** [Type-10 Omni-Directional Impulse Array II](REQUIRED_THRUSTER_BORG_2_J.md) (`REQUIRED_THRUSTER_BORG_2_J`)
+- **Upgrade path from here:** Type-10 Omni-Directional Impulse -> [Type-10 Omni-Directional Impulse Array II](REQUIRED_THRUSTER_BORG_2_J.md) (`REQUIRED_THRUSTER_BORG_2_J`) -> [Type-10 Omni-Directional Impulse Array III](REQUIRED_THRUSTER_BORG_3_J.md) (`REQUIRED_THRUSTER_BORG_3_J`) -> [Type-10 Omni-Directional Impulse Array IV](REQUIRED_THRUSTER_BORG_4_J.md) (`REQUIRED_THRUSTER_BORG_4_J`) -> [Type-10 Omni-Directional Impulse Array V](REQUIRED_THRUSTER_BORG_5_J.md) (`REQUIRED_THRUSTER_BORG_5_J`) -> [Type-10 Omni-Directional Impulse Array VI](REQUIRED_THRUSTER_BORG_6_J.md) (`REQUIRED_THRUSTER_BORG_6_J`) -> [Type-10 Omni-Directional Impulse Array VII](REQUIRED_THRUSTER_BORG_7_J.md) (`REQUIRED_THRUSTER_BORG_7_J`) -> [Type-10 Omni-Directional Paragravitic Impulse Array](REQUIRED_THRUSTER_BORG_8_J.md) (`REQUIRED_THRUSTER_BORG_8_J`)
+
+## Same component set
+
+403 other components belong to set `required_thruster` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

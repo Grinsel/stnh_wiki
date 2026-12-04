@@ -1,0 +1,70 @@
+# Type-4 Optical Computer
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_STANDARD_PICKET_2_D`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_PICKET_2_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_PICKET_2_D)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_standard_picket_2` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 1
+
+Theoretical Peak Performance: 20 Sextillion calculations per second
+
+Optical computers represent a significant advancement in tactical simulation. By installing these upgrades all around our starship we will see an increased performance to our starships weapon systems.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -30
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Optical Computers](../tech/tech_physics_optical_2.md) (`tech_physics_optical_2`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +42 Alloys
+- **Upkeep:**
+  - +0.1 Alloys
+  - +0.4 Energy Credits
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +3 Accuracy
+  - +10 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-4 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_PICKET_3_D.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_D`)
+- **Upgraded from:** [Type-4 Spintronic Computer](REQUIRED_COMPUTER_STANDARD_PICKET_1_D.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_1_D`)
+- **Upgrade path from here:** Type-4 Optical Computer -> [Type-4 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_PICKET_3_D.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_3_D`) -> [Type-4 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_PICKET_4_D.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_4_D`) -> [Type-4 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_PICKET_5_D.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_5_D`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

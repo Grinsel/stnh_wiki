@@ -1,0 +1,67 @@
+# Type-4 Interlinked Vinculum
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_BORG_CHARGE_7_D`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_CHARGE_7_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_CHARGE_7_D)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_borg_charge_7` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 10
+
+A vinculum enhanced with the ability to exchange integrated neural patterns with other vinculums, as well as the Queen's unicomplex. This allows a part of the hive mind to be created locally, causing faster adaptations to evolving situations.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -80
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Interlinked Vinculum](../tech/tech_physics_computing_26.md) (`tech_physics_computing_26`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +215 Trained Officers
+- **Upkeep:**
+  - +1.04 Trained Officers
+
+## Modifiers
+
+- **Modifier:**
+  - +15% Ship Speed
+- **Ship Modifier:**
+  - +7 Accuracy
+  - +14 Tracking
+
+## Upgrade path
+
+- **Upgraded from:** [Type-4 Vinculum Basic](REQUIRED_COMPUTER_BORG_CHARGE_6_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_D`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

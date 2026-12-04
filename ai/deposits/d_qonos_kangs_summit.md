@@ -1,0 +1,33 @@
+# Kang's Summit
+
+- **Type:** Deposit
+- **ID:** `d_qonos_kangs_summit`
+- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_qonos_kangs_summit](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_qonos_kangs_summit)
+
+## Info
+
+- **Category:** None
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_qonos_kangs_summit`
+- **File:** `sth_deposits.txt`
+
+## Description
+
+Kang's Summit is one of the highest peaks located in the northern hemisphere of Qo'noS.
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +1 Max Districts
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

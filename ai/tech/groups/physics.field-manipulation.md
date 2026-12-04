@@ -1,0 +1,210 @@
+# Technologies > Physics > Field Manipulation
+
+202 entries.
+
+Grouped by research area and category; within a group sorted by tier, then name. Each line: name, ID, tier, research cost, flags.
+
+Up: [Technologies > Physics](physics.md) | [Technologies index](../index.md) | [All areas](../../index.md)
+
+- [Adaptive Deflector Field](../tech_borg_defense.md) - `tech_borg_defense` - tier 0, cost 0
+- [Artificial Gravity](../tech_artificial_gravity.md) - `tech_artificial_gravity` - tier 0, cost 0
+- [Artificial Quantum Singularity](../tech_physics_artificial_70.md) - `tech_physics_artificial_70` - tier 0, cost 0
+- [Bio Warp Drive](../tech_undine_warp.md) - `tech_undine_warp` - tier 0, cost 0
+- [Borg Adaption Protocols](../tech_physics_borg_adaption.md) - `tech_physics_borg_adaption` - tier 0, cost 0
+- [Coleopteric Warp Engine](../tech_physics_coleopteric_67.md) - `tech_physics_coleopteric_67` - tier 0, cost 0
+- [Deflector Fields](../tech_deflector_field.md) - `tech_deflector_field` - tier 0, cost 0
+- [Early Fusion Power](../tech_fission_power.md) - `tech_fission_power` - tier 0, cost 0
+- [High-Energy Capacitors](../tech_power_plant_1.md) - `tech_power_plant_1` - tier 0, cost 0
+- [Reactive Bio Field](../tech_undine_defense.md) - `tech_undine_defense` - tier 0, cost 0
+- [Tellarite Force Field Techniques](../tech_physics_01351.md) - `tech_physics_01351` - tier 0, cost 0
+- [Temporal Communication](../tech_physics_field_manipulation_126.md) - `tech_physics_field_manipulation_126` - tier 0, cost 0
+- [Tholian Web](../tech_physics_field_manipulation_239.md) - `tech_physics_field_manipulation_239` - tier 0, cost 0
+- [Transwarp](../tech_transwarp_borg.md) - `tech_transwarp_borg` - tier 0, cost 0
+- [Underspace Corridor Gateways](../tech_physics_11241.md) - `tech_physics_11241` - tier 0, cost 0
+- [Vulcan Gravimetric Sensor Techniques](../tech_physics_01350.md) - `tech_physics_01350` - tier 0, cost 0
+- [Warp Travel](../tech_warp_engine.md) - `tech_warp_engine` - tier 0, cost 0
+- [Advanced Coleopteric Warp Engine](../tech_physics_field_manipulation_160.md) - `tech_physics_field_manipulation_160` - tier 1, cost 550
+- [Defensive Force Fields](../tech_physics_defensive_83.md) - `tech_physics_defensive_83` - tier 1, cost 550
+- [Fluidic Generator](../tech_undine_reactor_1.md) - `tech_undine_reactor_1` - tier 1, cost 550
+- [Gravity Manipulations](../tech_physics_gravity_82.md) - `tech_physics_gravity_82` - tier 1, cost 550
+- [Inter-Dimensional Travel](../tech_physics_01343.md) - `tech_physics_01343` - tier 1, cost 550
+- [Manipulated Microsingularities](../tech_physics_applied_75.md) - `tech_physics_applied_75` - tier 1, cost 550
+- [Mass Scale Matter Enrichment](../tech_physics_20201.md) - `tech_physics_20201` - tier 1, cost 550
+- [Neuro-Electric Field Generator](../tech_physics_11340.md) - `tech_physics_11340` - tier 1, cost 550, rare
+- [Reactive Bio Field I](../tech_undine_defense_1.md) - `tech_undine_defense_1` - tier 1, cost 550
+- [Renewable Energy](../tech_power_hub_1.md) - `tech_power_hub_1` - tier 1, cost 550
+- [Transwarp Coil](../tech_physics_field_manipulation_172.md) - `tech_physics_field_manipulation_172` - tier 1, cost 550
+- [Transwarp Gateway Travel](../tech_physics_transwarp_travel.md) - `tech_physics_transwarp_travel` - tier 1, cost 3,200
+- [YPS Antimatter Intermix Warp Reactor](../tech_physics_field_manipulation_136.md) - `tech_physics_field_manipulation_136` - tier 1, cost 550
+- [Zero Point Storage](../tech_physics_zero_119.md) - `tech_physics_zero_119` - tier 1, cost 550, rare
+- [Advanced Field Manipulations](../tech_physics_advanced_84.md) - `tech_physics_advanced_84` - tier 2, cost 1,500
+- [Attenuated Graviton Beam](../tech_physics_tractor_122.md) - `tech_physics_tractor_122` - tier 2, cost 1,500
+- [Controlled Macro-Singularity](../tech_physics_01262.md) - `tech_physics_01262` - tier 2, cost 1,500
+- [Early Masking Technology](../tech_physics_early_96.md) - `tech_physics_early_96` - tier 2, cost 1,500
+- [Early Masking Technology](../tech_physics_early_96b.md) - `tech_physics_early_96b` - tier 2, cost 1,500
+- [Galactic Weather Control](../tech_physics_storm_manipulation.md) - `tech_physics_storm_manipulation` - tier 2, cost 0
+- [Gravimetric Field Displacement](../tech_physics_gravimetric_65.md) - `tech_physics_gravimetric_65` - tier 2, cost 1,500
+- [Holographic Chameleon Projection](../tech_physics_11285.md) - `tech_physics_11285` - tier 2, cost 1,500
+- [Holographic Chameleon Projection](../tech_physics_11285b.md) - `tech_physics_11285b` - tier 2, cost 1,500
+- [Inertial Electrostatic Confinement](../tech_physics_inertial_54.md) - `tech_physics_inertial_54` - tier 2, cost 1,500
+- [Parallel-Dimensional Travel](../tech_physics_01344.md) - `tech_physics_01344` - tier 2, cost 1,500
+- [Personal Cloaking Device](../tech_physics_personal_99.md) - `tech_physics_personal_99` - tier 2, cost 1,500
+- [Portable Neuro-Electric Generator](../tech_physics_field_manipulation_220.md) - `tech_physics_field_manipulation_220` - tier 2, cost 1,500
+- [Reactive Bio Field II](../tech_undine_defense_2.md) - `tech_undine_defense_2` - tier 2, cost 1,500
+- [Solar Panel Network](../tech_physics_planetary_115.md) - `tech_physics_planetary_115` - tier 2, cost 1,500, rare
+- [Superior Coleopteric Warp Engine](../tech_physics_01254.md) - `tech_physics_01254` - tier 2, cost 1,500
+- [Transwarp Coil Matrix](../tech_physics_01270.md) - `tech_physics_01270` - tier 2, cost 1,500
+- [Advanced Fissionable Interactions](../tech_physics_advanced_55.md) - `tech_physics_advanced_55` - tier 3, cost 3,200, rare
+- [Advanced Gravity Plating](../tech_physics_gravity_121.md) - `tech_physics_gravity_121` - tier 3, cost 3,200
+- [Calabi-Yau Manifold Manipulations](../tech_physics_field_manipulation_113.md) - `tech_physics_field_manipulation_113` - tier 3, cost 3,200
+- [Displacement Hub Spore Drive](../tech_physics_field_manipulation_243.md) - `tech_physics_field_manipulation_243` - tier 3, cost 3,200, dangerous
+- [Energy Filament Spinner](../tech_physics_field_manipulation_240.md) - `tech_physics_field_manipulation_240` - tier 3, cost 3,200
+- [Galactic Weather Control II](../tech_physics_storm_manipulation_2.md) - `tech_physics_storm_manipulation_2` - tier 3, cost 0, rare
+- [Gravity-Shear Tractor Beam](../tech_physics_field_manipulation_219.md) - `tech_physics_field_manipulation_219` - tier 3, cost 3,200
+- [Holographic Projection Grid](../tech_physics_20292.md) - `tech_physics_20292` - tier 3, cost 3,200, dangerous
+- [Holographic Projection Grid](../tech_physics_20292b.md) - `tech_physics_20292b` - tier 3, cost 3,200, dangerous
+- [Inertial Nullifier](../tech_physics_field_manipulation_236.md) - `tech_physics_field_manipulation_236` - tier 3, cost 3,200, rare
+- [Invisibility Barrier](../tech_physics_11282.md) - `tech_physics_11282` - tier 3, cost 3,200
+- [Invisibility Barrier](../tech_physics_11282b.md) - `tech_physics_11282b` - tier 3, cost 3,200
+- [Micro Wormhole Time Travel Suit](../tech_physics_20221.md) - `tech_physics_20221` - tier 3, cost 3,200, dangerous
+- [Modulating Shield Frequencies](../tech_physics_modulating_89.md) - `tech_physics_modulating_89` - tier 3, cost 3,200, rare
+- [Multi-Regenerative Force Field](../tech_physics_field_manipulation_222.md) - `tech_physics_field_manipulation_222` - tier 3, cost 3,200
+- [Reactive Bio Field III](../tech_undine_defense_3.md) - `tech_undine_defense_3` - tier 3, cost 3,200
+- [Secondary Deflector Array](../tech_physics_field_manipulation_146.md) - `tech_physics_field_manipulation_146` - tier 3, cost 3,200, rare
+- [Shield Emitter Array](../tech_physics_shield_88.md) - `tech_physics_shield_88` - tier 3, cost 3,200
+- [Superconducting MetaMaterial](../tech_physics_superconducting_107.md) - `tech_physics_superconducting_107` - tier 3, cost 3,200, rare
+- [Tachyon-Infused Deflector Array](../tech_physics_01248.md) - `tech_physics_01248` - tier 3, cost 3,200
+- [Advanced Containment System](../tech_physics_01352.md) - `tech_physics_01352` - tier 4, cost 5,500, rare
+- [Carbon Reaction Fusion](../tech_physics_carbon_56.md) - `tech_physics_carbon_56` - tier 4, cost 5,500
+- [Covariant Shielding](../tech_physics_covariant_101.md) - `tech_physics_covariant_101` - tier 4, cost 5,500, rare
+- [Dedicated Dilithium Crystal Circuit](../tech_physics_militarized_69.md) - `tech_physics_militarized_69` - tier 4, cost 5,500, rare
+- [Dispersion Field](../tech_physics_field_manipulation_224.md) - `tech_physics_field_manipulation_224` - tier 4, cost 5,500
+- [Extra-Dimensional Travel](../tech_physics_01345.md) - `tech_physics_01345` - tier 4, cost 5,500
+- [Fluidic Rift Generator](../tech_physics_14050.md) - `tech_physics_14050` - tier 4, cost 5,500, rare
+- [Interlocking Ring Coleopteric Engine](../tech_physics_field_manipulation_161.md) - `tech_physics_field_manipulation_161` - tier 4, cost 5,500
+- [Main-Stage Flux-Chiller](../tech_physics_exploration_68.md) - `tech_physics_exploration_68` - tier 4, cost 5,500, rare
+- [Multiphase Tractor Beam](../tech_physics_field_manipulation_231.md) - `tech_physics_field_manipulation_231` - tier 4, cost 5,500, rare
+- [Polaric Ion Power Station](../tech_physics_field_manipulation_117.md) - `tech_physics_field_manipulation_117` - tier 4, cost 5,500, dangerous
+- [Reactive Bio Field IV](../tech_undine_defense_4.md) - `tech_undine_defense_4` - tier 4, cost 5,500
+- [Regenerative Shielding](../tech_physics_regenerative_102.md) - `tech_physics_regenerative_102` - tier 4, cost 5,500, rare
+- [Shield Technology Breakthrough](../tech_specialization_shield.md) - `tech_specialization_shield` - tier 4, cost 5,500
+- [Subspace Weapons](../tech_physics_subspace_125.md) - `tech_physics_subspace_125` - tier 4, cost 5,500, rare
+- [Super-Mycelial Reactor](../tech_physics_01341.md) - `tech_physics_01341` - tier 4, cost 5,500, dangerous
+- [Thoron-Enriched Singularity](../tech_physics_singularity_78.md) - `tech_physics_singularity_78` - tier 4, cost 5,500
+- [Tkonian Warp Inhibitor](../tech_physics_field_manipulation_232.md) - `tech_physics_field_manipulation_232` - tier 4, cost 5,500
+- [Triaxilating Transwarp Coil](../tech_physics_field_manipulation_173.md) - `tech_physics_field_manipulation_173` - tier 4, cost 5,500
+- [Warp Engine Technology Breakthrough](../tech_specialization_warp.md) - `tech_specialization_warp` - tier 4, cost 5,500
+- [Experimental Transwarp Drive](../tech_physics_experimental_71.md) - `tech_physics_experimental_71` - tier 5, cost 8,400, dangerous
+- [Fluidic Amplification Reactor](../tech_undine_reactor_2.md) - `tech_undine_reactor_2` - tier 5, cost 8,400
+- [Forced Quantum Singularity](../tech_physics_singularity_81.md) - `tech_physics_singularity_81` - tier 5, cost 8,400
+- [Graf S-2 Matrix Restoration Coil](../tech_physics_field_manipulation_151.md) - `tech_physics_field_manipulation_151` - tier 5, cost 8,400
+- [High-Frequency Warp Field Rotation](../tech_physics_field_manipulation_142.md) - `tech_physics_field_manipulation_142` - tier 5, cost 8,400
+- [Hyper-Phasic Shielding](../tech_physics_field_manipulation_211.md) - `tech_physics_field_manipulation_211` - tier 5, cost 8,400
+- [Inertial Damper Array](../tech_physics_interial_123.md) - `tech_physics_interial_123` - tier 5, cost 8,400, rare
+- [Psi Projection Generator](../tech_undine_reactor_pk.md) - `tech_undine_reactor_pk` - tier 5, cost 8,400
+- [Raider Prototype Cloaking](../tech_physics_11283.md) - `tech_physics_11283` - tier 5, cost 8,400, rare
+- [Raider Prototype Cloaking](../tech_physics_11283b.md) - `tech_physics_11283b` - tier 5, cost 8,400, rare
+- [Reactive Bio Field V](../tech_undine_defense_5.md) - `tech_undine_defense_5` - tier 5, cost 8,400
+- [Refractive Shielding](../tech_physics_refractive_93.md) - `tech_physics_refractive_93` - tier 5, cost 8,400
+- [Self-Adapting Force Field](../tech_physics_field_manipulation_226.md) - `tech_physics_field_manipulation_226` - tier 5, cost 8,400
+- [Starbase Central Shield Generator](../tech_engineering_spaceport_564.md) - `tech_engineering_spaceport_564` - tier 5, cost 8,400
+- [Temporary Fluidic Space Gate](../tech_physics_01346.md) - `tech_physics_01346` - tier 5, cost 8,400
+- [Transwarp Aperture Projector](../tech_physics_field_manipulation_174.md) - `tech_physics_field_manipulation_174` - tier 5, cost 8,400
+- [Triple Coleopteric Ring Arrangement](../tech_physics_field_manipulation_162.md) - `tech_physics_field_manipulation_162` - tier 5, cost 8,400
+- [Z-Particles Generation](../tech_physics_z-particles_112.md) - `tech_physics_z-particles_112` - tier 5, cost 8,400
+- [Advanced Gravity Manipulations](../tech_physics_advanced_124.md) - `tech_physics_advanced_124` - tier 6, cost 12,000
+- [Auto-Regenerative Shield Emitter](../tech_physics_field_manipulation_212.md) - `tech_physics_field_manipulation_212` - tier 6, cost 12,000
+- [Covariant Pulse Shield Generator](../tech_physics_field_manipulation_205.md) - `tech_physics_field_manipulation_205` - tier 6, cost 12,000
+- [Deuterium/Tritium Reaction Reactor](../tech_physics_pure_57.md) - `tech_physics_pure_57` - tier 6, cost 12,000
+- [Early Temporal Mechanics](../tech_physics_temporal_64.md) - `tech_physics_temporal_64` - tier 6, cost 12,000, dangerous
+- [Energy Storage Techniques](../tech_physics_field_110.md) - `tech_physics_field_110` - tier 6, cost 12,000
+- [Enhanced Filament Spinner](../tech_physics_field_manipulation_241.md) - `tech_physics_field_manipulation_241` - tier 6, cost 12,000
+- [Extendable Shield Emitters](../tech_physics_extendable_87.md) - `tech_physics_extendable_87` - tier 6, cost 12,000
+- [Interphase Cloaking](../tech_physics_interphase_98.md) - `tech_physics_interphase_98` - tier 6, cost 12,000, dangerous
+- [Interphase Cloaking](../tech_physics_interphase_98b.md) - `tech_physics_interphase_98b` - tier 6, cost 12,000, dangerous
+- [Loaned Romulan Cloaking Tech](../tech_physics_loaned_cloak.md) - `tech_physics_loaned_cloak` - tier 6, cost 0
+- [Reactive Bio Field VI](../tech_undine_defense_6.md) - `tech_undine_defense_6` - tier 6, cost 12,000
+- [Unicomplex Main Defensive Forcefield](../tech_physics_01340.md) - `tech_physics_01340` - tier 6, cost 12,000
+- [Advanced Singularity Manipulations](../tech_physics_field_manipulation_169.md) - `tech_physics_field_manipulation_169` - tier 7, cost 16,300
+- [Artificial Krieger Waves](../tech_physics_artificial_116.md) - `tech_physics_artificial_116` - tier 7, cost 16,300
+- [Dicyclic Warp Field Rotation](../tech_physics_dicyclic_73.md) - `tech_physics_dicyclic_73` - tier 7, cost 16,300
+- [Dynamic Warp-Arc Arrangement](../tech_physics_field_manipulation_163.md) - `tech_physics_field_manipulation_163` - tier 7, cost 16,300
+- [Fast Modulating Force Fields](../tech_physics_field_manipulation_192.md) - `tech_physics_field_manipulation_192` - tier 7, cost 16,300
+- [Fixed Transwarp Node Structure](../tech_physics_01276.md) - `tech_physics_01276` - tier 7, cost 16,300
+- [Fluidic Space Shunt](../tech_physics_01347.md) - `tech_physics_01347` - tier 7, cost 16,300
+- [Immersion Shielding](../tech_physics_immersion_104.md) - `tech_physics_immersion_104` - tier 7, cost 16,300
+- [Integrated Cutting Beam](../tech_physics_field_manipulation_223.md) - `tech_physics_field_manipulation_223` - tier 7, cost 16,300
+- [Interplexing Deflector Dish](../tech_physics_field_manipulation_148.md) - `tech_physics_field_manipulation_148` - tier 7, cost 16,300
+- [Manheim Gravity/Time interactions](../tech_physics_manheim_62.md) - `tech_physics_manheim_62` - tier 7, cost 16,300, dangerous
+- [Multiphasic Cloaking](../tech_physics_field_manipulation_182.md) - `tech_physics_field_manipulation_182` - tier 7, cost 16,300, dangerous
+- [Multiphasic Cloaking](../tech_physics_field_manipulation_182b.md) - `tech_physics_field_manipulation_182b` - tier 7, cost 16,300, dangerous
+- [Radial Force Compensator](../tech_physics_radial_103.md) - `tech_physics_radial_103` - tier 7, cost 16,300
+- [Reactive Bio Field VII](../tech_undine_defense_7.md) - `tech_undine_defense_7` - tier 7, cost 16,300
+- [Stable Transwarp Aperture Projector](../tech_physics_field_manipulation_175.md) - `tech_physics_field_manipulation_175` - tier 7, cost 16,300
+- [Subspace Tractor Beam](../tech_physics_field_manipulation_235.md) - `tech_physics_field_manipulation_235` - tier 7, cost 16,300, rare
+- [Theta Matrix Compositor](../tech_physics_field_manipulation_152.md) - `tech_physics_field_manipulation_152` - tier 7, cost 16,300
+- [Triaxilating Extendable Shields](../tech_physics_field_manipulation_194.md) - `tech_physics_field_manipulation_194` - tier 7, cost 16,300, rare
+- [Advanced Fluidic Rift Generator](../tech_physics_14051.md) - `tech_physics_14051` - tier 8, cost 21,400, rare
+- [Bi-Polar Flow Junction Array](../tech_physics_bipolar_77.md) - `tech_physics_bipolar_77` - tier 8, cost 21,400
+- [Dimension-Shifted Singularity](../tech_physics_field_manipulation_170.md) - `tech_physics_field_manipulation_170` - tier 8, cost 21,400
+- [Dynamic Transwarp Hub](../tech_physics_field_manipulation_176.md) - `tech_physics_field_manipulation_176` - tier 8, cost 21,400
+- [Gateway Closure Technology](../tech_physics_close_rifts.md) - `tech_physics_close_rifts` - tier 8, cost 21,400
+- [Higgs Field Projector](../tech_physics_01288.md) - `tech_physics_01288` - tier 8, cost 21,400, rare
+- [Interphased Shielding Grid](../tech_physics_interphased_105.md) - `tech_physics_interphased_105` - tier 8, cost 21,400
+- [Isolytic Burst](../tech_physics_field_manipulation_238.md) - `tech_physics_field_manipulation_238` - tier 8, cost 21,400, dangerous
+- [Multi-Adaptive Shielding](../tech_physics_multi-adaptive_92.md) - `tech_physics_multi-adaptive_92` - tier 8, cost 21,400
+- [Multi-Staged Immersion Shielding](../tech_physics_field_manipulation_214.md) - `tech_physics_field_manipulation_214` - tier 8, cost 21,400
+- [Nano-Shield Capacitors](../tech_physics_field_manipulation_218.md) - `tech_physics_field_manipulation_218` - tier 8, cost 21,400, rare
+- [Pivot-Spin Coleopteric Ring](../tech_physics_field_manipulation_164.md) - `tech_physics_field_manipulation_164` - tier 8, cost 21,400
+- [Quantum Energy States](../tech_physics_quantum_114.md) - `tech_physics_quantum_114` - tier 8, cost 21,400
+- [Rapid Fluidic Space Travel](../tech_physics_01348.md) - `tech_physics_01348` - tier 8, cost 21,400
+- [Reactive Bio Field VIII](../tech_undine_defense_8.md) - `tech_undine_defense_8` - tier 8, cost 21,400
+- [Rotating Force Field](../tech_physics_01304.md) - `tech_physics_01304` - tier 8, cost 21,400
+- [Scimitar Dual Cloaking Generator](../tech_physics_11287.md) - `tech_physics_11287` - tier 8, cost 21,400, rare
+- [Scimitar Dual Cloaking Generator](../tech_physics_11287b.md) - `tech_physics_11287b` - tier 8, cost 21,400, rare
+- [Spatial Displacement Cloaking](../tech_physics_field_manipulation_183.md) - `tech_physics_field_manipulation_183` - tier 8, cost 21,400
+- [Spatial Displacement Cloaking](../tech_physics_field_manipulation_183b.md) - `tech_physics_field_manipulation_183b` - tier 8, cost 21,400
+- [Synchronous Fusion Injection](../tech_physics_synchronous_59.md) - `tech_physics_synchronous_59` - tier 8, cost 21,400, rare
+- [Transwarp Aperture Enhancer](../tech_physics_borg_aperture.md) - `tech_physics_borg_aperture` - tier 8, cost 21,400
+- [Tricyclic Input Manifold](../tech_physics_tricyclic_76.md) - `tech_physics_tricyclic_76` - tier 8, cost 21,400
+- [Chromodynamic Shielding](../tech_physics_field_manipulation_208.md) - `tech_physics_field_manipulation_208` - tier 9, cost 27,200
+- [Experimental Quantum Slipstream Drive](../tech_physics_01249.md) - `tech_physics_01249` - tier 9, cost 27,200, dangerous
+- [Industrial Scale Antimatter Production](../tech_physics_industrial_108.md) - `tech_physics_industrial_108` - tier 9, cost 27,200
+- [Multiphasic Shielding](../tech_physics_multiphasic_86.md) - `tech_physics_multiphasic_86` - tier 9, cost 27,200
+- [Reactive Bio Field IX](../tech_undine_defense_9.md) - `tech_undine_defense_9` - tier 9, cost 27,200
+- [Self-Adapting Harmonics Force Field](../tech_physics_01305.md) - `tech_physics_01305` - tier 9, cost 27,200
+- [Tetryonic Power](../tech_physics_tetryonic_61.md) - `tech_physics_tetryonic_61` - tier 9, cost 27,200, rare
+- [Thermionic Reactions](../tech_physics_thermionic_60.md) - `tech_physics_thermionic_60` - tier 9, cost 27,200, rare
+- [Unimatrix shielding](../tech_physics_unimatrix_106.md) - `tech_physics_unimatrix_106` - tier 9, cost 27,200
+- [Applied Superconductivity](../tech_physics_applied_120.md) - `tech_physics_applied_120` - tier 10, cost 33,800
+- [Chroniton Reactor](../tech_physics_field_manipulation_134.md) - `tech_physics_field_manipulation_134` - tier 10, cost 33,800, dangerous
+- [Fluidic Bio Reactor](../tech_undine_reactor_3.md) - `tech_undine_reactor_3` - tier 10, cost 33,800
+- [Interlinked Transwarp Network](../tech_physics_field_manipulation_177.md) - `tech_physics_field_manipulation_177` - tier 10, cost 33,800
+- [Isodynamic Warp Drive Design](../tech_physics_isodyanmic_79.md) - `tech_physics_isodyanmic_79` - tier 10, cost 33,800
+- [Lower-Subspace Dimension Singularity](../tech_physics_field_manipulation_195.md) - `tech_physics_field_manipulation_195` - tier 10, cost 33,800
+- [Modulated Frequency Shielding](../tech_physics_field_manipulation_14006.md) - `tech_physics_field_manipulation_14006` - tier 10, cost 33,800
+- [Neural-Coordinated Triaxilating Field](../tech_physics_field_manipulation_228.md) - `tech_physics_field_manipulation_228` - tier 10, cost 33,800
+- [Oscillating Fluidic/Real Space Presence](../tech_physics_01349.md) - `tech_physics_01349` - tier 10, cost 33,800
+- [Paratrinic Shielding](../tech_physics_paratrinic_95.md) - `tech_physics_paratrinic_95` - tier 10, cost 33,800, rare
+- [Sheathed Coleopteric Wings Arrangement](../tech_physics_field_manipulation_191.md) - `tech_physics_field_manipulation_191` - tier 10, cost 33,800
+- [Shield Harmonics](../tech_physics_shield_94.md) - `tech_physics_shield_94` - tier 10, cost 33,800
+- [Subatomic Temporal Disruptor](../tech_physics_subatomic_145.md) - `tech_physics_subatomic_145` - tier 10, cost 33,800, dangerous
+- [Subspace Traversal Matrix](../tech_physics_17023.md) - `tech_physics_17023` - tier 10, cost 33,800, rare
+- [Superluminal Web](../tech_physics_01298.md) - `tech_physics_01298` - tier 10, cost 33,800
+- [Temporal Energy Cloak](../tech_physics_field_manipulation_184.md) - `tech_physics_field_manipulation_184` - tier 10, cost 33,800, dangerous
+- [Temporal Energy Cloak](../tech_physics_field_manipulation_184b.md) - `tech_physics_field_manipulation_184b` - tier 10, cost 33,800, dangerous
+- [Temporal Transporter](../tech_physics_01231.md) - `tech_physics_01231` - tier 10, cost 33,800, rare
+- [Coaxial Combat Warp Core](../tech_physics_field_manipulation_14032.md) - `tech_physics_field_manipulation_14032` - tier 11, cost 41,200
+- [Coaxial Exploration Warp Core](../tech_physics_field_manipulation_14004.md) - `tech_physics_field_manipulation_14004` - tier 11, cost 41,200
+- [Coherent Cutting Beam](../tech_physics_field_manipulation_227.md) - `tech_physics_field_manipulation_227` - tier 11, cost 41,200
+- [Decalithium Reactor](../tech_physics_field_manipulation_14008.md) - `tech_physics_field_manipulation_14008` - tier 11, cost 41,200, dangerous
+- [Gravimetric Flux Singularity](../tech_physics_field_manipulation_14024.md) - `tech_physics_field_manipulation_14024` - tier 11, cost 41,200, dangerous
+- [Hyper-Injection Warp Core](../tech_physics_hyper-inection_80.md) - `tech_physics_hyper-inection_80` - tier 11, cost 41,200
+- [Iconian Orbital Gateways](../tech_physics_iconian_orbital.md) - `tech_physics_iconian_orbital` - tier 11, cost 41,200
+- [Multi-Adaptive Fluidic Space Travel](../tech_physics_field_manipulation_14025.md) - `tech_physics_field_manipulation_14025` - tier 11, cost 41,200, dangerous
+- [Next Iteration Transwarp Hub](../tech_physics_field_manipulation_14005.md) - `tech_physics_field_manipulation_14005` - tier 11, cost 41,200
+- [Omega Molecule](../tech_physics_omega_117.md) - `tech_physics_omega_117` - tier 11, cost 41,200, dangerous
+- [Quantum-Triaxilating Field](../tech_physics_field_manipulation_14007.md) - `tech_physics_field_manipulation_14007` - tier 11, cost 41,200
+- [Resonance Cutting Beam](../tech_physics_field_manipulation_14009.md) - `tech_physics_field_manipulation_14009` - tier 11, cost 41,200, dangerous
+- [Temporal Shielding](../tech_physics_temporal_63.md) - `tech_physics_temporal_63` - tier 11, cost 41,200, dangerous
+- [Temporal Shockwave](../tech_physics_field_manipulation_131.md) - `tech_physics_field_manipulation_131` - tier 11, cost 41,200, dangerous

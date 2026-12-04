@@ -1,0 +1,61 @@
+# Human Might
+
+- **Type:** Tradition
+- **ID:** `tr_imperious_4`
+- **Listed in:** [Traditions > Tr Imperious Adopt](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_imperious_4](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_imperious_4)
+
+## Properties
+
+- **Tree:** Tr Imperious Adopt (`imperious`)
+- **Role:** Tradition (`node`)
+- **Position:** level 2 of 2
+- **File:** `STH_country.txt`
+- **Icon:** `tr_imperious_4`
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - +1 Leader Skill Levels
+
+## Requirements
+
+Conditions to adopt this tradition (possible):
+
+- Has adopted tradition **The Empresses Will**
+
+## Tradition tree: Tr Imperious Adopt
+
+Unlocks after (arrows into this tradition):
+
+- [The Empresses Will](tr_imperious_3.md) (`tr_imperious_3`)
+
+The whole tree:
+
+- Adoption bonus: [Tr Imperious Adopt](tr_imperious_adopt.md) (`tr_imperious_adopt`)
+- Level 1: [Humanity First](tr_imperious_1.md) (`tr_imperious_1`)
+- Level 1: [The Empresses Will](tr_imperious_3.md) (`tr_imperious_3`)
+- Level 2: [Long Live the Empire](tr_imperious_2.md) (`tr_imperious_2`) - after Humanity First
+- Level 2: [Human Might](tr_imperious_4.md) (`tr_imperious_4`) - after The Empresses Will
+- Level 2: [Age of the Empire](tr_imperious_5.md) (`tr_imperious_5`) - after The Empresses Will
+- Completion bonus: [Imperious Traditions Finished](tr_imperious_finish.md) (`tr_imperious_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 5000`
+
+## Mentioned in this entry (1)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Traditions (1)
+
+- [The Empresses Will](tr_imperious_3.md) (`tr_imperious_3`) - in: requirements
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

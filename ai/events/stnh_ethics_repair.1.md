@@ -1,0 +1,839 @@
+# stnh_ethics_repair.1
+
+- **Type:** Event
+- **ID:** `stnh_ethics_repair.1`
+- **Listed in:** [Events > stnh_ethics_repair](groups/stnh-ethics-repair.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=stnh_ethics_repair&selectedEvent=stnh_ethics_repair.1](https://www.stnewhorizons.org/events.html?namespace=stnh_ethics_repair&selectedEvent=stnh_ethics_repair.1)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `stnh_ethics_repair` (faction: generic, category: misc, 2 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_ethics_repair_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- **Not:** Global flag *"stnh_ethics_repair_done"* is set
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - **Not:** Global flag *"stnh_ethics_repair_done"* is set
+- **Then do:**
+  - Set global flag *"stnh_ethics_repair_done"*
+  - **For every country:**
+    - **If the following is true:**
+      - Country flag *"antedian_shoals"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"antican_packs"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"aurelian_parliaments"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"bajoran_republic"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Fanatic Spiritualist
+    - **If the following is true:**
+      - Country flag *"betazoid_houses"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Xenophile
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"breen_confederacy"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"bynar_domains"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Cybernetic Consensus
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"the_borg_collective"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Collectivist
+    - **If the following is true:**
+      - Country flag *"klingon_house_dgor"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"klingon_house_noggra"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"klingon_house_gorkon"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"klingon_house_tkuvma"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Fanatic Xenophobe
+    - **If the following is true:**
+      - Country flag *"klingon_house_palkar"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"klingon_house_kruge"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"klingon_house_kmpec"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"klingon_house_mowga"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"klingon_house_targesh"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"klingon_house_vrag"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"klingon_house_ktohmaag"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"caitian_union"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"chelarian_sovereignty"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"deltan_union"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"denobulan_unity"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"kzinti_empire"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Fanatic Militarist
+    - **If the following is true:**
+      - Country flag *"kessok_heliolatry"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"lissepian_parliaments"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"lurian_principality"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"lyran_star_empire"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"hydran_kingdom"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Spiritualist
+    - **If the following is true:**
+      - Country flag *"saurian_league"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"selay_clutches"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"sheliak_corporate"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"talarian_republic"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"tamarian_unity"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Spiritualist
+    - **If the following is true:**
+      - Country flag *"tellarian_technocracy"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Fanatic Materialist
+    - **If the following is true:**
+      - Country flag *"tholian_assembly"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"trill_republic"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"tzenkethi_coalition"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Militarist
+    - **If the following is true:**
+      - Country flag *"valerian_freeholds"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"xepolite_guilds"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"yridian_league"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"acamarian_sovereignty"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"andorian_empire"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"benzarian_commonwealth"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Fanatic Materialist
+    - **If the following is true:**
+      - Country flag *"bolian_league"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"cheronite_nation"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"flaxian_hegemony"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Militarist
+    - **If the following is true:**
+      - Country flag *"gorn_empire"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Fanatic Xenophobe
+    - **If the following is true:**
+      - Country flag *"husnock_ascendency"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"kinshaya_holy_order"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"krios_dynasties"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"medusan_corporium"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"morali_states"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"nausicaan_tribes"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Militarist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"orion_free_states"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"pakled_big_clans"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"rigellian_consortium"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Fanatic Materialist
+    - **If the following is true:**
+      - Country flag *"late_medieval_age"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Xenophobe
+      - Country Add Ethic: Militarist
+    - **If the following is true:**
+      - Country flag *"sona_command"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"tiburon_alliance"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"valtese_senate"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"vulcan_high_command"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"zakdorn_alliance"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"united_congress_of_banea"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"bomar_sovereignty"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"brunali_empire"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Pacifist
+      - Country Add Ethic: Spiritualist
+    - **If the following is true:**
+      - Country flag *"cravic_imperative"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Gestalt Consciousness
+    - **If the following is true:**
+      - Country flag *"devorian_solidarity"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"elaurian_auditorium"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"fen_domar_states"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"haakonian_order"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Fanatic Materialist
+    - **If the following is true:**
+      - Country flag *"hazari_tuatara"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"kazon_sects"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Fanatic Authoritarian
+    - **If the following is true:**
+      - Country flag *"kobali_republic"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"kraylor_republic"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Pacifist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"lyridian_diaspora"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"malon_sanctity"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Fanatic Materialist
+    - **If the following is true:**
+      - Country flag *"monean_maritime_sovereignty"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"norcadian_harmony"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"pralor_auxiliary"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Gestalt Consciousness
+    - **If the following is true:**
+      - Country flag *"talaxian_empire"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Pacifist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"trabe_alliance"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"turei_commonwealth"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Fanatic Materialist
+    - **If the following is true:**
+      - Country flag *"vidiian_sodality"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"zahl_technocracy"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"vau_nakat_order"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Xenophobe
+      - Country Add Ethic: Spiritualist
+    - **If the following is true:**
+      - Country flag *"diviner_mercenary_enclave_country"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Fanatic Xenophobe
+    - **If the following is true:**
+      - Country flag *"argrathian_commonwealth"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"dosi_confederacy"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"karemman_foundation"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"nyberrite_alliance"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"oschean_hunters"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"paradan_commonwealth"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Militarist
+    - **If the following is true:**
+      - Country flag *"rakharian_free_states"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Xenophobe
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"trogoran_empire"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"skrreean_republic"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Pacifist
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"wadi_emirates"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"yaderan_republic"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"baku_community"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Fanatic Egalitarian
+    - **If the following is true:**
+      - Country flag *"warpcapable_age"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Militarist
+      - Country Add Ethic: Spiritualist
+    - **If the following is true:**
+      - Country flag *"risian_hedony"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Fanatic Egalitarian
+    - **If the following is true:**
+      - Country flag *"alydian_empire"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Militarist
+    - **If the following is true:**
+      - Country flag *"hotari_sovereignty"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"lapeerian_dynasty"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Fanatic Militarist
+    - **If the following is true:**
+      - Country flag *"early_space_age"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"prewarp_age"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"areore_flock"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Pacifist
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"brikar_solidarity"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"chalnoth_horde"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Militarist
+      - Country Add Ethic: Xenophobe
+    - **If the following is true:**
+      - Country flag *"brekkian_alliance"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Materialist
+      - Country Add Ethic: Authoritarian
+    - **If the following is true:**
+      - Country flag *"edo_unity"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Fanatic Pacifist
+    - **If the following is true:**
+      - Country flag *"edosian_commission"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"grazerite_herd_council"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Pacifist
+    - **If the following is true:**
+      - Country flag *"kreetassan_chancellery"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Spiritualist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"ktarian_coalition"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Fanatic Pacifist
+    - **If the following is true:**
+      - Country flag *"miradorn_alliance"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Fanatic Materialist
+    - **If the following is true:**
+      - Country flag *"tarkalean_republic"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Egalitarian
+      - Country Add Ethic: Xenophile
+    - **If the following is true:**
+      - Country flag *"kelpian_duchies"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Fanatic Pacifist
+      - Country Add Ethic: Egalitarian
+    - **If the following is true:**
+      - Country flag *"xahean_council"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Fanatic Spiritualist
+    - **If the following is true:**
+      - Country flag *"xindi_council"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophobe
+      - Country Add Ethic: Authoritarian
+      - Country Add Ethic: Materialist
+    - **If the following is true:**
+      - Country flag *"xyrillia_alliance"* is set
+    - **Then do:**
+      - Clear Ethos: **yes**
+      - Country Add Ethic: Xenophile
+      - Country Add Ethic: Egalitarian
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_game_start_country`
+- `on_monthly_pulse_country`
+
+## Flags set by this event
+
+`stnh_ethics_repair_done`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

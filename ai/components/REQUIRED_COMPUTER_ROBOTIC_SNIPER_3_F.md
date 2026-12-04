@@ -1,0 +1,66 @@
+# Type-6 Central AI Core III
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_F`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_F)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_robotic_sniper_3` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 3
+
+A massive central AI core, which provides command and control over all systems onboard a vessel.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -60
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Central AI Core](../tech/tech_physics_11044.md) (`tech_physics_11044`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +41 Alloys
+  - +82 Trained Officers
+- **Upkeep:**
+  - +0.82 Trained Officers
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +5 Accuracy
+  - +5 Tracking
+
+## Upgrade path
+
+- **Upgraded from:** [Type-6 Main AI Core II](REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_F.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_F`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

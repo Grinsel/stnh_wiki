@@ -1,0 +1,429 @@
+# STH_hero_leader_tng.50
+
+- **Type:** Event
+- **ID:** `STH_hero_leader_tng.50`
+- **Listed in:** [Events > STH_hero_leader_tng](groups/sth-hero-leader-tng.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.50](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.50)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_hero_leader_tng` (faction: generic, category: misc, 13 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_tng_scenario_hero_leader_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Country flag *"cardassian_union"* is set
+- Is Member World: **no**
+- **Any Owned Pop Species:**
+  - Species class is **Humanoid**
+- Target "cardassianSpecies" exists
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Years passed: 5
+  - **Not:** Country flag *"evekrillak_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:CardassianSpecies
+    - Name: Evek Rillak
+    - Gender: Male
+    - +26 Set Age
+    - +2 Skill
+    - Randomize Traits: **yes**
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"evekrillak"*
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Admiral
+  - Set country flag *"evekrillak_spawned"*
+  - *Log: "Evek Rillak Spawned"*
+- **If the following is true:**
+  - Years passed: 30
+  - **Not:** Country flag *"enabrantain_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:CardassianSpecies
+    - Name: Enabran Tain
+    - Gender: Male
+    - +22 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Obsidian Order Operative
+      - Trait: Aggressive
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"enabrantain"*
+      - Hero Recruit Message: **yes**
+      - Change Background Job: Intelligence Officer
+      - Remember this globally as target *"e_tain_leader"*
+      - Change Leader Portrait: CharEnabran
+  - Set country flag *"enabrantain_spawned"*
+  - *Log: "Tain Spawned"*
+- **If the following is true:**
+  - Years passed: at least 58
+  - **Not:** Country flag *"madred_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:CardassianSpecies
+    - Name: Gul Madred
+    - Gender: Male
+    - +26 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Iron Fist
+      - Trait: Army Veteran
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"madred"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharMadred
+  - Set country flag *"madred_spawned"*
+  - *Log: "Gul Madred Spawned"*
+- **If the following is true:**
+  - Years passed: 55
+  - **Not:** Country flag *"macet_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:CardassianSpecies
+    - Name: Akellen Macet
+    - Gender: Male
+    - +23 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Scout
+      - Trait: Cautious
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"macet"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharMacet
+  - Set country flag *"macet_spawned"*
+  - *Log: "Gul Macet Spawned"*
+- **If the following is true:**
+  - Years passed: 69
+  - **Not:** Country flag *"damar_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:CardassianSpecies
+    - Name: Corat Damar
+    - Gender: Male
+    - +22 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Substance Abuser
+      - Trait: Righteous
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"damar"*
+      - Hero Recruit Message: **yes**
+      - Remember this globally as target *"damar_leader"*
+      - Change Leader Portrait: CharDamar
+  - Set country flag *"damar_spawned"*
+  - *Log: "Leget Damar Spawned"*
+- **If the following is true:**
+  - Years passed: at least 50
+  - **Not:** Country flag *"dukat_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:CardassianSpecies
+    - Name: Skrain Dukat
+    - Gender: Male
+    - +20 Set Age
+    - +4 Skill
+    - Randomize Traits: **no**
+    - Background Ethic: Fanatic Authoritarian
+    - Custom Catch Phrase: One man's villain is another man's hero.
+    - Custom Description: Dukat, S.G. was a Cardassian military officer who served as Prefect of Bajor in the final years of the Bajoran Occupation driven by an immense personal belief in his own righteous.
+    - Background Planet: Event Target:CardassiaPlanet
+    - **Traits:**
+      - Trait: Trickster
+      - Trait: Resilient
+      - Trait: Elite Admiral
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"dukat"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharDukat
+      - Change Background Job: Commanding Officer
+      - Remember this globally as target *"dukat_leader"*
+      - **Change Leader Birthday2:**
+        - BIRTHDAY: 2308
+  - Set country flag *"dukat_spawned"*
+  - *Log: "Dukat Spawned"*
+  - **If the following is true:**
+    - **For any subject where:**
+      - Country flag *"bajoran_republic"* is set
+  - **Then do:**
+    - Trigger event [STH_occupation_situation.100](STH_occupation_situation.100.md) after 1800 days
+- **If the following is true:**
+  - Years passed: at least 53
+  - **Not:** Country flag *"garak_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:CardassianSpecies
+    - Name: Elim Garak
+    - Gender: Male
+    - +19 Set Age
+    - +4 Skill
+    - Randomize Traits: **no**
+    - Background Ethic: Authoritarian
+    - Custom Catch Phrase: Oh, it's just Garak. Plain, simple Garak.
+    - Custom Description: Elim Garak was the son of Enabran Tain and an enigmatic character, heralded as a member of the Obsidian Order, a liberator and a very good tailor.
+    - Background Planet: Event Target:CardassiaPlanet
+    - **Traits:**
+      - Trait: Obsidian Order Operative
+      - Trait: Fortifier
+      - Trait: Ambassador
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"garak"*
+      - Hero Recruit Message: **yes**
+      - Change Leader Portrait: CharGarak
+      - Change Background Job: Intelligence Officer
+      - Remember this globally as target *"garak_leader"*
+      - **Change Leader Birthday2:**
+        - BIRTHDAY: 2321
+  - Set country flag *"garak_spawned"*
+  - *Log: "Garak Spawned"*
+- **If the following is true:**
+  - Years passed: 38
+  - **Not:** Country flag *"ghemor_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:CardassianSpecies
+    - Name: Tekeny Ghemor
+    - Gender: Male
+    - +22 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Careful
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"ghemor"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"ghemor_spawned"*
+  - *Log: "Ghemor Spawned"*
+- **If the following is true:**
+  - Years passed: 72
+  - **Not:** Country flag *"corbinentek_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:CardassianSpecies
+    - Name: Corbin Entek
+    - Gender: Male
+    - +24 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Butcher
+      - Trait: Obsidian Order Operative
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"corbinentek"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"corbinentek_spawned"*
+  - *Log: "Entek Spawned"*
+- **If the following is true:**
+  - Years passed: 197
+  - Country flag *"cardassian_union"* is set
+  - Is Member World: **no**
+  - **Any Owned Pop Species:**
+    - Species class is **Humanoid**
+  - Target "cardassianSpecies" exists
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:CardassianSpecies
+    - Name: Ulani Belor
+    - Gender: Female
+    - +23 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Expertise: Voidcraft
+      - Trait: Careful
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"ulanibelor"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"ulanibelor_spawned"*
+  - *Log: "Belor Spawned"*
+- **If the following is true:**
+  - Years passed: 63
+  - **Not:** Country flag *"korinas_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:CardassianSpecies
+    - Name: Calvet Korinas
+    - Gender: Female
+    - +25 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Obsidian Order Initiate
+      - Trait: Careful
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"korinas"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"korinas_spawned"*
+  - *Log: "Korinas Spawned"*
+- **If the following is true:**
+  - Years passed: 51
+  - **Not:** Country flag *"gilorarejal_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:CardassianSpecies
+    - Name: Gilora Rejal
+    - Gender: Female
+    - +22 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Expertise: Particles
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"gilorarejal"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"gilorarejal_spawned"*
+  - *Log: "Rejal Spawned"*
+- **If the following is true:**
+  - Years passed: 58
+  - **Not:** Country flag *"amanevek_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:CardassianSpecies
+    - Name: Aman Evek
+    - Gender: Male
+    - +23 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Unyielding
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"amanevek"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"amanevek_spawned"*
+  - *Log: "Evek Spawned"*
+- **If the following is true:**
+  - Years passed: 62
+  - **Not:** Country flag *"naldejar_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:CardassianSpecies
+    - Name: Nal Dejar
+    - Gender: Female
+    - +27 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Obsidian Order Initiate
+      - Trait: Resilient
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"naldejar"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"naldejar_spawned"*
+  - *Log: "Dejar Spawned"*
+- **If the following is true:**
+  - Years passed: 75
+  - **Not:** Country flag *"iliana_ghemor_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:CardassianSpecies
+    - Name: Iliana Ghemor
+    - Gender: Female
+    - +21 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Obsidian Order Initiate
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"iliana_ghemor"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"iliana_ghemor_spawned"*
+  - *Log: "Ghemor Spawned"*
+- **If the following is true:**
+  - Years passed: 70
+  - **Not:** Country flag *"joretdal_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:CardassianSpecies
+    - Name: Joret Dal
+    - Gender: Male
+    - +24 Set Age
+    - +2 Skill
+    - Randomize Traits: **no**
+    - **Traits:**
+      - Trait: Aggressive
+      - Trait: Engineer
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"joretdal"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"joretdal_spawned"*
+  - *Log: "Joret Dal Spawned"*
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`STH_hero_leader_tng.1`](STH_hero_leader_tng.1.md) - via its own effects (not a specific option)
+
+## Triggers (1)
+
+Events this event fires:
+
+- [`STH_occupation_situation.100`](STH_occupation_situation.100.md) - from the event's own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 3.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader3.11`](STH_hero_leader3.11.md)
+- depth 2: [`STH_occupation_situation.100`](STH_occupation_situation.100.md)
+- depth 3: [`STH_hero_leader_tng.50`](STH_hero_leader_tng.50.md) <- **this event**
+
+## Flags set by this event
+
+`amanevek`, `amanevek_spawned`, `corbinentek`, `corbinentek_spawned`, `damar`, `damar_spawned`, `dukat`, `dukat_spawned`, `enabrantain`, `enabrantain_spawned`, `evekrillak`, `evekrillak_spawned`, `garak`, `garak_spawned`, `ghemor`, `ghemor_spawned`, `gilorarejal`, `gilorarejal_spawned`, `iliana_ghemor`, `iliana_ghemor_spawned`, `joretdal`, `joretdal_spawned`, `korinas`, `korinas_spawned`, `macet`, `macet_spawned`, `madred`, `madred_spawned`, `naldejar`, `naldejar_spawned`, `ulanibelor`, `ulanibelor_spawned`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

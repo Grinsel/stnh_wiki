@@ -1,0 +1,68 @@
+# Type-12 High Capacity AI Core IV
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_ROBOTIC_PICKET_4_K`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_PICKET_4_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_PICKET_4_K)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_robotic_picket_4` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 5
+
+Feedback from all of the ship's systems travels through this high capacity AI core, which can manage many of the upgraded systems onboard.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -155
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [High Capacity AI Node](../tech/tech_physics_11045.md) (`tech_physics_11045`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +103 Alloys
+  - +206 Trained Officers
+- **Upkeep:**
+  - +2.06 Trained Officers
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +8 Accuracy
+  - +28 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-12 Distributed AI Core V](REQUIRED_COMPUTER_ROBOTIC_PICKET_5_K.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_5_K`)
+- **Upgraded from:** [Type-12 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_PICKET_3_K.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_3_K`)
+- **Upgrade path from here:** Type-12 High Capacity AI Core IV -> [Type-12 Distributed AI Core V](REQUIRED_COMPUTER_ROBOTIC_PICKET_5_K.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_5_K`) -> [Type-12 Entangled AI Core VI](REQUIRED_COMPUTER_ROBOTIC_PICKET_6_K.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_6_K`) -> [Type-12 Full Entangled AI Core VII](REQUIRED_COMPUTER_ROBOTIC_PICKET_7_K.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_7_K`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

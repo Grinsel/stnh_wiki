@@ -1,0 +1,40 @@
+# Historic Sedimentation
+
+- **Type:** Deposit
+- **ID:** `d_celestial_storm_2_society`
+- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_celestial_storm_2_society](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_celestial_storm_2_society)
+
+## Info
+
+- **Category:** `deposit_cat_rare`
+- **Null Deposit:** No
+- **For Colonizable:** Yes
+- **Icon:** `d_fractal_seed`
+- **File:** `12_cosmic_storms_deposits.txt`
+
+## Description
+
+A passing cosmic storm has blasted away entire layers of sediment, unveiling traces of eons we have never before been able to study.
+
+## Resource links
+
+How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Modifies resources (1):**
+  - +10% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +10% Society Research from Jobs
+
+## Potential
+
+Conditions for the deposit to be possible on a planet (`potential`):
+
+- *Never*
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

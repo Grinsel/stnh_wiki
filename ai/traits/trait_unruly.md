@@ -1,0 +1,37 @@
+# Unruly
+
+- **Type:** Trait
+- **ID:** `trait_unruly`
+- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_unruly](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_unruly)
+
+## Description
+
+Unruly species are difficult to manage and organize. They do not like being told what to do, and are often quarrelsome or questioning.
+
+## Info
+
+- **Kind:** Species trait
+- **Cost:** -1
+- **Veteran trait:** No
+- **Icon:** `trait_unruly`
+- **File:** `04_species_traits.txt`
+
+## Modifier (effects)
+
+- **Modifier:**
+  - +10% Empire Size from Species
+
+## Opposites (1)
+
+Cannot be combined with:
+
+- [Docile](trait_docile.md) (`trait_docile`)
+
+## Pre-scripted empires with this trait (1)
+
+- [Lyran Star Empire](../empires/LyranStarEmpire.md) (`LyranStarEmpire`) - species trait
+
+---
+
+[Traits index](index.md) | [All areas](../index.md)

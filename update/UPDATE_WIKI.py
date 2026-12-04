@@ -267,6 +267,102 @@ def phase_search():
     }
 
 
+# Everything the AI generator writes into the wiki root (committed, see phase_ai).
+AI_OUTPUT_PATHS = ('ai', 'llms.txt', 'robots.txt', 'sitemap.xml')
+
+
+def restore_ai_output(wiki_root):
+    """Reset ai/ and the three root files to the last commit (HEAD).
+
+    The generator wipes ai/ and writes the new pages even when a check fails
+    (exit 1, so they can be inspected), and a crash while writing (exit 2) can
+    leave a half-written tree. The UPDATE*.bat files commit ai/ together with
+    the site data, so after a failed run the committed (older but consistent)
+    pages are put back: tracked files from HEAD, new untracked files under ai/
+    removed. Paths not in HEAD yet are left as they are. Never raises.
+    """
+    import subprocess
+
+    def git(*args):
+        return subprocess.run(['git', *args], cwd=wiki_root,
+                              capture_output=True, text=True)
+
+    try:
+        restored = []
+        for p in AI_OUTPUT_PATHS:
+            if not git('ls-tree', '--name-only', 'HEAD', '--', p).stdout.strip():
+                continue
+            r = git('checkout', 'HEAD', '--', p)
+            if r.returncode != 0:
+                raise RuntimeError(f"git checkout HEAD -- {p}: {r.stderr.strip()}")
+            restored.append(p)
+        if 'ai' in restored:
+            r = git('clean', '-fdq', '--', 'ai')
+            if r.returncode != 0:
+                raise RuntimeError(f"git clean -fdq -- ai: {r.stderr.strip()}")
+        if restored:
+            print(f"  [AI] Restored the committed version of: {', '.join(restored)}")
+        else:
+            print("  [AI] WARNING: no committed AI pages to restore - the output of "
+                  "the failed run stays in ai/")
+    except Exception as e:
+        print(f"  [AI] WARNING: could not restore the committed AI pages ({e}); "
+              f"ai/ may hold the output of the failed run")
+
+
+def phase_ai():
+    """Phase: plain-text mirror for AI assistants - runs the Node generator.
+
+    Runs update/ai/generate_ai_pages.mjs --strict and writes ai/, llms.txt,
+    robots.txt, sitemap.xml into the wiki root. These are committed and pushed
+    by the UPDATE*.bat files in the same commit as the data they come from
+    (decision 04.12., PLAN_AI_ACCESS_2026-12.md); the deploy does not build
+    them. Needs Node 24 on PATH.
+
+    On failure the phase raises (pipeline exit code 2), and the committed
+    pages are restored (restore_ai_output), so the human-site update can still
+    be committed together with the previous, consistent ai/. To inspect the
+    output of a failing run, call the generator directly with node.
+    """
+    print("\n" + "=" * 60)
+    print("PHASE: AI PAGES (/ai/ plain-text mirror)")
+    print("=" * 60)
+
+    import shutil
+    import subprocess
+
+    node = shutil.which('node')
+    if not node:
+        raise RuntimeError("'node' not found on PATH - install Node.js 24 "
+                           "(https://nodejs.org) to build the /ai/ pages")
+
+    wiki_root = UPDATE_DIR.parent
+    script = os.path.join(UPDATE_DIR, 'ai', 'generate_ai_pages.mjs')
+    if not os.path.exists(script):
+        raise RuntimeError(f"AI generator not found: {script}")
+
+    version = subprocess.run([node, '--version'], capture_output=True, text=True).stdout.strip()
+    print(f"  Node: {version} ({node})")
+    print(f"  Running: node {os.path.relpath(script, wiki_root)} --strict")
+
+    # Output streams straight through so the generator's check report is visible.
+    try:
+        result = subprocess.run([node, script, '--strict'], cwd=wiki_root, timeout=900)
+    except BaseException:
+        restore_ai_output(wiki_root)
+        raise
+    if result.returncode != 0:
+        meaning = {1: 'a check failed', 2: 'crash / invalid area module'}.get(
+            result.returncode, 'unexpected exit code')
+        print(f"\n  [AI] WARNING: generator failed (exit {result.returncode}, {meaning}); "
+              f"the AI pages are NOT updated in this run")
+        restore_ai_output(wiki_root)
+        raise RuntimeError(f"generate_ai_pages.mjs exited with code "
+                           f"{result.returncode} ({meaning})")
+
+    return {'ok': True, 'node': version}
+
+
 def phase_techtree():
     """Phase: Techtree update - runs UPDATE_TECHTREE_FULL.py as subprocess."""
     print("\n" + "=" * 60)
@@ -472,6 +568,8 @@ ONLY_MODULES = {
                        'governments', 'megastructures', 'economy', 'resources',
                        'all_icons', 'split_loc'],
     'search':         ['search'],
+    # Node generator for the /ai/ mirror; reads the assets/ JSONs as they are.
+    'ai':             ['ai'],
     'content':        ['localisation', 'inject_missing_loc', 'ships', 'buildings', 'all_icons', 'traits',
                        'governments', 'megastructures', 'anomalies', 'empires', 'galaxy_map', 'economy',
                        'resources', 'search', 'mega_models', 'verify_models', 'split_loc'],
@@ -519,13 +617,21 @@ def main():
     results['validation'] = 'OK'
     failures = []
 
+    # `--only ai` (called by UPDATE_EVENTS*.bat / UPDATE_TECHTREE.bat after their
+    # own pipeline) only reads assets/. It must not write a change report (that
+    # would archive the real one and replace it with an empty one) nor a new
+    # build version (nothing the frontend loads changed).
+    ai_only = args.only == 'ai'
+
     # Collect snapshots of all tracked JSONs before update
     from diff_tracker import collect_snapshots, compute_all_changes, print_changes, save_changes
-    snapshots = collect_snapshots(ASSETS_DIR)
+    snapshots = None if ai_only else collect_snapshots(ASSETS_DIR)
 
     # Ordered phase table. Full mode runs every entry; --only filters it by
     # ONLY_MODULES[args.only] membership. Order matters: resources after all
-    # producers, search after techtree, split_loc last.
+    # producers, search after techtree, split_loc after the producers, ai at
+    # the very end (it reads the finished assets/ incl. the split
+    # assets/localisation/en/*.json and search_index.json).
     skip = args.skip_images
     use_loc_cache = not args.fresh_loc
     PHASES = [
@@ -551,6 +657,7 @@ def main():
         ('images',             lambda: phase_images(skip=skip)),
         ('all_icons',          lambda: phase_all_icons(skip=skip)),
         ('split_loc',          phase_split_localisation),
+        ('ai',                 phase_ai),
     ]
 
     if args.only:
@@ -564,14 +671,17 @@ def main():
     for key, fn in run_list:
         run_phase(key, fn, results, failures)
 
-    # Change tracking
-    all_diffs = compute_all_changes(snapshots, ASSETS_DIR)
-    print_changes(all_diffs)
-    changes_path = os.path.join(ASSETS_DIR, 'changes.json')
-    changes_report = save_changes(all_diffs, changes_path)
+    # Change tracking (not for --only ai, see above)
+    changes_report = {}
+    if not ai_only:
+        all_diffs = compute_all_changes(snapshots, ASSETS_DIR)
+        print_changes(all_diffs)
+        changes_path = os.path.join(ASSETS_DIR, 'changes.json')
+        changes_report = save_changes(all_diffs, changes_path)
 
-    # Write cache-busting build version on every run (incl. --only).
-    write_build_version()
+    # Write cache-busting build version on every run (incl. --only, except --only ai).
+    if not ai_only:
+        write_build_version()
 
     # Summary
     elapsed = time.time() - start_time

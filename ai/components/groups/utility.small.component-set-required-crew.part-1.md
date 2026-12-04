@@ -1,0 +1,345 @@
+# Ship components > Utility > Small > Component set required_crew (part 1 of 3)
+
+337 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Utility > Small > Component set required_crew](utility.small.component-set-required-crew.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+
+- [AI M5 Automation](../required_crew_fed_heavy_escort_texas_fed_4.md) - `required_crew_fed_heavy_escort_texas_fed_4` - Utility, Small, Tech: 1
+- [Andorian Starfleet Crew](../required_crew_fed_mmv_loknar_fed_2.md) - `required_crew_fed_mmv_loknar_fed_2` - Utility, Small
+- [Astrometrics Detachment](../required_crew_fed_hero_ship_ambassador_physics_1.md) - `required_crew_fed_hero_ship_ambassador_physics_1` - Utility, Small
+- [Astrometrics Detachment](../required_crew_fed_hero_ship_constitution_physics_1.md) - `required_crew_fed_hero_ship_constitution_physics_1` - Utility, Small
+- [Astrometrics Detachment](../required_crew_fed_hero_ship_excelsior_physics_1.md) - `required_crew_fed_hero_ship_excelsior_physics_1` - Utility, Small
+- [Astrometrics Detachment](../required_crew_fed_hero_ship_galaxy_physics_1.md) - `required_crew_fed_hero_ship_galaxy_physics_1` - Utility, Small
+- [Astrometrics Detachment](../required_crew_fed_hero_ship_nx_physics_1.md) - `required_crew_fed_hero_ship_nx_physics_1` - Utility, Small
+- [Astrometrics Detachment](../required_crew_fed_hero_ship_sovereign_physics_1.md) - `required_crew_fed_hero_ship_sovereign_physics_1` - Utility, Small
+- [Cadet Crew](../required_crew_fed_scout_protostar_fed_5.md) - `required_crew_fed_scout_protostar_fed_5` - Utility, Small
+- [Cardassian Elite Guard](../required_crew_cardassian_01_cruiser_kimal_1.md) - `required_crew_cardassian_01_cruiser_kimal_1` - Utility, Small
+- [Cardassian Elite Guard](../required_crew_cardassian_01_war_cruiser_letau_1.md) - `required_crew_cardassian_01_war_cruiser_letau_1` - Utility, Small
+- [Diplomatic Corps](../required_crew_fed_hero_ship_ambassador_diplo_1.md) - `required_crew_fed_hero_ship_ambassador_diplo_1` - Utility, Small
+- [Diplomatic Corps](../required_crew_fed_hero_ship_constitution_diplo_1.md) - `required_crew_fed_hero_ship_constitution_diplo_1` - Utility, Small
+- [Diplomatic Corps](../required_crew_fed_hero_ship_excelsior_diplo_1.md) - `required_crew_fed_hero_ship_excelsior_diplo_1` - Utility, Small
+- [Diplomatic Corps](../required_crew_fed_hero_ship_galaxy_diplo_1.md) - `required_crew_fed_hero_ship_galaxy_diplo_1` - Utility, Small
+- [Diplomatic Corps](../required_crew_fed_hero_ship_nx_diplo_1.md) - `required_crew_fed_hero_ship_nx_diplo_1` - Utility, Small
+- [Diplomatic Corps](../required_crew_fed_hero_ship_sovereign_diplo_1.md) - `required_crew_fed_hero_ship_sovereign_diplo_1` - Utility, Small
+- [Elite Crew](../required_crew_fed_attack_wing_galileo_fed_3.md) - `required_crew_fed_attack_wing_galileo_fed_3` - Utility, Small, Tech: 1
+- [Elite Crew](../required_crew_fed_attack_wing_gryphon_fed_3.md) - `required_crew_fed_attack_wing_gryphon_fed_3` - Utility, Small, Tech: 1
+- [Elite Crew](../required_crew_fed_attack_wing_nx_beta_fed_3.md) - `required_crew_fed_attack_wing_nx_beta_fed_3` - Utility, Small, Tech: 1
+- [Elite Crew](../required_crew_fed_attack_wing_peregrine_fed_3.md) - `required_crew_fed_attack_wing_peregrine_fed_3` - Utility, Small, Tech: 1
+- [Elite Crew](../required_crew_fed_shuttle_aquarius_fed_3.md) - `required_crew_fed_shuttle_aquarius_fed_3` - Utility, Small, Tech: 1
+- [Engineering Detachment](../required_crew_fed_hero_ship_ambassador_engineering_1.md) - `required_crew_fed_hero_ship_ambassador_engineering_1` - Utility, Small
+- [Engineering Detachment](../required_crew_fed_hero_ship_constitution_engineering_1.md) - `required_crew_fed_hero_ship_constitution_engineering_1` - Utility, Small
+- [Engineering Detachment](../required_crew_fed_hero_ship_excelsior_engineering_1.md) - `required_crew_fed_hero_ship_excelsior_engineering_1` - Utility, Small
+- [Engineering Detachment](../required_crew_fed_hero_ship_galaxy_engineering_1.md) - `required_crew_fed_hero_ship_galaxy_engineering_1` - Utility, Small
+- [Engineering Detachment](../required_crew_fed_hero_ship_nx_engineering_1.md) - `required_crew_fed_hero_ship_nx_engineering_1` - Utility, Small
+- [Engineering Detachment](../required_crew_fed_hero_ship_sovereign_engineering_1.md) - `required_crew_fed_hero_ship_sovereign_engineering_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_attack_wing_galileo_fed_1.md) - `required_crew_fed_attack_wing_galileo_fed_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_attack_wing_gryphon_fed_1.md) - `required_crew_fed_attack_wing_gryphon_fed_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_attack_wing_nx_beta_fed_1.md) - `required_crew_fed_attack_wing_nx_beta_fed_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_attack_wing_peregrine_fed_1.md) - `required_crew_fed_attack_wing_peregrine_fed_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_shuttle_aquarius_fed_1.md) - `required_crew_fed_shuttle_aquarius_fed_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_shuttle_class_c_shuttle_fed_1.md) - `required_crew_fed_shuttle_class_c_shuttle_fed_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_shuttle_class_f_shuttle_fed_1.md) - `required_crew_fed_shuttle_class_f_shuttle_fed_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_shuttle_shuttlepod_fed_1.md) - `required_crew_fed_shuttle_shuttlepod_fed_1` - Utility, Small
+- [Fighter Crew](../required_crew_fed_shuttle_type_7_shuttle_fed_1.md) - `required_crew_fed_shuttle_type_7_shuttle_fed_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_battlecruiser_d7_kdf_1.md) - `required_crew_kdf_battlecruiser_d7_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_battlecruiser_jach_kdf_1.md) - `required_crew_kdf_battlecruiser_jach_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_battlecruiser_ktinga_kdf_1.md) - `required_crew_kdf_battlecruiser_ktinga_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_battlecruiser_norgh_kdf_1.md) - `required_crew_kdf_battlecruiser_norgh_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_battlecruiser_vorcha_kdf_1.md) - `required_crew_kdf_battlecruiser_vorcha_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_flagship_jehjhong_kdf_1.md) - `required_crew_kdf_flagship_jehjhong_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_strike_ship_feklhr_kdf_1.md) - `required_crew_kdf_strike_ship_feklhr_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_warship_jejha_kdf_1.md) - `required_crew_kdf_warship_jejha_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_kdf_warship_neghvar_kdf_1.md) - `required_crew_kdf_warship_neghvar_kdf_1` - Utility, Small
+- [Full Complement](../required_crew_rom_battleship_dderidex_rom_1.md) - `required_crew_rom_battleship_dderidex_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_battleship_dkazanak_rom_1.md) - `required_crew_rom_battleship_dkazanak_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_battleship_gallant_rom_1.md) - `required_crew_rom_battleship_gallant_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_hero_ship_falchion_rom_1.md) - `required_crew_rom_hero_ship_falchion_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_hero_ship_tulwas_rom_1.md) - `required_crew_rom_hero_ship_tulwas_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_shrike_cruiser_decius_rom_1.md) - `required_crew_rom_shrike_cruiser_decius_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_shrike_cruiser_khanakh_rom_1.md) - `required_crew_rom_shrike_cruiser_khanakh_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_shrike_cruiser_vasteme_rom_1.md) - `required_crew_rom_shrike_cruiser_vasteme_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_shuttle_snakehead_rom_1.md) - `required_crew_rom_shuttle_snakehead_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_sword_scimitar_rom_1.md) - `required_crew_rom_sword_scimitar_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_warbird_valdore_rom_1.md) - `required_crew_rom_warbird_valdore_rom_1` - Utility, Small
+- [Full Complement](../required_crew_rom_warbird_vreedex_rom_1.md) - `required_crew_rom_warbird_vreedex_rom_1` - Utility, Small
+- [Full Complement Interspecies Crew](../required_crew_fed_advanced_cruiser_crossfield_fed_3.md) - `required_crew_fed_advanced_cruiser_crossfield_fed_3` - Utility, Small, Tech: 1
+- [Holographic Support Crew](../required_crew_fed_frigate_galen_fed_3.md) - `required_crew_fed_frigate_galen_fed_3` - Utility, Small, Tech: 1
+- [Hospital Crew](../required_crew_fed_scout_olympic_fed_1.md) - `required_crew_fed_scout_olympic_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_advanced_cruiser_crossfield_fed_1.md) - `required_crew_fed_advanced_cruiser_crossfield_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_advanced_cruiser_duderstadt_fed_1.md) - `required_crew_fed_advanced_cruiser_duderstadt_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_advanced_cruiser_excelsior_fed_1.md) - `required_crew_fed_advanced_cruiser_excelsior_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_advanced_cruiser_obena_fed_1.md) - `required_crew_fed_advanced_cruiser_obena_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_advanced_cruiser_vesta_fed_1.md) - `required_crew_fed_advanced_cruiser_vesta_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_carrier_minuteman_fed_1.md) - `required_crew_fed_carrier_minuteman_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_carrier_sarajevo_fed_1.md) - `required_crew_fed_carrier_sarajevo_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_dreadnought_vengeance_fed_1.md) - `required_crew_fed_dreadnought_vengeance_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_exploration_cruiser_ambassador_fed_1.md) - `required_crew_fed_exploration_cruiser_ambassador_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_exploration_cruiser_federation_fed_1.md) - `required_crew_fed_exploration_cruiser_federation_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_explorer_cheyenne_fed_1.md) - `required_crew_fed_explorer_cheyenne_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_explorer_miranda_fed_1.md) - `required_crew_fed_explorer_miranda_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_explorer_new_orleans_fed_1.md) - `required_crew_fed_explorer_new_orleans_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_explorer_nx_fed_1.md) - `required_crew_fed_explorer_nx_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_frigate_california_fed_1.md) - `required_crew_fed_frigate_california_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_frigate_challenger_fed_1.md) - `required_crew_fed_frigate_challenger_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_frigate_discovery_fed_1.md) - `required_crew_fed_frigate_discovery_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_frigate_galen_fed_1.md) - `required_crew_fed_frigate_galen_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_frigate_saladin_fed_1.md) - `required_crew_fed_frigate_saladin_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_heavy_cruiser_kelvin_constitution_fed_1.md) - `required_crew_fed_heavy_cruiser_kelvin_constitution_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_heavy_cruiser_sovereign_1.md) - `required_crew_fed_heavy_cruiser_sovereign_1` - Utility, Small
+- [Human Crew](../required_crew_fed_heavy_cruiser_yorktown_fed_1.md) - `required_crew_fed_heavy_cruiser_yorktown_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_heavy_escort_defiant_fed_1.md) - `required_crew_fed_heavy_escort_defiant_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_heavy_escort_prometheus_fed_1.md) - `required_crew_fed_heavy_escort_prometheus_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_centaur_fed_1.md) - `required_crew_fed_light_cruiser_centaur_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_curry_type_fed_1.md) - `required_crew_fed_light_cruiser_curry_type_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_intrepid_type_fed_1.md) - `required_crew_fed_light_cruiser_intrepid_type_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_kelvin_fed_1.md) - `required_crew_fed_light_cruiser_kelvin_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_niagara_fed_1.md) - `required_crew_fed_light_cruiser_niagara_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_parliament_fed_1.md) - `required_crew_fed_light_cruiser_parliament_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_reliant_fed_1.md) - `required_crew_fed_light_cruiser_reliant_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_saber_fed_1.md) - `required_crew_fed_light_cruiser_saber_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_light_cruiser_steamrunner_fed_1.md) - `required_crew_fed_light_cruiser_steamrunner_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_mmv_akira_fed_1.md) - `required_crew_fed_mmv_akira_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_mmv_constellation_fed_1.md) - `required_crew_fed_mmv_constellation_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_mmv_farragut_fed_1.md) - `required_crew_fed_mmv_farragut_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_mmv_norway_fed_1.md) - `required_crew_fed_mmv_norway_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_mmv_radiant_fed_1.md) - `required_crew_fed_mmv_radiant_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_mmv_sagan_fed_1.md) - `required_crew_fed_mmv_sagan_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_mmv_walker_fed_1.md) - `required_crew_fed_mmv_walker_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_scout_akyazi_fed_1.md) - `required_crew_fed_scout_akyazi_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_scout_daedalus_fed_1.md) - `required_crew_fed_scout_daedalus_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_scout_freedom_fed_1.md) - `required_crew_fed_scout_freedom_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_scout_freedom_tng_fed_1.md) - `required_crew_fed_scout_freedom_tng_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_scout_malachowski_fed_1.md) - `required_crew_fed_scout_malachowski_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_scout_oberth_fed_1.md) - `required_crew_fed_scout_oberth_fed_1` - Utility, Small
+- [Human Crew](../required_crew_fed_stealth_escort_nimrod_fed_1.md) - `required_crew_fed_stealth_escort_nimrod_fed_1` - Utility, Small
+- [Interspecies Crew](../required_crew_fed_adv_heavy_cruiser_inquiry_fed_3.md) - `required_crew_fed_adv_heavy_cruiser_inquiry_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_advanced_cruiser_duderstadt_fed_3.md) - `required_crew_fed_advanced_cruiser_duderstadt_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_advanced_cruiser_excelsior_fed_3.md) - `required_crew_fed_advanced_cruiser_excelsior_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_advanced_cruiser_obena_fed_3.md) - `required_crew_fed_advanced_cruiser_obena_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_advanced_cruiser_vesta_fed_3.md) - `required_crew_fed_advanced_cruiser_vesta_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_carrier_iwo_jima_fed_3.md) - `required_crew_fed_carrier_iwo_jima_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_carrier_ptolomy_fed_3.md) - `required_crew_fed_carrier_ptolomy_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_carrier_samson_fed_3.md) - `required_crew_fed_carrier_samson_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_carrier_sydney_fed_3.md) - `required_crew_fed_carrier_sydney_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_command_cruiser_excalibur_fed_3.md) - `required_crew_fed_command_cruiser_excalibur_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_command_cruiser_odyssey_fed_3.md) - `required_crew_fed_command_cruiser_odyssey_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_exploration_cruiser_ambassador_fed_3.md) - `required_crew_fed_exploration_cruiser_ambassador_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_exploration_cruiser_federation_fed_3.md) - `required_crew_fed_exploration_cruiser_federation_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_exploration_cruiser_galaxy_fed_3.md) - `required_crew_fed_exploration_cruiser_galaxy_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_exploration_cruiser_luna_fed_3.md) - `required_crew_fed_exploration_cruiser_luna_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_exploration_cruiser_neo_constitution_fed_3.md) - `required_crew_fed_exploration_cruiser_neo_constitution_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_exploration_cruiser_ross_fed_3.md) - `required_crew_fed_exploration_cruiser_ross_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_explorer_century_fed_3.md) - `required_crew_fed_explorer_century_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_explorer_cheyenne_fed_3.md) - `required_crew_fed_explorer_cheyenne_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_explorer_dauntless_fed_3.md) - `required_crew_fed_explorer_dauntless_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_explorer_gagarin_fed_3.md) - `required_crew_fed_explorer_gagarin_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_explorer_intrepid_class_fed_3.md) - `required_crew_fed_explorer_intrepid_class_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_explorer_miranda_fed_3.md) - `required_crew_fed_explorer_miranda_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_explorer_new_orleans_fed_3.md) - `required_crew_fed_explorer_new_orleans_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_explorer_pathfinder_fed_3.md) - `required_crew_fed_explorer_pathfinder_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_frigate_california_fed_3.md) - `required_crew_fed_frigate_california_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_frigate_challenger_fed_3.md) - `required_crew_fed_frigate_challenger_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_frigate_discovery_fed_3.md) - `required_crew_fed_frigate_discovery_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_frigate_galen_fed_2.md) - `required_crew_fed_frigate_galen_fed_2` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_heavy_cruiser_achilles_fed_3.md) - `required_crew_fed_heavy_cruiser_achilles_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_heavy_cruiser_constitution_fed_3.md) - `required_crew_fed_heavy_cruiser_constitution_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_heavy_cruiser_kelvin_constitution_fed_3.md) - `required_crew_fed_heavy_cruiser_kelvin_constitution_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_heavy_cruiser_polaris_fed_3.md) - `required_crew_fed_heavy_cruiser_polaris_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_heavy_cruiser_proxima_fed_3.md) - `required_crew_fed_heavy_cruiser_proxima_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_heavy_cruiser_shangri_la_fed_3.md) - `required_crew_fed_heavy_cruiser_shangri_la_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_heavy_cruiser_sovereign_fed_3.md) - `required_crew_fed_heavy_cruiser_sovereign_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_heavy_escort_texas_fed_3.md) - `required_crew_fed_heavy_escort_texas_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_light_cruiser_centaur_fed_3.md) - `required_crew_fed_light_cruiser_centaur_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_light_cruiser_curry_type_fed_3.md) - `required_crew_fed_light_cruiser_curry_type_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_light_cruiser_kelvin_fed_2.md) - `required_crew_fed_light_cruiser_kelvin_fed_2` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_light_cruiser_niagara_fed_3.md) - `required_crew_fed_light_cruiser_niagara_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_light_cruiser_parliament_fed_3.md) - `required_crew_fed_light_cruiser_parliament_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_light_cruiser_reliant_fed_3.md) - `required_crew_fed_light_cruiser_reliant_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_light_cruiser_steamrunner_fed_3.md) - `required_crew_fed_light_cruiser_steamrunner_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_mmv_akira_fed_3.md) - `required_crew_fed_mmv_akira_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_mmv_constellation_fed_3.md) - `required_crew_fed_mmv_constellation_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_mmv_farragut_fed_3.md) - `required_crew_fed_mmv_farragut_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_mmv_loknar_fed_3.md) - `required_crew_fed_mmv_loknar_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_mmv_radiant_fed_3.md) - `required_crew_fed_mmv_radiant_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_mmv_sagan_fed_3.md) - `required_crew_fed_mmv_sagan_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_mmv_walker_fed_3.md) - `required_crew_fed_mmv_walker_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_mobile_carrier_typhon_fed_3.md) - `required_crew_fed_mobile_carrier_typhon_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_scout_akyazi_fed_3.md) - `required_crew_fed_scout_akyazi_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_scout_daedalus_fed_3.md) - `required_crew_fed_scout_daedalus_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_scout_freedom_tng_fed_3.md) - `required_crew_fed_scout_freedom_tng_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_scout_malachowski_fed_3.md) - `required_crew_fed_scout_malachowski_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_scout_nova_fed_3.md) - `required_crew_fed_scout_nova_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_scout_oberth_fed_3.md) - `required_crew_fed_scout_oberth_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_scout_olympic_fed_3.md) - `required_crew_fed_scout_olympic_fed_3` - Utility, Small, Tech: 1
+- [Interspecies Crew](../required_crew_fed_scout_protostar_fed_3.md) - `required_crew_fed_scout_protostar_fed_3` - Utility, Small, Tech: 1
+- [Klingon Crew](../required_crew_kdf_bop_blasrika_kdf_1.md) - `required_crew_kdf_bop_blasrika_kdf_1` - Utility, Small
+- [Klingon Crew](../required_crew_kdf_bop_borghel_kdf_1.md) - `required_crew_kdf_bop_borghel_kdf_1` - Utility, Small
+- [Klingon Crew](../required_crew_kdf_bop_brel_kdf_1.md) - `required_crew_kdf_bop_brel_kdf_1` - Utility, Small
+- [Klingon Crew](../required_crew_kdf_bop_homcha_kdf_1.md) - `required_crew_kdf_bop_homcha_kdf_1` - Utility, Small
+- [Klingon Crew](../required_crew_kdf_bop_pagh_kdf_1.md) - `required_crew_kdf_bop_pagh_kdf_1` - Utility, Small
+- [Klingon Crew](../required_crew_kdf_gunboat_borghel_a_kdf_1.md) - `required_crew_kdf_gunboat_borghel_a_kdf_1` - Utility, Small
+- [Klingon Crew](../required_crew_kdf_gunboat_brel_a_kdf_1.md) - `required_crew_kdf_gunboat_brel_a_kdf_1` - Utility, Small
+- [Klingon Strike Crew](../required_crew_kdf_attack_wing_bop_wing_kdf_1.md) - `required_crew_kdf_attack_wing_bop_wing_kdf_1` - Utility, Small
+- [Klingon Strike Crew](../required_crew_kdf_attack_wing_daqtagh_kdf_1.md) - `required_crew_kdf_attack_wing_daqtagh_kdf_1` - Utility, Small
+- [Klingon Strike Crew](../required_crew_kdf_shuttle_kivra_kdf_1.md) - `required_crew_kdf_shuttle_kivra_kdf_1` - Utility, Small
+- [Krenim Temporal Force](../required_crew_time_ship_annorax_kre_1.md) - `required_crew_time_ship_annorax_kre_1` - Utility, Small, Tech: 1
+- [MACO](../required_crew_fed_carrier_minuteman_fed_2.md) - `required_crew_fed_carrier_minuteman_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_carrier_sarajevo_fed_2.md) - `required_crew_fed_carrier_sarajevo_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_dreadnought_vengeance_fed_2.md) - `required_crew_fed_dreadnought_vengeance_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_explorer_century_fed_2.md) - `required_crew_fed_explorer_century_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_explorer_dauntless_fed_2.md) - `required_crew_fed_explorer_dauntless_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_explorer_intrepid_class_fed_2.md) - `required_crew_fed_explorer_intrepid_class_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_explorer_nx_fed_2.md) - `required_crew_fed_explorer_nx_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_explorer_pathfinder_fed_2.md) - `required_crew_fed_explorer_pathfinder_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_frigate_california_fed_2.md) - `required_crew_fed_frigate_california_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_frigate_challenger_fed_2.md) - `required_crew_fed_frigate_challenger_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_frigate_discovery_fed_2.md) - `required_crew_fed_frigate_discovery_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_heavy_cruiser_yorktown_fed_2.md) - `required_crew_fed_heavy_cruiser_yorktown_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_heavy_escort_defiant_fed_2.md) - `required_crew_fed_heavy_escort_defiant_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_heavy_escort_prometheus_fed_2.md) - `required_crew_fed_heavy_escort_prometheus_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_hero_ship_ambassador_maco_1.md) - `required_crew_fed_hero_ship_ambassador_maco_1` - Utility, Small
+- [MACO](../required_crew_fed_hero_ship_constitution_maco_1.md) - `required_crew_fed_hero_ship_constitution_maco_1` - Utility, Small
+- [MACO](../required_crew_fed_hero_ship_excelsior_maco_1.md) - `required_crew_fed_hero_ship_excelsior_maco_1` - Utility, Small
+- [MACO](../required_crew_fed_hero_ship_galaxy_maco_1.md) - `required_crew_fed_hero_ship_galaxy_maco_1` - Utility, Small
+- [MACO](../required_crew_fed_hero_ship_nx_maco_1.md) - `required_crew_fed_hero_ship_nx_maco_1` - Utility, Small
+- [MACO](../required_crew_fed_hero_ship_sovereign_maco_1.md) - `required_crew_fed_hero_ship_sovereign_maco_1` - Utility, Small
+- [MACO](../required_crew_fed_light_cruiser_intrepid_type_fed_2.md) - `required_crew_fed_light_cruiser_intrepid_type_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_light_cruiser_parliament_fed_2.md) - `required_crew_fed_light_cruiser_parliament_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_light_cruiser_reliant_fed_2.md) - `required_crew_fed_light_cruiser_reliant_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_light_cruiser_saber_fed_2.md) - `required_crew_fed_light_cruiser_saber_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_light_cruiser_steamrunner_fed_2.md) - `required_crew_fed_light_cruiser_steamrunner_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_mmv_akira_fed_2.md) - `required_crew_fed_mmv_akira_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_mmv_farragut_fed_2.md) - `required_crew_fed_mmv_farragut_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_mmv_norway_fed_2.md) - `required_crew_fed_mmv_norway_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_mmv_radiant_fed_2.md) - `required_crew_fed_mmv_radiant_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_mmv_walker_fed_2.md) - `required_crew_fed_mmv_walker_fed_2` - Utility, Small
+- [MACO](../required_crew_fed_scout_freedom_fed_2.md) - `required_crew_fed_scout_freedom_fed_2` - Utility, Small
+- [Marine Crew](../required_crew_fed_carrier_engle_fed_1.md) - `required_crew_fed_carrier_engle_fed_1` - Utility, Small
+- [Marine Crew](../required_crew_fed_carrier_iwo_jima_fed_1.md) - `required_crew_fed_carrier_iwo_jima_fed_1` - Utility, Small
+- [Marine Crew](../required_crew_fed_carrier_ptolomy_fed_1.md) - `required_crew_fed_carrier_ptolomy_fed_1` - Utility, Small
+- [Marine Crew](../required_crew_fed_carrier_samson_fed_1.md) - `required_crew_fed_carrier_samson_fed_1` - Utility, Small
+- [Marine Crew](../required_crew_fed_carrier_sydney_fed_1.md) - `required_crew_fed_carrier_sydney_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_adv_heavy_cruiser_inquiry_fed_1.md) - `required_crew_fed_adv_heavy_cruiser_inquiry_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_command_cruiser_excalibur_fed_1.md) - `required_crew_fed_command_cruiser_excalibur_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_command_cruiser_odyssey_fed_1.md) - `required_crew_fed_command_cruiser_odyssey_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_exploration_cruiser_galaxy_fed_1.md) - `required_crew_fed_exploration_cruiser_galaxy_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_exploration_cruiser_luna_fed_1.md) - `required_crew_fed_exploration_cruiser_luna_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_exploration_cruiser_neo_constitution_fed_1.md) - `required_crew_fed_exploration_cruiser_neo_constitution_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_exploration_cruiser_ross_fed_1.md) - `required_crew_fed_exploration_cruiser_ross_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_explorer_century_fed_1.md) - `required_crew_fed_explorer_century_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_explorer_dauntless_fed_1.md) - `required_crew_fed_explorer_dauntless_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_explorer_gagarin_fed_1.md) - `required_crew_fed_explorer_gagarin_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_explorer_intrepid_class_fed_1.md) - `required_crew_fed_explorer_intrepid_class_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_explorer_pathfinder_fed_1.md) - `required_crew_fed_explorer_pathfinder_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_heavy_cruiser_achilles_fed_1.md) - `required_crew_fed_heavy_cruiser_achilles_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_heavy_cruiser_constitution_fed_1.md) - `required_crew_fed_heavy_cruiser_constitution_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_heavy_cruiser_polaris_fed_1.md) - `required_crew_fed_heavy_cruiser_polaris_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_heavy_cruiser_proxima_fed_1.md) - `required_crew_fed_heavy_cruiser_proxima_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_heavy_cruiser_shangri_la_fed_1.md) - `required_crew_fed_heavy_cruiser_shangri_la_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_mobile_carrier_typhon_fed_1.md) - `required_crew_fed_mobile_carrier_typhon_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_scout_nova_fed_1.md) - `required_crew_fed_scout_nova_fed_1` - Utility, Small
+- [Multi-Year Mission Crew](../required_crew_fed_scout_protostar_fed_1.md) - `required_crew_fed_scout_protostar_fed_1` - Utility, Small
+- [Obsidian Order Operatives](../required_crew_cardassian_01_war_cruiser_ekoor_card_1.md) - `required_crew_cardassian_01_war_cruiser_ekoor_card_1` - Utility, Small, Tech: 1
+- [Order of the Bat'Leth](../required_crew_kdf_battlecruiser_d7_kdf_2.md) - `required_crew_kdf_battlecruiser_d7_kdf_2` - Utility, Small
+- [Order of the Bat'Leth](../required_crew_kdf_battlecruiser_ktinga_kdf_2.md) - `required_crew_kdf_battlecruiser_ktinga_kdf_2` - Utility, Small
+- [Reman Warriors](../required_crew_rom_sword_scimitar_rom_2.md) - `required_crew_rom_sword_scimitar_rom_2` - Utility, Small, Tech: 1
+- [required_crew_fed_carrier_engle_fed_2](../required_crew_fed_carrier_engle_fed_2.md) - `required_crew_fed_carrier_engle_fed_2` - Utility, Small, Tech: 1
+- [required_crew_fed_heavy_cruiser_nebula_fed_1](../required_crew_fed_heavy_cruiser_nebula_fed_1.md) - `required_crew_fed_heavy_cruiser_nebula_fed_1` - Utility, Small
+- [required_crew_fed_heavy_cruiser_nebula_fed_2](../required_crew_fed_heavy_cruiser_nebula_fed_2.md) - `required_crew_fed_heavy_cruiser_nebula_fed_2` - Utility, Small, Tech: 1
+- [required_crew_fed_heavy_cruiser_sutherland_fed_1](../required_crew_fed_heavy_cruiser_sutherland_fed_1.md) - `required_crew_fed_heavy_cruiser_sutherland_fed_1` - Utility, Small
+- [required_crew_fed_heavy_cruiser_sutherland_fed_3](../required_crew_fed_heavy_cruiser_sutherland_fed_3.md) - `required_crew_fed_heavy_cruiser_sutherland_fed_3` - Utility, Small, Tech: 1
+- [required_crew_fed_mmv_springfield_fed_1](../required_crew_fed_mmv_springfield_fed_1.md) - `required_crew_fed_mmv_springfield_fed_1` - Utility, Small
+- [required_crew_fed_mmv_springfield_fed_3](../required_crew_fed_mmv_springfield_fed_3.md) - `required_crew_fed_mmv_springfield_fed_3` - Utility, Small, Tech: 1
+- [required_crew_undine_01_bio_vanquisher_und_1](../required_crew_undine_01_bio_vanquisher_und_1.md) - `required_crew_undine_01_bio_vanquisher_und_1` - Utility, Small
+- [required_crew_undine_01_bio_vanquisher_und_2](../required_crew_undine_01_bio_vanquisher_und_2.md) - `required_crew_undine_01_bio_vanquisher_und_2` - Utility, Small, Tech: 1
+- [Romulan Fighter Pilots](../required_crew_rom_attack_wing_scorpion_rom_1.md) - `required_crew_rom_attack_wing_scorpion_rom_1` - Utility, Small
+- [Romulan Fighter Pilots](../required_crew_rom_attack_wing_shalimar_rom_1.md) - `required_crew_rom_attack_wing_shalimar_rom_1` - Utility, Small
+- [Romulan Fighter Pilots](../required_crew_rom_shuttle_tajen_rom_1.md) - `required_crew_rom_shuttle_tajen_rom_1` - Utility, Small
+- [Runabout Crew](../required_crew_fed_runabout_danube_fed_1.md) - `required_crew_fed_runabout_danube_fed_1` - Utility, Small
+- [Runabout Crew](../required_crew_fed_runabout_venture_fed_1.md) - `required_crew_fed_runabout_venture_fed_1` - Utility, Small
+- [Section 31 Squad](../required_crew_fed_advanced_cruiser_crossfield_fed_2.md) - `required_crew_fed_advanced_cruiser_crossfield_fed_2` - Utility, Small
+- [Section 31 Squad](../required_crew_fed_explorer_gagarin_fed_2.md) - `required_crew_fed_explorer_gagarin_fed_2` - Utility, Small
+- [Section 31 Squad](../required_crew_fed_stealth_escort_deimos_fed_2.md) - `required_crew_fed_stealth_escort_deimos_fed_2` - Utility, Small
+- [Section 31 Squad](../required_crew_fed_stealth_escort_nimrod_fed_2.md) - `required_crew_fed_stealth_escort_nimrod_fed_2` - Utility, Small
+- [Son'a Elite Guard](../required_crew_sona_collector_ahdar_son_1.md) - `required_crew_sona_collector_ahdar_son_1` - Utility, Small, Tech: 1
+- [Starfleet Station Crew](../required_crew_deep_space_starbase_fed_1.md) - `required_crew_deep_space_starbase_fed_1` - Utility, Small, Tech: 1
+- [Station Crew](../required_crew_nor_starbase_nor_fed_1.md) - `required_crew_nor_starbase_nor_fed_1` - Utility, Small, Tech: 1
+- [Synth Crew](../required_crew_fed_stealth_escort_deimos_fed_1.md) - `required_crew_fed_stealth_escort_deimos_fed_1` - Utility, Small
+- [Tactical Unit](../required_crew_fed_runabout_danube_fed_3.md) - `required_crew_fed_runabout_danube_fed_3` - Utility, Small, Tech: 1
+- [Tactical Unit](../required_crew_fed_runabout_venture_fed_3.md) - `required_crew_fed_runabout_venture_fed_3` - Utility, Small, Tech: 1
+- [Tal Shiar Crew](../required_crew_rom_battleship_dderidex_rom_2.md) - `required_crew_rom_battleship_dderidex_rom_2` - Utility, Small
+- [Tal Shiar Crew](../required_crew_rom_battleship_dkazanak_rom_2.md) - `required_crew_rom_battleship_dkazanak_rom_2` - Utility, Small
+- [Tal Shiar Crew](../required_crew_rom_battleship_gallant_rom_2.md) - `required_crew_rom_battleship_gallant_rom_2` - Utility, Small
+- [Tal Shiar Crew](../required_crew_rom_shrike_cruiser_decius_rom_2.md) - `required_crew_rom_shrike_cruiser_decius_rom_2` - Utility, Small
+- [Tal Shiar Crew](../required_crew_rom_shrike_cruiser_vasteme_rom_2.md) - `required_crew_rom_shrike_cruiser_vasteme_rom_2` - Utility, Small
+- [Tal Shiar Crew](../required_crew_rom_warbird_valdore_rom_2.md) - `required_crew_rom_warbird_valdore_rom_2` - Utility, Small
+- [Tal Shiar Operatives](../required_crew_rom_hero_ship_falchion_rom_2.md) - `required_crew_rom_hero_ship_falchion_rom_2` - Utility, Small
+- [Tal Shiar Operatives](../required_crew_rom_hero_ship_mimicus_rom_2.md) - `required_crew_rom_hero_ship_mimicus_rom_2` - Utility, Small
+- [Tal Shiar Operatives](../required_crew_rom_hero_ship_tulwas_rom_2.md) - `required_crew_rom_hero_ship_tulwas_rom_2` - Utility, Small
+- [Tal Shiar Operatives](../required_crew_rom_interceptor_arrenhe_rom_2.md) - `required_crew_rom_interceptor_arrenhe_rom_2` - Utility, Small
+- [Tal Shiar Operatives](../required_crew_rom_shrike_cruiser_khanakh_rom_2.md) - `required_crew_rom_shrike_cruiser_khanakh_rom_2` - Utility, Small
+- [Tal Shiar Operatives](../required_crew_rom_shuttle_snakehead_rom_2.md) - `required_crew_rom_shuttle_snakehead_rom_2` - Utility, Small
+- [Telepresence Drone](../required_crew_rom_hero_ship_mimicus_rom_1.md) - `required_crew_rom_hero_ship_mimicus_rom_1` - Utility, Small
+- [Telepresence Drone](../required_crew_rom_interceptor_arrenhe_rom_1.md) - `required_crew_rom_interceptor_arrenhe_rom_1` - Utility, Small
+- [Type-10 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_J.md) - `REQUIRED_CREW_ROBOTIC_3_J` - Utility, Small, Tech: 1
+- [Type-10 AI Complement](../REQUIRED_CREW_AI_1_J.md) - `REQUIRED_CREW_AI_1_J` - Utility, Small, Tech: 1
+- [Type-10 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_J.md) - `REQUIRED_CREW_DOM_2_J` - Utility, Small, Tech: 1
+- [Type-10 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_J.md) - `REQUIRED_CREW_AND_1_J` - Utility, Small, Tech: 1
+- [Type-10 Android Team](../REQUIRED_CREW_ANDROID_J.md) - `REQUIRED_CREW_ANDROID_J` - Utility, Small, Tech: 1
+- [Type-10 APU Crew](../REQUIRED_CREW_ROBOTIC_1_J.md) - `REQUIRED_CREW_ROBOTIC_1_J` - Utility, Small, Tech: 1
+- [Type-10 Augmented Crew](../REQUIRED_CREW_AUG_1_J.md) - `REQUIRED_CREW_AUG_1_J` - Utility, Small, Tech: 1
+- [Type-10 Breen Crew](../REQUIRED_CREW_BRE_1_J.md) - `REQUIRED_CREW_BRE_1_J` - Utility, Small, Tech: 1
+- [Type-10 Cardassian Crew](../REQUIRED_CREW_CAR_1_J.md) - `REQUIRED_CREW_CAR_1_J` - Utility, Small, Tech: 1
+- [Type-10 Clone Crew](../REQUIRED_CREW_CLONES_1_J.md) - `REQUIRED_CREW_CLONES_1_J` - Utility, Small, Tech: 1
+- [Type-10 Cybernetic Crew](../REQUIRED_CREW_CYBER_J.md) - `REQUIRED_CREW_CYBER_J` - Utility, Small, Tech: 1
+- [Type-10 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_J.md) - `REQUIRED_CREW_ROBOTIC_2_J` - Utility, Small, Tech: 1
+- [Type-10 Exocomp Team](../REQUIRED_CREW_EXOCOMP_J.md) - `REQUIRED_CREW_EXOCOMP_J` - Utility, Small, Tech: 1
+- [Type-10 Holographic Crew](../REQUIRED_CREW_HOLO_J.md) - `REQUIRED_CREW_HOLO_J` - Utility, Small, Tech: 1
+- [Type-10 Hunters](../REQUIRED_CREW_HUNTER_J.md) - `REQUIRED_CREW_HUNTER_J` - Utility, Small, Tech: 1
+- [Type-10 Husnock Crew](../REQUIRED_CREW_HUS_1_J.md) - `REQUIRED_CREW_HUS_1_J` - Utility, Small, Tech: 1
+- [Type-10 Jem'Hadar Crew](../REQUIRED_CREW_DOM_1_J.md) - `REQUIRED_CREW_DOM_1_J` - Utility, Small, Tech: 1
+- [Type-10 Kazon Crew](../REQUIRED_CREW_KAZ_1_J.md) - `REQUIRED_CREW_KAZ_1_J` - Utility, Small, Tech: 1
+- [Type-10 Klingon Crew](../REQUIRED_CREW_KDF_1_J.md) - `REQUIRED_CREW_KDF_1_J` - Utility, Small
+- [Type-10 Kobali Crew](../REQUIRED_CREW_KOB_1_J.md) - `REQUIRED_CREW_KOB_1_J` - Utility, Small, Tech: 1
+- [Type-10 Mercenaries](../REQUIRED_CREW_MERCENARY_J.md) - `REQUIRED_CREW_MERCENARY_J` - Utility, Small, Tech: 1
+- [Type-10 Militia](../REQUIRED_CREW_BAJ_J.md) - `REQUIRED_CREW_BAJ_J` - Utility, Small, Tech: 1
+- [Type-10 Obsidian Order Operatives](../REQUIRED_CREW_CAR_2_J.md) - `REQUIRED_CREW_CAR_2_J` - Utility, Small, Tech: 1
+- [Type-10 Order of the Bat'leth](../REQUIRED_CREW_KDF_2_J.md) - `REQUIRED_CREW_KDF_2_J` - Utility, Small, Tech: 1
+- [Type-10 Pirates](../REQUIRED_CREW_PIRATES_J.md) - `REQUIRED_CREW_PIRATES_J` - Utility, Small, Tech: 1
+- [Type-10 Reman Elite Guard](../REQUIRED_CREW_ROM_REM_1_J.md) - `REQUIRED_CREW_ROM_REM_1_J` - Utility, Small, Tech: 1
+- [Type-10 Remote Controlled Drone Ship](../REQUIRED_CREW_ROM_REMOTE_1_J.md) - `REQUIRED_CREW_ROM_REMOTE_1_J` - Utility, Small, Tech: 1
+- [Type-10 Romulan Crew](../REQUIRED_CREW_ROM_1_J.md) - `REQUIRED_CREW_ROM_1_J` - Utility, Small
+- [Type-10 Sheliak Crew](../REQUIRED_CREW_SHE_1_J.md) - `REQUIRED_CREW_SHE_1_J` - Utility, Small, Tech: 1
+- [Type-10 Skeleton Crew](../REQUIRED_CREW_GENERIC_J.md) - `REQUIRED_CREW_GENERIC_J` - Utility, Small
+- [Type-10 Slave Crew](../REQUIRED_CREW_SLAVES_J.md) - `REQUIRED_CREW_SLAVES_J` - Utility, Small, Tech: 1
+- [Type-10 Suliban Crew](../REQUIRED_CREW_SUL_1_J.md) - `REQUIRED_CREW_SUL_1_J` - Utility, Small, Tech: 1
+- [Type-10 Superior APU Crew](../REQUIRED_CREW_ROBOTIC_4_J.md) - `REQUIRED_CREW_ROBOTIC_4_J` - Utility, Small, Tech: 1
+- [Type-10 Superior Augmented Crew](../REQUIRED_CREW_AUG_2_J.md) - `REQUIRED_CREW_AUG_2_J` - Utility, Small, Tech: 1
+- [Type-10 Superior Clone Crew](../REQUIRED_CREW_CLONES_2_J.md) - `REQUIRED_CREW_CLONES_2_J` - Utility, Small, Tech: 1
+- [Type-10 Tal Shiar Operatives](../REQUIRED_CREW_ROM_2_J.md) - `REQUIRED_CREW_ROM_2_J` - Utility, Small, Tech: 1
+- [Type-10 Tellarite Crew](../REQUIRED_CREW_TEL_1_J.md) - `REQUIRED_CREW_TEL_1_J` - Utility, Small, Tech: 1
+- [Type-10 Tholian Crew](../REQUIRED_CREW_THO_1_J.md) - `REQUIRED_CREW_THO_1_J` - Utility, Small, Tech: 1
+- [Type-10 Trained Crew](../REQUIRED_CREW_BASIC_1_J.md) - `REQUIRED_CREW_BASIC_1_J` - Utility, Small, Tech: 1
+- [Type-10 True AI Control](../REQUIRED_CREW_AI_2_J.md) - `REQUIRED_CREW_AI_2_J` - Utility, Small, Tech: 1
+- [Type-10 Twinned Crew](../REQUIRED_CREW_BYN_J.md) - `REQUIRED_CREW_BYN_J` - Utility, Small, Tech: 1
+- [Type-10 Vidiian Crew](../REQUIRED_CREW_VID_1_J.md) - `REQUIRED_CREW_VID_1_J` - Utility, Small, Tech: 1
+- [Type-10 Voth Crew](../REQUIRED_CREW_VOTH_1_J.md) - `REQUIRED_CREW_VOTH_1_J` - Utility, Small, Tech: 1
+- [Type-10 Vulcan Crew](../REQUIRED_CREW_VUL_1_J.md) - `REQUIRED_CREW_VUL_1_J` - Utility, Small, Tech: 1
+- [Type-10 Vulcan Expeditionary Team](../REQUIRED_CREW_VUL_2_J.md) - `REQUIRED_CREW_VUL_2_J` - Utility, Small, Tech: 1
+- [Type-10 Xindi Crew](../REQUIRED_CREW_XINDI_1_J.md) - `REQUIRED_CREW_XINDI_1_J` - Utility, Small, Tech: 1
+- [Type-12 Advanced APU Crew](../REQUIRED_CREW_ROBOTIC_3_K.md) - `REQUIRED_CREW_ROBOTIC_3_K` - Utility, Small, Tech: 1
+- [Type-12 AI Complement](../REQUIRED_CREW_AI_1_K.md) - `REQUIRED_CREW_AI_1_K` - Utility, Small, Tech: 1
+- [Type-12 Alpha Jem'Hadar Crew](../REQUIRED_CREW_DOM_2_K.md) - `REQUIRED_CREW_DOM_2_K` - Utility, Small, Tech: 1
+- [Type-12 Andorian Imperial Guard](../REQUIRED_CREW_AND_1_K.md) - `REQUIRED_CREW_AND_1_K` - Utility, Small, Tech: 1
+- [Type-12 Android Team](../REQUIRED_CREW_ANDROID_K.md) - `REQUIRED_CREW_ANDROID_K` - Utility, Small, Tech: 1
+- [Type-12 APU Crew](../REQUIRED_CREW_ROBOTIC_1_K.md) - `REQUIRED_CREW_ROBOTIC_1_K` - Utility, Small, Tech: 1
+- [Type-12 Augmented Crew](../REQUIRED_CREW_AUG_1_K.md) - `REQUIRED_CREW_AUG_1_K` - Utility, Small, Tech: 1
+- [Type-12 Breen Crew](../REQUIRED_CREW_BRE_1_K.md) - `REQUIRED_CREW_BRE_1_K` - Utility, Small, Tech: 1
+- [Type-12 Cardassian Crew](../REQUIRED_CREW_CAR_1_K.md) - `REQUIRED_CREW_CAR_1_K` - Utility, Small, Tech: 1
+- [Type-12 Clone Crew](../REQUIRED_CREW_CLONES_1_K.md) - `REQUIRED_CREW_CLONES_1_K` - Utility, Small, Tech: 1
+- [Type-12 Cybernetic Crew](../REQUIRED_CREW_CYBER_K.md) - `REQUIRED_CREW_CYBER_K` - Utility, Small, Tech: 1
+- [Type-12 Enhanced APU Crew](../REQUIRED_CREW_ROBOTIC_2_K.md) - `REQUIRED_CREW_ROBOTIC_2_K` - Utility, Small, Tech: 1
+- [Type-12 Exocomp Team](../REQUIRED_CREW_EXOCOMP_K.md) - `REQUIRED_CREW_EXOCOMP_K` - Utility, Small, Tech: 1
+- [Type-12 Holographic Crew](../REQUIRED_CREW_HOLO_K.md) - `REQUIRED_CREW_HOLO_K` - Utility, Small, Tech: 1

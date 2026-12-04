@@ -1,0 +1,68 @@
+# Type-12 Direct Mind-to-Computer Interface
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_STANDARD_SNIPER_7_K`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SNIPER_7_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SNIPER_7_K)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_standard_sniper_7` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 10
+
+Theoretical Peak Performance: 1860 Sextillion calculations per second
+
+Using advanced cortical implants, every member of the crew can access quickly and inutility every facet of the ship controls at any time and from any location. Merging this tactic with next-stage neural gel computer network, the ship becomes almost a living thing, capable of performing a great deal of calculations instantaneously and predict enemy movement in an almost instinctive way.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -235
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Direct Synaptic Connection](../tech/tech_physics_computing_9.md) (`tech_physics_computing_9`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +313 Alloys
+- **Upkeep:**
+  - +0.82 Alloys
+  - +3.26 Energy Credits
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +12 Accuracy
+  - +13 Tracking
+
+## Upgrade path
+
+- **Upgraded from:** [Type-12 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_6_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_6_K`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

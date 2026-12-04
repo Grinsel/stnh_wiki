@@ -1,0 +1,50 @@
+# Fleet Operations Failed
+
+- **Type:** Event
+- **ID:** `STH_federation_flavour.107`
+- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.107](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.107)
+
+## Properties
+
+- **Event type:** Ship (`ship_event`)
+- **Namespace:** `STH_federation_flavour` (faction: federation, category: misc, 80 events)
+- **Title:** Fleet Operations Failed (text key `STH_federation_flavour.107.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Location scope:** `ROOT`
+- **Picture:** `sth_GFX_evt_federation_fleet` ([image](https://www.stnewhorizons.org/pictures/federation_fleet.webp))
+- **Source file:** `STH_federation_flavour_events.txt`
+
+## Description
+
+Despite a good display of our fleet capabilities \[diplomacy_leader.GetName\] could not convince our integration target of the abilities of Starfleet. This is a significant setback to the membership process.
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **The leader:**
+  - Remember this as target *"diplomacy_leader"*
+
+## Options (1)
+
+1. A disappointing outcome.
+
+## Option 1 of 1: A disappointing outcome.
+
+Button text key: `STH_federation_flavour.107.a`
+
+### Effects
+
+- **The owner:**
+  - **Random Situation:**
+    - **Where:**
+      - Is Situation Type: \[Target.GetAdjective\] Integration into the \[Owner.GetAdjective\]
+    - Set Situation Locked: **no**
+    - -75 Add Situation Progress
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

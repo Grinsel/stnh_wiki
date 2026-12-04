@@ -1,0 +1,74 @@
+# Dominion Super-Carrier
+
+- **Type:** Ship component
+- **ID:** `required_data_super_battleship_1`
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_super_battleship_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_super_battleship_1)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_data_super_battleship`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_data_super_battleship_1` (frame 1)
+- **File:** `STH_unique_data_components.txt`
+
+## Description
+
+Archetype: Super-Carrier
+
+Archetype: More massive than even a battleship, these vessels bristle with weaponry.
+
+Dominion Super-Carrier
+
+Max Tech Level:
+
+Warp Core Size:
+
+Computer Size:
+
+Shield Size:
+
+Thruster Size:
+
+Hull Size:
+
+Ship Class: An ultra massive vessel filled with almost a fleet of smaller Jem'Hadar vessels.
+
+Refit: %N/C%
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -1
+
+## Prerequisites
+
+None (no technology required).
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +5 Alloys
+- **Upkeep:**
+  - +0.01 Alloys
+  - +0.04 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +75% Weapon Damage
+  - -25% Ship Base Speed
+
+## Same component set (1)
+
+Other components in set `required_data_super_battleship`:
+
+- [Hutet-Class Super-Carrier](required_data_super_battleship_2.md) (`required_data_super_battleship_2`) - Small
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

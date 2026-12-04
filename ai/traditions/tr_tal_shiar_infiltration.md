@@ -1,0 +1,61 @@
+# Infiltration
+
+- **Type:** Tradition
+- **ID:** `tr_tal_shiar_infiltration`
+- **Listed in:** [Traditions > Tal Shiar Traditions](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_tal_shiar_infiltration](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_tal_shiar_infiltration)
+
+## Properties
+
+- **Tree:** Tal Shiar Traditions (`tal_shiar`)
+- **Role:** Tradition (`node`)
+- **Position:** level 2 of 2
+- **File:** `STH_espionage.txt`
+- **Icon:** `tr_tal_shiar_infiltration`
+
+## Modifiers
+
+Effects of this tradition:
+
+- **Modifier:**
+  - +35% Spy Network Growth
+
+## Requirements
+
+Conditions to adopt this tradition (possible):
+
+- Has adopted tradition **Ruthlessness**
+
+## Tradition tree: Tal Shiar Traditions
+
+Unlocks after (arrows into this tradition):
+
+- [Ruthlessness](tr_tal_shiar_ruthlessness.md) (`tr_tal_shiar_ruthlessness`)
+
+The whole tree:
+
+- Adoption bonus: [Tal Shiar Traditions](tr_tal_shiar_adopt.md) (`tr_tal_shiar_adopt`)
+- Level 1: [Tal Shiar Operations](tr_tal_shiar_operations.md) (`tr_tal_shiar_operations`)
+- Level 1: [Ruthlessness](tr_tal_shiar_ruthlessness.md) (`tr_tal_shiar_ruthlessness`)
+- Level 2: [Operational Security](tr_tal_shiar_operational_security.md) (`tr_tal_shiar_operational_security`) - after Tal Shiar Operations
+- Level 2: [Shadow Agents](tr_tal_shiar_shadow_agents.md) (`tr_tal_shiar_shadow_agents`) - after Ruthlessness
+- Level 2: [Infiltration](tr_tal_shiar_infiltration.md) (`tr_tal_shiar_infiltration`) - after Ruthlessness
+- Completion bonus: [Tal Shiar Traditions Finished](tr_tal_shiar_finish.md) (`tr_tal_shiar_finish`)
+
+## AI weight
+
+How strongly the AI prefers this tradition (not shown on the interactive page):
+
+- `factor = 5000`
+
+## Mentioned in this entry (1)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Traditions (1)
+
+- [Ruthlessness](tr_tal_shiar_ruthlessness.md) (`tr_tal_shiar_ruthlessness`) - in: requirements
+
+---
+
+[Traditions index](index.md) | [All areas](../index.md)

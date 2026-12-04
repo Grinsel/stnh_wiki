@@ -1,0 +1,67 @@
+# Our attacks discovered
+
+- **Type:** Event
+- **ID:** `STH_dominion_story.213`
+- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.213](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.213)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_dominion_story` (faction: dominion, category: story, 153 events)
+- **Title:** Our attacks discovered (text key `STH_dominion_story.213.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_dominionPrison` ([image](https://www.stnewhorizons.org/pictures/dominionPrison.webp))
+- **Source file:** `STH_dominion_story_events.txt`
+
+## Description
+
+It looks like the \[dominionTarget.owner.GetName\] have finally discovered that we have been targeting their ships, making further ambushes against them impossible. We await a formal response from them.
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Country flag *"the_dominion"* is set
+
+## Options (1)
+
+1. Call off our ships.
+
+## Option 1 of 1: Call off our ships.
+
+Button text key: `STH_dominion_story.213.a`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [The Dominion behind the attacks](STH_dominion_story.211.md) (`STH_dominion_story.211`) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 14.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_tng.6`](STH_tng.6.md)
+- depth 1: [`STH_tng.1`](STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](STH_tng.11.md)
+- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [A Time to Stand](STH_dominion_story.306.md) (`STH_dominion_story.306`)
+- depth 12: [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- depth 13: [The Dominion behind the attacks](STH_dominion_story.211.md) (`STH_dominion_story.211`)
+- depth 14: [Our attacks discovered](STH_dominion_story.213.md) (`STH_dominion_story.213`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

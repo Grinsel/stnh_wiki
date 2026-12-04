@@ -1,0 +1,43 @@
+# Yridian Information Network
+
+- **Type:** Technology
+- **ID:** `tech_society_12374`
+- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12374](https://www.stnewhorizons.org/tech.html?focus=tech_society_12374)
+
+## Properties
+
+- **Area:** Society
+- **Category:** Statecraft
+- **Tier:** 0
+- **Research cost:** 0
+- **Weight:** 0 (base weight for being offered as a research option)
+- **Rare:** No
+- **Dangerous:** No
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_society_12374`
+
+## Description
+
+The information network of the Yridians is a vast, branching organic business where everything is for sale. To an Yridian, information IS ammunition.
+
+## Prerequisites
+
+None (starting technology or no tech requirement).
+
+## Leads to
+
+None (no other technology requires this one).
+
+## Effects
+
+None listed.
+
+## Unlocks
+
+None.
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

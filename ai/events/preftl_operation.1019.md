@@ -1,0 +1,73 @@
+# Compelling the Crowds
+
+- **Type:** Event
+- **ID:** `preftl_operation.1019`
+- **Listed in:** [Events > preftl_operation](groups/preftl-operation.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl_operation&selectedEvent=preftl_operation.1019](https://www.stnewhorizons.org/events.html?namespace=preftl_operation&selectedEvent=preftl_operation.1019)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `preftl_operation` (faction: generic, category: misc, 25 events)
+- **Title:** Compelling the Crowds (text key `preftl_operation.1016.name`)
+- **Triggered only:** No (can fire on its own when its trigger conditions are met)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Location scope:** `from.target.capital_scope`
+- **Based on event:** [Compelling the Crowds](preftl_operation.1016.md) (`preftl_operation.1016`) (inherits its definition)
+- **Picture:** `GFX_evt_friendly_infiltration` ([image](https://www.stnewhorizons.org/pictures/friendly_infiltration.webp))
+- **Source file:** `first_contact_dlc_operations_events.txt`
+
+## Description
+
+No text of its own (the text is chosen inside the condition below).
+
+**Condition** (this text is used if):
+
+- **Depending on:**
+  - Trigger: Has Country Flag
+  - **Shifting Pre Ftl Ethic To Authoritarian:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1019.autho$
+  - **Shifting Pre Ftl Ethic To Egalitarian:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1019.egali$
+  - **Shifting Pre Ftl Ethic To Materialist:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1019.mater$
+  - **Shifting Pre Ftl Ethic To Militarist:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1016.milit$
+  - **Shifting Pre Ftl Ethic To Pacifist:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1016.pacif$
+  - **Shifting Pre Ftl Ethic To Xenophile:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1016.phile$
+  - **Shifting Pre Ftl Ethic To Xenophobe:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1019.phobe$
+  - **Shifting Pre Ftl Ethic To Spiritualist:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1016.spiri$
+  - **Fail text:**
+    - $preftl_operation.1016.intro$ $preftl_operation.1019.mater$
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Pre Ftl Indoctrinate Operation Result:**
+  - +0 BONUS
+
+## Options (1)
+
+1. Good.
+
+## Option 1 of 1: Good.
+
+Button text key: `GOOD`
+
+### Effects
+
+- **The source:**
+  - **Spynetwork:**
+    - **Add Spy Network Level On Success Effect:**
+      - -15 VALUE
+  - Destroy Espionage Operation: This
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

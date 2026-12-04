@@ -1,0 +1,50 @@
+# The colAndor Scrolls
+
+- **Type:** Event
+- **ID:** `STH_tellarite_story.20`
+- **Listed in:** [Events > STH_tellarite_story](groups/sth-tellarite-story.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.20](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.20)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_tellarite_story` (faction: generic, category: story, 26 events)
+- **Title:** The colAndor Scrolls (text key `STH_tellarite_story.20.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_federationTellar` ([image](https://www.stnewhorizons.org/pictures/federationTellar.webp))
+- **Source file:** `STH_tellarite_story_events.txt`
+
+## Description
+
+The colAndor scrolls remain secured on \[Root.Capital.GetName\] after attacks by rogue elements of the \[From.GetSpeciesName\] military were fended off.
+
+## Options (1)
+
+1. Excellent.
+
+## Option 1 of 1: Excellent.
+
+Button text key: `STH_tellarite_story.20.a`
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`STH_tellarite_story.18`](STH_tellarite_story.18.md) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_tellarite_story.18`](STH_tellarite_story.18.md); this event is at depth 1.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [`STH_tellarite_story.18`](STH_tellarite_story.18.md)
+- depth 1: [The colAndor Scrolls](STH_tellarite_story.20.md) (`STH_tellarite_story.20`) <- **this event**
+- depth 1: [The colAndor Scrolls](STH_tellarite_story.21.md) (`STH_tellarite_story.21`)
+- depth 1: [The colAndor Scrolls](STH_tellarite_story.22.md) (`STH_tellarite_story.22`)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

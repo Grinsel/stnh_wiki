@@ -28,7 +28,10 @@ Phase 5: Content
    5j: Search           -> generate_search_index + generate_cross_references
 Phase 6: Ship Models    -> convert_ship_models.convert_all()  [optional]
 Phase 7: Images         -> convert_images.convert_images()  [optional]
-Phase 8: Summary        -> Statistiken + last_update.json
+Phase 8: AI-Seiten      -> phase_ai(): node update/ai/generate_ai_pages.mjs --strict
+                           (Klartext-Spiegel /ai/ fuer KI-Assistenten, laeuft als letzte
+                           Phase nach split_loc; braucht Node 24 im PATH)
+Phase 9: Summary        -> Statistiken + last_update.json
 ```
 
 ### Aufruf-Beispiele
@@ -52,7 +55,34 @@ python UPDATE_WIKI.py --only loc             # Nur Localisation
 python UPDATE_WIKI.py --only gfx             # Nur GFX-Mappings
 python UPDATE_WIKI.py --only images          # Nur Bildkonvertierung
 python UPDATE_WIKI.py --only ship_models    # Nur Ships + 3D-Modell-Konvertierung
+python UPDATE_WIKI.py --only ai              # Nur /ai/-Klartext-Spiegel (Node-Generator, liest assets/ wie sie sind; kein changes.json/build-version)
 ```
+
+## KI-Klartext-Spiegel `/ai/` (Node)
+
+`update/ai/generate_ai_pages.mjs` erzeugt aus denselben `assets/*.json` und mit derselben
+Lesbar-Mach-Logik (`js/humanize.js`, `js/i18n.js`) einen Markdown-Spiegel fuer Chatbots:
+`ai/` sowie `llms.txt`, `robots.txt`, `sitemap.xml` im Wiki-Root. Nur Englisch, Node 24,
+keine npm-Pakete. Details (Aufbau, Bereichs-Module, Pruefungen): `update/ai/README.md`,
+Plan: `PLAN_AI_ACCESS_2026-12.md`.
+
+- **Liegt im Git und geht mit jedem Update raus (Entscheid 04.12.).** `ai/` und die drei
+  Root-Dateien werden committet (`.gitattributes`: immer LF). Jede UPDATE*.bat erzeugt sie neu
+  und committet sie im SELBEN Commit wie die Daten: `UPDATE.bat`/`UPDATE_QUICK.bat` ueber die
+  letzte Phase `ai` von `UPDATE_WIKI.py`, `UPDATE_EVENTS.bat`/`UPDATE_EVENTS_QUICK.bat`/
+  `UPDATE_TECHTREE.bat` mit `python UPDATE_WIKI.py --only ai` nach der eigenen Pipeline.
+  Die Deploy-Workflows bauen nichts.
+- `--strict` (Phase `ai`): Vollstaendigkeit gegen `search_index.json`, Seitengroesse
+  ≤ 50 KiB, tote Links, kein HTML. Exit 1 = Pruefung rot, 2 = Absturz; beides laesst die Phase
+  scheitern.
+- **Bei Fehler** (kein `node`, Pruefung rot, Absturz): Die Website-Aktualisierung wird trotzdem
+  committet und gepusht, mit Warnung im Log und in der Commit-Nachricht (`(with phase errors)`
+  bzw. `(AI pages not updated)`). Der Generator schreibt `ai/` auch bei roter Pruefung neu (zum
+  Ansehen); `phase_ai` setzt `ai/` und die Root-Dateien danach auf den letzten Commit zurueck
+  (`restore_ai_output`), so bleibt der vorige, stimmige Stand im Git. Zum Ansehen einer roten
+  Ausgabe den Generator direkt starten: `node update/ai/generate_ai_pages.mjs --strict`.
+- `--only ai` schreibt weder `assets/changes.json` (wuerde den Aenderungsbericht des
+  vorigen Laufs durch einen leeren ersetzen) noch `js/build-version.js`.
 
 ## Parser-Architektur
 
@@ -298,6 +328,7 @@ Status: Kopiert, aber `balance_center_bridge.py` benoetigt `balance_center/` Ver
 | Python | 3.8+ | Pipeline | Ja |
 | pygltflib | 1.16+ | GLB-Erzeugung (Ship Models) | Nur fuer Ship Models |
 | ImageMagick | 7+ | DDS->WebP (Event-Bilder) | Nur fuer Bilder |
-| npm/Node | - | - | Nicht benoetigt |
+| Node.js | 24 | `/ai/`-Generator (Phase `ai`, alle UPDATE*.bat) | Fuer neue KI-Seiten; ohne Node bleibt der vorige `ai/`-Stand (Warnung) |
+| npm | - | - | Nicht benoetigt (keine Pakete) |
 
-Die Kern-Pipeline nutzt Python-Standardbibliothek. Die Ship-Model-Pipeline benoetigt zusaetzlich `pygltflib` (siehe `update/requirements.txt`).
+Die Kern-Pipeline nutzt Python-Standardbibliothek. Die Ship-Model-Pipeline benoetigt zusaetzlich `pygltflib` (siehe `update/requirements.txt`). Der `/ai/`-Generator braucht nur Node selbst.

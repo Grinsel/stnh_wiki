@@ -1,0 +1,84 @@
+# Buildings > Unity
+
+76 entries.
+
+Grouped by building category; sorted by name. Each line: name, ID, category, build time, number of required technologies.
+
+Up: [Buildings](../index.md) | [All areas](../../index.md)
+
+- [Alpha Hub](../building_alpha_hub_4.md) - `building_alpha_hub_4` - Unity, build time 480, 1 tech prerequisite
+- [Altar of the Holy Order](../building_central_temple_kinshaya_1.md) - `building_central_temple_kinshaya_1` - Unity, 1 tech prerequisite
+- [Altar of the Prophets](../building_central_temple_bajor_1.md) - `building_central_temple_bajor_1` - Unity, build time 120, 1 tech prerequisite
+- [Chamber of Heroes](../building_hall_heroes_1.md) - `building_hall_heroes_1` - Unity, build time 120, 1 tech prerequisite
+- [Chamber of Justice](../building_hall_justice_1.md) - `building_hall_justice_1` - Unity, build time 120, 1 tech prerequisite
+- [Citadel of Faith](../building_central_temple_4.md) - `building_central_temple_4` - Unity, build time 480, 1 tech prerequisite
+- [Citadel of the Prophets](../building_central_temple_bajor_4.md) - `building_central_temple_bajor_4` - Unity, build time 480, 1 tech prerequisite
+- [Corporate Forum](../building_corporate_monument_3.md) - `building_corporate_monument_3` - Unity, build time 360, 1 tech prerequisite
+- [Corporate Monument](../building_corporate_monument_1.md) - `building_corporate_monument_1` - Unity, build time 120, 1 tech prerequisite
+- [Corporate Nexus](../building_corporate_monument_4.md) - `building_corporate_monument_4` - Unity, build time 480, 1 tech prerequisite
+- [Corporate Site](../building_corporate_monument_2.md) - `building_corporate_monument_2` - Unity, build time 240, 1 tech prerequisite
+- [Crew Coordination Center](../building_forever_cruise_crew_industry.md) - `building_forever_cruise_crew_industry` - Unity, build time 360, 1 tech prerequisite
+- [Cultural Forum](../building_central_plaza_3.md) - `building_central_plaza_3` - Unity, build time 360, 1 tech prerequisite
+- [Cultural Nexus](../building_central_plaza_4.md) - `building_central_plaza_4` - Unity, build time 480, 1 tech prerequisite
+- [Cultural Plaza](../building_central_plaza_2.md) - `building_central_plaza_2` - Unity, build time 240, 1 tech prerequisite
+- [Curator Collection](../building_hurq_curator_collection.md) - `building_hurq_curator_collection` - Unity, build time 360, 1 tech prerequisite
+- [Dedication to Humanity](../building_central_plaza_confederacy_2.md) - `building_central_plaza_confederacy_2` - Unity, build time 240, 1 tech prerequisite
+- [Enrichment Labs](../building_forever_cruise_passenger_research.md) - `building_forever_cruise_passenger_research` - Unity, build time 360, 1 tech prerequisite
+- [Forum of Heroes](../building_hall_heroes_3.md) - `building_hall_heroes_3` - Unity, build time 360, 1 tech prerequisite
+- [Forum of Justice](../building_hall_justice_3.md) - `building_hall_justice_3` - Unity, build time 360, 1 tech prerequisite
+- [Hall of Heroes](../building_hall_heroes_4.md) - `building_hall_heroes_4` - Unity, build time 480, 1 tech prerequisite
+- [Hall of Justice](../building_hall_justice_4.md) - `building_hall_justice_4` - Unity, build time 480, 1 tech prerequisite
+- [Heroic Landmark](../building_central_plaza_1.md) - `building_central_plaza_1` - Unity, build time 120, 1 tech prerequisite
+- [Hive Conflux](../space_building_queen_3.md) - `space_building_queen_3` - Unity, build time 360, 1 tech prerequisite
+- [Hive Hub](../space_building_queen_4.md) - `space_building_queen_4` - Unity, build time 480, 1 tech prerequisite
+- [Hive Junction](../space_building_queen_2.md) - `space_building_queen_2` - Unity, build time 240, 1 tech prerequisite
+- [Hive Node](../space_building_queen_1.md) - `space_building_queen_1` - Unity, build time 120, 1 tech prerequisite
+- [Holo-Museum of Geology](../xeno_geology_holomuseum.md) - `xeno_geology_holomuseum` - Unity, build time 360
+- [Holo-Museum of History](../galactic_history_holomuseum.md) - `galactic_history_holomuseum` - Unity, build time 360
+- [Holo-Museum of Wonders](../aesthetic_wonders_holomuseum.md) - `aesthetic_wonders_holomuseum` - Unity, build time 360
+- [Holo-Production Studios](../building_forever_cruise_crew_service.md) - `building_forever_cruise_crew_service` - Unity, build time 360, 1 tech prerequisite
+- [Holo-Temple](../building_central_temple_2.md) - `building_central_temple_2` - Unity, build time 240, 1 tech prerequisite
+- [House of Heroes](../building_hall_heroes_2.md) - `building_hall_heroes_2` - Unity, build time 240, 1 tech prerequisite
+- [House of Justice](../building_hall_justice_2.md) - `building_hall_justice_2` - Unity, build time 240, 1 tech prerequisite
+- [Humanity First](../building_central_plaza_confederacy_3.md) - `building_central_plaza_confederacy_3` - Unity, build time 360, 1 tech prerequisite
+- [Indulgence Reprocessors](../building_forever_cruise_passenger_consumer_goods.md) - `building_forever_cruise_passenger_consumer_goods` - Unity, build time 360, 1 tech prerequisite
+- [Kelpien Breeding Ground](../building_kelpien_breeding_ground.md) - `building_kelpien_breeding_ground` - Unity, build time 360, 1 tech prerequisite
+- [Lattice Conflux](../building_tholian_hub_3.md) - `building_tholian_hub_3` - Unity, build time 360, 1 tech prerequisite
+- [Lattice Hub](../building_tholian_hub_4.md) - `building_tholian_hub_4` - Unity, build time 480, 1 tech prerequisite
+- [Lattice Junction](../building_tholian_hub_2.md) - `building_tholian_hub_2` - Unity, build time 240, 1 tech prerequisite
+- [Lattice Node](../building_tholian_hub_1.md) - `building_tholian_hub_1` - Unity, build time 120, 1 tech prerequisite
+- [Ministry of the Holy Order](../building_central_temple_kinshaya_4.md) - `building_central_temple_kinshaya_4` - Unity, 1 tech prerequisite
+- [Monument of Triumph](../building_central_plaza_terran_1.md) - `building_central_plaza_terran_1` - Unity, build time 120, 1 tech prerequisite
+- [Monument to Humanity](../building_central_plaza_confederacy_1.md) - `building_central_plaza_confederacy_1` - Unity, build time 120, 1 tech prerequisite
+- [Network Junction](../building_alpha_hub_2.md) - `building_alpha_hub_2` - Unity, build time 240, 1 tech prerequisite
+- [Nexus of Triumph](../building_central_plaza_terran_4.md) - `building_central_plaza_terran_4` - Unity, build time 480, 1 tech prerequisite
+- [Organic Haven](../holding_organic_sanctuary.md) - `holding_organic_sanctuary` - Unity, build time 480
+- [Organic Holding Pens](../building_organic_holding_pens.md) - `building_organic_holding_pens` - Unity, build time 300
+- [Paradise Dome](../building_passenger_paradise.md) - `building_passenger_paradise` - Unity, build time 480, 1 tech prerequisite
+- [Passenger Estates](../building_passenger_dorms.md) - `building_passenger_dorms` - Unity, build time 360
+- [Plaza of Triumph](../building_central_plaza_terran_3.md) - `building_central_plaza_terran_3` - Unity, build time 360, 1 tech prerequisite
+- [Resort](../holding_resort_facility.md) - `holding_resort_facility` - Unity, build time 600, 1 tech prerequisite
+- [Sacred Nexus](../building_central_temple_3.md) - `building_central_temple_3` - Unity, build time 360, 1 tech prerequisite
+- [Sacrificial Shrine](../holding_sacrificial_shrine.md) - `holding_sacrificial_shrine` - Unity, build time 360
+- [Service Workshops](../building_forever_cruise_crew_resources.md) - `building_forever_cruise_crew_resources` - Unity, build time 360, 1 tech prerequisite
+- [Shrine](../holding_spiritualist_shrine.md) - `holding_spiritualist_shrine` - Unity, build time 360
+- [Shrine of the Holy Order](../building_central_temple_kinshaya_2.md) - `building_central_temple_kinshaya_2` - Unity, 1 tech prerequisite
+- [Shrine of the Prophets](../building_central_temple_bajor_2.md) - `building_central_temple_bajor_2` - Unity, build time 240, 1 tech prerequisite
+- [Site of Triumph](../building_central_plaza_terran_2.md) - `building_central_plaza_terran_2` - Unity, build time 240, 1 tech prerequisite
+- [Smuggling Rings](../building_smuggling_rings.md) - `building_smuggling_rings` - Unity, build time 480, 1 tech prerequisite
+- [Starfleet Historical Archives](../starfleet_history_museum.md) - `starfleet_history_museum` - Unity, build time 360
+- [System Conflux](../building_alpha_hub_3.md) - `building_alpha_hub_3` - Unity, build time 360, 1 tech prerequisite
+- [Temple](../building_central_temple_1.md) - `building_central_temple_1` - Unity, build time 120, 1 tech prerequisite
+- [Temple of the Holy Order](../building_central_temple_kinshaya_3.md) - `building_central_temple_kinshaya_3` - Unity, 1 tech prerequisite
+- [Temple of the Prophets](../building_central_temple_bajor_3.md) - `building_central_temple_bajor_3` - Unity, build time 360, 1 tech prerequisite
+- [The Nexus of Humanity](../building_central_plaza_confederacy_4.md) - `building_central_plaza_confederacy_4` - Unity, build time 480, 1 tech prerequisite
+- [Toskian Refuge](../building_tosk_refuge.md) - `building_tosk_refuge` - Unity, build time 360, 1 tech prerequisite
+- [Tribute to Humankind](../building_tribute_humanity.md) - `building_tribute_humanity` - Unity, build time 120, 1 tech prerequisite
+- [Underground Chemists](../building_underground_chemists.md) - `building_underground_chemists` - Unity, build time 480, 1 tech prerequisite
+- [Undine Hive Conflux](../space_building_undine_3.md) - `space_building_undine_3` - Unity, build time 360, 1 tech prerequisite
+- [Undine Hive Hub](../space_building_undine_4.md) - `space_building_undine_4` - Unity, build time 480, 1 tech prerequisite
+- [Undine Hive Junction](../space_building_undine_2.md) - `space_building_undine_2` - Unity, build time 240, 1 tech prerequisite
+- [Undine Hive Node](../space_building_undine_1.md) - `space_building_undine_1` - Unity, build time 120, 1 tech prerequisite
+- [Uplink Node](../building_alpha_hub_1.md) - `building_alpha_hub_1` - Unity, build time 120, 1 tech prerequisite
+- [Voyage Hall](../building_forever_cruise_passenger_unity.md) - `building_forever_cruise_passenger_unity` - Unity, build time 480
+- [Worthy Prey Reserve](../building_hirogen_worthy_prey_reserve.md) - `building_hirogen_worthy_prey_reserve` - Unity, build time 360, 1 tech prerequisite

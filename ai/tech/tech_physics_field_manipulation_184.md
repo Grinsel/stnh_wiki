@@ -1,0 +1,57 @@
+# Temporal Energy Cloak
+
+- **Type:** Technology
+- **ID:** `tech_physics_field_manipulation_184`
+- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_184](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_184)
+
+## Properties
+
+- **Area:** Physics
+- **Category:** Field Manipulation
+- **Tier:** 10
+- **Research cost:** 33800
+- **Weight:** 38 (base weight for being offered as a research option)
+- **Rare:** No
+- **Dangerous:** Yes
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_physics_field_manipulation_184`
+
+## Description
+
+Utilising chroniton particles we can project a shell around our vessels that will shield them from causing space-time distortions that can be detected by tachyon scans.
+
+## Prerequisites (2)
+
+All of these must be researched first:
+
+- [Manheim Gravity/Time interactions](tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
+- [Spatial Displacement Cloaking](tech_physics_field_manipulation_183.md) (`tech_physics_field_manipulation_183`)
+
+## Leads to
+
+None (no other technology requires this one).
+
+## Effects
+
+None listed.
+
+## Unlocks
+
+No unlocks are listed in the wiki data.
+
+The in-game tooltip of this technology has a hand-written unlock entry (game script `prereqfor_desc`, kind `component`). Its title and text are not part of the wiki data, so they cannot be shown here. The wiki entries that require this technology are listed under "Required by other wiki entries" below.
+
+## Required by other wiki entries (2)
+
+These entries need this technology (they list it as a prerequisite):
+
+### Ship components (2)
+
+- [Temporal Energy Cloak](../components/required_science_generic_cloak_3.md) (`required_science_generic_cloak_3`)
+- [Temporal Energy Cloak](../components/required_tactical_generic_cloak_3.md) (`required_tactical_generic_cloak_3`)
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

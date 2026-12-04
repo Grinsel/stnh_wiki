@@ -1,0 +1,100 @@
+# Events > STH_militaryship
+
+92 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [Crime at an all time high](../STH_militaryship.1.md) - `STH_militaryship.1` - Country event, 5 options, triggered only
+- [STH_militaryship.2](../STH_militaryship.2.md) - `STH_militaryship.2` - Ship event, 0 options, hidden, triggered only
+- [Criminal faction defeated](../STH_militaryship.3.md) - `STH_militaryship.3` - Country event, 1 option, triggered only
+- [Criminal faction dealt a blow](../STH_militaryship.4.md) - `STH_militaryship.4` - Country event, 1 option, triggered only
+- [Unable to defeat criminals](../STH_militaryship.5.md) - `STH_militaryship.5` - Country event, 1 option, triggered only
+- [STH_militaryship.6](../STH_militaryship.6.md) - `STH_militaryship.6` - Ship event, 0 options, hidden, triggered only
+- [STH_militaryship.7](../STH_militaryship.7.md) - `STH_militaryship.7` - Ship event, 0 options, hidden, triggered only
+- [Army causes a mess on \[selected_crime_planet.GetName\]](../STH_militaryship.8.md) - `STH_militaryship.8` - Country event, 1 option, triggered only
+- [Criminal faction defeated](../STH_militaryship.9.md) - `STH_militaryship.9` - Country event, 1 option, triggered only
+- [Planetary Devastation Relief Mission](../STH_militaryship.20.md) - `STH_militaryship.20` - Country event, 7 options, triggered only
+- [Planetary Devastation Relief Mission](../STH_militaryship.21.md) - `STH_militaryship.21` - Country event, 1 option, triggered only
+- [Planetary Devastation Relief Mission](../STH_militaryship.22.md) - `STH_militaryship.22` - Country event, 1 option, triggered only
+- [Planetary Devastation Relief Mission](../STH_militaryship.23.md) - `STH_militaryship.23` - Country event, 1 option, triggered only
+- [Planetary Devastation Relief Mission](../STH_militaryship.24.md) - `STH_militaryship.24` - Country event, 1 option, triggered only
+- [Miracle Worker](../STH_militaryship.25.md) - `STH_militaryship.25` - Ship event, 1 option, triggered only
+- [STH_militaryship.100](../STH_militaryship.100.md) - `STH_militaryship.100` - Country event, 0 options, hidden, triggered only
+- [Diplomat Escort](../STH_militaryship.101.md) - `STH_militaryship.101` - Country event, 5 options, triggered only
+- [Diplomat Escort](../STH_militaryship.102.md) - `STH_militaryship.102` - Fleet event, 2 options, triggered only
+- [Diplomat Escort - Failure](../STH_militaryship.103.md) - `STH_militaryship.103` - Country event, 1 option, triggered only
+- [Diplomat Escort - Failure](../STH_militaryship.104.md) - `STH_militaryship.104` - Country event, 1 option, triggered only
+- [STH_militaryship.105](../STH_militaryship.105.md) - `STH_militaryship.105` - Fleet event, 0 options, hidden, triggered only
+- [Diplomat Escort - Success](../STH_militaryship.106.md) - `STH_militaryship.106` - Country event, 2 options, triggered only
+- [Diplomat Escort](../STH_militaryship.107.md) - `STH_militaryship.107` - Fleet event, 1 option, triggered only
+- [Diplomat Escort](../STH_militaryship.108.md) - `STH_militaryship.108` - Country event, 1 option, triggered only
+- [Diplomat Escort](../STH_militaryship.109.md) - `STH_militaryship.109` - Country event, 1 option, triggered only
+- [Diplomat Escort - Disaster](../STH_militaryship.110.md) - `STH_militaryship.110` - Fleet event, 1 option, triggered only
+- [Diplomat Escort - Disaster](../STH_militaryship.111.md) - `STH_militaryship.111` - Country event, 1 option, triggered only
+- [Diplomat Escort - Rejected](../STH_militaryship.112.md) - `STH_militaryship.112` - Country event, 1 option, triggered only
+- [STH_militaryship.113](../STH_militaryship.113.md) - `STH_militaryship.113` - Fleet event, 0 options, hidden, triggered only
+- [Diplomat Escort - Success](../STH_militaryship.114.md) - `STH_militaryship.114` - Country event, 2 options, triggered only
+- [Diplomat Escort - Mission completed!](../STH_militaryship.115.md) - `STH_militaryship.115` - Fleet event, 1 option, triggered only
+- [Diplomat Escort - Mission completed!](../STH_militaryship.116.md) - `STH_militaryship.116` - Country event, 1 option, triggered only
+- [Diplomat Escort - Mission completed!](../STH_militaryship.117.md) - `STH_militaryship.117` - Fleet event, 1 option, triggered only
+- [Diplomat Escort - Mission completed!](../STH_militaryship.118.md) - `STH_militaryship.118` - Country event, 1 option, triggered only
+- [Diplomat Escort - Total Failure!](../STH_militaryship.119.md) - `STH_militaryship.119` - Fleet event, 1 option, triggered only
+- [Diplomat Escort - Total Failure!](../STH_militaryship.120.md) - `STH_militaryship.120` - Country event, 1 option, triggered only
+- [STH_militaryship.130](../STH_militaryship.130.md) - `STH_militaryship.130` - Country event, 0 options, hidden, triggered only
+- [Station in Danger](../STH_militaryship.131.md) - `STH_militaryship.131` - Country event, 5 options, triggered only
+- [Station Abandoned](../STH_militaryship.132.md) - `STH_militaryship.132` - Country event, 1 option, triggered only
+- [Station Destroyed](../STH_militaryship.133.md) - `STH_militaryship.133` - Country event, 1 option, triggered only
+- [Station saved](../STH_militaryship.134.md) - `STH_militaryship.134` - Country event, 1 option, triggered only
+- [Station saved](../STH_militaryship.135.md) - `STH_militaryship.135` - Country event, 1 option, triggered only
+- [False Alarm](../STH_militaryship.136.md) - `STH_militaryship.136` - Country event, 4 options, triggered only
+- [Station destroyed](../STH_militaryship.137.md) - `STH_militaryship.137` - Country event, 1 option, triggered only
+- [Station destroyed](../STH_militaryship.138.md) - `STH_militaryship.138` - Country event, 1 option, triggered only
+- [STH_militaryship.139](../STH_militaryship.139.md) - `STH_militaryship.139` - Fleet event, 0 options, hidden, triggered only
+- [Station saved](../STH_militaryship.140.md) - `STH_militaryship.140` - Country event, 1 option, triggered only
+- [Station in Danger](../STH_militaryship.141.md) - `STH_militaryship.141` - Country event, 5 options, triggered only
+- [No emergency detected](../STH_militaryship.142.md) - `STH_militaryship.142` - Country event, 5 options, triggered only
+- [Research project successful](../STH_militaryship.143.md) - `STH_militaryship.143` - Country event, 1 option, triggered only
+- [Research project completed](../STH_militaryship.144.md) - `STH_militaryship.144` - Country event, 1 option, triggered only
+- [The combined project is a disaster](../STH_militaryship.145.md) - `STH_militaryship.145` - Country event, 1 option, triggered only
+- [STH_militaryship.146](../STH_militaryship.146.md) - `STH_militaryship.146` - Fleet event, 0 options, hidden, triggered only
+- [Positive results gained](../STH_militaryship.147.md) - `STH_militaryship.147` - Country event, 1 option, triggered only
+- [This kind of behaviour is not tolerated](../STH_militaryship.148.md) - `STH_militaryship.148` - Country event, 2 options, triggered only
+- [STH_militaryship.149](../STH_militaryship.149.md) - `STH_militaryship.149` - Country event, 0 options, hidden, triggered only
+- [STH_militaryship.150](../STH_militaryship.150.md) - `STH_militaryship.150` - Country event, 0 options, hidden, triggered only
+- [Station SOS call](../STH_militaryship.151.md) - `STH_militaryship.151` - Country event, 2 options, triggered only
+- [Station SOS call](../STH_militaryship.152.md) - `STH_militaryship.152` - Country event, 1 option, triggered only
+- [Station SOS call](../STH_militaryship.153.md) - `STH_militaryship.153` - Country event, 1 option, triggered only
+- [Station SOS call](../STH_militaryship.154.md) - `STH_militaryship.154` - Country event, 1 option, triggered only
+- [STH_militaryship.155](../STH_militaryship.155.md) - `STH_militaryship.155` - Fleet event, 0 options, hidden, triggered only
+- [Station requesting additional supplies](../STH_militaryship.156.md) - `STH_militaryship.156` - Country event, 2 options, triggered only
+- [Station SOS call](../STH_militaryship.157.md) - `STH_militaryship.157` - Country event, 2 options, triggered only
+- [Station SOS call](../STH_militaryship.158.md) - `STH_militaryship.158` - Country event, 2 options, triggered only
+- [Supplies received](../STH_militaryship.159.md) - `STH_militaryship.159` - Country event, 1 option, triggered only
+- [SOS received from neighbouring system](../STH_militaryship.160.md) - `STH_militaryship.160` - Country event, 3 options, triggered only
+- [Outpost saved](../STH_militaryship.161.md) - `STH_militaryship.161` - Country event, 1 option, triggered only
+- [Distress call received](../STH_militaryship.170.md) - `STH_militaryship.170` - Country event, 1 option, triggered only
+- [Distress call received](../STH_militaryship.171.md) - `STH_militaryship.171` - Country event, 1 option, triggered only
+- [Distress call received](../STH_militaryship.172.md) - `STH_militaryship.172` - Country event, 1 option, triggered only
+- [Distress call received](../STH_militaryship.173.md) - `STH_militaryship.173` - Country event, 1 option, triggered only
+- [Distress call received](../STH_militaryship.174.md) - `STH_militaryship.174` - Country event, 1 option, triggered only
+- [Distress call received](../STH_militaryship.175.md) - `STH_militaryship.175` - Country event, 1 option, triggered only
+- [Pirate den found](../STH_militaryship.176.md) - `STH_militaryship.176` - Country event, 3 options, triggered only
+- [Pirate base raided](../STH_militaryship.177.md) - `STH_militaryship.177` - Country event, 1 option, triggered only
+- [Pirate den found](../STH_militaryship.178.md) - `STH_militaryship.178` - Country event, 1 option, triggered only
+- [STH_militaryship.179](../STH_militaryship.179.md) - `STH_militaryship.179` - Ship event, 0 options, hidden, triggered only
+- [Medical Conference](../STH_militaryship.180.md) - `STH_militaryship.180` - Country event, 4 options, triggered only
+- [Medical Conference](../STH_militaryship.181.md) - `STH_militaryship.181` - Ship event, 1 option, triggered only
+- [Medical Conference](../STH_militaryship.182.md) - `STH_militaryship.182` - Ship event, 1 option, triggered only
+- [Medical Conference](../STH_militaryship.183.md) - `STH_militaryship.183` - Ship event, 1 option, triggered only
+- [Medical breakthrough achieved](../STH_militaryship.184.md) - `STH_militaryship.184` - Country event, 1 option, triggered only
+- [STH_militaryship.200](../STH_militaryship.200.md) - `STH_militaryship.200` - Country event, 0 options, hidden, triggered only
+- [Second Contact Mission](../STH_militaryship.201.md) - `STH_militaryship.201` - Country event, 3 options, triggered only
+- [Second Contact Mission](../STH_militaryship.202.md) - `STH_militaryship.202` - Country event, 1 option, triggered only
+- [Second Contact Mission Failed](../STH_militaryship.203.md) - `STH_militaryship.203` - Country event, 1 option, triggered only
+- [Second Contact Mission Failed](../STH_militaryship.204.md) - `STH_militaryship.204` - Country event, 1 option, triggered only
+- [Second Contact Mission Not Complete](../STH_militaryship.205.md) - `STH_militaryship.205` - Country event, 1 option, triggered only
+- [Diplomatic Convoy under siege](../STH_militaryship.250.md) - `STH_militaryship.250` - Country event, 1 option, triggered only
+- [STH_militaryship.251](../STH_militaryship.251.md) - `STH_militaryship.251` - Country event, 0 options, hidden, triggered only
+- [Diplomatic Convoy under siege](../STH_militaryship.252.md) - `STH_militaryship.252` - Country event, 1 option, triggered only

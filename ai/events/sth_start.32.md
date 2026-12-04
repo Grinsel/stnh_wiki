@@ -1,0 +1,33 @@
+# sth_start.32
+
+- **Type:** Event
+- **ID:** `sth_start.32`
+- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.32](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.32)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `sth_start` (faction: generic, category: misc, 67 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_start.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Is a normal country
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **For every owned planet:**
+  - Check Planet Employment: **yes**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

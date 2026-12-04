@@ -1,0 +1,65 @@
+# Polaron Beam Turret
+
+- **Type:** Ship component
+- **ID:** `POINT_DEFENCE_REVERSE_POLARON_1`
+- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_REVERSE_POLARON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_REVERSE_POLARON_1)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Point Defence (`point_defence`)
+- **Component set:** `REVERSE_POLARON_1`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_reverse_polaron_1_point_defence` (frame 1)
+- **File:** `STH_weapons_pd.txt`
+
+## Description
+
+Technology Level: 0
+
+Anti-Shield Weapon
+
+Weapon Cost: Standard
+
+Energy Weapon Maximum Output:
+
+Polaron Beam Turret: 8 Megawatts
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Polaron Beam](../tech/tech_polaron_beam_1.md) (`tech_polaron_beam_1`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +3 Alloys
+- **Upkeep:**
+  - +0.02 Energy Credits
+  - +0.01 Alloys
+
+## Tags
+
+- `weapon_type_point_defense`
+- `weapon_type_energy`
+- `s_slot`
+
+## Upgrade path
+
+- **Upgrades to:** [Polaron Pylon Turret II](POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`)
+- **Upgrade path from here:** Polaron Beam Turret -> [Polaron Pylon Turret II](POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`) -> [Polaron Pylon Turret III](POINT_DEFENCE_PYLON_POLARON_3.md) (`POINT_DEFENCE_PYLON_POLARON_3`) -> [Polaron Pylon Turret IV](POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`)
+
+## Same component set (3)
+
+Other components in set `REVERSE_POLARON_1`:
+
+- [Heavy Polaron Beam](LARGE_REVERSE_POLARON_1.md) (`LARGE_REVERSE_POLARON_1`) - Large
+- [Light Polaron Beam](SMALL_REVERSE_POLARON_1.md) (`SMALL_REVERSE_POLARON_1`) - Small
+- [Medium Polaron Beam](MEDIUM_REVERSE_POLARON_1.md) (`MEDIUM_REVERSE_POLARON_1`) - Medium
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

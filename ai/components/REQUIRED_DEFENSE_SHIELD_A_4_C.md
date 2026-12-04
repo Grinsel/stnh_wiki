@@ -1,0 +1,70 @@
+# Type-3 Covariant Shields IV
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_DEFENSE_SHIELD_A_4_C`
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 1 of 2)](groups/utility.small.component-set-required-defense.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_A_4_C](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_A_4_C)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_defense`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_defense_shield_a_4` (frame 1)
+- **File:** `STH_defense_components.txt`
+
+## Description
+
+Defense Module
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 6
+
+Total Shield Output: 10.3 Terajoules
+
+Covariant shields which use shield emitters augmented with radial force compensators. Radial force compensators are a specialised type of inertial dampener, which reduce the effect of the mechanical feedback that the shield emitters suffer during combat.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -50
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Covariant Pulse Shield Generator](../tech/tech_physics_field_manipulation_205.md) (`tech_physics_field_manipulation_205`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +39 Alloys
+  - +3 Topaline
+- **Upkeep:**
+  - +0.21 Alloys
+
+## Modifiers
+
+- **Modifier:**
+  - +1100 Shields
+  - +2.1 Ship Shield Regen Add Static
+
+## Upgrade path
+
+- **Upgrades to:** [Type-3 Covariant Shields V](REQUIRED_DEFENSE_SHIELD_A_5_C.md) (`REQUIRED_DEFENSE_SHIELD_A_5_C`)
+- **Upgraded from:** [Type-3 Covariant Shields III](REQUIRED_DEFENSE_SHIELD_A_3_C.md) (`REQUIRED_DEFENSE_SHIELD_A_3_C`)
+- **Upgrade path from here:** Type-3 Covariant Shields IV -> [Type-3 Covariant Shields V](REQUIRED_DEFENSE_SHIELD_A_5_C.md) (`REQUIRED_DEFENSE_SHIELD_A_5_C`) -> [Type-3 Covariant Shields VI](REQUIRED_DEFENSE_SHIELD_A_6_C.md) (`REQUIRED_DEFENSE_SHIELD_A_6_C`) -> [Type-3 Chromodynamic Covariant Mk. VII Shields](REQUIRED_DEFENSE_SHIELD_A_7_C.md) (`REQUIRED_DEFENSE_SHIELD_A_7_C`) -> [Type-3 Chromodynamic Covariant Mk. VIII Shields](REQUIRED_DEFENSE_SHIELD_A_8_C.md) (`REQUIRED_DEFENSE_SHIELD_A_8_C`) -> [Type-3 Temporal Shields v1a](REQUIRED_DEFENSE_SHIELD_A_9_C.md) (`REQUIRED_DEFENSE_SHIELD_A_9_C`)
+
+## Same component set
+
+534 other components belong to set `required_defense` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,57 @@
+# Heavy Phaser Cannon II
+
+- **Type:** Ship component
+- **ID:** `LARGE_CANNON_PHASER_2`
+- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CANNON_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CANNON_PHASER_2)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Large (`large`)
+- **Component set:** `CANNON_PHASER_2`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_cannon_phaser_2_large` (frame 1)
+- **File:** `STH_weapons_cannons_heavies.txt`
+
+## Description
+
+Technology Level: 9
+
+Anti-Hull Weapon
+
+Weapon Cost: Very Expensive
+
+Energy Weapon Maximum Output:
+
+Heavy Phaser Cannon II: 2 Gigawatts
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Phaser Lance](../tech/tech_physics_01661.md) (`tech_physics_01661`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +103 Alloys
+  - +30.86 Tallonian Crystal
+- **Upkeep:**
+  - +1.29 Energy Credits
+  - +0.33 Alloys
+
+## Tags
+
+- `weapon_type_kinetic`
+- `weapon_type_energy`
+
+## Upgrade path
+
+- **Upgrades to:** [Heavy Phaser Cannon III](LARGE_CANNON_PHASER_3.md) (`LARGE_CANNON_PHASER_3`)
+- **Upgraded from:** [Heavy Phaser Cannon](LARGE_CANNON_PHASER_1.md) (`LARGE_CANNON_PHASER_1`)
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,87 @@
+# A disturbance in the Fluidic Realm
+
+- **Type:** Event
+- **ID:** `STH_undine_anomaly.3`
+- **Listed in:** [Events > STH_undine_anomaly](groups/sth-undine-anomaly.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_anomaly&selectedEvent=STH_undine_anomaly.3](https://www.stnewhorizons.org/events.html?namespace=STH_undine_anomaly&selectedEvent=STH_undine_anomaly.3)
+
+## Properties
+
+- **Event type:** Ship (`ship_event`)
+- **Namespace:** `STH_undine_anomaly` (faction: species_8472, category: anomaly, 7 events)
+- **Title:** A disturbance in the Fluidic Realm (text key `STH_undine_anomaly.3.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_twisteddistortions1` ([image](https://www.stnewhorizons.org/pictures/twisteddistortions1.webp))
+- **Source file:** `STH_anomaly_undine_variants.txt`
+
+## Description
+
+Studying the field has revealed no means of escape, reports from our lower decks has confirmed that the mysterious field has breached the outer membrane of our vessel and is now within our ship distorting everything it comes in contact with.
+
+## Options (2)
+
+1. Divert all power to the engines!
+2. We must wait this out.
+
+## Option 1 of 2: Divert all power to the engines!
+
+Button text key: `STH_undine_anomaly.3.a`
+
+### Effects
+
+- **Randomly choose one of:**
+  - **60:**
+    - Trigger event [STH_undine_anomaly.4](STH_undine_anomaly.4.md) after 5 days (random delay up to 3 days)
+  - **40:**
+    - Trigger event [STH_undine_anomaly.5](STH_undine_anomaly.5.md) after 5 days (random delay up to 3 days)
+
+### Triggers events
+
+- [Bio Ship Lost!](STH_undine_anomaly.4.md) (`STH_undine_anomaly.4`)
+- [Ship breaks free](STH_undine_anomaly.5.md) (`STH_undine_anomaly.5`)
+
+## Option 2 of 2: We must wait this out.
+
+Button text key: `STH_undine_anomaly.3.b`
+
+### Effects
+
+- Trigger event [STH_undine_anomaly.6](STH_undine_anomaly.6.md) after 5 days (random delay up to 3 days)
+
+### Triggers events
+
+- [The phenomenon vanishes](STH_undine_anomaly.6.md) (`STH_undine_anomaly.6`)
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [A disturbance in the Fluidic Realm](STH_undine_anomaly.1.md) (`STH_undine_anomaly.1`) - via option 2 "We should study the phenomenon."
+
+## Triggers (3)
+
+Events this event fires:
+
+- [Bio Ship Lost!](STH_undine_anomaly.4.md) (`STH_undine_anomaly.4`) - from option 1
+- [Ship breaks free](STH_undine_anomaly.5.md) (`STH_undine_anomaly.5`) - from option 1
+- [The phenomenon vanishes](STH_undine_anomaly.6.md) (`STH_undine_anomaly.6`) - from option 2
+
+## Event Chain
+
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_undine_anomaly.0`](STH_undine_anomaly.0.md); this event is at depth 2.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [`STH_undine_anomaly.0`](STH_undine_anomaly.0.md)
+- depth 1: [A disturbance in the Fluidic Realm](STH_undine_anomaly.1.md) (`STH_undine_anomaly.1`)
+- depth 2: [A disturbance in the Fluidic Realm](STH_undine_anomaly.2.md) (`STH_undine_anomaly.2`)
+- depth 2: [A disturbance in the Fluidic Realm](STH_undine_anomaly.3.md) (`STH_undine_anomaly.3`) <- **this event**
+- depth 3: [Bio Ship Lost!](STH_undine_anomaly.4.md) (`STH_undine_anomaly.4`)
+- depth 3: [Ship breaks free](STH_undine_anomaly.5.md) (`STH_undine_anomaly.5`)
+- depth 3: [The phenomenon vanishes](STH_undine_anomaly.6.md) (`STH_undine_anomaly.6`)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

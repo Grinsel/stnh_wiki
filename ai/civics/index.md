@@ -1,0 +1,372 @@
+# Civics and origins
+
+Civics and origins an empire picks at creation (or later): effects, requirements, exclusions, and which councilors, governments and empires use them.
+
+348 entries. Each entry has its own page; follow the links below.
+
+Origins (entries marked is_origin) in their own group "Origins", civics grouped by the mod file that defines them; sorted by name. Each line: name, ID, flags (origin, not pickable at start, cannot be changed later).
+
+Up: [All areas](../index.md)
+
+## Corporate civics (03_corporate_civics.txt) (48)
+
+- [Asset Protection Specialists](civic_corporate_hired_guns.md) - `civic_corporate_hired_guns`
+- [Astrogenesis Technologies](civic_corporate_guided_sapience.md) - `civic_corporate_guided_sapience`
+- [Augmentation Bazaars](civic_augmentation_bazaars.md) - `civic_augmentation_bazaars` - cannot be changed later
+- [Biometallic Cartel](civic_corporate_galvanic_symbiosis.md) - `civic_corporate_galvanic_symbiosis` - cannot be changed later
+- [Brand Loyalty](civic_brand_loyalty.md) - `civic_brand_loyalty`
+- [Catalytic Recyclers](civic_corporate_catalytic_processing.md) - `civic_corporate_catalytic_processing`
+- [Corporate Death Cult](civic_death_cult_corporate.md) - `civic_death_cult_corporate`
+- [Corporate Hedonism](civic_corporate_hedonism.md) - `civic_corporate_hedonism`
+- [Corporate Protectorate](civic_corporate_sovereign_guardianship.md) - `civic_corporate_sovereign_guardianship` - cannot be changed later
+- [Corporate Thinktank](civic_tankbound_corporate.md) - `civic_tankbound_corporate` - cannot be changed later
+- [Decentralized R&D](civic_corporate_crowdsourcing.md) - `civic_corporate_crowdsourcing`
+- [Dimensional Enterprise](civic_corporate_dimensional_worship.md) - `civic_corporate_dimensional_worship`
+- [Dynamic Logistics](civic_caravan_masters_corporate.md) - `civic_caravan_masters_corporate`
+- [Franchising](civic_franchising.md) - `civic_franchising`
+- [Free Traders](civic_free_traders.md) - `civic_free_traders`
+- [Frozen Assets](civic_corporate_deep_sleep.md) - `civic_corporate_deep_sleep`
+- [Geo-Engineering Inc.](civic_environmental_architects_megacorp.md) - `civic_environmental_architects_megacorp` - cannot be changed later
+- [Gigacorp](civic_corporate_ascensionists.md) - `civic_corporate_ascensionists`
+- [Gospel of the Masses](civic_gospel_of_the_masses.md) - `civic_gospel_of_the_masses`
+- [Hyperspace Trade](civic_corporate_hyperspace_specialty.md) - `civic_corporate_hyperspace_specialty`
+- [Indentured Assets](civic_indentured_assets.md) - `civic_indentured_assets`
+- [Influential Cartel](civic_secret_societies_corporate.md) - `civic_secret_societies_corporate` - cannot be changed later
+- [Knowledge Mentorship](civic_memory_vault_corporate.md) - `civic_memory_vault_corporate`
+- [Letters of Marque](civic_crusader_spirit_corporate.md) - `civic_crusader_spirit_corporate`
+- [Luxury Lubrication Pools](civic_corporate_toxic_baths_individual_machine.md) - `civic_corporate_toxic_baths_individual_machine`
+- [Mastercraft Inc.](civic_corporate_crafters.md) - `civic_corporate_crafters`
+- [Media Conglomerate](civic_media_conglomerate.md) - `civic_media_conglomerate`
+- [Mutagenic Luxury](civic_corporate_toxic_baths.md) - `civic_corporate_toxic_baths`
+- [Naval Contractors](civic_naval_contractors.md) - `civic_naval_contractors`
+- [Permanent Employment](civic_permanent_employment.md) - `civic_permanent_employment`
+- [Pharma State](civic_private_healthcare_corporate.md) - `civic_private_healthcare_corporate`
+- [Planetary Architects](civic_corporate_world_forgers.md) - `civic_corporate_world_forgers` - cannot be changed later
+- [Precision Cogs](civic_task_delegation_corporate.md) - `civic_task_delegation_corporate`
+- [Private Military Companies](civic_private_military_companies.md) - `civic_private_military_companies`
+- [Private Prospectors](civic_private_prospectors.md) - `civic_private_prospectors`
+- [Privatized Exploration](civic_privatized_exploration.md) - `civic_privatized_exploration` - cannot be changed later
+- [Public Relations Specialists](civic_public_relations_specialists.md) - `civic_public_relations_specialists`
+- [Refurbishment Division](civic_corporate_scavengers.md) - `civic_corporate_scavengers`
+- [Ruthless Competition](civic_ruthless_competition.md) - `civic_ruthless_competition`
+- [Shadow Corporation](civic_corporate_dark_consortium.md) - `civic_corporate_dark_consortium` - cannot be changed later
+- [Shareholder Values](civic_corporate_relentless_industrialists.md) - `civic_corporate_relentless_industrialists`
+- [Star Liner Academy](civic_corporate_flight_schools.md) - `civic_corporate_flight_schools`
+- [Stellar Encounters Ltd](civic_corporate_star_seekers.md) - `civic_corporate_star_seekers`
+- [Storm Influencers](civic_storm_callers_megacorp.md) - `civic_storm_callers_megacorp` - cannot be changed later
+- [Trading Posts](civic_trading_posts.md) - `civic_trading_posts`
+- [Trawling Operations](civic_corporate_anglers.md) - `civic_corporate_anglers` - cannot be changed later
+- [Weather Exploitation](civic_astrometeorology_megacorp.md) - `civic_astrometeorology_megacorp`
+- [Worker Cooperative](civic_worker_coop.md) - `civic_worker_coop`
+
+## Gestalt civics (02_gestalt_civics.txt) (61)
+
+- [Aerospace Adaptation](civic_hive_aerospace_adaptation.md) - `civic_hive_aerospace_adaptation` - cannot be changed later
+- [Alternating Torpor](civic_hive_deep_sleep.md) - `civic_hive_deep_sleep`
+- [Apostle Network](civic_machine_chosen.md) - `civic_machine_chosen` - cannot be changed later
+- [Ascetic](civic_hive_ascetic.md) - `civic_hive_ascetic`
+- [Astro-Mining Drones](civic_machine_astromining_drones.md) - `civic_machine_astromining_drones`
+- [Autonomous Drones](civic_hive_upkeep_twister.md) - `civic_hive_upkeep_twister`
+- [Bodysnatcher](civic_hive_bodysnatcher.md) - `civic_hive_bodysnatcher` - cannot be changed later
+- [Built to Last](civic_machine_built_to_last.md) - `civic_machine_built_to_last`
+- [Constructobot](civic_machine_builder.md) - `civic_machine_builder`
+- [Cordyceptic Drones](civic_hive_cordyceptic_drones.md) - `civic_hive_cordyceptic_drones`
+- [Delegated Functions](civic_machine_delegated_functions.md) - `civic_machine_delegated_functions`
+- [Determined Exterminator](civic_machine_terminator.md) - `civic_machine_terminator` - cannot be changed later
+- [Devouring Swarm](civic_hive_devouring_swarm.md) - `civic_hive_devouring_swarm` - cannot be changed later
+- [Diplomatic Protocols](civic_machine_diplomatic_protocols.md) - `civic_machine_diplomatic_protocols`
+- [Divided Attention](civic_hive_divided_attention.md) - `civic_hive_divided_attention`
+- [Driven Assimilator](civic_machine_assimilator.md) - `civic_machine_assimilator` - cannot be changed later
+- [Elevational Contemplations](civic_hive_ascensionists.md) - `civic_hive_ascensionists`
+- [Empath](civic_hive_empath.md) - `civic_hive_empath`
+- [Ever-Seeking Swarm](civic_hive_star_seekers.md) - `civic_hive_star_seekers`
+- [Experience Cache](civic_memory_vault_machine.md) - `civic_memory_vault_machine`
+- [Exploration Protocols](civic_machine_exploration_protocol.md) - `civic_machine_exploration_protocol` - cannot be changed later
+- [Factory Overclocking](civic_machine_factory_overclock.md) - `civic_machine_factory_overclock`
+- [Familiar Face](civic_hive_familiar_face.md) - `civic_hive_familiar_face` - cannot be changed later
+- [Genesis Architects](civic_machine_guided_sapience.md) - `civic_machine_guided_sapience`
+- [Guardian Cluster](civic_hive_sovereign_guardianship.md) - `civic_hive_sovereign_guardianship` - cannot be changed later
+- [Guardian Matrix](civic_machine_sovereign_guardianship.md) - `civic_machine_sovereign_guardianship` - cannot be changed later
+- [Hyper Lubrication Basin](civic_machine_toxic_baths.md) - `civic_machine_toxic_baths`
+- [Hyperspace Calculations](civic_machine_hyperspace_specialty.md) - `civic_machine_hyperspace_specialty`
+- [Hyperspace Synchronicity](civic_hive_hyperspace_specialty.md) - `civic_hive_hyperspace_specialty`
+- [Introspective](civic_machine_introspective.md) - `civic_machine_introspective`
+- [Maintenance Protocols](civic_machine_maintenance_protocols.md) - `civic_machine_maintenance_protocols`
+- [Memorialist](civic_hive_memorialist.md) - `civic_hive_memorialist`
+- [Memorialist](civic_machine_memorialist.md) - `civic_machine_memorialist`
+- [Mycorrhizal Ideal](civic_hive_idyllic_bloom.md) - `civic_hive_idyllic_bloom` - cannot be changed later
+- [Natural Neural Network](civic_hive_natural_neural_network.md) - `civic_hive_natural_neural_network`
+- [Neural Vaults](civic_memory_vault_hive.md) - `civic_memory_vault_hive`
+- [Obsessional Directive](civic_machine_obsessional_directive.md) - `civic_machine_obsessional_directive` - cannot be changed later
+- [One Mind](civic_hive_one_mind.md) - `civic_hive_one_mind`
+- [Organic Reprocessing](civic_hive_catalytic_processing.md) - `civic_hive_catalytic_processing`
+- [Organic Retrofitting](civic_machine_catalytic_processing.md) - `civic_machine_catalytic_processing`
+- [OTA Updates](civic_machine_ota_updates.md) - `civic_machine_ota_updates`
+- [Permutation Pools](civic_hive_toxic_baths.md) - `civic_hive_toxic_baths`
+- [Pooled Knowledge](civic_hive_pooled_knowledge.md) - `civic_hive_pooled_knowledge`
+- [Pyromanic Instinct](civic_hive_scorched_earth.md) - `civic_hive_scorched_earth` - cannot be changed later
+- [Rapid Replicator](civic_machine_replication.md) - `civic_machine_replication`
+- [Rockbreakers](civic_machine_rockbreakers.md) - `civic_machine_rockbreakers`
+- [Rogue Servitor](civic_machine_servitor.md) - `civic_machine_servitor` - cannot be changed later
+- [Shared Genetics](civic_hive_shared_genetics.md) - `civic_hive_shared_genetics` - cannot be changed later
+- [Sovereign Circuits](civic_machine_upkeep_twister.md) - `civic_machine_upkeep_twister`
+- [Spyware Directives](civic_machine_spybots.md) - `civic_machine_spybots`
+- [Standby Protocols](civic_machine_deep_sleep.md) - `civic_machine_deep_sleep`
+- [Stargazers](civic_hive_stargazers.md) - `civic_hive_stargazers` - cannot be changed later
+- [Static Research Analysis](civic_machine_predictive_analysis.md) - `civic_machine_predictive_analysis`
+- [Strength of Legions](civic_hive_strength_of_legions.md) - `civic_hive_strength_of_legions`
+- [Subspace Ephapse](civic_hive_subspace_ephapse.md) - `civic_hive_subspace_ephapse`
+- [Subsumed Will](civic_hive_subsumed_will.md) - `civic_hive_subsumed_will`
+- [Tactical Algorithms](civic_machine_tactical_algorithms.md) - `civic_machine_tactical_algorithms` - cannot be changed later
+- [Unitary Cohesion](civic_machine_unitary_cohesion.md) - `civic_machine_unitary_cohesion`
+- [Void Surveyor](civic_machine_star_seekers.md) - `civic_machine_star_seekers`
+- [Warbots](civic_machine_warbots.md) - `civic_machine_warbots`
+- [Zero-Waste Protocols](civic_machine_zero_waste_protocols.md) - `civic_machine_zero_waste_protocols`
+
+## New Horizons civics (sth_civics.txt) (110)
+
+- [A Watchful Eye](civic_a_close_eye.md) - `civic_a_close_eye` - not pickable at start, cannot be changed later
+- [Advanced Start](civic_advanced_start_empire.md) - `civic_advanced_start_empire` - not pickable at start, cannot be changed later
+- [Age of Decision](civic_talarian_1.md) - `civic_talarian_1` - not pickable at start, cannot be changed later
+- [Aquatic Bliss](civic_antede_1.md) - `civic_antede_1` - not pickable at start, cannot be changed later
+- [Artificial Selection](civic_khanate_2.md) - `civic_khanate_2` - not pickable at start, cannot be changed later
+- [Assimilators](civic_assimilators.md) - `civic_assimilators` - not pickable at start, cannot be changed later
+- [Attention to Detail](civic_attention_detail.md) - `civic_attention_detail` - not pickable at start, cannot be changed later
+- [Awoken Giant](civic_awakened_giant.md) - `civic_awakened_giant` - not pickable at start, cannot be changed later
+- [Awoken Giant](civic_awakened_giant_2.md) - `civic_awakened_giant_2` - not pickable at start, cannot be changed later
+- [Bandits](civic_bandits.md) - `civic_bandits` - not pickable at start, cannot be changed later
+- [Barbaric Society](civic_barbaric_society.md) - `civic_barbaric_society` - not pickable at start, cannot be changed later
+- [Biological Supremacists](civic_bio_infesters.md) - `civic_bio_infesters` - not pickable at start, cannot be changed later
+- [Black and White](civic_black_right_side.md) - `civic_black_right_side` - not pickable at start, cannot be changed later
+- [Bounty Hunters](civic_bounty_hunters.md) - `civic_bounty_hunters` - not pickable at start, cannot be changed later
+- [Bulwark of the Herd](civic_the_herd.md) - `civic_the_herd` - not pickable at start, cannot be changed later
+- [Carpe Diem](civic_carpe_diem.md) - `civic_carpe_diem` - not pickable at start, cannot be changed later
+- [Circle of Elders](civic_circle_of_elders.md) - `civic_circle_of_elders` - not pickable at start, cannot be changed later
+- [Connoisseur](civic_connoisseur.md) - `civic_connoisseur` - not pickable at start, cannot be changed later
+- [Convergent Evolution](civic_convergent_evolution.md) - `civic_convergent_evolution` - not pickable at start, cannot be changed later
+- [Cooperative](civic_cooperative.md) - `civic_cooperative` - not pickable at start, cannot be changed later
+- [Corporate Dominion](civic_corporate_dominion_stnh.md) - `civic_corporate_dominion_stnh` - cannot be changed later
+- [Cult of Personality](civic_cult_personality.md) - `civic_cult_personality` - not pickable at start, cannot be changed later
+- [Cyber Dreamers](civic_cyber_dreamer.md) - `civic_cyber_dreamer` - not pickable at start, cannot be changed later
+- [Cyclic Arguments](civic_cyclic_arguments.md) - `civic_cyclic_arguments` - not pickable at start, cannot be changed later
+- [D'jarra Caste System](civic_prophet_2.md) - `civic_prophet_2` - not pickable at start, cannot be changed later
+- [Distant Origins](civic_distant_origins.md) - `civic_distant_origins` - not pickable at start, cannot be changed later
+- [Domestic Focus](civic_static_empire.md) - `civic_static_empire` - not pickable at start, cannot be changed later
+- [Drive for Self Improvement](civic_post_scarcity.md) - `civic_post_scarcity` - not pickable at start, cannot be changed later
+- [Drug Addicts](civic_drug_addicts.md) - `civic_drug_addicts` - not pickable at start, cannot be changed later
+- [Drug Dealers](civic_drug_dealers.md) - `civic_drug_dealers` - not pickable at start, cannot be changed later
+- [Duality](civic_duality.md) - `civic_duality` - not pickable at start, cannot be changed later
+- [Enigmatic Isolationists](civic_enigmatic_isolationists.md) - `civic_enigmatic_isolationists` - not pickable at start, cannot be changed later
+- [Ethical Trading](civic_megacorp_ethical_trading.md) - `civic_megacorp_ethical_trading` - not pickable at start, cannot be changed later
+- [Exiles from Paradise](civic_sona_1.md) - `civic_sona_1` - not pickable at start, cannot be changed later
+- [Former Drones](civic_former_drones.md) - `civic_former_drones` - not pickable at start, cannot be changed later
+- [Freedom Fighters](civic_maquis_2.md) - `civic_maquis_2` - not pickable at start, cannot be changed later
+- [Frontier Spirit](civic_frontier_spirit.md) - `civic_frontier_spirit` - cannot be changed later
+- [Great House](civic_great_house.md) - `civic_great_house` - not pickable at start, cannot be changed later
+- [Great Houses](civic_great_houses.md) - `civic_great_houses` - not pickable at start, cannot be changed later
+- [Guerrilla Economics](civic_maquis_1.md) - `civic_maquis_1` - not pickable at start, cannot be changed later
+- [Habitat Dweller](civic_habitat_empire.md) - `civic_habitat_empire` - not pickable at start, cannot be changed later
+- [High Command](civic_high_command.md) - `civic_high_command` - not pickable at start, cannot be changed later
+- [Holographic Virtuoso](civic_virtuoso.md) - `civic_virtuoso` - not pickable at start, cannot be changed later
+- [Imperial Guard](civic_imperial_guard.md) - `civic_imperial_guard` - not pickable at start, cannot be changed later
+- [Information Brokers](civic_bandits_yrid.md) - `civic_bandits_yrid` - not pickable at start, cannot be changed later
+- [Information Brokers](civic_megacorp_bandits_yrid.md) - `civic_megacorp_bandits_yrid` - not pickable at start, cannot be changed later
+- [Interstellar Guard](civic_interstellar_guard.md) - `civic_interstellar_guard` - not pickable at start, cannot be changed later
+- [Kir'Shara](civic_kir_shara.md) - `civic_kir_shara` - not pickable at start, cannot be changed later
+- [Korgano](civic_korgano.md) - `civic_korgano` - not pickable at start, cannot be changed later
+- [Lethargic Leadership](civic_lethargic_democracy.md) - `civic_lethargic_democracy` - cannot be changed later
+- [Masaka](civic_masaka.md) - `civic_masaka` - not pickable at start, cannot be changed later
+- [Master Strategists](civic_master_strategy.md) - `civic_master_strategy` - not pickable at start, cannot be changed later
+- [Masters of Technology](civic_iconian_technology.md) - `civic_iconian_technology` - cannot be changed later
+- [Masters of Time](civic_master_time.md) - `civic_master_time` - not pickable at start, cannot be changed later
+- [Matriarchy](civic_matriarchy.md) - `civic_matriarchy` - not pickable at start, cannot be changed later
+- [Medical Society](civic_medical_society.md) - `civic_medical_society` - not pickable at start, cannot be changed later
+- [Nearing Extinction](civic_post_apocalyptic_kobliad.md) - `civic_post_apocalyptic_kobliad` - not pickable at start, cannot be changed later
+- [Nomadic Acquisition](civic_sona_2.md) - `civic_sona_2` - not pickable at start, cannot be changed later
+- [Nomadic Culture](civic_nomadic.md) - `civic_nomadic` - not pickable at start, cannot be changed later
+- [Obsidian Order](civic_obsidian_order.md) - `civic_obsidian_order` - not pickable at start, cannot be changed later
+- [Opportunistic Traders](civic_opportunistic_traders.md) - `civic_opportunistic_traders` - not pickable at start, cannot be changed later
+- [Past Glories](civic_museums.md) - `civic_museums` - not pickable at start, cannot be changed later
+- [Philomaths](civic_philomaths.md) - `civic_philomaths` - not pickable at start, cannot be changed later
+- [Predator species in the Great Balance](civic_great_balance_pred.md) - `civic_great_balance_pred` - not pickable at start, cannot be changed later
+- [Predatory Nature](civic_predatory_nature.md) - `civic_predatory_nature` - not pickable at start, cannot be changed later
+- [Prey species in the Great Balance](civic_great_balance_prey.md) - `civic_great_balance_prey` - not pickable at start, cannot be changed later
+- [Prime Directive](civic_prime_directive.md) - `civic_prime_directive` - not pickable at start, cannot be changed later
+- [Psionic Projectors](civic_psionic_projection.md) - `civic_psionic_projection` - not pickable at start, cannot be changed later
+- [Reclaiming the Glory](civic_reclaim_the_glory.md) - `civic_reclaim_the_glory` - cannot be changed later
+- [Relentless Conquest](civic_relentless_conquest.md) - `civic_relentless_conquest` - not pickable at start, cannot be changed later
+- [Relentless Scavengers](civic_scavengers.md) - `civic_scavengers` - not pickable at start, cannot be changed later
+- [Ritualised Greed](civic_ritualized_greed.md) - `civic_ritualized_greed` - not pickable at start, cannot be changed later
+- [Rules of Acquisition](civic_megacorp_rules_acquisition.md) - `civic_megacorp_rules_acquisition` - not pickable at start, cannot be changed later
+- [Rules of Acquisition](civic_non_megacorp_rules_acquisition.md) - `civic_non_megacorp_rules_acquisition` - not pickable at start, cannot be changed later
+- [Sacred Chalice of Rixx](civic_aristocratic_elite_betazed.md) - `civic_aristocratic_elite_betazed` - not pickable at start, cannot be changed later
+- [Search for Perfection](civic_perfect_memory.md) - `civic_perfect_memory` - not pickable at start, cannot be changed later
+- [Shared Experiences](civic_a_shared_burden.md) - `civic_a_shared_burden` - not pickable at start, cannot be changed later
+- [Slave Bazaars](civic_megacorp_slave_bazaars.md) - `civic_megacorp_slave_bazaars` - not pickable at start, cannot be changed later
+- [Slave Masters](civic_slaver_superior.md) - `civic_slaver_superior` - cannot be changed later
+- [Sleeping Giants](civic_sleeping_giant.md) - `civic_sleeping_giant` - not pickable at start, cannot be changed later
+- [Smugglers](civic_bandits_smugglers.md) - `civic_bandits_smugglers` - not pickable at start, cannot be changed later
+- [Spirit of Exploration](civic_spirit_exploration.md) - `civic_spirit_exploration` - not pickable at start, cannot be changed later
+- [Strength through Purity](civic_khanate_1.md) - `civic_khanate_1` - not pickable at start, cannot be changed later
+- [Stubborn Pride](civic_stubborn_pride.md) - `civic_stubborn_pride` - not pickable at start, cannot be changed later
+- [Superiority Complex](civic_superior_democracy.md) - `civic_superior_democracy` - cannot be changed later
+- [Tal Shiar](civic_born_of_order.md) - `civic_born_of_order` - not pickable at start, cannot be changed later
+- [Tech Bandits](civic_bandits_suliban.md) - `civic_bandits_suliban` - not pickable at start, cannot be changed later
+- [Technological Revolution](civic_technological_revolution.md) - `civic_technological_revolution` - cannot be changed later
+- [Telepath Hunters](civic_telepath_hunters.md) - `civic_telepath_hunters` - not pickable at start, cannot be changed later
+- [The Art of the Surrender](civic_extreme_pacifism.md) - `civic_extreme_pacifism` - not pickable at start, cannot be changed later
+- [The Drop becomes the Ocean](civic_river_2.md) - `civic_river_2` - not pickable at start, cannot be changed later
+- [The Floating Museums of Hur'Q](civic_museums_2.md) - `civic_museums_2` - not pickable at start, cannot be changed later
+- [The Gift of Gab](civic_gift_of_gab.md) - `civic_gift_of_gab` - not pickable at start, cannot be changed later
+- [The Great Herd](civic_the_great_herd.md) - `civic_the_great_herd` - not pickable at start, cannot be changed later
+- [The Last Survivors of Talos](civic_post_apocalyptic_talos.md) - `civic_post_apocalyptic_talos` - not pickable at start, cannot be changed later
+- [The Ocean becomes the Drop](civic_river_1.md) - `civic_river_1` - not pickable at start, cannot be changed later
+- [The Order](civic_the_order.md) - `civic_the_order` - not pickable at start, cannot be changed later
+- [The Strongest Survives](civic_the_strongest_survives.md) - `civic_the_strongest_survives` - not pickable at start, cannot be changed later
+- [The Weak will Perish](civic_the_weak_will_perish.md) - `civic_the_weak_will_perish` - not pickable at start, cannot be changed later
+- [Tribal Politics](civic_acamarian_1.md) - `civic_acamarian_1` - not pickable at start, cannot be changed later
+- [True Home of Krios](civic_krios_1.md) - `civic_krios_1` - not pickable at start, cannot be changed later
+- [True Home of Valt](civic_valt_1.md) - `civic_valt_1` - not pickable at start, cannot be changed later
+- [Tsunkatse Franchising](civic_megacorp_tsunkatse_franchising.md) - `civic_megacorp_tsunkatse_franchising` - not pickable at start, cannot be changed later
+- [Unrelenting Struggle](civic_unrelenting_struggle.md) - `civic_unrelenting_struggle` - not pickable at start, cannot be changed later
+- [Victims of the Quickening](civic_post_apocalyptic_teplan.md) - `civic_post_apocalyptic_teplan` - not pickable at start, cannot be changed later
+- [Warrior Bandits](civic_bandits_hirogen.md) - `civic_bandits_hirogen` - not pickable at start, cannot be changed later
+- [Warriors of Kahless](civic_warrior_kahless.md) - `civic_warrior_kahless` - not pickable at start, cannot be changed later
+- [Way of the Gun](civic_way_of_the_gun.md) - `civic_way_of_the_gun` - cannot be changed later
+- [Words of the Prophets](civic_prophet_1.md) - `civic_prophet_1` - not pickable at start, cannot be changed later
+- [Xeno Vultures](civic_xeno_vultures.md) - `civic_xeno_vultures` - not pickable at start, cannot be changed later
+
+## Special civics (01_special_civics.txt) (42)
+
+- [A Quiet Life](civic_a_quiet_life.md) - `civic_a_quiet_life` - cannot be changed later
+- [Anarcho-Tribalism](civic_anarcho_tribalism.md) - `civic_anarcho_tribalism` - cannot be changed later
+- [Ancient Caches of Technology](civic_ancient_caches_of_technology.md) - `civic_ancient_caches_of_technology` - cannot be changed later
+- [Ancient Machine Intelligence](civic_ancient_machine_intelligence.md) - `civic_ancient_machine_intelligence` - cannot be changed later
+- [Ancient Memories of Control](civic_ancient_memories_of_control.md) - `civic_ancient_memories_of_control` - cannot be changed later
+- [Ancient Memories of Growth](civic_ancient_memories_of_growth.md) - `civic_ancient_memories_of_growth` - cannot be changed later
+- [Ancient Memories of War](civic_ancient_memories_of_war.md) - `civic_ancient_memories_of_war` - cannot be changed later
+- [Ancient Preservers](civic_ancient_preservers.md) - `civic_ancient_preservers` - cannot be changed later
+- [Artist Collective](civic_artist_collective.md) - `civic_artist_collective` - cannot be changed later
+- [Atmospheric Pollution](civic_atmospheric_pollution.md) - `civic_atmospheric_pollution` - cannot be changed later
+- [Atmospheric Pollution](civic_hive_atmospheric_pollution.md) - `civic_hive_atmospheric_pollution` - cannot be changed later
+- [Burgeoning Nodes](civic_hive_burgeoning_nodes.md) - `civic_hive_burgeoning_nodes` - cannot be changed later
+- [Centralized Consciousness](civic_hive_centralized_consciousness.md) - `civic_hive_centralized_consciousness` - cannot be changed later
+- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) - `civic_galactic_sovereign_megacorp` - cannot be changed later
+- [Corrupted Defense Directives](civic_malfunctioning_custodian.md) - `civic_malfunctioning_custodian` - cannot be changed later
+- [Custodian Matrix](civic_custodian_directives.md) - `civic_custodian_directives` - cannot be changed later
+- [Diadochus](civic_diadochi.md) - `civic_diadochi` - cannot be changed later
+- [Divine Sovereign](civic_psionic_sovereign.md) - `civic_psionic_sovereign` - cannot be changed later
+- [Empire in Decline](civic_empire_in_decline.md) - `civic_empire_in_decline` - cannot be changed later
+- [Fallen Machine Intelligence](civic_machine_remnants.md) - `civic_machine_remnants` - cannot be changed later
+- [Final Defense Directives](civic_final_defense_protocols.md) - `civic_final_defense_protocols` - cannot be changed later
+- [Flat World Theory](civic_flat_world_theory.md) - `civic_flat_world_theory` - cannot be changed later
+- [Flat World Theory](civic_hive_flat_world_theory.md) - `civic_hive_flat_world_theory` - cannot be changed later
+- [Galactic Sovereign](civic_galactic_sovereign.md) - `civic_galactic_sovereign` - cannot be changed later
+- [Great Khan's Legacy](civic_great_khans_legacy.md) - `civic_great_khans_legacy` - cannot be changed later
+- [Great Khan's Vision](civic_great_khans_vision.md) - `civic_great_khans_vision` - cannot be changed later
+- [Increasing Urbanization](civic_increasing_urbanization.md) - `civic_increasing_urbanization` - cannot be changed later
+- [Landed Nobility](civic_landed_nobility.md) - `civic_landed_nobility` - cannot be changed later
+- [Lethargic Leadership](civic_lethargic_leadership.md) - `civic_lethargic_leadership` - cannot be changed later
+- [Mercenary Enclave](civic_mercenary_enclave.md) - `civic_mercenary_enclave` - cannot be changed later
+- [Military Order](civic_military_order.md) - `civic_military_order` - cannot be changed later
+- [Reactivated Custodian Matrix](civic_awakened_machine.md) - `civic_awakened_machine` - cannot be changed later
+- [Revanchist Fervor](civic_revanchist_fervor.md) - `civic_revanchist_fervor` - cannot be changed later
+- [Salvager Enclave](civic_salvager_enclave.md) - `civic_salvager_enclave` - cannot be changed later
+- [Secret of Fire](civic_hive_secret_of_fire.md) - `civic_hive_secret_of_fire` - cannot be changed later
+- [Secret of Fire](civic_secret_of_fire.md) - `civic_secret_of_fire` - cannot be changed later
+- [Shroudwalker Enclave](civic_shroudwalker_enclave.md) - `civic_shroudwalker_enclave` - cannot be changed later
+- [Stuck in the Past](civic_stuck_in_the_past.md) - `civic_stuck_in_the_past` - cannot be changed later
+- [The Wheel](civic_hive_the_wheel.md) - `civic_hive_the_wheel` - cannot be changed later
+- [The Wheel](civic_the_wheel.md) - `civic_the_wheel` - cannot be changed later
+- [Trading Conglomerate](civic_trading_conglomerate.md) - `civic_trading_conglomerate` - cannot be changed later
+- [Warp Capable](civic_warp_capable.md) - `civic_warp_capable` - cannot be changed later
+
+## Standard civics (00_civics.txt) (87)
+
+- [Agrarian Idyll](civic_agrarian_idyll.md) - `civic_agrarian_idyll`
+- [Anglers](civic_anglers.md) - `civic_anglers` - cannot be changed later
+- [Antiquarian Expertise](civic_corporate_galactic_curators.md) - `civic_corporate_galactic_curators` - cannot be changed later
+- [Aristocratic Elite](civic_aristocratic_elite.md) - `civic_aristocratic_elite` - not pickable at start, cannot be changed later
+- [Ascensionists](civic_ascensionists.md) - `civic_ascensionists`
+- [Astrometeorology](civic_astrometeorology.md) - `civic_astrometeorology`
+- [Barbaric Despoilers](civic_barbaric_despoilers.md) - `civic_barbaric_despoilers` - cannot be changed later
+- [Beacon of Liberty](civic_beacon_of_liberty.md) - `civic_beacon_of_liberty`
+- [Beastmasters](civic_beastmasters.md) - `civic_beastmasters` - cannot be changed later
+- [Byzantine Bureaucracy](civic_byzantine_bureaucracy.md) - `civic_byzantine_bureaucracy`
+- [Caravan Masters](civic_caravan_masters.md) - `civic_caravan_masters`
+- [Catalytic Processing](civic_catalytic_processing.md) - `civic_catalytic_processing`
+- [Chosen](civic_chosen.md) - `civic_chosen`
+- [Citizen Service](civic_citizen_service.md) - `civic_citizen_service`
+- [Civil Education](civic_civil_education.md) - `civic_civil_education`
+- [Corporate Dominion](civic_corporate_dominion.md) - `civic_corporate_dominion`
+- [Corvée System](civic_corvee_system.md) - `civic_corvee_system`
+- [Criminal Heritage](civic_criminal_heritage.md) - `civic_criminal_heritage` - cannot be changed later
+- [Crowdsourcing](civic_crowdsourcing.md) - `civic_crowdsourcing`
+- [Crusader Spirit](civic_crusader_spirit.md) - `civic_crusader_spirit`
+- [Cutthroat Politics](civic_cutthroat_politics.md) - `civic_cutthroat_politics`
+- [Dark Consortium](civic_dark_consortium.md) - `civic_dark_consortium` - cannot be changed later
+- [Death Cult](civic_death_cult.md) - `civic_death_cult`
+- [Deep Sleep](civic_deep_sleep.md) - `civic_deep_sleep`
+- [Dimensional Worship](civic_dimensional_worship.md) - `civic_dimensional_worship`
+- [Diplomatic Corps](civic_diplomatic_corps.md) - `civic_diplomatic_corps`
+- [Distinguished Admiralty](civic_distinguished_admiralty.md) - `civic_distinguished_admiralty`
+- [Eager Explorers](civic_eager_explorers.md) - `civic_eager_explorers` - cannot be changed later
+- [Efficient Bureaucracy](civic_efficient_bureaucracy.md) - `civic_efficient_bureaucracy`
+- [Entropy Drinkers](civic_entropy_drinkers.md) - `civic_entropy_drinkers` - cannot be changed later
+- [Environmentalist](civic_environmentalist.md) - `civic_environmentalist`
+- [Exalted Priesthood](civic_exalted_priesthood.md) - `civic_exalted_priesthood` - cannot be changed later
+- [Experimental Sentencing](civic_twisted_experimenters.md) - `civic_twisted_experimenters`
+- [Fanatic Purifiers](civic_fanatic_purifiers.md) - `civic_fanatic_purifiers` - cannot be changed later
+- [Feudal Society](civic_feudal_realm.md) - `civic_feudal_realm`
+- [Fire Cult](civic_pyrolatry.md) - `civic_pyrolatry` - cannot be changed later
+- [Flight Schools](civic_flight_schools.md) - `civic_flight_schools`
+- [Free Haven](civic_free_haven.md) - `civic_free_haven`
+- [Functional Architecture](civic_functional_architecture.md) - `civic_functional_architecture`
+- [Galactic Curators](civic_galactic_curators.md) - `civic_galactic_curators` - cannot be changed later
+- [Galvanic Synthesis](civic_galvanic_symbiosis.md) - `civic_galvanic_symbiosis` - cannot be changed later
+- [Genesis Guides](civic_guided_sapience.md) - `civic_guided_sapience`
+- [Genetic Identification](civic_genetic_identification.md) - `civic_genetic_identification`
+- [Heroic Past](civic_heroic_tales.md) - `civic_heroic_tales`
+- [Hired Guns](civic_hired_guns.md) - `civic_hired_guns`
+- [Hyperspace Specialty](civic_hyperspace_specialty.md) - `civic_hyperspace_specialty`
+- [Idealistic Foundation](civic_idealistic_foundation.md) - `civic_idealistic_foundation`
+- [Idyllic Bloom](civic_idyllic_bloom.md) - `civic_idyllic_bloom` - cannot be changed later
+- [Imperial Cult](civic_imperial_cult.md) - `civic_imperial_cult`
+- [Inward Perfection](civic_inwards_perfection.md) - `civic_inwards_perfection` - cannot be changed later
+- [Life-Seeded](civic_life_seeded.md) - `civic_life_seeded` - cannot be changed later
+- [Masterful Crafters](civic_crafters.md) - `civic_crafters`
+- [Mechanist](civic_mechanists.md) - `civic_mechanists` - cannot be changed later
+- [Memorialists](civic_memorialist.md) - `civic_memorialist`
+- [Merchant Guilds](civic_merchant_guilds.md) - `civic_merchant_guilds`
+- [Meritocracy](civic_meritocracy.md) - `civic_meritocracy`
+- [Mining Guilds](civic_mining_guilds.md) - `civic_mining_guilds`
+- [Mutagenic Spas](civic_toxic_baths.md) - `civic_toxic_baths`
+- [Nationalistic Zeal](civic_nationalistic_zeal.md) - `civic_nationalistic_zeal`
+- [Oppressive Autocracy](civic_dystopian_society.md) - `civic_dystopian_society` - cannot be changed later
+- [Parliamentary System](civic_parliamentary_system.md) - `civic_parliamentary_system`
+- [Philosopher King](civic_philosopher_king.md) - `civic_philosopher_king`
+- [Planet Forgers](civic_world_forgers.md) - `civic_world_forgers` - cannot be changed later
+- [Planetscapers](civic_environmental_architects.md) - `civic_environmental_architects` - cannot be changed later
+- [Pleasure Seekers](civic_pleasure_seekers.md) - `civic_pleasure_seekers`
+- [Police State](civic_police_state.md) - `civic_police_state`
+- [Pompous Purists](civic_pompous_purists.md) - `civic_pompous_purists`
+- [Post-Apocalyptic](civic_post_apocalyptic.md) - `civic_post_apocalyptic` - cannot be changed later
+- [Reanimators](civic_reanimated_armies.md) - `civic_reanimated_armies`
+- [Relentless Industrialists](civic_relentless_industrialists.md) - `civic_relentless_industrialists`
+- [Scorched World Heralds](civic_scorched_earth.md) - `civic_scorched_earth` - cannot be changed later
+- [Secret Societies](civic_secret_societies.md) - `civic_secret_societies` - cannot be changed later
+- [Selective Kinship](civic_selective_kinship.md) - `civic_selective_kinship`
+- [Shadow Council](civic_shadow_council.md) - `civic_shadow_council`
+- [Shared Burdens](civic_shared_burden.md) - `civic_shared_burden`
+- [Slaver Guilds](civic_slaver_guilds.md) - `civic_slaver_guilds`
+- [Sovereign Guardianship](civic_sovereign_guardianship.md) - `civic_sovereign_guardianship` - cannot be changed later
+- [Space Ranchers](civic_corporate_beastmasters.md) - `civic_corporate_beastmasters` - cannot be changed later
+- [Star Seekers](civic_star_seekers.md) - `civic_star_seekers`
+- [Storm Devotion](civic_storm_callers.md) - `civic_storm_callers` - cannot be changed later
+- [Superstitious Beliefs](civic_superstitious_beliefs.md) - `civic_superstitious_beliefs`
+- [Syncretic Evolution](civic_syncretic_evolution.md) - `civic_syncretic_evolution` - cannot be changed later
+- [Tankbound](civic_tankbound.md) - `civic_tankbound`
+- [Technocracy](civic_technocracy.md) - `civic_technocracy`
+- [Vaults of Knowledge](civic_memory_vault.md) - `civic_memory_vault`
+- [Void Reavers](civic_void_reavers.md) - `civic_void_reavers` - cannot be changed later
+- [Warrior Culture](civic_warrior_culture.md) - `civic_warrior_culture`

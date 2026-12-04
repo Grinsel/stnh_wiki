@@ -1,0 +1,66 @@
+# Type-9 Kelindide-Magnesite Hull
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_B_4_I`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_4_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_4_I)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_b_4` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 3
+
+A resistant alloy created from a kelindide-magnesite mix allows for a small increase to the armour rating of the hull.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Armored Hull Construction](../tech/tech_engineering_heavy_610.md) (`tech_engineering_heavy_610`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +243 Alloys
+  - +6 Magnesite
+- **Upkeep:**
+  - +1.08 Alloys
+
+## Modifiers
+
+- **Modifier:**
+  - +880 Armor
+
+## Upgrade path
+
+- **Upgrades to:** [Type-9 Reflective Kelindide Sheeting](REQUIRED_HULL_B_5_I.md) (`REQUIRED_HULL_B_5_I`)
+- **Upgrade path from here:** Type-9 Kelindide-Magnesite Hull -> [Type-9 Reflective Kelindide Sheeting](REQUIRED_HULL_B_5_I.md) (`REQUIRED_HULL_B_5_I`) -> [Type-9 Dispersive Kelindide Sheeting](REQUIRED_HULL_B_6_I.md) (`REQUIRED_HULL_B_6_I`) -> [Type-9 Reactive Kelindide Sheeting](REQUIRED_HULL_B_7_I.md) (`REQUIRED_HULL_B_7_I`) -> [Type-9 Heavy Kelindide-Tetraburnium Hull](REQUIRED_HULL_B_8_I.md) (`REQUIRED_HULL_B_8_I`) -> [Type-9 Heavy Tetraburnium-Victurium Hull](REQUIRED_HULL_B_9_I.md) (`REQUIRED_HULL_B_9_I`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

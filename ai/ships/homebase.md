@@ -1,0 +1,54 @@
+# Home Base
+
+- **Type:** Ship type
+- **ID:** `homebase`
+- **Listed in:** [Ship types > Military Station](groups/military-station.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=homebase](https://www.stnewhorizons.org/ships.html?tab=ships&select=homebase)
+
+## Properties
+
+- **Class:** Military Station (`shipclass_military_station`)
+- **Acceleration:** 0
+- **Rotation speed:** 0
+- **Size multiplier:** 8
+- **Fleet slot size:** 4
+- **Is space station:** Yes
+- **Is civilian:** No
+- **Is designable:** No
+- **Can have federation design:** No
+- **Default design enabled:** No
+- **Graphical cultures (1):** `drone`
+- **File:** `11_leviathans.txt`
+
+## Stats
+
+- **HP:** 30000
+
+## Prerequisites
+
+None (no technology required).
+
+## Modifiers
+
+- **Modifier:**
+  - -100% Evasion
+  - +10000 Armor
+
+## Section Slots (1)
+
+Slots where ship sections are attached (slot name, model locator):
+
+- mid (locator `part1`)
+
+## 3D Model
+
+The interactive page has a 3D viewer for this ship type.
+
+- Vanilla: this model comes from vanilla Stellaris, not the STNH mod.
+- Factions with a 3D model (1): `other` (vanilla)
+- Default model: `other/homebase`
+- Attachments: 1
+
+---
+
+[Ship types index](index.md) | [All areas](../index.md)

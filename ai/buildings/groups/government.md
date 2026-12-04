@@ -1,0 +1,146 @@
+# Buildings > Government
+
+138 entries.
+
+Grouped by building category; sorted by name. Each line: name, ID, category, build time, number of required technologies.
+
+Up: [Buildings](../index.md) | [All areas](../../index.md)
+
+- [Administration Complex](../building_capital_2.md) - `building_capital_2` - Government, build time 360, 1 tech prerequisite, capital
+- [Administrative Array](../building_machine_capital_2.md) - `building_machine_capital_2` - Government, build time 360, 1 tech prerequisite, capital
+- [Advanced Starfleet Intelligence HQ](../building_secret_2_starfleet.md) - `building_secret_2_starfleet` - Government, build time 130, 1 tech prerequisite
+- [Agony Chambers](../building_slave_agony_1.md) - `building_slave_agony_1` - Government, build time 240, 1 tech prerequisite
+- [Biomatter Harvesting Centre](../building_harvesting_undine_1.md) - `building_harvesting_undine_1` - Government, build time 240, 1 tech prerequisite
+- [Biometric Sentry](../building_penal_slave_colony_4.md) - `building_penal_slave_colony_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Boreth Great Monastery](../building_religious_capital_klingon_3.md) - `building_religious_capital_klingon_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Boreth Monastery](../building_religious_capital_klingon_2.md) - `building_religious_capital_klingon_2` - Government, 1 tech prerequisite, capital
+- [Boreth Sacred Citadel](../building_religious_capital_klingon_4.md) - `building_religious_capital_klingon_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Campus Capital](../building_university_capital_4.md) - `building_university_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Campus Centre](../building_university_capital_2.md) - `building_university_capital_2` - Government, 1 tech prerequisite, capital
+- [Campus Complex](../building_university_capital_3.md) - `building_university_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Campus Nexus](../building_university_capital_5.md) - `building_university_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Central Museum](../building_religious_capital_hurq_2.md) - `building_religious_capital_hurq_2` - Government, 1 tech prerequisite, capital
+- [Central Museum Complex](../building_religious_capital_hurq_4.md) - `building_religious_capital_hurq_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Central Node](../building_borg_capital_4.md) - `building_borg_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Central Processor](../building_machine_capital_4.md) - `building_machine_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Citadel of Elders](../building_city_ship_capital_5.md) - `building_city_ship_capital_5` - Government, capital
+- [City Ship Administration Complex](../building_city_ship_capital_4.md) - `building_city_ship_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [City Ship Command Centre](../building_city_ship_capital_3.md) - `building_city_ship_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [City Ship Main Bridge](../building_city_ship_capital_1.md) - `building_city_ship_capital_1` - Government, capital
+- [City Ship Operations Post](../building_city_ship_capital_2.md) - `building_city_ship_capital_2` - Government, build time 360, 1 tech prerequisite, capital
+- [Cloning Capital](../building_cloning_capital_4.md) - `building_cloning_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Cloning Centre](../building_cloning_capital_2.md) - `building_cloning_capital_2` - Government, 1 tech prerequisite, capital
+- [Cloning Complex](../building_cloning_capital_3.md) - `building_cloning_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Commercial Capital](../building_commercial_capital_4.md) - `building_commercial_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Commercial Complex](../building_commercial_capital_3.md) - `building_commercial_capital_3` - Government, 1 tech prerequisite, capital
+- [Confederacy Intelligence Agency HQ](../building_secret_1_confederacy.md) - `building_secret_1_confederacy` - Government, build time 120, 1 tech prerequisite
+- [Continental Nexus](../building_hive_primitive_capital.md) - `building_hive_primitive_capital` - Government, capital
+- [Deployment Post](../building_deployment_post.md) - `building_deployment_post` - Government, capital
+- [Detapa Council Chambers](../building_high_command_1.md) - `building_high_command_1` - Government, build time 360, 1 tech prerequisite
+- [Diplomatic Enclave](../building_embassy_capital_3.md) - `building_embassy_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Dominion Security Division](../building_secret_1_dominion.md) - `building_secret_1_dominion` - Government, build time 120, 1 tech prerequisite
+- [Embassy Centre](../building_embassy_capital_2.md) - `building_embassy_capital_2` - Government, 1 tech prerequisite, capital
+- [Embassy Complex](../building_government_1_federation.md) - `building_government_1_federation` - Government, build time 360, 1 tech prerequisite
+- [Enhanced Imperial Intelligence HQ](../building_secret_3_terran.md) - `building_secret_3_terran` - Government, build time 360, 1 tech prerequisite
+- [Enhanced Obsidian Order HQ](../building_secret_3_cardassian.md) - `building_secret_3_cardassian` - Government, build time 360, 1 tech prerequisite
+- [Enhanced Tal Shiar HQ](../building_secret_3_romulan.md) - `building_secret_3_romulan` - Government, build time 360, 1 tech prerequisite
+- [Federation Embassy](../holding_embassy_fed.md) - `holding_embassy_fed` - Government, build time 480
+- [Field Headquarters](../building_colony_shelter.md) - `building_colony_shelter` - Government, capital
+- [Franchise Headquarters](../holding_franchise_headquarters.md) - `holding_franchise_headquarters` - Government, build time 480
+- [Galactic Conclave](../building_embassy_capital_4.md) - `building_embassy_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Galactic Leisure Hub](../building_resort_capital_4.md) - `building_resort_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Gorn Harvesting Compounds](../building_harvesting_gorn_1.md) - `building_harvesting_gorn_1` - Government, build time 240, 1 tech prerequisite
+- [Great Pyramid](../building_great_pyramid.md) - `building_great_pyramid` - Government, build time 480
+- [Harvesting Centre](../building_harvesting_centre_1.md) - `building_harvesting_centre_1` - Government, build time 240, 1 tech prerequisite
+- [High Council Chambers](../building_government_1_klingon.md) - `building_government_1_klingon` - Government, build time 360, 1 tech prerequisite
+- [Hive Equilibrium Complex](../building_police_hive_4.md) - `building_police_hive_4` - Government, build time 360, 1 tech prerequisite
+- [Hive Equilibrium Depot](../building_police_hive_1.md) - `building_police_hive_1` - Government, build time 120, 1 tech prerequisite
+- [Hive Equilibrium Node](../building_police_hive_2.md) - `building_police_hive_2` - Government, build time 180, 1 tech prerequisite
+- [Hive Equilibrium Segment](../building_police_hive_3.md) - `building_police_hive_3` - Government, build time 240, 1 tech prerequisite
+- [Hive Order Complex](../building_undine_police_hive_4.md) - `building_undine_police_hive_4` - Government, build time 360, 1 tech prerequisite
+- [Hive Order Depot](../building_undine_police_hive_1.md) - `building_undine_police_hive_1` - Government, build time 120, 1 tech prerequisite
+- [Hive Order Node](../building_undine_police_hive_2.md) - `building_undine_police_hive_2` - Government, build time 180, 1 tech prerequisite
+- [Hive Order Segment](../building_undine_police_hive_3.md) - `building_undine_police_hive_3` - Government, build time 240, 1 tech prerequisite
+- [Holy Shrine](../building_religious_capital_3.md) - `building_religious_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Holy Site](../building_religious_capital_2.md) - `building_religious_capital_2` - Government, 1 tech prerequisite, capital
+- [Holy Temple](../building_religious_capital_4.md) - `building_religious_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Hunter's Cabin](../building_wilderness_capital_2.md) - `building_wilderness_capital_2` - Government, 1 tech prerequisite, capital
+- [Imperial Complex](../building_capital_terran_4.md) - `building_capital_terran_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Imperial Intelligence HQ](../building_secret_1_terran.md) - `building_secret_1_terran` - Government, build time 120
+- [Imperial Mega-Complex](../building_capital_terran_5.md) - `building_capital_terran_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Imperial Museum](../building_religious_capital_hurq_3.md) - `building_religious_capital_hurq_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Imperial Palace](../building_capital_terran_3.md) - `building_capital_terran_3` - Government, build time 480, capital
+- [Imperials Halls](../holding_great_halls_kdf.md) - `holding_great_halls_kdf` - Government, build time 480
+- [Industrial Capital](../building_forge_capital_4.md) - `building_forge_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Industrial Complex](../building_forge_capital_3.md) - `building_forge_capital_3` - Government, 1 tech prerequisite, capital
+- [Labour Camp](../building_labor_camp_1.md) - `building_labor_camp_1` - Government, build time 240, 1 tech prerequisite
+- [Local Node](../building_borg_capital_2.md) - `building_borg_capital_2` - Government, build time 360, 1 tech prerequisite, capital
+- [Local Planetary Hive](../building_undine_capital_1.md) - `building_undine_capital_1` - Government, capital
+- [Main Cloning Capital](../building_cloning_capital_5.md) - `building_cloning_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Main Commercial Capital](../building_commercial_capital_5.md) - `building_commercial_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Major Capital](../building_capital_4.md) - `building_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Military Capital](../building_military_capital_4.md) - `building_military_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Military Complex](../building_military_capital_3.md) - `building_military_capital_3` - Government, 1 tech prerequisite, capital
+- [Military Hub](../building_military_capital_5.md) - `building_military_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Ministry of Public Enlightenment](../building_secret_1_generic.md) - `building_secret_1_generic` - Government, build time 120, 1 tech prerequisite
+- [Ministry of Truth](../holding_propaganda_office.md) - `holding_propaganda_office` - Government, build time 480
+- [Nexus Node](../building_borg_capital_5.md) - `building_borg_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Obsidian Order HQ](../building_secret_1_cardassian.md) - `building_secret_1_cardassian` - Government, build time 120, 1 tech prerequisite
+- [Offspring Nest](../holding_offspring_nest.md) - `holding_offspring_nest` - Government, build time 480
+- [Orbital Administration](../building_orbital_capital_3.md) - `building_orbital_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Orbital Capital](../building_orbital_capital_4.md) - `building_orbital_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Orbital Headquarters](../building_orbital_capital_2.md) - `building_orbital_capital_2` - Government, build time 360, 1 tech prerequisite, capital
+- [Orbital Post](../building_orbital_capital_1.md) - `building_orbital_capital_1` - Government, capital
+- [Orbital System Capital](../building_orbital_capital_5.md) - `building_orbital_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Organ Storage Facility](../building_organ_storage_facility.md) - `building_organ_storage_facility` - Government, build time 360, 1 tech prerequisite
+- [Overseer Administration](../building_penal_slave_colony_2.md) - `building_penal_slave_colony_2` - Government, 1 tech prerequisite, capital
+- [P'Jem Great Monastery](../building_religious_capital_vulcan_3.md) - `building_religious_capital_vulcan_3` - Government, build time 480, 1 tech prerequisite, capital
+- [P'Jem Monastery](../building_religious_capital_vulcan_2.md) - `building_religious_capital_vulcan_2` - Government, 1 tech prerequisite, capital
+- [P'Jem Sacred Sanctuary](../building_religious_capital_vulcan_4.md) - `building_religious_capital_vulcan_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Panopticon Ward](../building_penal_slave_colony_3.md) - `building_penal_slave_colony_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Planetary Hive Centre](../building_undine_capital_2.md) - `building_undine_capital_2` - Government, build time 360, 1 tech prerequisite, capital
+- [Planetary Hive Complex](../building_undine_capital_3.md) - `building_undine_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Planetary Hive Nexus](../building_undine_capital_5.md) - `building_undine_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Planetary Hive Node](../building_undine_capital_4.md) - `building_undine_capital_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Planetary Node Adjutant](../building_borg_capital_1.md) - `building_borg_capital_1` - Government, capital
+- [Policing System](../building_police_1.md) - `building_police_1` - Government, build time 120, 1 tech prerequisite
+- [Presidential Complex](../building_capital_confederacy_4.md) - `building_capital_confederacy_4` - Government, build time 600, 1 tech prerequisite, capital
+- [Presidential Mega-Complex](../building_capital_confederacy_5.md) - `building_capital_confederacy_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Presidential Palace](../building_capital_confederacy_3.md) - `building_capital_confederacy_3` - Government, build time 480, capital
+- [Primary Nexus](../building_machine_capital_5.md) - `building_machine_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Prime Node](../building_borg_capital_3.md) - `building_borg_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Prison Headquarters I](../building_penal_capital_2.md) - `building_penal_capital_2` - Government, 1 tech prerequisite, capital
+- [Prison Headquarters II](../building_penal_capital_3.md) - `building_penal_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Prison Headquarters III](../building_penal_capital_4.md) - `building_penal_capital_4` - Government, build time 720, 1 tech prerequisite, capital
+- [Psionic Crime Detection Centre](../building_police_4.md) - `building_police_4` - Government, build time 360, 1 tech prerequisite
+- [Psychotectic Rehabilitation Centre](../building_police_3.md) - `building_police_3` - Government, build time 240, 1 tech prerequisite
+- [Regional Capital](../building_capital_3.md) - `building_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Regional Capitals](../building_primitive_capital.md) - `building_primitive_capital` - Government, capital
+- [Regional Node](../building_machine_capital_3.md) - `building_machine_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Rehabilitation and Re-Education Centre](../building_police_2.md) - `building_police_2` - Government, build time 180, 1 tech prerequisite
+- [Renovated Imperial Intelligence HQ](../building_secret_2_terran.md) - `building_secret_2_terran` - Government, build time 240, 1 tech prerequisite
+- [Renovated Obsidian Order HQ](../building_secret_2_cardassian.md) - `building_secret_2_cardassian` - Government, build time 240, 1 tech prerequisite
+- [Renovated Tal Shiar HQ](../building_secret_2_romulan.md) - `building_secret_2_romulan` - Government, build time 240, 1 tech prerequisite
+- [Resort Centre](../building_resort_capital_2.md) - `building_resort_capital_2` - Government, 1 tech prerequisite, capital
+- [Resort Nexus](../building_resort_capital_3.md) - `building_resort_capital_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Romulan Senate](../building_government_1_romulan.md) - `building_government_1_romulan` - Government, build time 360, 1 tech prerequisite
+- [Rura Penthe Penal Citadel](../building_penal_capital_rure_4.md) - `building_penal_capital_rure_4` - Government, build time 720, 1 tech prerequisite, capital
+- [Rura Penthe Penal Complex](../building_penal_capital_rure_3.md) - `building_penal_capital_rure_3` - Government, build time 480, 1 tech prerequisite, capital
+- [Rura Penthe Penal HQ](../building_penal_capital_rure_2.md) - `building_penal_capital_rure_2` - Government, 1 tech prerequisite, capital
+- [Section 31 Bureau](../building_secret_s31_starfleet.md) - `building_secret_s31_starfleet` - Government, build time 190, 1 tech prerequisite
+- [Slave Market](../building_slave_camp_1.md) - `building_slave_camp_1` - Government, build time 240, 1 tech prerequisite
+- [Starfleet Intelligence HQ](../building_secret_1_starfleet.md) - `building_secret_1_starfleet` - Government, build time 120, 1 tech prerequisite
+- [Stone Hive](../building_hive_stone_palace.md) - `building_hive_stone_palace` - Government, capital
+- [Stone Palaces](../building_stone_palace.md) - `building_stone_palace` - Government, capital
+- [System Capital](../building_capital_5.md) - `building_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [Tal Shiar HQ](../building_secret_1_romulan.md) - `building_secret_1_romulan` - Government, build time 120, 1 tech prerequisite
+- [Tax Collectors Office](../holding_tax_collectors.md) - `holding_tax_collectors` - Government, build time 480
+- [The Forge](../building_forge_capital_5.md) - `building_forge_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [The Grand Embassy Spire](../building_embassy_capital_5.md) - `building_embassy_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [The Great Link](../building_link_capital_2.md) - `building_link_capital_2` - Government, 1 tech prerequisite, capital
+- [The Menagerie](../building_menagerie_capital_5.md) - `building_menagerie_capital_5` - Government, capital
+- [The Omni-Resort](../building_resort_capital_5.md) - `building_resort_capital_5` - Government, build time 720, 1 tech prerequisite, capital
+- [The Ozymandias Complex](../building_penal_slave_colony_5.md) - `building_penal_slave_colony_5` - Government, build time 720, 1 tech prerequisite, capital
+- [The Sacred Marketplace](../building_coporate_palace_1_ferengi.md) - `building_coporate_palace_1_ferengi` - Government, build time 360, 1 tech prerequisite
+- [Underground Market](../building_underground_market_1.md) - `building_underground_market_1` - Government, build time 240, 1 tech prerequisite
+- [Xeno-Outreach Agency](../building_xeno_tourism_agency.md) - `building_xeno_tourism_agency` - Government, build time 600, 1 tech prerequisite

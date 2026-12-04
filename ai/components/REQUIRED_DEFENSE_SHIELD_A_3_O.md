@@ -1,0 +1,70 @@
+# Type-20 Covariant Shields III
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_DEFENSE_SHIELD_A_3_O`
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 1 of 2)](groups/utility.small.component-set-required-defense.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_A_3_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_A_3_O)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_defense`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_defense_shield_a_3` (frame 1)
+- **File:** `STH_defense_components.txt`
+
+## Description
+
+Defense Module
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 5
+
+Total Shield Output: 620 Terajoules
+
+Covariant pulse shields project and maintain more graviton layers, and at a higher energy level. This is achieved by refreshing the shield layers with synchronised pulses, reducing the amount of interlayer interference.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -1415
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Refractive Shielding](../tech/tech_physics_refractive_93.md) (`tech_physics_refractive_93`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +1417 Alloys
+- **Upkeep:**
+  - +2.84 Alloys
+  - +11.34 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +31200 Shields
+  - +57.4 Ship Shield Regen Add Static
+
+## Upgrade path
+
+- **Upgrades to:** [Type-20 Covariant Shields IV](REQUIRED_DEFENSE_SHIELD_A_4_O.md) (`REQUIRED_DEFENSE_SHIELD_A_4_O`)
+- **Upgraded from:** [Type-20 Covariant Shields II](REQUIRED_DEFENSE_SHIELD_A_2_O.md) (`REQUIRED_DEFENSE_SHIELD_A_2_O`)
+- **Upgrade path from here:** Type-20 Covariant Shields III -> [Type-20 Covariant Shields IV](REQUIRED_DEFENSE_SHIELD_A_4_O.md) (`REQUIRED_DEFENSE_SHIELD_A_4_O`) -> [Type-20 Covariant Shields V](REQUIRED_DEFENSE_SHIELD_A_5_O.md) (`REQUIRED_DEFENSE_SHIELD_A_5_O`) -> [Type-20 Covariant Shields VI](REQUIRED_DEFENSE_SHIELD_A_6_O.md) (`REQUIRED_DEFENSE_SHIELD_A_6_O`) -> [Type-20 Chromodynamic Covariant Mk. VII Shields](REQUIRED_DEFENSE_SHIELD_A_7_O.md) (`REQUIRED_DEFENSE_SHIELD_A_7_O`) -> [Type-20 Chromodynamic Covariant Mk. VIII Shields](REQUIRED_DEFENSE_SHIELD_A_8_O.md) (`REQUIRED_DEFENSE_SHIELD_A_8_O`) -> [Type-20 Temporal Shields v1a](REQUIRED_DEFENSE_SHIELD_A_9_O.md) (`REQUIRED_DEFENSE_SHIELD_A_9_O`)
+
+## Same component set
+
+534 other components belong to set `required_defense` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

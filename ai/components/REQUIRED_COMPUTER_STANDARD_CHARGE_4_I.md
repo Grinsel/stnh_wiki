@@ -1,0 +1,72 @@
+# Type-9 Multitronic Computer
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_STANDARD_CHARGE_4_I`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 3 of 3)](groups/utility.small.component-set-required-computer.part-3.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_CHARGE_4_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_CHARGE_4_I)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_standard_charge_4` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 4
+
+Theoretical Peak Performance: 145 Sextillion calculations per second
+
+Multitronic computers utilise very sophisticated technology based on next-level deep neural webs. This allows for a computer that can think and reason, and eventually, even assist in strategy development, ship management and research.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -70
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Multitronic Computers](../tech/tech_physics_multitronic_11.md) (`tech_physics_multitronic_11`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +93 Alloys
+- **Upkeep:**
+  - +0.19 Alloys
+  - +0.74 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +15% Ship Speed
+- **Ship Modifier:**
+  - +5 Accuracy
+  - +11 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-9 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_5_I.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_5_I`)
+- **Upgraded from:** [Type-9 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_3_I.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_I`)
+- **Upgrade path from here:** Type-9 Multitronic Computer -> [Type-9 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_5_I.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_5_I`) -> [Type-9 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_6_I.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_6_I`) -> [Type-9 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_CHARGE_7_I.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_7_I`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

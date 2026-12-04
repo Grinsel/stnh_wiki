@@ -1,0 +1,61 @@
+# Tholian Web
+
+- **Type:** Ship component
+- **ID:** `required_aura_cruiser_web_1`
+- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_web_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_web_1)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Medium (`medium`)
+- **Component set:** `required_aura_cruiser`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_aura_cruiser_web_1` (frame 1)
+- **File:** `STH_ship_auras_components.txt`
+
+## Description
+
+This cruiser module manages, transmits and coordinates numerous shielding frequencies of nearby vessels, thus strengthening their protection.
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 0
+
+The Tholian Web, or tractor net, is composed of a series of energy filaments which are generated in a web pattern around a target vessel. Once these filaments are sealed, the web becomes self-generating and the web-spinning crafts are no longer needed to maintain the web.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -60
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Tholian Web](../tech/tech_physics_field_manipulation_239.md) (`tech_physics_field_manipulation_239`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +40 Alloys
+- **Upkeep:**
+  - +0.09 Alloys
+  - +0.34 Energy Credits
+
+## Upgrade path
+
+- **Upgrades to:** [Tholian Web Spinner](required_aura_cruiser_web_2.md) (`required_aura_cruiser_web_2`)
+- **Upgrade path from here:** Tholian Web -> [Tholian Web Spinner](required_aura_cruiser_web_2.md) (`required_aura_cruiser_web_2`) -> [Tholian Web Spinner II](required_aura_cruiser_web_3.md) (`required_aura_cruiser_web_3`) -> [Tholian Superluminal Web Spinner](required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
+
+## Same component set
+
+36 other components belong to set `required_aura_cruiser` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,65 @@
+# Type-9 Tritanium-Magnesite Hull
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_BASIC_3_I`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BASIC_3_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BASIC_3_I)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_basic_3` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 2
+
+A newly formed tritanium magnesite alloy allows a light but durable hull material.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Magnesite Refining](../tech/tech_engineering_13076.md) (`tech_engineering_13076`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +236 Alloys
+- **Upkeep:**
+  - +0.48 Alloys
+  - +1.89 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +630 Hull Points
+
+## Upgrade path
+
+- **Upgraded from:** [Type-9 Tritanium Hull](REQUIRED_HULL_BASIC_2_I.md) (`REQUIRED_HULL_BASIC_2_I`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

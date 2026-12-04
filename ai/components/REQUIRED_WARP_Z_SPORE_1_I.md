@@ -1,0 +1,70 @@
+# Type-9 Spore Drive
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_WARP_Z_SPORE_1_I`
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](groups/utility.small.component-set-required-warp.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_Z_SPORE_1_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_Z_SPORE_1_I)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_warp`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_warp_z_spore_1` (frame 1)
+- **File:** `STH_warp_components.txt`
+
+## Description
+
+Warp Engine
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 3
+
+Maximum Sustainable Warp Factor: 2.8
+
+Warp Core Output: 275 Cochrane Units
+
+By using mycelium spores harvested from Prototaxites stellaviatori which is found in normal space and subspace, it is possible to travel along the mycelial subspace network which spans across the entire galaxy.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** 2058
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Displacement Hub Spore Drive](../tech/tech_physics_field_manipulation_243.md) (`tech_physics_field_manipulation_243`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +36 Alloys
+  - +201 Dilithium
+- **Upkeep:**
+  - +6.55 Dilithium
+
+## Modifiers
+
+- **Modifier:**
+  - +6% Shields
+- **Ship Modifier:**
+  - +175% Ship Interstellar Speed
+  - -8% Jump Charge Time
+  - -8% Ship Winddown Mult
+  - -33% Ship Jumpdrive Cooldown Mult
+
+## Same component set
+
+699 other components belong to set `required_warp` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

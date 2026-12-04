@@ -13,4 +13,25 @@
 		path *.html /
 	}
 	header @html Cache-Control "no-cache, must-revalidate"
+
+	# AI mirror (update/ai/): explicit UTF-8 charset, otherwise clients decode the Markdown
+	# as Latin-1. Only for files that exist, so a missing path keeps the index.html fallback
+	# with its normal type. file_server keeps a Content-Type that is already set.
+	@markdown {
+		path *.md
+		file
+	}
+	header @markdown Content-Type "text/markdown; charset=utf-8"
+
+	@plaintext {
+		path /llms.txt /robots.txt
+		file
+	}
+	header @plaintext Content-Type "text/plain; charset=utf-8"
+
+	# Regenerated on every deploy under the same names: short caching, no immutable.
+	@aimirror {
+		path /ai/* /llms.txt /robots.txt /sitemap.xml
+	}
+	header @aimirror Cache-Control "public, max-age=3600, must-revalidate"
 }

@@ -1,0 +1,106 @@
+# Events > STH_borg
+
+98 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [Contact established with \[FromFromFrom.GetName\]](../STH_borg.1.md) - `STH_borg.1` - Country event, 2 options, triggered only
+- [STH_borg.2](../STH_borg.2.md) - `STH_borg.2` - Country event, 0 options, hidden, triggered only
+- [Incoming Transmission](../STH_borg.3.md) - `STH_borg.3` - Country event, 1 option, triggered only
+- [Borg Spatial Mapping](../STH_borg.5.md) - `STH_borg.5` - Country event, 2 options, triggered only, fires once
+- [STH_borg.6](../STH_borg.6.md) - `STH_borg.6` - Ship event, 0 options, hidden, triggered only
+- [STH_borg.7](../STH_borg.7.md) - `STH_borg.7` - Country event, 0 options, hidden, triggered only
+- [Data Assimilation](../STH_borg.8.md) - `STH_borg.8` - Country event, 4 options, triggered only
+- [Data Assimilation](../STH_borg.9.md) - `STH_borg.9` - Country event, 12 options
+- [STH_borg.10](../STH_borg.10.md) - `STH_borg.10` - Country event, 0 options, hidden, triggered only
+- [STH_borg.50](../STH_borg.50.md) - `STH_borg.50` - Country event, 0 options, hidden, triggered only
+- [STH_borg.51](../STH_borg.51.md) - `STH_borg.51` - Country event, 0 options, hidden, triggered only
+- [STH_borg.52](../STH_borg.52.md) - `STH_borg.52` - Country event, 0 options, hidden, triggered only
+- [STH_borg.54](../STH_borg.54.md) - `STH_borg.54` - Country event, 0 options, hidden, triggered only
+- [STH_borg.57](../STH_borg.57.md) - `STH_borg.57` - Country event, 0 options, hidden, triggered only
+- [STH_borg.61](../STH_borg.61.md) - `STH_borg.61` - Country event, 0 options, hidden, triggered only
+- [\[from.GetName\] Assimilation](../STH_borg.103.md) - `STH_borg.103` - Country event, 1 option, triggered only
+- [\[from.GetName\] Assimilation](../STH_borg.106.md) - `STH_borg.106` - Country event, 1 option, triggered only
+- [STH_borg.300](../STH_borg.300.md) - `STH_borg.300` - Country event, 0 options, hidden, triggered only
+- [De-assimilation](../STH_borg.301.md) - `STH_borg.301` - Country event, 2 options, triggered only
+- [De-assimilation](../STH_borg.302.md) - `STH_borg.302` - Country event, 1 option, triggered only
+- [De-assimilation](../STH_borg.303.md) - `STH_borg.303` - Country event, 1 option, triggered only
+- [STH_borg.1001](../STH_borg.1001.md) - `STH_borg.1001` - Country event, 0 options, hidden, triggered only
+- [STH_borg.1002](../STH_borg.1002.md) - `STH_borg.1002` - Country event, 0 options, hidden, triggered only
+- [Unicomplex Reclamation](../STH_borg.1004.md) - `STH_borg.1004` - Country event, 2 options, triggered only
+- [STH_borg.1005](../STH_borg.1005.md) - `STH_borg.1005` - Situation event, 0 options, hidden, triggered only
+- [STH_borg.1006](../STH_borg.1006.md) - `STH_borg.1006` - Country event, 0 options, hidden, triggered only
+- [The End of the Collective](../STH_borg.1007.md) - `STH_borg.1007` - Country event, 1 option, triggered only
+- [STH_borg.1010](../STH_borg.1010.md) - `STH_borg.1010` - Country event, 0 options, hidden, triggered only
+- [STH_borg.1011](../STH_borg.1011.md) - `STH_borg.1011` - Country event, 0 options, hidden, triggered only
+- [STH_borg.1012](../STH_borg.1012.md) - `STH_borg.1012` - Situation event, 0 options, hidden, triggered only
+- [STH_borg.1021](../STH_borg.1021.md) - `STH_borg.1021` - Country event, 0 options, hidden, triggered only
+- [STH_borg.1022](../STH_borg.1022.md) - `STH_borg.1022` - Country event, 0 options, hidden, triggered only
+- [STH_borg.1023](../STH_borg.1023.md) - `STH_borg.1023` - Country event, 0 options, hidden, triggered only
+- [Borg Threat](../STH_borg.1024.md) - `STH_borg.1024` - Country event, 1 option, triggered only
+- [STH_borg.2000](../STH_borg.2000.md) - `STH_borg.2000` - Country event, 0 options, hidden, triggered only
+- [STH_borg.2001](../STH_borg.2001.md) - `STH_borg.2001` - Country event, 0 options, hidden, triggered only
+- [STH_borg.2002](../STH_borg.2002.md) - `STH_borg.2002` - Country event, 0 options, hidden, triggered only
+- [STH_borg.3000](../STH_borg.3000.md) - `STH_borg.3000` - Country event, 0 options, hidden, triggered only
+- [STH_borg.5000](../STH_borg.5000.md) - `STH_borg.5000` - Country event, 0 options, hidden, triggered only
+- [Borg Transwarp Node Discovered](../STH_borg.5001.md) - `STH_borg.5001` - Country event, 1 option, triggered only
+- [Hostile vessel captured](../STH_borg.6001.md) - `STH_borg.6001` - Country event, 8 options, triggered only
+- [Vessel has been assimilated](../STH_borg.6002.md) - `STH_borg.6002` - Country event, 1 option, triggered only
+- [Cube ready for deployment](../STH_borg.6004.md) - `STH_borg.6004` - Country event, 1 option, triggered only
+- [Assimilation target destroyed](../STH_borg.6006.md) - `STH_borg.6006` - Country event, 1 option, triggered only
+- [Vessel Sabotaged](../STH_borg.6007.md) - `STH_borg.6007` - Country event, 1 option, triggered only
+- [STH_borg.6009](../STH_borg.6009.md) - `STH_borg.6009` - Country event, 0 options, hidden, triggered only
+- [STH_borg.6100](../STH_borg.6100.md) - `STH_borg.6100` - Country event, 0 options, hidden, triggered only
+- [Reactive Adaptation Engaged](../STH_borg.6101.md) - `STH_borg.6101` - Country event, 0 options, hidden, triggered only
+- [The Borg have adapted](../STH_borg.6102.md) - `STH_borg.6102` - Fleet event, 0 options, hidden, triggered only
+- [STH_borg.6103](../STH_borg.6103.md) - `STH_borg.6103` - Situation event, 0 options, hidden, triggered only
+- [STH_borg.6104](../STH_borg.6104.md) - `STH_borg.6104` - Country event, 0 options, hidden, triggered only
+- [STH_borg.6150](../STH_borg.6150.md) - `STH_borg.6150` - Country event, 0 options, hidden, triggered only
+- [STH_borg.6154](../STH_borg.6154.md) - `STH_borg.6154` - Country event, 0 options, hidden, triggered only
+- [STH_borg.6155](../STH_borg.6155.md) - `STH_borg.6155` - Fleet event, 0 options, hidden, triggered only
+- [The Borg Adapt](../STH_borg.6160.md) - `STH_borg.6160` - Country event, 2 options, triggered only
+- [STH_borg.6200](../STH_borg.6200.md) - `STH_borg.6200` - Country event, 0 options, hidden, triggered only
+- [Borg presence detected on our ship](../STH_borg.6201.md) - `STH_borg.6201` - Country event, 2 options, triggered only
+- [Assimilation target destroyed](../STH_borg.6202.md) - `STH_borg.6202` - Country event, 1 option, triggered only
+- [Assimilation Protocol Engaged](../STH_borg.6203.md) - `STH_borg.6203` - Country event, 1 option, triggered only
+- [Ship lost to the Borg Collective](../STH_borg.6205.md) - `STH_borg.6205` - Country event, 1 option, triggered only
+- [Ship repelled Borg invasion](../STH_borg.6206.md) - `STH_borg.6206` - Country event, 1 option, triggered only
+- [Assimilation target lost](../STH_borg.6207.md) - `STH_borg.6207` - Country event, 1 option, triggered only
+- [STH_borg.6208](../STH_borg.6208.md) - `STH_borg.6208` - Country event, 0 options, hidden, triggered only
+- [Leader Assimilated](../STH_borg.6300.md) - `STH_borg.6300` - Country event, 3 options, triggered only
+- [Leader Assimilated](../STH_borg.6301.md) - `STH_borg.6301` - Country event, 1 option, triggered only
+- [Leader Escaped Assimilation](../STH_borg.6302.md) - `STH_borg.6302` - Country event, 1 option, triggered only
+- [City Harvest Successful](../STH_borg.6502.md) - `STH_borg.6502` - Country event, 1 option, triggered only
+- [City Havested by the Borg](../STH_borg.6503.md) - `STH_borg.6503` - Country event, 1 option, triggered only
+- [Fleet compromised by Borg drones](../STH_borg.7001.md) - `STH_borg.7001` - Fleet event, 1 option, triggered only
+- [\[borg_invaded_fleet.GetName\] has been lost to the Borg](../STH_borg.7002.md) - `STH_borg.7002` - Fleet event, 1 option, triggered only
+- [STH_borg.7003](../STH_borg.7003.md) - `STH_borg.7003` - Country event, 0 options, hidden, triggered only
+- [Fleet repelled Borg invasion](../STH_borg.7004.md) - `STH_borg.7004` - Fleet event, 1 option, triggered only
+- [\[borg_invaded_fleet.GetName\] ship destroyed](../STH_borg.7005.md) - `STH_borg.7005` - Fleet event, 1 option, triggered only
+- [Assimilation Protocol Engaged](../STH_borg.7006.md) - `STH_borg.7006` - Country event, 1 option, triggered only
+- [Assimilation Target Self-Destructed](../STH_borg.7007.md) - `STH_borg.7007` - Country event, 1 option, triggered only
+- [Assimilation Attempt Failed](../STH_borg.7008.md) - `STH_borg.7008` - Country event, 1 option, triggered only
+- [Fleet Secured](../STH_borg.7009.md) - `STH_borg.7009` - Country event, 1 option, triggered only
+- [Captured Vessels Repurposed](../STH_borg.7010.md) - `STH_borg.7010` - Country event, 1 option, triggered only
+- [Assimilation Protocols Complete](../STH_borg.7020.md) - `STH_borg.7020` - Country event, 1 option, triggered only
+- [STH_borg.7050](../STH_borg.7050.md) - `STH_borg.7050` - Ship event, 0 options, hidden, triggered only
+- [\[This.GetName\] Under Assimilation](../STH_borg.7051.md) - `STH_borg.7051` - Ship event, 1 option, triggered only
+- [\[This.GetName\] Destroyed](../STH_borg.7052.md) - `STH_borg.7052` - Ship event, 1 option, triggered only
+- [\[From.GetName\] Bombarded](../STH_borg.9001.md) - `STH_borg.9001` - Country event, 3 options, triggered only
+- [\[From.GetName\] Destroyed](../STH_borg.9002.md) - `STH_borg.9002` - Country event, 1 option, triggered only
+- [Borg Facility Successfully investigated](../STH_borg.9003.md) - `STH_borg.9003` - Ship event, 1 option, triggered only
+- [Science Ship Assimilated](../STH_borg.9004.md) - `STH_borg.9004` - Ship event, 1 option, triggered only
+- [Science Ship Destroyed](../STH_borg.9005.md) - `STH_borg.9005` - Ship event, 1 option, triggered only
+- [Assimilation Complete](../STH_borg.9006.md) - `STH_borg.9006` - Country event, 1 option, triggered only
+- [The Borg Have Adapted](../STH_borg.9007.md) - `STH_borg.9007` - Country event, 2 options, triggered only
+- [Adaption Protocol Engaged](../STH_borg.9008.md) - `STH_borg.9008` - Country event, 1 option, triggered only
+- [Shields Remodulated](../STH_borg.9009.md) - `STH_borg.9009` - Country event, 1 option, triggered only
+- [Species have Remodulated their Defense](../STH_borg.9010.md) - `STH_borg.9010` - Country event, 1 option, triggered only
+- [STH_borg.9011](../STH_borg.9011.md) - `STH_borg.9011` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_borg.9100](../STH_borg.9100.md) - `STH_borg.9100` - Country event, 0 options, hidden, triggered only, fires once
+- [Cube Destruction Emergency Protocol](../STH_borg.9101.md) - `STH_borg.9101` - Country event, 1 option, triggered only
+- [A Sphere emerges!](../STH_borg.9102.md) - `STH_borg.9102` - Country event, 1 option, triggered only
+- [Vessel has been assimilated](../STH_borg.60020.md) - `STH_borg.60020` - Country event, 1 option, triggered only
+- [Vessel has been assimilated](../STH_borg.60021.md) - `STH_borg.60021` - Country event, 1 option, triggered only

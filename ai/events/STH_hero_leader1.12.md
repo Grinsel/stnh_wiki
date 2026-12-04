@@ -1,0 +1,74 @@
+# STH_hero_leader1.12
+
+- **Type:** Event
+- **ID:** `STH_hero_leader1.12`
+- **Listed in:** [Events > STH_hero_leader1](groups/sth-hero-leader1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader1&selectedEvent=STH_hero_leader1.12](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader1&selectedEvent=STH_hero_leader1.12)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_hero_leader1` (faction: generic, category: misc, 16 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_hero_leader_events1.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- **Any Owned Pop Species:**
+  - Species class is **Humanoid**
+- Target "krenimSpecies" exists
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Years passed: at least 15
+  - Country flag *"krenim_imperium"* is set
+  - Is Member World: **no**
+  - **Not:** Country flag *"annorax_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:KrenimSpecies
+    - Name: Annorax
+    - Gender: Male
+    - +30 Set Age
+    - +4 Skill
+    - **Traits:**
+      - Trait: Maniacal
+      - Trait: Expertise: Particles
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"annorax"*
+      - Hero Recruit Message: **yes**
+  - Set country flag *"annorax_spawned"*
+  - *Log: "Annorax Spawned"*
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`STH_hero_leader.1`](STH_hero_leader.1.md) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 1.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader1.12`](STH_hero_leader1.12.md) <- **this event**
+
+## Flags set by this event
+
+`annorax`, `annorax_spawned`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

@@ -1,0 +1,67 @@
+# Type-20 Victurium Shape Memory Alloy Hull
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_HULL_BORG_9_O`
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_9_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_9_O)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_hull`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_hull_borg_9` (frame 1)
+- **File:** `STH_hull_components.txt`
+
+## Description
+
+Hull
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 11
+
+A primary hull composed of multiple layers of complementary materials infused with a Victurium alloy. A further fast regenerating ablative Victurium mesh is layered over several plates of tritanium shape memory alloy. The inner layer is formed from incredibly tough tetraburnium nanoweave sheets.
+
+## Stats
+
+Further values in the data:
+
+- **Power:** 0
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Victurium Shape Memory Alloy Hull](../tech/tech_engineering_14018.md) (`tech_engineering_14018`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +4155 Alloys
+- **Upkeep:**
+  - +10.29 Alloys
+  - +20.57 Trained Officers
+
+## Modifiers
+
+- **Modifier:**
+  - +12280 Hull Points
+  - +12280 Armor
+  - +101.9 Ship Hull Regen Add Static
+
+## Upgrade path
+
+- **Upgraded from:** [Type-20 Tritanium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_8_O.md) (`REQUIRED_HULL_BORG_8_O`)
+
+## Same component set
+
+584 other components belong to set `required_hull` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

@@ -1,0 +1,42 @@
+# Sleeping Dogs
+
+- **Type:** Event
+- **ID:** `STH_sleepingDogs_fail.1`
+- **Listed in:** [Events > STH_sleepingDogs_fail](groups/sth-sleepingdogs-fail.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sleepingDogs_fail&selectedEvent=STH_sleepingDogs_fail.1](https://www.stnewhorizons.org/events.html?namespace=STH_sleepingDogs_fail&selectedEvent=STH_sleepingDogs_fail.1)
+
+## Properties
+
+- **Event type:** Ship (`ship_event`)
+- **Namespace:** `STH_sleepingDogs_fail` (faction: generic, category: anomaly, 2 events)
+- **Title:** Sleeping Dogs (text key `STH_sleepingDogs_fail.1.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Location scope:** `FROM`
+- **Picture:** `GFX_evt_exploding_ship` ([image](https://www.stnewhorizons.org/pictures/exploding_ship.webp))
+- **Source file:** `STH_anomaly_sleepingDogs_failures.txt`
+
+## Description
+
+After launching a shuttle to investigate, Captain \[Root.GetLeaderName\] and a small team from the \[Root.GetFleetName\] enter the gas giant's atmosphere. An unexpected storm front overtakes the shuttle before it can approach the alien vessel, knocking out the shuttle's engines. The shuttle descends through the depths of the atmosphere until it is crushed by the enormous pressure, killing the crew.
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Kill leader:**
+  - Class: Scientist
+  - Show Notification: **no**
+
+## Options (1)
+
+1. Unfortunate.
+
+## Option 1 of 1: Unfortunate.
+
+Button text key: `UNFORTUNATE`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

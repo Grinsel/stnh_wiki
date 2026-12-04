@@ -1,0 +1,70 @@
+# Type-18 Bio Propulsion Impulse Manifold
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_THRUSTER_BIO_4_N`
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BIO_4_N](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BIO_4_N)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_thruster`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_thruster_bio_4` (frame 1)
+- **File:** `STH_undine_components.txt`
+
+## Description
+
+Thrusters
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 4
+
+Maximum Sublight Speed: 0.26c
+
+The Bio Propulsion Impulse Manifold impulse thruster array enhanced with a new reactant, avidyne. Plasma fusion nodes use avidyne to produce hotter, denser plasma exhaust, efficiently increasing the vessel's speed.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -770
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Bio Propulsion Impulse Manifold](../tech/tech_undine_thruster_4.md) (`tech_undine_thruster_4`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +2055 Alloys
+- **Upkeep:**
+  - +6.48 Alloys
+  - +25.89 Energy Credits
+
+## Modifiers
+
+- **Modifier:**
+  - +54 Evasion
+  - +125% Ship Base Speed
+
+## Upgrade path
+
+- **Upgrades to:** [Type-18 Bio Propulsion Directional Array](REQUIRED_THRUSTER_BIO_5_N.md) (`REQUIRED_THRUSTER_BIO_5_N`)
+- **Upgraded from:** [Type-18 Bio Propulsion Impulse Array](REQUIRED_THRUSTER_BIO_3_N.md) (`REQUIRED_THRUSTER_BIO_3_N`)
+- **Upgrade path from here:** Type-18 Bio Propulsion Impulse Manifold -> [Type-18 Bio Propulsion Directional Array](REQUIRED_THRUSTER_BIO_5_N.md) (`REQUIRED_THRUSTER_BIO_5_N`) -> [Type-18 Bio Propulsion High-Gain Impulse Array](REQUIRED_THRUSTER_BIO_6_N.md) (`REQUIRED_THRUSTER_BIO_6_N`) -> [Type-18 Bio Propulsion Compound Array](REQUIRED_THRUSTER_BIO_7_N.md) (`REQUIRED_THRUSTER_BIO_7_N`) -> [Type-18 Bio Propulsion Hyper-Impulse Array](REQUIRED_THRUSTER_BIO_8_N.md) (`REQUIRED_THRUSTER_BIO_8_N`)
+
+## Same component set
+
+403 other components belong to set `required_thruster` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

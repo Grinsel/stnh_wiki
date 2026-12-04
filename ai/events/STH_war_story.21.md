@@ -1,0 +1,81 @@
+# Power restored to the Drone
+
+- **Type:** Event
+- **ID:** `STH_war_story.21`
+- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.21](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.21)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_war_story` (faction: generic, category: story, 88 events)
+- **Title:** Power restored to the Drone (text key `STH_war_story.21.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_romulan_drone` ([image](https://www.stnewhorizons.org/pictures/romulan_drone.webp))
+- **Source file:** `STH_war_story_events.txt`
+
+## Description
+
+As predicted the Coalition soldiers show no backbone in electing to save their leader from a most painful death. The engineering tech indicates that power has been restored to the drone, however, the intruders cannot be permitted to survive, despite our promise, With power restored prepare to disable artificial gravity and engage the engines, it is a shame they will not be able to survive this maneuver.
+
+## Options (1)
+
+1. Understood.
+
+## Option 1 of 1: Understood.
+
+Button text key: `sth_understood`
+
+### Effects
+
+- **Pick a random country:**
+  - **Where:**
+    - Country flag *"rom_earth_war_unity_country"* is set
+  - **Pick a random owned ship:**
+    - **Where:**
+      - Ship flag *"romulan_drone_ship"* is set
+    - Trigger event [STH_war_story.24](STH_war_story.24.md)
+
+### Triggers events
+
+- [Captain freed](STH_war_story.24.md) (`STH_war_story.24`)
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Inside the Drone](STH_war_story.19.md) (`STH_war_story.19`) - via option 2 "Restore power."
+
+## Triggers (1)
+
+Events this event fires:
+
+- [Captain freed](STH_war_story.24.md) (`STH_war_story.24`) - from option 1
+
+## Event Chain
+
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 14.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_tng.6`](STH_tng.6.md)
+- depth 1: [`STH_tng.1`](STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- depth 10: [`STH_babel.1`](STH_babel.1.md)
+- depth 11: [Drones destroyed](STH_war_story.26.md) (`STH_war_story.26`)
+- depth 12: [Escape](STH_war_story.25.md) (`STH_war_story.25`)
+- depth 13: [Captain freed](STH_war_story.24.md) (`STH_war_story.24`)
+- depth 14: [Power restored to the Drone](STH_war_story.21.md) (`STH_war_story.21`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

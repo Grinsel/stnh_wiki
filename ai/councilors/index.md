@@ -1,0 +1,165 @@
+# Council positions
+
+Council positions (councilors): which leader classes can fill them, their effects, requirements and the civic that grants them.
+
+150 entries. Each entry has its own page; follow the links below.
+
+Grouped into positions granted by a civic and general positions; sorted by name. Each line: name, ID, leader classes, civic.
+
+Up: [All areas](../index.md)
+
+## General council positions (30)
+
+- [Chief Medical Officer](councilor_chief_medical.md) - `councilor_chief_medical` - scientist, official
+- [Chief Wellbeing Officer](councilor_chief_medical_2.md) - `councilor_chief_medical_2` - scientist
+- [Cognitive Node](councilor_gestalt_cognitive.md) - `councilor_gestalt_cognitive` - scientist
+- [Curator Archivist](councilor_curator_archivist.md) - `councilor_curator_archivist` - scientist
+- [Fleet Ambassador](councilor_state_nomadic.md) - `councilor_state_nomadic` - official
+- [Growth Node](councilor_gestalt_growth.md) - `councilor_gestalt_growth` - official
+- [Head of Genetic Research](councilor_master_genesist.md) - `councilor_master_genesist` - scientist
+- [Head of Research](councilor_research.md) - `councilor_research` - scientist, legend
+- [Head Treasure Hunter](councilor_corporate_head_treasure_hunter.md) - `councilor_corporate_head_treasure_hunter` - scientist, commander, legend
+- [Head Treasure Hunter](councilor_head_treasure_hunter.md) - `councilor_head_treasure_hunter` - scientist, commander, legend
+- [Legion Node](councilor_gestalt_legion.md) - `councilor_gestalt_legion` - commander, legend
+- [Master Salvager](councilor_master_salvager.md) - `councilor_master_salvager` - scientist
+- [Minister of Defense](councilor_defense.md) - `councilor_defense` - commander, legend, official, scientist
+- [Minister of State](councilor_state.md) - `councilor_state` - official, legend
+- [Minister of War](councilor_war.md) - `councilor_war` - commander, official, legend
+- [Regulatory Node](councilor_gestalt_regulatory.md) - `councilor_gestalt_regulatory` - official
+- [Ruler](councilor_ruler_corporate.md) - `councilor_ruler_corporate` - official, commander, legend, scientist
+- [Ruler](councilor_ruler_democratic.md) - `councilor_ruler_democratic` - official, commander, legend, scientist
+- [Ruler](councilor_ruler_dictatorial.md) - `councilor_ruler_dictatorial` - official, commander, legend, scientist
+- [Ruler](councilor_ruler_hive_mind.md) - `councilor_ruler_hive_mind` - official, commander, legend, scientist
+- [Ruler](councilor_ruler_imperial.md) - `councilor_ruler_imperial` - official, commander, legend, scientist
+- [Ruler](councilor_ruler_machine_intelligence.md) - `councilor_ruler_machine_intelligence` - official, commander, legend, scientist
+- [Ruler](councilor_ruler_oligarchic.md) - `councilor_ruler_oligarchic` - official, commander, legend, scientist
+- [Science Officer](councilor_research_nomadic.md) - `councilor_research_nomadic` - scientist
+- [Shroudwalker Teacher](councilor_shroudwalker_teacher.md) - `councilor_shroudwalker_teacher` - official
+- [Tactical Commander](councilor_defense_nomadic.md) - `councilor_defense_nomadic` - commander, legend
+- [The Collective](councilor_ruler_borg.md) - `councilor_ruler_borg` - scientist, official, commander, legend
+- [The Great Link](councilor_ruler_dominion.md) - `councilor_ruler_dominion` - scientist, official, commander, legend
+- [Thought Warden](councilor_mindwarden.md) - `councilor_mindwarden` - commander
+- [Trader Liaison](councilor_enclave_trader.md) - `councilor_enclave_trader` - official
+
+## Granted by a civic (120)
+
+- [Administrative Coordinator](councilor_byzantine_bureaucracy.md) - `councilor_byzantine_bureaucracy` - official; civic: Byzantine Bureaucracy
+- [Apostle of Death](councilor_death_cult.md) - `councilor_death_cult` - official; civic: Death Cult
+- [Arbiter of Duels](councilor_warrior_culture.md) - `councilor_warrior_culture` - commander, legend; civic: Warrior Culture
+- [Archpriest](councilor_exalted_priesthood.md) - `councilor_exalted_priesthood` - official; civic: Exalted Priesthood
+- [Assets Appropriation Officer](councilor_indentured_assets.md) - `councilor_indentured_assets` - commander, legend; civic: Indentured Assets
+- [Astral Minister](councilor_dimensional_worship.md) - `councilor_dimensional_worship` - official, scientist; civic: Dimensional Worship
+- [Astral Minister](councilor_dimensional_worship_corporate.md) - `councilor_dimensional_worship_corporate` - official, scientist; civic: Dimensional Enterprise
+- [Beastlord](councilor_beastmasters.md) - `councilor_beastmasters` - commander, scientist, legend; civic: Criminal Heritage
+- [Bloom Herald](councilor_idyllic_bloom.md) - `councilor_idyllic_bloom` - scientist; civic: Idyllic Bloom
+- [Brand Manager](councilor_brand_loyalty.md) - `councilor_brand_loyalty` - official; civic: Brand Loyalty
+- [Brigadier](councilor_klingon_brigadier.md) - `councilor_klingon_brigadier` - legend, commander; civic: Great Houses
+- [Chairman of Mines](councilor_mining_guilds.md) - `councilor_mining_guilds` - official; civic: Mining Guilds
+- [Chairman of the Tal Shiar](councilor_tal_shiar.md) - `councilor_tal_shiar` - scientist, official, commander, legend; civic: Tal Shiar
+- [Chief Ascension Officer](councilor_corporate_ascensionists.md) - `councilor_corporate_ascensionists` - official; civic: Gigacorp
+- [Chief Catalyst Officer](councilor_corporate_catalytic_processing.md) - `councilor_corporate_catalytic_processing` - scientist, legend; civic: Catalytic Recyclers
+- [Chief Executive Executioner](councilor_death_cult_corporate.md) - `councilor_death_cult_corporate` - official; civic: Corporate Death Cult
+- [Chief Executive Forecaster](councilor_astrometeorology_megacorp.md) - `councilor_astrometeorology_megacorp` - scientist; civic: Weather Exploitation
+- [Chief Extraction Officer](councilor_corporate_relentless_industrialists.md) - `councilor_corporate_relentless_industrialists` - commander, legend, official; civic: Shareholder Values
+- [Chief Extraction Officer](councilor_relentless_industrialists.md) - `councilor_relentless_industrialists` - commander, legend, official; civic: Relentless Industrialists
+- [Chief Geoscaping Officer](councilor_environmental_architects_megacorp.md) - `councilor_environmental_architects_megacorp` - scientist; civic: Geo-Engineering Inc.
+- [Chief Herald of Arms](councilor_feudal_realm.md) - `councilor_feudal_realm` - commander, legend; civic: Feudal Society
+- [Chief Marine Officer](councilor_corporate_anglers.md) - `councilor_corporate_anglers` - official; civic: Trawling Operations
+- [Chief Marketing Officer](councilor_media_conglomerate.md) - `councilor_media_conglomerate` - official; civic: Media Conglomerate
+- [Chief Morale Officer](councilor_corporate_hedonism.md) - `councilor_corporate_hedonism` - commander, legend, scientist, official; civic: Corporate Hedonism
+- [Chief of Secret Police](councilor_police_state.md) - `councilor_police_state` - commander; civic: Police State
+- [Chief of Service](councilor_citizen_service.md) - `councilor_citizen_service` - commander; civic: Citizen Service
+- [Chief Posting Officer](councilor_task_delegation_corporate.md) - `councilor_task_delegation_corporate` - official; civic: Precision Cogs
+- [Chief Trade Officer](councilor_corporate_dominion.md) - `councilor_corporate_dominion` - official; civic: Corporate Dominion
+- [Chief Trade Officer](councilor_free_traders.md) - `councilor_free_traders` - official; civic: Free Traders
+- [Commander of the Watch](councilor_inwards_perfection.md) - `councilor_inwards_perfection` - commander, legend; civic: Inward Perfection
+- [Conspirator Liaison](councilor_secret_societies.md) - `councilor_secret_societies` - scientist, official, commander; civic: Secret Societies
+- [councilor_ancient_caches_of_technology](councilor_ancient_caches_of_technology.md) - `councilor_ancient_caches_of_technology` - scientist; civic: Ancient Caches of Technology
+- [councilor_diadochi](councilor_diadochi.md) - `councilor_diadochi` - commander, legend; civic: Diadochus
+- [councilor_great_khans_legacy](councilor_great_khans_legacy.md) - `councilor_great_khans_legacy` - commander, legend; civic: Great Khan's Legacy
+- [councilor_revanchist_fervor](councilor_revanchist_fervor.md) - `councilor_revanchist_fervor` - commander, legend; civic: Revanchist Fervor
+- [Dealer of Knowledge](councilor_memory_vault_corporate.md) - `councilor_memory_vault_corporate` - scientist; civic: Knowledge Mentorship
+- [Director of Trade](councilor_merchant_guilds.md) - `councilor_merchant_guilds` - official; civic: Merchant Guilds
+- [Divine Conduit](councilor_psionic_sovereign.md) - `councilor_psionic_sovereign` - commander, legend, official, scientist; civic: Divine Sovereign
+- [Drone Prioritisation Node](councilor_borg_done.md) - `councilor_borg_done` - commander, scientist, legend; civic: Assimilators
+- [Elder Farmer](councilor_agrarian_idyll.md) - `councilor_agrarian_idyll` - commander, legend, official; civic: Agrarian Idyll
+- [Employment Commissioner](councilor_corvee_system.md) - `councilor_corvee_system` - commander, legend; civic: Corvée System
+- [Executive High Priest](councilor_gospel_of_the_masses.md) - `councilor_gospel_of_the_masses` - official; civic: Gospel of the Masses
+- [Exopublic Relations Officer](councilor_public_relations_specialists.md) - `councilor_public_relations_specialists` - commander, legend; civic: Public Relations Specialists
+- [Expansion Coordinator](councilor_private_prospectors.md) - `councilor_private_prospectors` - commander, legend, official; civic: Private Prospectors
+- [Experimentation Overseer](councilor_experimentation_overseer.md) - `councilor_experimentation_overseer` - commander, scientist, official; civic: Experimental Sentencing
+- [First Citadel](councilor_sovereign_guardianship.md) - `councilor_sovereign_guardianship` - commander, legend; civic: Sovereign Guardianship
+- [First Planetscaper](councilor_environmental_architects.md) - `councilor_environmental_architects` - scientist; civic: Planetscapers
+- [First Warden](councilor_environmentalist.md) - `councilor_environmentalist` - scientist; civic: Environmentalist
+- [Flight Operations Director](councilor_flight_director.md) - `councilor_flight_director` - commander; civic: Star Liner Academy
+- [Franchise Development Officer](councilor_franchising.md) - `councilor_franchising` - commander, legend, official; civic: Franchising
+- [General Secretary of Unions](councilor_worker_coop.md) - `councilor_worker_coop` - commander, legend, official; civic: Worker Cooperative
+- [Grand Herald of Storms](councilor_storm_callers.md) - `councilor_storm_callers` - scientist; civic: Storm Devotion
+- [Grand Host of Storms](councilor_storm_callers_megacorp.md) - `councilor_storm_callers_megacorp` - scientist; civic: Storm Influencers
+- [Grand Marshal](councilor_pompous_purists.md) - `councilor_pompous_purists` - commander, legend; civic: Pompous Purists
+- [Grand Storyteller](councilor_heroic_tales.md) - `councilor_heroic_tales` - commander, legend, official, scientist; civic: Heroic Past
+- [Head Arbiter](councilor_shared_burden.md) - `councilor_shared_burden` - commander, legend, official; civic: Shared Burdens
+- [Head Cloner](councilor_cloner.md) - `councilor_cloner` - scientist; civic: The Ocean becomes the Drop
+- [Head of Starfleet Security](councilor_starfleet_security.md) - `councilor_starfleet_security` - official, commander, scientist, legend; civic: Spirit of Exploration
+- [Head of the FCA](councilor_ferengi_fca.md) - `councilor_ferengi_fca` - official, commander, scientist, legend; civic: Rules of Acquisition
+- [Head of the Obsidian Order](councilor_obsidian_order.md) - `councilor_obsidian_order` - scientist, official, commander, legend; civic: Obsidian Order
+- [High Ambassador](councilor_diplomatic_corps.md) - `councilor_diplomatic_corps` - official; civic: Diplomatic Corps
+- [High Chancellor](councilor_ruler_klingon.md) - `councilor_ruler_klingon` - scientist, official, commander, legend; civic: Great Houses
+- [High Curator](councilor_memorialist.md) - `councilor_memorialist` - official; civic: Memorialists
+- [High Priest](councilor_high_priest.md) - `councilor_high_priest` - official, commander; civic: Exalted Priesthood
+- [Integration Facilitator](councilor_free_haven.md) - `councilor_free_haven` - official; civic: Free Haven
+- [Kai](councilor_bajoran_kai.md) - `councilor_bajoran_kai` - official, commander, legend; civic: Words of the Prophets
+- [Keeper of the Vaults](councilor_memory_vaults.md) - `councilor_memory_vaults` - scientist; civic: Vaults of Knowledge
+- [Labor Magistrate](councilor_slaver_guilds.md) - `councilor_slaver_guilds` - official; civic: Slaver Guilds
+- [Lord Chancellor](councilor_philosopher_king.md) - `councilor_philosopher_king` - commander, legend, scientist, official; civic: Philosopher King
+- [Lord Commander](councilor_crusader_spirit.md) - `councilor_crusader_spirit` - commander, legend; civic: Crusader Spirit
+- [Lord High Admiral](councilor_distinguished_admiralty.md) - `councilor_distinguished_admiralty` - commander, legend; civic: Distinguished Admiralty
+- [Lord Steward](councilor_aristocratic_elite.md) - `councilor_aristocratic_elite` - commander, legend, scientist, official; civic: Aristocratic Elite
+- [Master Crafter](councilor_corporate_crafters.md) - `councilor_corporate_crafters` - official; civic: Mastercraft Inc.
+- [Master Crafter](councilor_crafters.md) - `councilor_crafters` - official; civic: Masterful Crafters
+- [Master Necromancer](councilor_reanimated_armies.md) - `councilor_reanimated_armies` - commander, legend, scientist; civic: Reanimators
+- [Master of the Hunt](councilor_hirogen_hunter.md) - `councilor_hirogen_hunter` - commander, legend; civic: Warrior Bandits
+- [Master of Time](councilor_temporal_scientist.md) - `councilor_temporal_scientist` - scientist; civic: Masters of Time
+- [Master Scrapper](councilor_corporate_scavengers.md) - `councilor_corporate_scavengers` - commander, legend, scientist; civic: Refurbishment Division
+- [Master Scrapper](councilor_scavengers.md) - `councilor_scavengers` - commander, legend, scientist; civic: Relentless Scavengers
+- [Minister of Ascension](councilor_ascensionists.md) - `councilor_ascensionists` - official; civic: Ascensionists
+- [Minister of Exploration](councilor_eager_explorers.md) - `councilor_eager_explorers` - scientist; civic: Eager Explorers
+- [Minister of Extravagance](councilor_pleasure_seekers.md) - `councilor_pleasure_seekers` - commander, legend, scientist, official; civic: Pleasure Seekers
+- [Minister of the Seas](councilor_anglers.md) - `councilor_anglers` - official; civic: Anglers
+- [Minister of War Production](councilor_fanatic_purifiers.md) - `councilor_fanatic_purifiers` - commander, legend, official; civic: Fanatic Purifiers
+- [Mutagenic Aesthetician](councilor_corporate_toxic_baths.md) - `councilor_corporate_toxic_baths` - scientist, official; civic: Mutagenic Luxury
+- [Naval Procurement Officer](councilor_naval_contractors.md) - `councilor_naval_contractors` - commander, legend; civic: Naval Contractors
+- [Orbital Development Officer](councilor_privatized_exploration.md) - `councilor_privatized_exploration` - official; civic: Privatized Exploration
+- [Orion Syndicate Liaison](councilor_orion_syndicate.md) - `councilor_orion_syndicate` - official, commander, scientist, legend; civic: Criminal Heritage
+- [Pharmaceutical Executive](councilor_private_healthcare_corporate.md) - `councilor_private_healthcare_corporate` - official, scientist; civic: Pharma State
+- [Primary Adjunct of Unimatrix Zero One](councilor_borg_unity.md) - `councilor_borg_unity` - commander, official, legend; civic: Assimilators
+- [Primary Defence Adjunct](councilor_borg_defense.md) - `councilor_borg_defense` - commander, official, legend; civic: Assimilators
+- [Primary Overseer](councilor_dystopian_society.md) - `councilor_dystopian_society` - official, commander, legend; civic: Oppressive Autocracy
+- [Primary Research Adjunct](councilor_borg_scientist.md) - `councilor_borg_scientist` - scientist, legend; civic: Assimilators
+- [Prime Forecaster](councilor_astrometeorology.md) - `councilor_astrometeorology` - scientist; civic: Astrometeorology
+- [Prime Herald](councilor_imperial_cult.md) - `councilor_imperial_cult` - official; civic: Imperial Cult
+- [Principal Catalyst](councilor_catalytic_processing.md) - `councilor_catalytic_processing` - scientist; civic: Catalytic Processing
+- [Principal Instructor](councilor_meritocracy.md) - `councilor_meritocracy` - commander, legend, scientist, official; civic: Meritocracy
+- [Privateer Acquisition Officer](councilor_crusader_spirit_corporate.md) - `councilor_crusader_spirit_corporate` - commander; civic: Letters of Marque
+- [Protector of Liberty](councilor_beacon_of_liberty.md) - `councilor_beacon_of_liberty` - commander, legend; civic: Beacon of Liberty
+- [Public Security Chief](councilor_private_military_companies.md) - `councilor_private_military_companies` - commander, legend; civic: Private Military Companies
+- [Raid Planner](councilor_barbaric_despoilers.md) - `councilor_barbaric_despoilers` - commander; civic: Barbaric Despoilers
+- [Secretary of Defense](councilor_sovereign_guardianship_corporate.md) - `councilor_sovereign_guardianship_corporate` - commander, legend; civic: Corporate Protectorate
+- [Senior Ambassador](councilor_chief_ambassador.md) - `councilor_chief_ambassador` - official, scientist; civic: Diplomatic Corps
+- [Senior Science Director](councilor_technocracy.md) - `councilor_technocracy` - scientist; civic: Technocracy
+- [Shadow Broker](councilor_dark_consortium_corporate.md) - `councilor_dark_consortium_corporate` - official, scientist; civic: Shadow Corporation
+- [Shadow Councilor](councilor_shadow_council.md) - `councilor_shadow_council` - commander, legend, scientist, official; civic: Shadow Council
+- [Shadow Weaver](councilor_dark_consortium.md) - `councilor_dark_consortium` - official, scientist; civic: Dark Consortium
+- [Shroudspeaker](councilor_chosen.md) - `councilor_chosen` - official; civic: Chosen
+- [Speaker for the Kin](councilor_selective_kinship.md) - `councilor_selective_kinship` - official; civic: Selective Kinship
+- [Speaker of Parliament](councilor_parliamentary_system.md) - `councilor_parliamentary_system` - official; civic: Parliamentary System
+- [Standard Bearer](councilor_nationalistic_zeal.md) - `councilor_nationalistic_zeal` - commander, legend; civic: Nationalistic Zeal
+- [Superintendent](councilor_efficient_bureaucracy.md) - `councilor_efficient_bureaucracy` - official; civic: Efficient Bureaucracy
+- [Supreme Curator](councilor_galactic_curators.md) - `councilor_galactic_curators` - official, scientist; civic: Past Glories
+- [Syndication Agency Officer](councilor_criminal_heritage.md) - `councilor_criminal_heritage` - commander, legend; civic: Criminal Heritage
+- [Trade Logistics Coordinator](councilor_trading_posts.md) - `councilor_trading_posts` - commander, legend; civic: Trading Posts
+- [Tribune of Rights](councilor_idealistic_foundation.md) - `councilor_idealistic_foundation` - official; civic: Idealistic Foundation
+- [Warden of the Baths](councilor_toxic_baths.md) - `councilor_toxic_baths` - scientist, official; civic: Mutagenic Spas
+- [Watcher of the Imperium](councilor_galactic_sovereign.md) - `councilor_galactic_sovereign` - commander, legend; civic: Galactic Sovereign
+- [Watcher of the Imperium](councilor_galactic_sovereign_megacorp.md) - `councilor_galactic_sovereign_megacorp` - commander, legend; civic: Corporate Sovereign
+- [Workforce Assignment Manager](councilor_permanent_employment.md) - `councilor_permanent_employment` - official; civic: Permanent Employment

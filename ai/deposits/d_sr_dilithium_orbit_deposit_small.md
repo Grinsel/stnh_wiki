@@ -1,0 +1,49 @@
+# Small Orbital Dilithium
+
+- **Type:** Deposit
+- **ID:** `d_sr_dilithium_orbit_deposit_small`
+- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_sr_dilithium_orbit_deposit_small](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_sr_dilithium_orbit_deposit_small)
+
+## Info
+
+- **Category:** None
+- **Null Deposit:** No
+- **For Colonizable:** No
+- **Icon:** `d_sr_dilithium_orbit_deposit_small`
+- **File:** `STH_orbital_deposits.txt`
+
+## Description
+
+Easily mined from orbiting rocks and asteroids, this area offers a source of Dilithium.
+
+## Resources
+
+Production (and cost to clear, for blockers):
+
+- Category: Mining Deposits
+- **Produces:**
+  - +5 Dilithium
+
+## Resource links
+
+How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Produces:** [Dilithium](../resources/sr_dilithium.md) (`sr_dilithium`) +5
+
+## Potential
+
+Conditions for the deposit to be possible on a planet (`potential`):
+
+- **The star system:**
+  - **Not:** Star flag *"hazard_system"* is set
+
+## Drop Weight
+
+How likely the deposit is to be generated (`drop_weight`):
+
+- Base priority: 0
+
+---
+
+[Deposits index](index.md) | [All areas](../index.md)

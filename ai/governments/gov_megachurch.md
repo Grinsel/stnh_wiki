@@ -1,0 +1,49 @@
+# MegaChurch
+
+- **Type:** Government
+- **ID:** `gov_megachurch`
+- **Listed in:** [Governments](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_megachurch](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_megachurch)
+
+## Properties
+
+- **Ruler title:** Hallowed Comptroller (`RT_HALLOWED_COMPTROLLER`)
+- **Ruler title (female):** Hallowed Comptroller (`RT_HALLOWED_COMPTROLLER_FEMALE`)
+- **File:** `03_civic_governments.txt`
+
+## Description
+
+This government is an oligarchy based on a curious blend of commercial and spiritualistic values, in which the positions of ordained minister and corporate officer have merged into a single role.
+
+## Requirements
+
+An empire gets this government form when all of these conditions are met (possible):
+
+- **Any one of:**
+  - Has valid civic: **Corporate Dominion** AND Has valid civic: **Exalted Priesthood**
+  - Has authority type **Corporate** AND Has valid civic: **Gospel of the Masses**
+
+## Weight
+
+Priority when several government forms qualify (higher wins):
+
+- Base priority: 1000
+- **More likely (x2)** if Has valid civic: **Corporate Dominion** AND Has valid civic: **Exalted Priesthood**
+
+## Mentioned in this entry (4)
+
+Other wiki entries whose IDs appear in this entry's conditions, effects or weights:
+
+### Civics (3)
+
+- [Corporate Dominion](../civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: requirements, weight
+- [Exalted Priesthood](../civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements, weight
+- [Gospel of the Masses](../civics/civic_gospel_of_the_masses.md) (`civic_gospel_of_the_masses`) - in: requirements
+
+### Authorities (1)
+
+- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
+
+---
+
+[Governments index](index.md) | [All areas](../index.md)

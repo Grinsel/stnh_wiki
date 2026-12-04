@@ -1,0 +1,54 @@
+# Elite Sapphire Crystal Shardling
+
+- **Type:** Ship type
+- **ID:** `crystal_ship_small_blue_elite`
+- **Listed in:** [Ship types > Military](groups/military.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=crystal_ship_small_blue_elite](https://www.stnewhorizons.org/ships.html?tab=ships&select=crystal_ship_small_blue_elite)
+
+## Properties
+
+- **Class:** Military (`shipclass_military`)
+- **Acceleration:** 0.35
+- **Rotation speed:** 0.15
+- **Size multiplier:** 1
+- **Fleet slot size:** 1
+- **Is space station:** No
+- **Is civilian:** No
+- **Is designable:** No
+- **Can have federation design:** No
+- **Default design enabled:** No
+- **Icon frame:** 12
+- **Graphical cultures:** none listed in the data
+- **File:** `06_crystal_entities.txt`
+
+## Stats
+
+- **HP:** 300
+- **Speed:** 160
+
+## Prerequisites
+
+None (no technology required).
+
+## Modifiers
+
+- **Modifier:**
+  - +60 Evasion
+
+## Section Slots (1)
+
+Slots where ship sections are attached (slot name, model locator):
+
+- mid (locator `light_pos`)
+
+## 3D Model
+
+The interactive page has a 3D viewer for this ship type.
+
+- Vanilla: this model comes from vanilla Stellaris, not the STNH mod.
+- Factions with a 3D model (1): `other` (vanilla)
+- Default model: `other/crystal_ship_small_blue_elite`
+
+---
+
+[Ship types index](index.md) | [All areas](../index.md)

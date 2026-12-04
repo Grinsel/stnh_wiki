@@ -1,0 +1,218 @@
+# Technologies > Society > Statecraft
+
+210 entries.
+
+Grouped by research area and category; within a group sorted by tier, then name. Each line: name, ID, tier, research cost, flags.
+
+Up: [Technologies > Society](society.md) | [Technologies index](../index.md) | [All areas](../../index.md)
+
+- [Acamarian Clan Politics](../tech_society_12359.md) - `tech_society_12359` - tier 0, cost 0
+- [Ancient Doctrines](../tech_society_mass-scale_490.md) - `tech_society_mass-scale_490` - tier 0, cost 0
+- [Andorian Royal Guard](../tech_society_12360.md) - `tech_society_12360` - tier 0, cost 0
+- [Armoured Exo-Plating](../tech_society_statecraft_1764.md) - `tech_society_statecraft_1764` - tier 0, cost 0
+- [Augmented Warriors](../tech_society_augment_warriors_1.md) - `tech_society_augment_warriors_1` - tier 0, cost 0
+- [Bank of Luria](../tech_society_12330.md) - `tech_society_12330` - tier 0, cost 0
+- [Benzite Efficiency](../tech_society_12361.md) - `tech_society_12361` - tier 0, cost 0
+- [Betazed Empaths Trader Guild](../tech_society_12323.md) - `tech_society_12323` - tier 0, cost 0
+- [Bolian Economics](../tech_society_bank_373.md) - `tech_society_bank_373` - tier 0, cost 0
+- [Cardassia First](../tech_society_new_worlds_1184.md) - `tech_society_new_worlds_1184` - tier 0, cost 0
+- [Cell Ship Modularity](../tech_society_12366.md) - `tech_society_12366` - tier 0, cost 0
+- [Central Command](../tech_society_statecraft_994.md) - `tech_society_statecraft_994` - tier 0, cost 0
+- [Central Mainframe](../tech_society_02311.md) - `tech_society_02311` - tier 0, cost 0
+- [Combat Training](../tech_society_advanced_412.md) - `tech_society_advanced_412` - tier 0, cost 0
+- [Commercial Enterprise](../tech_society_12329.md) - `tech_society_12329` - tier 0, cost 0
+- [Commercial Republic](../tech_society_12379.md) - `tech_society_12379` - tier 0, cost 0
+- [Commission on Political Traitors](../tech_society_12377.md) - `tech_society_12377` - tier 0, cost 0
+- [Communication Protocol Masters](../tech_society_communication_360.md) - `tech_society_communication_360` - tier 0, cost 0
+- [Cortical Processing Unit](../tech_cortical_processing.md) - `tech_cortical_processing` - tier 0, cost 0
+- [Curation Techniques](../tech_society_12303.md) - `tech_society_12303` - tier 0, cost 0
+- [Defense Node](../tech_society_12355.md) - `tech_society_12355` - tier 0, cost 0
+- [Denobulan Xenology Department](../tech_society_02313.md) - `tech_society_02313` - tier 0, cost 0
+- [Digital Duality](../tech_society_12369.md) - `tech_society_12369` - tier 0, cost 0
+- [Disrupting the Pack](../tech_society_12331.md) - `tech_society_12331` - tier 0, cost 0
+- [Dosi Hostile Negotiations Tactics](../tech_society_dosi.md) - `tech_society_dosi` - tier 0, cost 0
+- [Efficient Resource Exploitation](../tech_society_12341.md) - `tech_society_12341` - tier 0, cost 0
+- [Empathic Metamorphs](../tech_society_12372.md) - `tech_society_12372` - tier 0, cost 0
+- [Feline Supplements](../tech_society_12324.md) - `tech_society_12324` - tier 0, cost 0
+- [Ferengi Bar Association](../tech_society_12306.md) - `tech_society_12306` - tier 0, cost 0
+- [Fragmented Travellers](../tech_society_02317.md) - `tech_society_02317` - tier 0, cost 0
+- [Funeral Rites Modernisation](../tech_society_new_worlds_1188.md) - `tech_society_new_worlds_1188` - tier 0, cost 0
+- [Guild Membership](../tech_society_12371.md) - `tech_society_12371` - tier 0, cost 0
+- [High Council](../tech_society_12296.md) - `tech_society_12296` - tier 0, cost 0
+- [Human Perseverance](../tech_society_12380.md) - `tech_society_12380` - tier 0, cost 0
+- [Hunter Culture](../tech_society_12333.md) - `tech_society_12333` - tier 0, cost 0
+- [Imperial Bureaucracy](../tech_society_12365.md) - `tech_society_12365` - tier 0, cost 0
+- [Kahless and Lukara](../tech_society_12368.md) - `tech_society_12368` - tier 0, cost 0
+- [Karemman Trade League](../tech_society_12308.md) - `tech_society_12308` - tier 0, cost 0
+- [Karemman Trading Posts](../tech_society_bank_kar.md) - `tech_society_bank_kar` - tier 0, cost 0
+- [Lyaksti'kton Galactic Trading League](../tech_society_12370.md) - `tech_society_12370` - tier 0, cost 0
+- [Monumental Hegemony](../tech_society_12362.md) - `tech_society_12362` - tier 0, cost 0
+- [Mythological Dictionary](../tech_society_12375.md) - `tech_society_12375` - tier 0, cost 0
+- [Next Level Plastic Surgery](../tech_society_12301.md) - `tech_society_12301` - tier 0, cost 0
+- [Norcadian Franchise Authority](../tech_society_12310.md) - `tech_society_12310` - tier 0, cost 0
+- [Obsidian Order](../tech_society_12294.md) - `tech_society_12294` - tier 0, cost 0
+- [Optimisation Protocols](../tech_society_02338.md) - `tech_society_02338` - tier 0, cost 0
+- [Orbital High Command](../tech_society_12367.md) - `tech_society_12367` - tier 0, cost 0
+- [Orion Commodity Standards](../tech_society_12312.md) - `tech_society_12312` - tier 0, cost 0
+- [Oschean Hunting Practices](../tech_society_12347.md) - `tech_society_12347` - tier 0, cost 0
+- [Pack Hunting](../tech_society_12320.md) - `tech_society_12320` - tier 0, cost 0
+- [Pakled Scavenger Guilds](../tech_society_12339.md) - `tech_society_12339` - tier 0, cost 0
+- [Party Competition Theory](../tech_society_02217.md) - `tech_society_02217` - tier 0, cost 0
+- [Peer-to-Peer Protocol Relay Stations](../tech_society_12378.md) - `tech_society_12378` - tier 0, cost 0
+- [Pelagic Food Cultivation](../tech_society_02335.md) - `tech_society_02335` - tier 0, cost 0
+- [Pheromonal Negotiation](../tech_society_12363.md) - `tech_society_12363` - tier 0, cost 0
+- [Planetary Defenses](../tech_defense_army.md) - `tech_defense_army` - tier 0, cost 0
+- [Planetary Government](../tech_planetary_government.md) - `tech_planetary_government` - tier 0, cost 0
+- [Plastic Surgeon Alliance](../tech_society_12376.md) - `tech_society_12376` - tier 0, cost 0
+- [Privateer Corps](../tech_society_statecraft_1180.md) - `tech_society_statecraft_1180` - tier 0, cost 0
+- [Rigel Commerce Lobby](../tech_society_12364.md) - `tech_society_12364` - tier 0, cost 0
+- [Ritualised Debating](../tech_society_ritualized_381.md) - `tech_society_ritualized_381` - tier 0, cost 0
+- [Romulan Senate](../tech_society_12291.md) - `tech_society_12291` - tier 0, cost 0
+- [Slaver Companies](../tech_society_statecraft_1181.md) - `tech_society_statecraft_1181` - tier 0, cost 0
+- [Societal Unification](../tech_planetary_unification.md) - `tech_planetary_unification` - tier 0, cost 0
+- [Space Corps](../tech_society_new_worlds_1185.md) - `tech_society_new_worlds_1185` - tier 0, cost 0
+- [Space Training](../tech_society_21248.md) - `tech_society_21248` - tier 0, cost 0
+- [Strategic Defense Initiative](../tech_command_matrix.md) - `tech_command_matrix` - tier 0, cost 0
+- [Superior Strategy](../tech_society_12373.md) - `tech_society_12373` - tier 0, cost 0
+- [Sword of Honour](../tech_society_02336.md) - `tech_society_02336` - tier 0, cost 0
+- [Talarian War Games](../tech_society_12338.md) - `tech_society_12338` - tier 0, cost 0
+- [Teaching of Surak](../tech_society_teaching_375.md) - `tech_society_teaching_375` - tier 0, cost 0
+- [Telepathic Pain Absorbtion](../tech_society_12326.md) - `tech_society_12326` - tier 0, cost 0
+- [The D'jarra](../tech_society_12284.md) - `tech_society_12284` - tier 0, cost 0
+- [The Danger of the Xeno](../tech_society_statecraft_923.md) - `tech_society_statecraft_923` - tier 0, cost 0
+- [The Great Material River](../tech_society_02305.md) - `tech_society_02305` - tier 0, cost 0
+- [The Maje Council](../tech_society_engineered_368.md) - `tech_society_engineered_368` - tier 0, cost 0
+- [The Story of the Promise](../tech_society_the_380.md) - `tech_society_the_380` - tier 0, cost 0
+- [Theta Radiation Containment](../tech_society_14519.md) - `tech_society_14519` - tier 0, cost 1,500
+- [Thrill of the Hunt](../tech_society_statecraft_1179.md) - `tech_society_statecraft_1179` - tier 0, cost 0
+- [Trill Symbiosis Commission](../tech_society_12342.md) - `tech_society_12342` - tier 0, cost 0
+- [Undine Infiltration Army](../tech_society_undine_infiltration.md) - `tech_society_undine_infiltration` - tier 0, cost 0
+- [Ushaan Legalisation](../tech_society_ushaan_377.md) - `tech_society_ushaan_377` - tier 0, cost 0
+- [Valerian Freeholds](../tech_society_12343.md) - `tech_society_12343` - tier 0, cost 0
+- [Vulcan Expeditionary Group](../tech_society_12300.md) - `tech_society_12300` - tier 0, cost 0
+- [Will of the Prophets](../tech_society_words_379.md) - `tech_society_words_379` - tier 0, cost 0
+- [Xenogenic Society](../tech_society_12358.md) - `tech_society_12358` - tier 0, cost 0
+- [Yridian Information Network](../tech_society_12374.md) - `tech_society_12374` - tier 0, cost 0
+- [Yridian Research Brokership](../tech_society_12314.md) - `tech_society_12314` - tier 0, cost 0
+- [Autonomous Regeneration Sequencer](../tech_society_statecraft_983.md) - `tech_society_statecraft_983` - tier 1, cost 550
+- [Eugenics Bio Modification](../tech_society_eugenics.md) - `tech_society_eugenics` - tier 1, cost 550, rare
+- [Frontier Philosophy](../tech_specialization_frontier.md) - `tech_specialization_frontier` - tier 1, cost 550, rare
+- [Global Defense Initiative](../tech_society_global_394.md) - `tech_society_global_394` - tier 1, cost 550
+- [MACO](../tech_society_statecraft_931.md) - `tech_society_statecraft_931` - tier 1, cost 550, rare
+- [Mass-Scale APU Modification](../tech_society_12520.md) - `tech_society_12520` - tier 1, cost 550, rare
+- [Mass-Scale Fluidic Modification](../tech_society_mod_undine.md) - `tech_society_mod_undine` - tier 1, cost 550, rare
+- [Mass-Scale Population Engineering](../tech_society_12519.md) - `tech_society_12519` - tier 1, cost 550, rare
+- [Merchant Marines](../tech_society_02248.md) - `tech_society_02248` - tier 1, cost 550
+- [Optimisation Protocols](../tech_society_12345.md) - `tech_society_12345` - tier 1, cost 550
+- [Planetary Administration](../tech_society_planetary_355.md) - `tech_society_planetary_355` - tier 1, cost 550
+- [Romulan Ingenuity](../tech_society_21364.md) - `tech_society_21364` - tier 1, cost 550, rare
+- [Space Superiority](../tech_society_space_393.md) - `tech_society_space_393` - tier 1, cost 550
+- [The Prime Directive](../tech_society_the_372.md) - `tech_society_the_372` - tier 1, cost 550, rare
+- [Think Tank](../tech_black_ops.md) - `tech_black_ops` - tier 1, cost 550, rare
+- [Alcove Array](../tech_society_12346.md) - `tech_society_12346` - tier 2, cost 1,500
+- [Distributed Fleet Logistics](../tech_society_distributed_405.md) - `tech_society_distributed_405` - tier 2, cost 1,500
+- [Field Testing](../tech_society_12319.md) - `tech_society_12319` - tier 2, cost 1,500
+- [Galactic Archivism](../tech_society_galactic_archivism.md) - `tech_society_galactic_archivism` - tier 2, cost 0
+- [Galactic Defensive War Theory](../tech_society_galactic_408.md) - `tech_society_galactic_408` - tier 2, cost 1,500
+- [Hunting Party](../tech_society_hir_marines_1.md) - `tech_society_hir_marines_1` - tier 2, cost 1,500
+- [Interstellar Campaigns](../tech_interstellar_campaigns.md) - `tech_interstellar_campaigns` - tier 2, cost 1,500
+- [Interstellar Logistics](../tech_society_02235.md) - `tech_society_02235` - tier 2, cost 1,500
+- [Klingon Raiding Techniques](../tech_society_kdf_marines_1.md) - `tech_society_kdf_marines_1` - tier 2, cost 1,500
+- [MACO Detachment](../tech_society_fed_maco_marines.md) - `tech_society_fed_maco_marines` - tier 2, cost 1,500
+- [Planetary Unification](../tech_society_planetary_367.md) - `tech_society_planetary_367` - tier 2, cost 1,500
+- [Space Combat Doctrines](../tech_society_space_396.md) - `tech_society_space_396` - tier 2, cost 1,500
+- [Streamlined Planetary Bureaucracy](../tech_society_21201.md) - `tech_society_21201` - tier 2, cost 1,500
+- [Advanced Energy Weapons](../tech_society_statecraft_1763.md) - `tech_society_statecraft_1763` - tier 3, cost 3,200
+- [Alcove Matrix](../tech_society_12356.md) - `tech_society_12356` - tier 3, cost 3,200
+- [Automated Repair Depot](../tech_society_12340.md) - `tech_society_12340` - tier 3, cost 3,200
+- [Black Alert Drills](../tech_society_02277.md) - `tech_society_02277` - tier 3, cost 3,200, rare
+- [Combined Arms](../tech_society_combined_397.md) - `tech_society_combined_397` - tier 3, cost 3,200
+- [Galactic Ambitions](../tech_society_galactic_364.md) - `tech_society_galactic_364` - tier 3, cost 3,200
+- [Interplanetary Unification](../tech_society_statecraft_991.md) - `tech_society_statecraft_991` - tier 3, cost 3,200
+- [Interstellar Communication Network](../tech_society_interstellar_363.md) - `tech_society_interstellar_363` - tier 3, cost 3,200
+- [Jem'Hadar Boarding Party](../tech_society_dom_marines_1.md) - `tech_society_dom_marines_1` - tier 3, cost 3,200
+- [Marine Detachment](../tech_society_marines_1.md) - `tech_society_marines_1` - tier 3, cost 3,200
+- [Master Strategists](../tech_society_02316.md) - `tech_society_02316` - tier 3, cost 3,200
+- [Optimal Bridge Design](../tech_society_tactical-optimal_399.md) - `tech_society_tactical-optimal_399` - tier 3, cost 3,200
+- [Planetary Defense Perimeter](../tech_society_21243.md) - `tech_society_21243` - tier 3, cost 3,200
+- [Planetary Defenses Consolidation](../tech_society_12382.md) - `tech_society_12382` - tier 3, cost 3,200
+- [Regional Administration](../tech_society_statecraft_911.md) - `tech_society_statecraft_911` - tier 3, cost 3,200
+- [Reman Shock Troops](../tech_society_rom_marines.md) - `tech_society_rom_marines` - tier 3, cost 3,200, rare
+- [Self-Assembling Fleet](../tech_society_self-assembling_402.md) - `tech_society_self-assembling_402` - tier 3, cost 3,200, rare
+- [Will of the Collective](../tech_society_statecraft_984.md) - `tech_society_statecraft_984` - tier 3, cost 3,200
+- [Beta Hunting Party](../tech_society_hir_marines_2.md) - `tech_society_hir_marines_2` - tier 4, cost 5,500
+- [Centralised Army Command](../tech_society_centralized_403.md) - `tech_society_centralized_403` - tier 4, cost 5,500
+- [Colonial Authority](../tech_society_colonial_357.md) - `tech_society_colonial_357` - tier 4, cost 5,500
+- [Fortress World](../tech_society_21244.md) - `tech_society_21244` - tier 4, cost 5,500, rare
+- [Imperial Capitol](../tech_society_21213.md) - `tech_society_21213` - tier 4, cost 5,500, rare
+- [Klingon Boarding Squadrons](../tech_society_kdf_marines_2.md) - `tech_society_kdf_marines_2` - tier 4, cost 5,500
+- [Long-Term Space Habitation](../tech_society_long-term_401.md) - `tech_society_long-term_401` - tier 4, cost 5,500
+- [Modular Cybernetic Limbs](../tech_society_statecraft_1765.md) - `tech_society_statecraft_1765` - tier 4, cost 5,500
+- [Tricyclic Life Support System](../tech_society_02260.md) - `tech_society_02260` - tier 4, cost 5,500
+- [Advanced Guerrilla Tactics](../tech_society_statecraft_978.md) - `tech_society_statecraft_978` - tier 5, cost 8,400, rare
+- [Civilian Militia](../tech_society_statecraft_972.md) - `tech_society_statecraft_972` - tier 5, cost 8,400, rare
+- [Crowd Behavior Pattern Analysis](../tech_society_statecraft_912.md) - `tech_society_statecraft_912` - tier 5, cost 8,400
+- [Interstellar Fleet Traditions](../tech_interstellar_fleet_traditions.md) - `tech_interstellar_fleet_traditions` - tier 5, cost 8,400
+- [Interstellar Unification](../tech_society_statecraft_993.md) - `tech_society_statecraft_993` - tier 5, cost 8,400
+- [National Pride](../tech_society_12315.md) - `tech_society_12315` - tier 5, cost 8,400
+- [Naval Command Buoy Network](../tech_society_naval_404.md) - `tech_society_naval_404` - tier 5, cost 8,400
+- [Neo-Wayne Salvo Model](../tech_society_statecraft_973.md) - `tech_society_statecraft_973` - tier 5, cost 8,400, rare
+- [Reaction-Based Psychological Evaluation](../tech_society_statecraft_992.md) - `tech_society_statecraft_992` - tier 5, cost 8,400, rare
+- [Recruitment Drive](../tech_society_statecraft_979.md) - `tech_society_statecraft_979` - tier 5, cost 8,400, rare
+- [Special Forces Training](../tech_society_special_395.md) - `tech_society_special_395` - tier 5, cost 8,400, rare
+- [Streamlined Solar Bureaucracy](../tech_society_12283.md) - `tech_society_12283` - tier 5, cost 8,400
+- [Strength in Numbers](../tech_society_statecraft_986.md) - `tech_society_statecraft_986` - tier 5, cost 8,400
+- [Cetacean Studies](../tech_society_14520.md) - `tech_society_14520` - tier 6, cost 12,000, rare
+- [Corporate Ethos](../tech_society_12287.md) - `tech_society_12287` - tier 6, cost 12,000
+- [Emergency Hive Defensive Protocols](../tech_society_12353.md) - `tech_society_12353` - tier 6, cost 12,000
+- [Fortified Ground Command](../tech_society_12292.md) - `tech_society_12292` - tier 6, cost 12,000
+- [Foundations of an Empire](../tech_society_foundations_359.md) - `tech_society_foundations_359` - tier 6, cost 12,000
+- [Imperial Charter](../tech_society_statecraft_929.md) - `tech_society_statecraft_929` - tier 6, cost 12,000, rare
+- [Imperial Decree](../tech_society_imperial_370.md) - `tech_society_imperial_370` - tier 6, cost 12,000, rare
+- [Jem'Hadar Alpha Troopers](../tech_society_dom_marines_2.md) - `tech_society_dom_marines_2` - tier 6, cost 12,000, rare
+- [Master Situation Monitor](../tech_society_statecraft_961.md) - `tech_society_statecraft_961` - tier 6, cost 12,000
+- [Mobile Repair Depot](../tech_society_mobile_409.md) - `tech_society_mobile_409` - tier 6, cost 12,000
+- [Modular Armada Formations](../tech_society_modular_416.md) - `tech_society_modular_416` - tier 6, cost 12,000
+- [Starfleet Marine Detachment](../tech_society_fed_marines.md) - `tech_society_fed_marines` - tier 6, cost 12,000, rare
+- [Undine Biological Infestation](../tech_society_biology_14040.md) - `tech_society_biology_14040` - tier 6, cost 12,000, rare
+- [Adaptive Combat Software](../tech_society_02294.md) - `tech_society_02294` - tier 7, cost 16,300
+- [Advanced Augmented Warriors](../tech_society_augment_warriors_2.md) - `tech_society_augment_warriors_2` - tier 7, cost 16,300
+- [Advanced Ship Marine Training](../tech_society_marines_2.md) - `tech_society_marines_2` - tier 7, cost 16,300, rare
+- [Colonial Bureaucracy](../tech_society_statecraft_918.md) - `tech_society_statecraft_918` - tier 7, cost 16,300
+- [Fluid Fleet Templates](../tech_society_fluid_413.md) - `tech_society_fluid_413` - tier 7, cost 16,300
+- [Governor Mansion](../tech_society_statecraft_930.md) - `tech_society_statecraft_930` - tier 7, cost 16,300, rare
+- [Hive Defense Perimeter](../tech_society_12354.md) - `tech_society_12354` - tier 7, cost 16,300
+- [Mothball Fleets](../tech_society_02339.md) - `tech_society_02339` - tier 7, cost 16,300
+- [Occupation Doctrine](../tech_society_12381.md) - `tech_society_12381` - tier 7, cost 16,300
+- [Solar Defense Perimeter](../tech_society_statecraft_980.md) - `tech_society_statecraft_980` - tier 7, cost 16,300, rare
+- [Advanced Holographic Field Training](../tech_society_statecraft_956.md) - `tech_society_statecraft_956` - tier 8, cost 21,400, rare
+- [Alpha Hunting Party](../tech_society_hir_marines_3.md) - `tech_society_hir_marines_3` - tier 8, cost 21,400, rare
+- [Bio-World Creation](../tech_society_14048.md) - `tech_society_14048` - tier 8, cost 1,500, rare
+- [Central Naval Command](../tech_society_holographic_414.md) - `tech_society_holographic_414` - tier 8, cost 21,400
+- [Command School](../tech_society_02247.md) - `tech_society_02247` - tier 8, cost 21,400
+- [Emergency Command Hologram](../tech_society_02261.md) - `tech_society_02261` - tier 8, cost 21,400, rare
+- [Fleet Liaison](../tech_society_02238.md) - `tech_society_02238` - tier 8, cost 21,400
+- [Holographic Command Centre](../tech_society_statecraft_965.md) - `tech_society_statecraft_965` - tier 8, cost 21,400, rare
+- [Holographic Training Centre](../tech_society_statecraft_981.md) - `tech_society_statecraft_981` - tier 8, cost 21,400
+- [Interdimensional Communication Array System](../tech_society_12263.md) - `tech_society_12263` - tier 8, cost 21,400, rare
+- [Klingon Invasion Mastery](../tech_society_kdf_marines_3.md) - `tech_society_kdf_marines_3` - tier 8, cost 21,400, rare
+- [Manifest Destiny](../tech_society_manifest_365.md) - `tech_society_manifest_365` - tier 8, cost 21,400, rare
+- [Prospector's Union](../tech_society_statecraft_916.md) - `tech_society_statecraft_916` - tier 8, cost 21,400
+- [Shielded Thoracic Assembly](../tech_society_statecraft_989.md) - `tech_society_statecraft_989` - tier 8, cost 21,400, dangerous
+- [Global Defense Grid](../tech_society_12357.md) - `tech_society_12357` - tier 9, cost 27,200
+- [Interstellar Warfare](../tech_society_interstellar_410.md) - `tech_society_interstellar_410` - tier 9, cost 27,200
+- [Nano-Repair Bots Injectors](../tech_society_statecraft_964.md) - `tech_society_statecraft_964` - tier 9, cost 27,200, rare
+- [Polity](../tech_society_02223.md) - `tech_society_02223` - tier 9, cost 27,200, rare
+- [Tsunkatse Broadcasting Network](../tech_society_21290.md) - `tech_society_21290` - tier 9, cost 27,200
+- [Vacuum Pressure Nanite Injector](../tech_society_02289.md) - `tech_society_02289` - tier 9, cost 27,200
+- [Admiralty Support Staff](../tech_society_02234.md) - `tech_society_02234` - tier 10, cost 33,800
+- [Advanced Governmental Theory](../tech_society_statecraft_907.md) - `tech_society_statecraft_907` - tier 10, cost 33,800, rare
+- [Aggressive Conditioning](../tech_society_aggressive_418.md) - `tech_society_aggressive_418` - tier 10, cost 33,800
+- [Combat Adaptation Algorithms](../tech_society_02291.md) - `tech_society_02291` - tier 10, cost 33,800
+- [Diplomatic Dispatches](../tech_society_biology_1010.md) - `tech_society_biology_1010` - tier 10, cost 33,800
+- [Fleet Management Procedures](../tech_society_02233.md) - `tech_society_02233` - tier 10, cost 33,800
+- [Galactic Campaigns](../tech_galactic_campaigns.md) - `tech_galactic_campaigns` - tier 10, cost 33,800
+- [Nerve Dampener](../tech_society_nerve_420.md) - `tech_society_nerve_420` - tier 10, cost 33,800
+- [Propaganda Transmissions](../tech_society_administrative_361.md) - `tech_society_administrative_361` - tier 10, cost 33,800
+- [Sovereignty](../tech_society_02337.md) - `tech_society_02337` - tier 10, cost 33,800, rare
+- [Xindi Special Forces](../tech_society_17025.md) - `tech_society_17025` - tier 10, cost 33,800, rare

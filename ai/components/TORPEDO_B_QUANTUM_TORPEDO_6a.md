@@ -1,0 +1,55 @@
+# Light Armor Piercing Quantum Torpedo II
+
+- **Type:** Ship component
+- **ID:** `TORPEDO_B_QUANTUM_TORPEDO_6a`
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_QUANTUM_TORPEDO_6a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_QUANTUM_TORPEDO_6a)
+
+## Properties
+
+- **Type:** Weapon (`weapon`)
+- **Size:** Torpedo (`torpedo`)
+- **Component set:** `QUANTUM_TORPEDO_6a_B`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_quantum_torpedo_6a_torpedo` (frame 1)
+- **File:** `STH_weapons_torpedos.txt`
+
+## Description
+
+Technology Level: 9
+
+Anti-Armor Weapon
+
+Weapon Cost: Standard
+
+Warhead Explosive Yield:
+
+Light Armor Piercing Quantum Torpedo II: 350 Isotons
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Intersecting Geometries Quantum Torpedo](../tech/tech_engineering_intersecting_676.md) (`tech_engineering_intersecting_676`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +18 Alloys
+  - +5.12 Kemocite
+- **Upkeep:**
+  - +0.22 Energy Credits
+  - +0.06 Alloys
+
+## Tags
+
+- `weapon_type_explosive`
+
+## Upgrade path
+
+- **Upgraded from:** [Light Armor Piercing Quantum Torpedo](TORPEDO_B_QUANTUM_TORPEDO_5a.md) (`TORPEDO_B_QUANTUM_TORPEDO_5a`)
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

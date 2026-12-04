@@ -1,0 +1,32 @@
+# L-Gate
+
+- **Type:** Megastructure
+- **ID:** `lgate_base`
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=lgate_base](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=lgate_base)
+
+## Description
+
+An endpoint of an obscure tangle of subspace routes, otherwise inaccessible from normal space.
+
+## Stats
+
+- **Origin:** Vanilla Stellaris definition (hidden on the wiki page unless "Show unused" is on)
+- **Build Time:** none set (not built directly)
+- **Entity:** `gatebuilder_01_gateway_entity`
+- **Construction entity:** `gateway_portal_entity`
+- **Upgrade From:** none in the data
+- **Portrait:** `GFX_megastructure_construction_background`
+- **File:** `lgate.txt`
+
+## Prerequisites
+
+No technology prerequisites in the data.
+
+## Potential (when it appears as an option)
+
+- *Never*
+
+---
+
+[Megastructures index](index.md) | [All areas](../index.md)

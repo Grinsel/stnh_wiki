@@ -1,0 +1,57 @@
+# Social Butterfly
+
+- **Type:** Event
+- **ID:** `STH_abronath_site.207`
+- **Listed in:** [Events > STH_abronath_site](groups/sth-abronath-site.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.207](https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.207)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_abronath_site` (faction: generic, category: misc, 24 events)
+- **Title:** Social Butterfly (text key `STH_abronath_site.207.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_spaceBackground` ([image](https://www.stnewhorizons.org/pictures/spaceBackground.webp))
+- **Source file:** `STH_abronath_site_event.txt`
+
+## Description
+
+Further examinations of the facility has uncovered various facets and information from the civilisation that built them, which has allowed our scientists to gain further understandings and breakthroughs within the field of biology.
+
+## Options (1)
+
+1. Fascinating.
+
+## Option 1 of 1: Fascinating.
+
+Button text key: `STH_abronath_site.207.a`
+
+### Effects
+
+- Add Relic: Middle Abronath Piece
+- **The owner:**
+  - **Large Scaling Research Reward:**
+    - Research Type: Physics Research
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [Shattered Crust](STH_abronath_site.205.md) (`STH_abronath_site.205`) - via option 1 "Interesting."
+
+## Event Chain
+
+Part of a chain of 4 events linked by triggering. Chain start: [Shattered Crust](STH_abronath_site.205.md) (`STH_abronath_site.205`); this event is at depth 1.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [Shattered Crust](STH_abronath_site.205.md) (`STH_abronath_site.205`)
+- depth 1: [Social Butterfly](STH_abronath_site.206.md) (`STH_abronath_site.206`)
+- depth 1: [Social Butterfly](STH_abronath_site.207.md) (`STH_abronath_site.207`) <- **this event**
+- depth 1: [Social Butterfly](STH_abronath_site.208.md) (`STH_abronath_site.208`)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

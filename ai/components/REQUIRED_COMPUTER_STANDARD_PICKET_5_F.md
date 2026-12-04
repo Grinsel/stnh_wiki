@@ -1,0 +1,70 @@
+# Type-6 Isolinear Computer
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_COMPUTER_STANDARD_PICKET_5_F`
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_PICKET_5_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_PICKET_5_F)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_computer`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_computer_standard_picket_5` (frame 1)
+- **File:** `STH_computer_components.txt`
+
+## Description
+
+Ship Computer
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+Technology Level: 6
+
+Theoretical Peak Performance: 210 Sextillion calculations per second
+
+Our understanding of Isolinear chip technology has given us the ability to design a new type of computer component that will feature these advanced nanoprocessors to aid in the tactical simulations of our starships weapons, however, due to the easily corruptible nature of these chips, our weapon damage will be very similar to that of our Duotronic based computers.
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** -75
+
+## Prerequisites (1)
+
+Technologies required to use this component:
+
+- [Isolinear Computers](../tech/tech_physics_isolinear_6.md) (`tech_physics_isolinear_6`)
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +102 Alloys
+- **Upkeep:**
+  - +0.25 Alloys
+  - +0.98 Energy Credits
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +9 Accuracy
+  - +30 Tracking
+
+## Upgrade path
+
+- **Upgrades to:** [Type-6 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_PICKET_6_F.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_6_F`)
+- **Upgraded from:** [Type-6 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_PICKET_4_F.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_4_F`)
+- **Upgrade path from here:** Type-6 Isolinear Computer -> [Type-6 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_PICKET_6_F.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_6_F`) -> [Type-6 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_PICKET_7_F.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_7_F`)
+
+## Same component set
+
+740 other components belong to set `required_computer` (too many to list here).
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

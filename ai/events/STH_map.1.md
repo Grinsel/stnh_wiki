@@ -1,0 +1,173 @@
+# STH_map.1
+
+- **Type:** Event
+- **ID:** `STH_map.1`
+- **Listed in:** [Events > STH_map](groups/sth-map.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_map&selectedEvent=STH_map.1](https://www.stnewhorizons.org/events.html?namespace=STH_map&selectedEvent=STH_map.1)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_map` (faction: generic, category: misc, 3 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_map_setup.txt`
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **For every system:**
+  - **If the following is true:**
+    - Star flag *"drone_system_1"* is set
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **95:**
+      - **5:**
+        - Create Drone Country: **yes**
+        - **Random System Planet:**
+          - **Where:**
+            - Has Deposit For: Mining Station
+          - **Target "drone country":**
+            - Remember this as target *"mining_drones"*
+            - **Create a new fleet:**
+              - Name: Ancient Mining Drones
+              - **Effect:**
+                - Transfer ownership to: Target "drone country"
+                - **Repeat while:**
+                  - `count = 10`
+                  - **Create a new ship:**
+                    - Name:
+                    - Design: NAME Ancient Mining Drone
+                - **Repeat while:**
+                  - `count = 4`
+                  - **Create a new ship:**
+                    - Name:
+                    - Design: NAME Ancient Combat Drone
+                - Set Location: PREVPREV
+                - Set Fleet Stance: Aggressive
+                - Set Aggro Range Measure From: Return Point
+                - +150 Set Aggro Range
+          - **Create Mining Station:**
+            - Owner: Event Target:Mining Drones
+  - **If the following is true:**
+    - Star flag *"drone_system_2"* is set
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **95:**
+      - **3:**
+        - Create Drone Country: **yes**
+        - **Random System Planet:**
+          - **Where:**
+            - Has Deposit For: Mining Station
+          - Set Deposit: Ancient Mine
+          - **Target "drone country":**
+            - Remember this as target *"mining_drones"*
+            - **Create a new fleet:**
+              - Name: NAME Ancient Mining Drones
+              - **Effect:**
+                - Transfer ownership to: Target "drone country"
+                - **Repeat while:**
+                  - `count = 10`
+                  - **Create a new ship:**
+                    - Name:
+                    - Design: NAME Ancient Mining Drone
+                - **Repeat while:**
+                  - `count = 4`
+                  - **Create a new ship:**
+                    - Name:
+                    - Design: NAME Ancient Combat Drone
+                - Set Location: PREVPREV
+                - Set Fleet Stance: Aggressive
+                - Set Aggro Range Measure From: Return Point
+                - +150 Set Aggro Range
+                - **Queue Actions:**
+                  - **Repeat:**
+                    - **Wait:**
+                      - +999 Duration
+                      - +10
+          - **Create Mining Station:**
+            - Owner: Event Target:Mining Drones
+      - **2:**
+        - Create Drone Country: **yes**
+        - **Random System Planet:**
+          - **Where:**
+            - Has Deposit For: Mining Station
+          - **Target "drone country":**
+            - Remember this as target *"mining_drones"*
+            - **Create a new fleet:**
+              - Name: Ancient Mining Destroyers
+              - **Effect:**
+                - Transfer ownership to: Target "drone country"
+                - **Repeat while:**
+                  - `count = 30`
+                  - **Create a new ship:**
+                    - Name:
+                    - Design: NAME Ancient Destroyer
+                - Set Location: PREVPREV
+                - Set Fleet Stance: Aggressive
+                - Set Aggro Range Measure From: Return Point
+                - +150 Set Aggro Range
+                - **Queue Actions:**
+                  - **Repeat:**
+                    - **Wait:**
+                      - +999 Duration
+                      - +10
+          - **Create Mining Station:**
+            - Owner: Event Target:Mining Drones
+  - **If the following is true:**
+    - Star flag *"elite_system"* is set
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **95:**
+      - **2:**
+        - Create Crystal Country: **yes**
+        - **Random System Planet:**
+          - **Where:**
+            - Is Star: **yes**
+          - **Target "crystal country":**
+            - Remember this as target *"elite1_owner"*
+            - **Create a new fleet:**
+              - Name: Crystalline Entity
+              - **Effect:**
+                - Transfer ownership to: Target "crystal country"
+                - **Create a new ship:**
+                  - Name: NAME Crystal Nidus
+                  - Design: NAME Crystal Nidus
+                - **Set Location:**
+                  - **Target:** prevprev
+                  - +210 Distance
+                  - +0 Angle
+  - **If the following is true:**
+    - Star flag *"void_system"* is set
+  - **Then do:**
+    - **Randomly choose one of:**
+      - **95:**
+      - **2:**
+        - Create Cloud Country: **yes**
+        - **Random System Planet:**
+          - **Where:**
+            - Is Star: **yes**
+          - **Target "cloud country":**
+            - **If the following is true:**
+              - **Not:** Has active modifier **Cloud Power**
+            - **Then do:**
+              - Apply modifier **"Cloud Power"** for -1 days
+            - +500 Set Aggro Range
+            - **Create a new fleet:**
+              - Name: Void Cloud
+              - **Effect:**
+                - Transfer ownership to: Target "cloud country"
+                - **Create a new ship:**
+                  - Name:
+                  - Design: NAME Cloud Entity
+                - Set Location: PREVPREV
+                - Set Fleet Stance: Aggressive
+                - Set Aggro Range Measure From: Self
+                - +500 Set Aggro Range
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

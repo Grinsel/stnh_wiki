@@ -1,0 +1,45 @@
+# Spokane Class Refit
+
+- **Type:** Technology
+- **ID:** `tech_engineering_spokane`
+- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_spokane](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_spokane)
+
+## Properties
+
+- **Area:** Engineering
+- **Category:** Industry
+- **Tier:** 8
+- **Research cost:** 21400
+- **Weight:** 0 (base weight for being offered as a research option)
+- **Rare:** Yes
+- **Dangerous:** No
+- **Reverse-engineerable:** Yes
+- **Species access:** All species
+- **Icon:** `tech_icon_starfleet_command`
+
+## Description
+
+A major planned refit to these vessels to bring them in line with the lastest technological breakthroughs.
+
+## Prerequisites
+
+None (starting technology or no tech requirement).
+
+## Leads to
+
+None (no other technology requires this one).
+
+## Effects
+
+None listed.
+
+## Unlocks
+
+No unlocks are listed in the wiki data.
+
+The in-game tooltip of this technology has a hand-written unlock entry (game script `prereqfor_desc`, kind `custom`). Its title and text are not part of the wiki data, so they cannot be shown here.
+
+---
+
+[Technologies index](index.md) | [All areas](../index.md)

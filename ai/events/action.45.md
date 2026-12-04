@@ -1,0 +1,49 @@
+# action.45
+
+- **Type:** Event
+- **ID:** `action.45`
+- **Listed in:** [Events > action](groups/action.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.45](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.45)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `action` (faction: generic, category: misc, 78 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `on_action_events.txt`
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- Trigger event [action.44](action.44.md)
+- **The source:**
+  - Trigger event [action.44](action.44.md)
+
+## Triggered by On-Actions
+
+The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):
+
+- `on_status_quo`
+
+## Triggers (1)
+
+Events this event fires:
+
+- [`action.44`](action.44.md) - from the event's own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 2 events linked by triggering. Chain start: [`action.45`](action.45.md) (this event); this event is at depth 0.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [`action.45`](action.45.md) <- **this event**
+- depth 1: [`action.44`](action.44.md)
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

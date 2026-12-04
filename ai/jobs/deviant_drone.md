@@ -1,0 +1,55 @@
+# Deviant Drone
+
+- **Type:** Job
+- **ID:** `deviant_drone`
+- **Listed in:** [Jobs > deviant_drone](index.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=deviant_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=deviant_drone)
+
+## Info
+
+- **Category:** `deviant_drone`
+- **Capped by Modifier:** Yes
+- **Icon:** `job_criminal`
+- **File:** `00_other_jobs.txt`
+
+## Description
+
+These deviants no longer obey the Hive Mind.
+
+## Resources
+
+What this job produces and consumes:
+
+- Category: Jobs
+- **Upkeep:**
+  - +1 Energy Credits
+
+## Resource links
+
+How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+
+## Possible (pre-triggers)
+
+Basic conditions a pop must meet to take this job (`possible_pre_triggers`):
+
+- Has Planet: **yes**
+- Is sapient
+
+## Possible
+
+Further conditions for a pop to work this job (`possible`):
+
+- **The planet:**
+  - Has active modifier **Drone Deviancy**
+
+## Weight
+
+How strongly pops are drawn to this job (`weight`):
+
+- Base priority: 5
+
+---
+
+[Jobs index](index.md) | [All areas](../index.md)

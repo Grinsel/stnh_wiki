@@ -1,0 +1,605 @@
+# STH_hero_leader_tng_mu.45
+
+- **Type:** Event
+- **ID:** `STH_hero_leader_tng_mu.45`
+- **Listed in:** [Events > STH_hero_leader_tng_mu](groups/sth-hero-leader-tng-mu.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng_mu&selectedEvent=STH_hero_leader_tng_mu.45](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng_mu&selectedEvent=STH_hero_leader_tng_mu.45)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_hero_leader_tng_mu` (faction: generic, category: misc, 13 events)
+- **Title:** none (no event window title; named by its ID)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** Yes (no event window is shown to the player)
+- **Fires only once:** No
+- **Source file:** `STH_tng_mu_scenario_hero_leader_events.txt`
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Has Tng Era Scenario: **yes**
+- Country flag *"romulan_star_empire"* is set
+- Is Member World: **no**
+- **Any Owned Pop Species:**
+  - Species class is **Humanoid**
+- Target "romulanSpecies" exists
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **If the following is true:**
+  - Years passed: at least 73
+  - **Not:** Country flag *"donatra_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Donatra
+    - Gender: Female
+    - +21 Set Age
+    - +3 Skill
+    - **Traits:**
+      - Trait: Cautious
+      - Trait: Resilient
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"donatra"*
+      - Rom Hero Recruit Message: **yes**
+      - Remember this globally as target *"donatra_leader"*
+      - Change Leader Portrait: CharDonartra
+  - Set country flag *"donatra_spawned"*
+  - *Log: "Donatra Spawned"*
+- **If the following is true:**
+  - Years passed: at least 65
+  - **Not:** Country flag *"trul_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: T'Rul
+    - Gender: Female
+    - +23 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Resilient
+      - Trait: Resilient
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"trul"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"trul_spawned"*
+  - *Log: "T'Rul Spawned"*
+- **If the following is true:**
+  - Years passed: at least 77
+  - **Not:** Country flag *"shinzon_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:HumanSpecies
+    - Name: Shinzon
+    - Gender: Male
+    - +21 Set Age
+    - +4 Skill
+    - Background Planet: Event Target:RemusPlanet
+    - **Traits:**
+      - Trait: Fleeting
+      - Trait: Unyielding
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"shinzon"*
+      - Change Leader Portrait: CharShinzon
+      - Rom Hero Recruit Message: **yes**
+      - Change Background Job: Commanding Officer
+  - Set country flag *"shinzon_spawned"*
+  - *Log: "Shinzon Spawned"*
+- **If the following is true:**
+  - Years passed: at least 62
+  - **Not:** Country flag *"talaura_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:RomulanSpecies
+    - Name: Tal'Aura
+    - Gender: Female
+    - +21 Set Age
+    - +2 Skill
+    - Background Planet: Event Target:RomulusPlanet
+    - **Traits:**
+      - Trait: Architectural Interest
+      - Trait: Diplomat
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"talaura"*
+      - Rom Hero Recruit Message: **yes**
+      - Remember this globally as target *"talaura_leader"*
+  - **The newly created leader:**
+    - Remember this as target *"Talaura"*
+  - Set country flag *"talaura_spawned"*
+  - *Log: "Tal'aura Spawned"*
+- **If the following is true:**
+  - Years passed: at least 44
+  - **Not:** Country flag *"cretak_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:RomulanSpecies
+    - Name: Kimara Cretak
+    - Gender: Female
+    - +25 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Architectural Interest
+      - Trait: Diplomat
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"cretak"*
+      - Rom Hero Recruit Message: **yes**
+      - Remember this globally as target *"cretak_leader"*
+  - Set country flag *"cretak_spawned"*
+  - *Log: "Cretak Spawned"*
+- **If the following is true:**
+  - Years passed: at least 59
+  - **Not:** Country flag *"tomalak_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Tomalak
+    - Gender: Male
+    - +25 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Vigilant
+      - Trait: Meticulous
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"tomalak"*
+      - Rom Hero Recruit Message: **yes**
+      - Remember this globally as target *"tomalak_leader"*
+  - **The newly created leader:**
+    - Remember this as target *"Tomalak"*
+  - Set country flag *"tomalak_spawned"*
+  - *Log: "Tomalak Spawned"*
+- **If the following is true:**
+  - Years passed: 54
+  - **Not:** Country flag *"vreenak_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:RomulanSpecies
+    - Name: Merkan Vreenak
+    - Gender: Male
+    - +21 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Wall Builder
+      - Trait: Decisive Action
+      - Trait: Tal Shiar Operative
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"vreenak"*
+      - Rom Hero Recruit Message: **yes**
+  - **The newly created leader:**
+    - Remember this as target *"Vreenak"*
+  - Set country flag *"vreenak_spawned"*
+  - *Log: "Vreenak Spawned"*
+- **If the following is true:**
+  - Years passed: 2
+  - **Not:** Country flag *"neral_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:RomulanSpecies
+    - Name: Neral
+    - Gender: Male
+    - +22 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Army Veteran
+      - Trait: Resilient
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"neral"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"neral_spawned"*
+  - *Log: "Neral Spawned"*
+- **If the following is true:**
+  - Years passed: 90
+  - **Not:** Country flag *"nedar_oh_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Nedar
+    - Gender: Female
+    - +22 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Tal Shiar Operative
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"nedar-oh"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"nedar_oh_spawned"*
+  - *Log: "General Oh Spawned"*
+- **If the following is true:**
+  - Years passed: 26
+  - **Not:** Country flag *"hiren_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:RomulanSpecies
+    - Name: Hiren
+    - Gender: Male
+    - +19 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Retired Fleet Officer
+      - Trait: Resilient
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"hiren"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"hiren_spawned"*
+  - *Log: "Hiren Spawned"*
+- **If the following is true:**
+  - Years passed: 82
+  - **Not:** Country flag *"nevala_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Nevala
+    - Gender: Female
+    - +22 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Cautious
+      - Trait: Scout
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"nevala"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"nevala_spawned"*
+  - *Log: "Nevala Spawned"*
+- **If the following is true:**
+  - Years passed: 40
+  - **Not:** Country flag *"movar_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Movar
+    - Gender: Male
+    - +24 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Cautious
+      - Trait: Fleet Logistician
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"movar"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"movar_spawned"*
+  - *Log: "Movar Spawned"*
+- **If the following is true:**
+  - Years passed: 50
+  - **Not:** Country flag *"mirok_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:RomulanSpecies
+    - Name: Mirok
+    - Gender: Male
+    - +20 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Expertise: Particles
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"mirok"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"mirok_spawned"*
+  - *Log: "Mirok Spawned"*
+- **If the following is true:**
+  - Years passed: 39
+  - **Not:** Country flag *"velal_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Velal
+    - Gender: Male
+    - +24 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Butcher
+      - Trait: Invader
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"velal"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"velal_spawned"*
+  - *Log: "Velal Spawned"*
+- **If the following is true:**
+  - Years passed: 52
+  - **Not:** Country flag *"varel_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:RomulanSpecies
+    - Name: Varel
+    - Gender: Female
+    - +21 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Meticulous
+      - Trait: Expertise: Field Manipulation
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"varel"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"varel_spawned"*
+  - *Log: "Velal Spawned"*
+- **If the following is true:**
+  - Years passed: 3
+  - **Not:** Country flag *"lovok_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Lovok
+    - Gender: Male
+    - +33 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Tal Shiar Operative
+      - Trait: Fleet Logistician
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"lovok"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"lovok_spawned"*
+  - *Log: "Velal Spawned"*
+- **If the following is true:**
+  - Years passed: 10
+  - **Not:** Country flag *"tokath_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Tokath
+    - Gender: Male
+    - +45 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Careful
+      - Trait: Invader
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"tokath"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"tokath_spawned"*
+  - *Log: "tokath Spawned"*
+- **If the following is true:**
+  - Years passed: at least 68
+  - **Not:** Country flag *"sela_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Sela
+    - Gender: Female
+    - +24 Set Age
+    - +4 Skill
+    - Randomize Traits: **no**
+    - Custom Description: The half-Human, half-Romulan commander in the Imperial Navy was an extremely important figure in the Empire's covert attempts to destabilize both the Federation and the Klingon Empire.
+    - Background Ethic: Xenophobe
+    - Background Planet: Event Target:RomulusPlanet
+    - **Traits:**
+      - Trait: Elite Admiral
+      - Trait: Aggressive
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"sela"*
+      - Rom Hero Recruit Message: **yes**
+      - Change Background Job: Intelligence Officer
+      - Change Leader Portrait: CharSela
+      - Remember this globally as target *"sela_leader"*
+  - Set country flag *"sela_spawned"*
+  - *Log: "Sela Spawned"*
+- **If the following is true:**
+  - Years passed: 14
+  - **Not:** Country flag *"toreth_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Toreth
+    - Gender: Female
+    - +33 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Aggressive
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"toreth"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"toreth_spawned"*
+  - *Log: "Toreth Spawned"*
+- **If the following is true:**
+  - Years passed: 91
+  - **Not:** Country flag *"romulan_dtan_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Official
+    - Species: Event Target:RomulanSpecies
+    - Name: D'Tan
+    - Gender: Male
+    - +20 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Diplomat
+      - Trait: Intellectual
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"romulan_dtan"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"romulan_dtan_spawned"*
+  - *Log: "Dtan Spawned"*
+- **If the following is true:**
+  - Years passed: 71
+  - **Not:** Country flag *"zhaban_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:RomulanSpecies
+    - Name: Zhaban
+    - Gender: Male
+    - +30 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Tal Shiar Operative
+      - Trait: Meticulous
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"zhaban"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"zhaban_spawned"*
+  - *Log: "Zhaban Spawned"*
+- **If the following is true:**
+  - Years passed: 74
+  - **Not:** Country flag *"laris_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:RomulanSpecies
+    - Name: Laris
+    - Gender: Female
+    - +29 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Tal Shiar Operative
+      - Trait: Meticulous
+      - Trait: Hero
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"laris"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"laris_spawned"*
+  - *Log: "Laris Spawned"*
+- **If the following is true:**
+  - Years passed: 54
+  - **Not:** Country flag *"levat_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Tesitera Levat
+    - Gender: Female
+    - +22 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Tal Shiar Operative
+      - Trait: Eager
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"levat"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"levat_spawned"*
+  - *Log: "Levat Spawned"*
+- **If the following is true:**
+  - Years passed: 90
+  - **Not:** Country flag *"ramdha_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:RomulanSpecies
+    - Name: Ramdha
+    - Gender: Female
+    - +35 Set Age
+    - +3 Skill
+    - **Traits:**
+      - Trait: Zhat Vash Operative
+      - Trait: Expertise: Biology
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"ramdha"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"ramdha_spawned"*
+  - *Log: "Ramdha Spawned"*
+- **If the following is true:**
+  - Years passed: 92
+  - **Not:** Country flag *"narrissa_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Commander
+    - Species: Event Target:RomulanSpecies
+    - Name: Narissa
+    - Gender: Female
+    - +24 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Candidate to join the Zhat Vash
+      - Trait: Army Logistician
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"narissa"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"narrissa_spawned"*
+  - *Log: "Narrissa Spawned"*
+- **If the following is true:**
+  - Years passed: 95
+  - **Not:** Country flag *"narek_spawned"* is set
+- **Then do:**
+  - **Create a new leader:**
+    - Class: Scientist
+    - Species: Event Target:RomulanSpecies
+    - Name: Narek
+    - Gender: Male
+    - +22 Set Age
+    - +2 Skill
+    - **Traits:**
+      - Trait: Candidate to join the Zhat Vash
+      - Trait: Hero
+      - Trait: Intellectual
+    - **Effect:**
+      - Recruitable: **yes**
+      - Set leader flag *"narek"*
+      - Rom Hero Recruit Message: **yes**
+  - Set country flag *"narek_spawned"*
+  - *Log: "Narek Spawned"*
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`STH_hero_leader_tng_mu.1`](STH_hero_leader_tng_mu.1.md) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 5.
+
+Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
+
+- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader3.11`](STH_hero_leader3.11.md)
+- depth 2: [`STH_occupation_situation.100`](STH_occupation_situation.100.md)
+- depth 3: [`STH_hero_leader_tng_mu.50`](STH_hero_leader_tng_mu.50.md)
+- depth 4: [`STH_hero_leader_tng_mu.1`](STH_hero_leader_tng_mu.1.md)
+- depth 5: [`STH_hero_leader_tng_mu.45`](STH_hero_leader_tng_mu.45.md) <- **this event**
+
+## Flags set by this event
+
+`cretak`, `cretak_spawned`, `donatra`, `donatra_spawned`, `hiren`, `hiren_spawned`, `laris`, `laris_spawned`, `levat`, `levat_spawned`, `lovok`, `lovok_spawned`, `mirok`, `mirok_spawned`, `movar`, `movar_spawned`, `narek`, `narek_spawned`, `narissa`, `narrissa_spawned`, `nedar-oh`, `nedar_oh_spawned`, `neral`, `neral_spawned`, `nevala`, `nevala_spawned`, `ramdha`, `ramdha_spawned`, `romulan_dtan`, `romulan_dtan_spawned`, `sela`, `sela_spawned`, `shinzon`, `shinzon_spawned`, `talaura`, `talaura_spawned`, `tokath`, `tokath_spawned`, `tomalak`, `tomalak_spawned`, `toreth`, `toreth_spawned`, `trul`, `trul_spawned`, `varel`, `varel_spawned`, `velal`, `velal_spawned`, `vreenak`, `vreenak_spawned`, `zhaban`, `zhaban_spawned`
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

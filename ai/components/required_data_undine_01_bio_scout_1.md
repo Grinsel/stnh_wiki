@@ -1,0 +1,62 @@
+# Bio-Scout
+
+- **Type:** Ship component
+- **ID:** `required_data_undine_01_bio_scout_1`
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_undine_01_bio_scout_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_undine_01_bio_scout_1)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_data_undine_01_bio_scout`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_data_undine_01_bio_scout_1` (frame 1)
+- **File:** `STH_unique_data_components.txt`
+
+## Description
+
+Archetype: Bio-Scout
+
+Archetype: The smallest and most easily grown undine vessel, limited combat powers and used primarily as a recon vessel.
+
+Bio-Scout
+
+Max Tech Level: 10
+
+Warp Core Size:
+
+Computer Size:
+
+Shield Size:
+
+Thruster Size:
+
+Hull Size:
+
+Ship Class: The smallest and most easily grown undine vessel, limited combat powers and used primarily as a recon vessel.
+
+Refit: %N/C%
+
+## Stats
+
+Power: negative values consume ship power, positive values provide it.
+
+- **Power:** 500
+
+## Prerequisites
+
+None (no technology required).
+
+## Resources
+
+- Category: Components
+- **Cost:**
+  - +5 Alloys
+- **Upkeep:**
+  - +0.01 Alloys
+  - +0.04 Energy Credits
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)

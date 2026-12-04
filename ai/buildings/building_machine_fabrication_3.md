@@ -1,0 +1,93 @@
+# Fabrication Complex III
+
+- **Type:** Building
+- **ID:** `building_machine_fabrication_3`
+- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_machine_fabrication_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_machine_fabrication_3)
+
+## Properties
+
+- **Category:** Manufacturing (`manufacturing`)
+- **Build Time:** 360 days
+- **Capital building:** No
+- **Can be built:** No
+- **Can be demolished:** Yes
+- **Building sets:** `industrial`, `factory`, `foundry`, `mining`
+- **Icon:** `building_borg_fabrication_complex_2`
+- **File:** `STH_buildings.txt`
+
+## Description
+
+Manufacturing Building Replication technology combined with massive assembly lines and an ever increasing complexity of machinery allows for the creation of a massive amount of goods. Fabricators allow the player to create a range of possible goods. The fabricated good on this planet can be controlled and adjusted via the Decisions menu. This building is equivalent to a level 3 Manufacturing Building.
+
+## Prerequisites (1)
+
+All of these technologies must be researched before the building becomes available:
+
+- [Nanite Transformation](../tech/tech_society_12553.md) (`tech_society_12553`)
+
+## Upgraded from
+
+- [Fabrication Complex II](building_machine_fabrication_2.md) (`building_machine_fabrication_2`)
+
+## Upgrade chain (3 levels)
+
+1. [Fabrication Complex I](building_machine_fabrication_1.md) (`building_machine_fabrication_1`)
+2. [Fabrication Complex II](building_machine_fabrication_2.md) (`building_machine_fabrication_2`)
+3. [Fabrication Complex III](building_machine_fabrication_3.md) (`building_machine_fabrication_3`) (this building)
+
+## Resources
+
+Cost to build, upkeep and production:
+
+- Category: Buildings
+- **Cost:**
+  - +600 Minerals
+- **Upkeep:**
+  - +39 Energy Credits
+  - +39 Minerals
+
+## Jobs provided (2)
+
+Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
+
+- [Matter Synthesiser](../jobs/commerce_machine.md) (`commerce_machine`): +300 (planet modifier)
+- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
+
+## Resource links
+
+How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
+
+- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -39, [Minerals](../resources/minerals.md) (`minerals`) -39
+
+## Modifiers
+
+- **Planet Modifier:**
+  - +300 Commerce Machine Jobs
+  - +25% Job Efficiency for Metallurgist jobs
+- **Triggered Planet Modifier:**
+  - **Potential:**
+    - The owner exists
+    - **The owner:**
+      - Is Robot Country: **yes**
+  - **Modifier:**
+    - +100 Maintenance Drone Robot Jobs
+
+## Potential
+
+Conditions for the building to appear in the build list (`potential`):
+
+- The owner exists
+- **The owner:**
+  - Is Assimilator Tech: **yes**
+- Non Standard Non Industrial Capitals: **no**
+
+## Allow
+
+Conditions that must be met to build it (`allow`):
+
+- Requires Capital 4: **yes**
+
+---
+
+[Buildings index](index.md) | [All areas](../index.md)

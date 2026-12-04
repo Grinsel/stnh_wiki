@@ -1,0 +1,80 @@
+# Bribe Failed
+
+- **Type:** Event
+- **ID:** `STH_traditions.55`
+- **Listed in:** [Events > STH_traditions](groups/sth-traditions.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_traditions&selectedEvent=STH_traditions.55](https://www.stnewhorizons.org/events.html?namespace=STH_traditions&selectedEvent=STH_traditions.55)
+
+## Properties
+
+- **Event type:** Country (`country_event`)
+- **Namespace:** `STH_traditions` (faction: generic, category: misc, 22 events)
+- **Title:** Bribe Failed (text key `STH_traditions.55.name`)
+- **Triggered only:** Yes (fires only when another event, effect or on_action calls it)
+- **Hidden:** No (shows an event window)
+- **Fires only once:** No
+- **Picture:** `sth_GFX_evt_ferengi_ship` ([image](https://www.stnewhorizons.org/pictures/ferengi_ship.webp))
+- **Source file:** `STH_tradition_events.txt`
+
+## Description
+
+Curses! Curses! Clearly \[bribe_leader_choosen_intel.GetName\] was not wise or capable of navigating the Great River and they have been grounded on its shores.
+
+All this means that we have wasted our Latinum and failed to gain the precious intel on \[bribe_country_choosen_intel.GetName\].
+
+## Trigger Conditions
+
+The event can only fire if:
+
+- Country flag *"ferengi_alliance"* is set
+
+## Immediate Effects
+
+Executed as soon as the event fires, before the player picks an option:
+
+- **Pick a random country:**
+  - **Where:**
+    - Country flag *"bribe_country_choosen"* is set
+  - Remember this as target *"bribe_country_choosen_intel"*
+- **Pick a random owned leader:**
+  - **Where:**
+    - Leader flag *"bribe_leader_choosen"* is set
+  - Remember this as target *"bribe_leader_choosen_intel"*
+
+## Options (1)
+
+1. Curses.
+
+## Option 1 of 1: Curses.
+
+Button text key: `STH_traditions.55.a`
+
+### Effects
+
+- **Pick a random owned leader:**
+  - **Where:**
+    - Leader flag *"bribe_leader_choosen"* is set
+  - -50 Add Experience
+
+## Triggered By (1)
+
+Events that fire this event:
+
+- [`STH_traditions.53`](STH_traditions.53.md) - via its own effects (not a specific option)
+
+## Event Chain
+
+Part of a chain of 6 events linked by triggering. Chain start: [Every Man Has His Price](STH_traditions.50.md) (`STH_traditions.50`); this event is at depth 4.
+
+All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
+
+- depth 0: [Every Man Has His Price](STH_traditions.50.md) (`STH_traditions.50`)
+- depth 1: [Every Man Has His Price](STH_traditions.51.md) (`STH_traditions.51`)
+- depth 2: [Every Man Has His Price](STH_traditions.52.md) (`STH_traditions.52`)
+- depth 3: [`STH_traditions.53`](STH_traditions.53.md)
+- depth 4: [Bribe Successful](STH_traditions.54.md) (`STH_traditions.54`)
+- depth 4: [Bribe Failed](STH_traditions.55.md) (`STH_traditions.55`) <- **this event**
+
+---
+
+[Events index](index.md) | [All areas](../index.md)

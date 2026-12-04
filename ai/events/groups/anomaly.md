@@ -1,0 +1,281 @@
+# Events > anomaly
+
+273 entries.
+
+Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
+
+Up: [Events](../index.md) | [All areas](../../index.md)
+
+- [Coprolite Asteroid](../anomaly.1.md) - `anomaly.1` - Ship event, 1 option, triggered only
+- [Pirate Treasure](../anomaly.5.md) - `anomaly.5` - Ship event, 2 options, triggered only
+- [Asteroid Fauna](../anomaly.10.md) - `anomaly.10` - Ship event, 2 options, triggered only
+- [Asteroid Fossils](../anomaly.15.md) - `anomaly.15` - Ship event, 1 option, triggered only
+- [Derelict Shipyard](../anomaly.25.md) - `anomaly.25` - Ship event, 2 options, triggered only
+- [Junkyard](../anomaly.30.md) - `anomaly.30` - Ship event, 2 options, triggered only
+- [Crashed Scout Craft](../anomaly.35.md) - `anomaly.35` - Ship event, 2 options, triggered only
+- [Automated Mining Base](../anomaly.40.md) - `anomaly.40` - Ship event, 3 options, triggered only
+- [Weapons Target Range](../anomaly.50.md) - `anomaly.50` - Ship event, 1 option, triggered only
+- [Asteroid Collision](../anomaly.55.md) - `anomaly.55` - Ship event, 2 options, triggered only
+- [Exotic Radiation](../anomaly.60.md) - `anomaly.60` - Ship event, 1 option, triggered only
+- [Crashed Ore Freighter](../anomaly.65.md) - `anomaly.65` - Ship event, 1 option, triggered only
+- [Rock Brain](../anomaly.75.md) - `anomaly.75` - Ship event, 2 options, triggered only
+- [Rock Migraine](../anomaly.80.md) - `anomaly.80` - Ship event, 1 option, triggered only
+- [Gossiping Planets](../anomaly.85.md) - `anomaly.85` - Ship event, 1 option, triggered only
+- [Grasping Vines](../anomaly.90.md) - `anomaly.90` - Ship event, 1 option, triggered only
+- [Grassy Militia](../anomaly.91.md) - `anomaly.91` - Ship event, 1 option, triggered only
+- [Important to Someone Else](../anomaly.95.md) - `anomaly.95` - Ship event, 3 options, triggered only
+- [Terra Firma](../anomaly.96.md) - `anomaly.96` - Ship event, 3 options, triggered only
+- [Catching up with a Pioneer](../anomaly.100.md) - `anomaly.100` - Ship event, 1 option, triggered only
+- [Old-Timey Tunes](../anomaly.105.md) - `anomaly.105` - Ship event, 3 options, triggered only
+- [Terra Firma](../anomaly.106.md) - `anomaly.106` - Ship event, 3 options, triggered only
+- [Voices From the Past](../anomaly.110.md) - `anomaly.110` - Ship event, 1 option, triggered only
+- [Cell Cells](../anomaly.115.md) - `anomaly.115` - Ship event, 1 option, triggered only
+- [Eddic, Monolithic](../anomaly.120.md) - `anomaly.120` - Ship event, 2 options, triggered only
+- [Eddic, Monolithic](../anomaly.121.md) - `anomaly.121` - Country event, 2 options, triggered only
+- [Gravity Crush](../anomaly.130.md) - `anomaly.130` - Ship event, 1 option, triggered only
+- [Abandoned Amusement Park](../anomaly.135.md) - `anomaly.135` - Ship event, 1 option, triggered only
+- [What Music They Make](../anomaly.145.md) - `anomaly.145` - Ship event, 1 option, triggered only
+- [Below Zro](../anomaly.150.md) - `anomaly.150` - Ship event, 1 option, triggered only
+- [Purple Rain](../anomaly.160.md) - `anomaly.160` - Ship event, 1 option, triggered only
+- [Old Gods: Shrine to the Benefactress](../anomaly.165.md) - `anomaly.165` - Ship event, 1 option, triggered only
+- [Old Gods: Shrine to the Undaunted](../anomaly.166.md) - `anomaly.166` - Ship event, 1 option, triggered only
+- [Old Gods: Shrine to the Percipient](../anomaly.167.md) - `anomaly.167` - Ship event, 1 option, triggered only
+- [Old Gods: Revelation](../anomaly.168.md) - `anomaly.168` - Country event, 4 options, triggered only
+- [The Exile](../anomaly.170.md) - `anomaly.170` - Ship event, 2 options, triggered only
+- [Cold and Empty](../anomaly.171.md) - `anomaly.171` - Ship event, 1 option, triggered only
+- [Down Below](../anomaly.172.md) - `anomaly.172` - Ship event, 1 option, triggered only
+- [Salty](../anomaly.175.md) - `anomaly.175` - Ship event, 1 option, triggered only
+- [Nimkip](../anomaly.180.md) - `anomaly.180` - Ship event, 5 options, triggered only
+- [Moon Projection](../anomaly.190.md) - `anomaly.190` - Ship event, 1 option, triggered only
+- [Misty Shores](../anomaly.195.md) - `anomaly.195` - Ship event, 1 option, triggered only
+- [Geothermal](../anomaly.200.md) - `anomaly.200` - Ship event, 1 option, triggered only
+- [Completely Leveled](../anomaly.205.md) - `anomaly.205` - Ship event, 1 option, triggered only
+- [Dimensional Pocket](../anomaly.210.md) - `anomaly.210` - Ship event, 1 option, triggered only
+- [Dimensional Drift](../anomaly.211.md) - `anomaly.211` - Ship event, 3 options, triggered only
+- [anomaly.212](../anomaly.212.md) - `anomaly.212` - Ship event, 0 options, hidden, triggered only
+- [Cornucopicturesque](../anomaly.215.md) - `anomaly.215` - Ship event, 1 option, triggered only
+- [Mineralistic](../anomaly.220.md) - `anomaly.220` - Ship event, 1 option, triggered only
+- [Swirling Shadows](../anomaly.225.md) - `anomaly.225` - Ship event, 1 option, triggered only
+- [Grimacing](../anomaly.230.md) - `anomaly.230` - Ship event, 2 options, triggered only
+- [Tactical Terraforming](../anomaly.231.md) - `anomaly.231` - Ship event, 1 option, triggered only
+- [Tactical Terraforming Failed](../anomaly.232.md) - `anomaly.232` - Ship event, 1 option, triggered only
+- [Tactical Terraforming Successful](../anomaly.233.md) - `anomaly.233` - Ship event, 1 option, triggered only
+- [Lightshow](../anomaly.235.md) - `anomaly.235` - Ship event, 2 options, triggered only
+- [Deceptive Giant](../anomaly.240.md) - `anomaly.240` - Ship event, 1 option, triggered only
+- [Eden Overrun](../anomaly.245.md) - `anomaly.245` - Ship event, 1 option, triggered only
+- [A Whiff of Something](../anomaly.250.md) - `anomaly.250` - Ship event, 1 option, triggered only
+- [A Whiff of Something](../anomaly.251.md) - `anomaly.251` - Ship event, 1 option, triggered only
+- [Apocalypse Past](../anomaly.255.md) - `anomaly.255` - Ship event, 2 options, triggered only
+- [An Interesting Find](../anomaly.256.md) - `anomaly.256` - Ship event, 1 option, triggered only
+- [Empty-handed](../anomaly.258.md) - `anomaly.258` - Ship event, 1 option, triggered only
+- [Mineral Factorial](../anomaly.260.md) - `anomaly.260` - Ship event, 1 option, triggered only
+- [Alien Drag Racing](../anomaly.265.md) - `anomaly.265` - Ship event, 1 option, triggered only
+- [Fender Bender](../anomaly.270.md) - `anomaly.270` - Ship event, 1 option, triggered only
+- [Abandoned Thrusting](../anomaly.275.md) - `anomaly.275` - Ship event, 2 options, triggered only
+- [Unusual Tectonics](../anomaly.285.md) - `anomaly.285` - Ship event, 1 option, triggered only
+- [Rock Potential](../anomaly.290.md) - `anomaly.290` - Ship event, 2 options, triggered only
+- [Rock Potential](../anomaly.292.md) - `anomaly.292` - Ship event, 1 option, triggered only
+- [Up is Down](../anomaly.295.md) - `anomaly.295` - Ship event, 1 option, triggered only
+- [Atmospheric Ecosystem](../anomaly.300.md) - `anomaly.300` - Ship event, 1 option, triggered only
+- [Abandoned Cargo Pod](../anomaly.305.md) - `anomaly.305` - Ship event, 4 options, triggered only
+- [Social Experiment](../anomaly.310.md) - `anomaly.310` - Ship event, 1 option, triggered only
+- [Aerostat Colonies](../anomaly.315.md) - `anomaly.315` - Ship event, 1 option, triggered only
+- [Debris Field](../anomaly.320.md) - `anomaly.320` - Ship event, 1 option, triggered only
+- [Crushed Cruiser](../anomaly.325.md) - `anomaly.325` - Ship event, 2 options, triggered only
+- [Extreme Storms](../anomaly.330.md) - `anomaly.330` - Ship event, 1 option, triggered only
+- [Energy Signature](../anomaly.335.md) - `anomaly.335` - Ship event, 1 option, triggered only
+- [Precious Moon](../anomaly.340.md) - `anomaly.340` - Ship event, 1 option, triggered only
+- [Asteroid Collision](../anomaly.600.md) - `anomaly.600` - Ship event, 1 option, triggered only
+- [FTL Impact](../anomaly.605.md) - `anomaly.605` - Ship event, 1 option, triggered only
+- [Microsingularity](../anomaly.610.md) - `anomaly.610` - Ship event, 1 option, triggered only
+- [Magnetic Reversal](../anomaly.615.md) - `anomaly.615` - Ship event, 1 option, triggered only
+- [Mummified Pilot](../anomaly.625.md) - `anomaly.625` - Ship event, 1 option, triggered only
+- [Ancient Life Pod](../anomaly.630.md) - `anomaly.630` - Ship event, 1 option, triggered only
+- [Alien Writing](../anomaly.635.md) - `anomaly.635` - Ship event, 1 option, triggered only
+- [Solar Sailer](../anomaly.650.md) - `anomaly.650` - Ship event, 1 option, triggered only
+- [Glancing Hit](../anomaly.655.md) - `anomaly.655` - Ship event, 1 option, triggered only
+- [Towed Asteroid](../anomaly.660.md) - `anomaly.660` - Ship event, 1 option, triggered only
+- [Nuclear Devastation](../anomaly.670.md) - `anomaly.670` - Ship event, 1 option, triggered only
+- [Runaway Greenhouse Effect](../anomaly.685.md) - `anomaly.685` - Ship event, 1 option, triggered only
+- [Ammonia Biosphere](../anomaly.690.md) - `anomaly.690` - Ship event, 1 option, triggered only
+- [Silicon Life Forms](../anomaly.695.md) - `anomaly.695` - Ship event, 1 option, triggered only
+- [Wildcat Miners](../anomaly.700.md) - `anomaly.700` - Ship event, 1 option, triggered only
+- [Ancient Survey Marker](../anomaly.705.md) - `anomaly.705` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2501.md) - `anomaly.2501` - Ship event, 1 option, triggered only
+- [Ocean Beneath the Ice](../anomaly.2510.md) - `anomaly.2510` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2512.md) - `anomaly.2512` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2513.md) - `anomaly.2513` - Ship event, 1 option, triggered only
+- [Gigantic Skeleton](../anomaly.2520.md) - `anomaly.2520` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.2521.md) - `anomaly.2521` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2522.md) - `anomaly.2522` - Ship event, 1 option, triggered only
+- [Signs of Battle](../anomaly.2530.md) - `anomaly.2530` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2531.md) - `anomaly.2531` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2532.md) - `anomaly.2532` - Ship event, 1 option, triggered only
+- [Alien Mural](../anomaly.2540.md) - `anomaly.2540` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2541.md) - `anomaly.2541` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2542.md) - `anomaly.2542` - Ship event, 1 option, triggered only
+- [Automated Shipyard](../anomaly.2550.md) - `anomaly.2550` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2551.md) - `anomaly.2551` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2552.md) - `anomaly.2552` - Ship event, 1 option, triggered only
+- [Terminal Orbit](../anomaly.2570.md) - `anomaly.2570` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.2571.md) - `anomaly.2571` - Ship event, 1 option, triggered only
+- [Terraforming Candidate Discovered](../anomaly.2575.md) - `anomaly.2575` - Ship event, 1 option, triggered only
+- [Careless Pawing](../anomaly.3000.md) - `anomaly.3000` - Ship event, 2 options, triggered only
+- [Gilded Cage](../anomaly.3005.md) - `anomaly.3005` - Ship event, 1 option, triggered only
+- [Crystal Codex](../anomaly.3010.md) - `anomaly.3010` - Ship event, 2 options, triggered only
+- [Crystal Codex](../anomaly.3012.md) - `anomaly.3012` - Ship event, 1 option, triggered only
+- [Alien Barracks](../anomaly.3015.md) - `anomaly.3015` - Ship event, 2 options, triggered only
+- [Alien Barracks](../anomaly.3017.md) - `anomaly.3017` - Ship event, 1 option, triggered only
+- [Checkered](../anomaly.3020.md) - `anomaly.3020` - Ship event, 1 option, triggered only
+- [Ancient Automata](../anomaly.3025.md) - `anomaly.3025` - Ship event, 1 option, triggered only
+- [Ancient Automata](../anomaly.3027.md) - `anomaly.3027` - Ship event, 1 option, triggered only
+- [Hard Shoulder](../anomaly.3030.md) - `anomaly.3030` - Ship event, 2 options, triggered only
+- [Taking Stock](../anomaly.3035.md) - `anomaly.3035` - Ship event, 2 options, triggered only
+- [Pirate Exiles](../anomaly.3040.md) - `anomaly.3040` - Ship event, 4 options, triggered only
+- [Grinding Lattice](../anomaly.3050.md) - `anomaly.3050` - Ship event, 2 options, triggered only
+- [Wooden Hegemony](../anomaly.3055.md) - `anomaly.3055` - Ship event, 2 options, triggered only
+- [Wooden Hegemony](../anomaly.3056.md) - `anomaly.3056` - Ship event, 1 option, triggered only
+- [Wooden Hegemony](../anomaly.3057.md) - `anomaly.3057` - Ship event, 1 option, triggered only
+- [Head in the Sand](../anomaly.3060.md) - `anomaly.3060` - Ship event, 3 options, triggered only
+- [Head in the Sand](../anomaly.3061.md) - `anomaly.3061` - Ship event, 1 option, triggered only
+- [Head in the Sand](../anomaly.3062.md) - `anomaly.3062` - Ship event, 1 option, triggered only
+- [Head in the Sand](../anomaly.3063.md) - `anomaly.3063` - Ship event, 1 option, triggered only
+- [Illicit Communications](../anomaly.3065.md) - `anomaly.3065` - Ship event, 2 options, triggered only
+- [Down the Drain](../anomaly.3070.md) - `anomaly.3070` - Ship event, 1 option, triggered only
+- [Peddling Radiation](../anomaly.3075.md) - `anomaly.3075` - Ship event, 1 option, triggered only
+- [Toy Factory](../anomaly.3080.md) - `anomaly.3080` - Ship event, 1 option, triggered only
+- [The Prince](../anomaly.3085.md) - `anomaly.3085` - Ship event, 2 options, triggered only
+- [The Prince, Legible](../anomaly.3086.md) - `anomaly.3086` - Country event, 3 options, triggered only
+- [\[book_writer.GetName\]](../anomaly.3087.md) - `anomaly.3087` - Country event, 1 option, triggered only
+- [\[book_writer.GetName\]](../anomaly.3088.md) - `anomaly.3088` - Country event, 3 options, triggered only
+- [\[book_writer.GetName\]](../anomaly.3089.md) - `anomaly.3089` - Country event, 2 options, triggered only
+- [The Ransomeers: Emergency Buoy](../anomaly.3090.md) - `anomaly.3090` - Ship event, 2 options, triggered only
+- [The Ransomeers: SOS](../anomaly.3091.md) - `anomaly.3091` - Ship event, 2 options, triggered only
+- [\[Root.GetSpeciesAdj\] Captives](../anomaly.3092.md) - `anomaly.3092` - Country event, 3 options, triggered only
+- [\[Root.GetSpeciesAdj\] Captives](../anomaly.3093.md) - `anomaly.3093` - Country event, 1 option, triggered only
+- [\[Root.GetSpeciesAdj\] Captives](../anomaly.3094.md) - `anomaly.3094` - Country event, 1 option, triggered only
+- [The Ransomeers: Best Laid Plans](../anomaly.3095.md) - `anomaly.3095` - Fleet event, 1 option, triggered only
+- [\[Root.GetSpeciesAdj\] Captives](../anomaly.3096.md) - `anomaly.3096` - Country event, 1 option, triggered only
+- [anomaly.3097](../anomaly.3097.md) - `anomaly.3097` - Country event, 0 options, hidden, triggered only
+- [The Ransomeers: Dust and Echoes](../anomaly.3098.md) - `anomaly.3098` - Country event, 1 option, triggered only
+- [The Ransomeers: Unexpected Saviors](../anomaly.3099.md) - `anomaly.3099` - Country event, 1 option, triggered only
+- [The Ransomeers: Assailed](../anomaly.3100.md) - `anomaly.3100` - Country event, 1 option, triggered only
+- [The Ransomeers: Picking Up the Pieces](../anomaly.3101.md) - `anomaly.3101` - Country event, 1 option, triggered only
+- [Freed \[Root.GetSpeciesAdj\] Captives](../anomaly.3102.md) - `anomaly.3102` - Country event, 1 option, triggered only
+- [\[Root.GetSpeciesAdj\] Captives](../anomaly.3103.md) - `anomaly.3103` - Country event, 2 options, triggered only
+- [The Ransomeers: Smoke and Ashes](../anomaly.3104.md) - `anomaly.3104` - Country event, 1 option, triggered only
+- [The Ransomeers: All's Well?](../anomaly.3105.md) - `anomaly.3105` - Country event, 1 option, triggered only
+- [Of Transmissions Past](../anomaly.3110.md) - `anomaly.3110` - Ship event, 3 options, triggered only
+- [Of Transmissions Crushed](../anomaly.3111.md) - `anomaly.3111` - Ship event, 1 option, triggered only
+- [Of Transmissions Crushed](../anomaly.3112.md) - `anomaly.3112` - Ship event, 3 options, triggered only
+- [Of Transmissions Decoded](../anomaly.3113.md) - `anomaly.3113` - Country event, 2 options, triggered only
+- [Of Pirates Current](../anomaly.3114.md) - `anomaly.3114` - Fleet event, 1 option, triggered only
+- [Of Fleets Drifting](../anomaly.3115.md) - `anomaly.3115` - Fleet event, 1 option, triggered only
+- [Of Fleets Commandeered](../anomaly.3116.md) - `anomaly.3116` - Country event, 1 option, triggered only
+- [Of Pirates Destroyed](../anomaly.3120.md) - `anomaly.3120` - Country event, 2 options, triggered only
+- [anomaly.3121](../anomaly.3121.md) - `anomaly.3121` - Country event, 0 options, hidden, triggered only
+- [Ancient Manufactory](../anomaly.3125.md) - `anomaly.3125` - Ship event, 3 options, triggered only
+- [Ancient Manufactory: New Mining Station](../anomaly.3126.md) - `anomaly.3126` - Ship event, 1 option, triggered only
+- [Ancient Manufactory](../anomaly.3127.md) - `anomaly.3127` - Ship event, 2 options, triggered only
+- [Ancient Manufactory: Drones Activated](../anomaly.3128.md) - `anomaly.3128` - Ship event, 1 option, triggered only
+- [Ancient Manufactory: Nest Disturbed](../anomaly.3129.md) - `anomaly.3129` - Ship event, 1 option, triggered only
+- [Debate and Discussion](../anomaly.3130.md) - `anomaly.3130` - Ship event, 2 options, triggered only
+- [anomaly.3131](../anomaly.3131.md) - `anomaly.3131` - Ship event, 0 options, hidden, triggered only
+- [Stay Calm](../anomaly.3135.md) - `anomaly.3135` - Ship event, 1 option, triggered only
+- [Life Finds a Way](../anomaly.4000.md) - `anomaly.4000` - Ship event, 1 option, triggered only
+- [Fragments of Life](../anomaly.4005.md) - `anomaly.4005` - Ship event, 1 option, triggered only
+- [Lost in Space](../anomaly.4010.md) - `anomaly.4010` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4011.md) - `anomaly.4011` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.4012.md) - `anomaly.4012` - Ship event, 2 options, triggered only
+- [The Final Rest](../anomaly.4015.md) - `anomaly.4015` - Ship event, 3 options, triggered only
+- [\[DefiledCountry.GetName\]](../anomaly.4016.md) - `anomaly.4016` - Country event, 0 options, hidden, triggered only
+- [\[DefiledCountry.GetName\]](../anomaly.4017.md) - `anomaly.4017` - Country event, 4 options, triggered only
+- [anomaly.4018](../anomaly.4018.md) - `anomaly.4018` - Country event, 0 options, hidden, triggered only
+- [Leviathan Down](../anomaly.4020.md) - `anomaly.4020` - Ship event, 2 options, triggered only
+- [The Servants of Sand](../anomaly.4030.md) - `anomaly.4030` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4031.md) - `anomaly.4031` - Ship event, 1 option, triggered only
+- [Fire of the Furnace](../anomaly.4035.md) - `anomaly.4035` - Ship event, 2 options, triggered only
+- [anomaly.4036](../anomaly.4036.md) - `anomaly.4036` - Ship event, 0 options, hidden, triggered only
+- [Fire of the Furnace](../anomaly.4037.md) - `anomaly.4037` - Ship event, 1 option, triggered only
+- [Fire of the Furnace](../anomaly.4038.md) - `anomaly.4038` - Ship event, 4 options, triggered only
+- [Sins of a Sun](../anomaly.4040.md) - `anomaly.4040` - Ship event, 1 option, triggered only
+- [Echoes from the Deep](../anomaly.4045.md) - `anomaly.4045` - Ship event, 4 options, triggered only
+- [Echoes from the Deep](../anomaly.4046.md) - `anomaly.4046` - Ship event, 3 options, triggered only
+- [Echoes from the Deep](../anomaly.4047.md) - `anomaly.4047` - Ship event, 1 option, triggered only
+- [Echoes from the Deep](../anomaly.4048.md) - `anomaly.4048` - Ship event, 1 option, triggered only
+- [Echoes from the Deep](../anomaly.4049.md) - `anomaly.4049` - Ship event, 2 options, triggered only
+- [Echoes from the Deep](../anomaly.4050.md) - `anomaly.4050` - Ship event, 2 options, triggered only
+- [Echoes from the Deep](../anomaly.4051.md) - `anomaly.4051` - Ship event, 4 options, triggered only
+- [Echoes from the Deep](../anomaly.4052.md) - `anomaly.4052` - Ship event, 1 option, triggered only
+- [Diamond in the Rough](../anomaly.4055.md) - `anomaly.4055` - Ship event, 2 options, triggered only
+- [The Probability Conundrum](../anomaly.4060.md) - `anomaly.4060` - Ship event, 3 options, triggered only
+- [Special Project Completed](../anomaly.4061.md) - `anomaly.4061` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4062.md) - `anomaly.4062` - Ship event, 2 options, triggered only
+- [Mining Your Own Business](../anomaly.4065.md) - `anomaly.4065` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4066.md) - `anomaly.4066` - Ship event, 3 options, triggered only
+- [Fruitful Endeavors](../anomaly.4070.md) - `anomaly.4070` - Ship event, 1 option, triggered only
+- [Strength from Small Places](../anomaly.4075.md) - `anomaly.4075` - Ship event, 2 options, triggered only
+- [Strength from Small Places](../anomaly.4076.md) - `anomaly.4076` - Country event, 1 option, triggered only
+- [Strength from Small Places](../anomaly.4077.md) - `anomaly.4077` - Country event, 4 options, triggered only
+- [Abandoned Sensor Array](../anomaly.4080.md) - `anomaly.4080` - Ship event, 3 options, triggered only
+- [Special Project Completed](../anomaly.4081.md) - `anomaly.4081` - Ship event, 2 options, triggered only
+- [Adrift](../anomaly.4085.md) - `anomaly.4085` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4086.md) - `anomaly.4086` - Ship event, 2 options, triggered only
+- [Sanctuary](../anomaly.4095.md) - `anomaly.4095` - Ship event, 1 option, triggered only
+- [The Rulers of the Water Plains](../anomaly.4100.md) - `anomaly.4100` - Ship event, 3 options, triggered only
+- [The Rulers of the Water Plains](../anomaly.4101.md) - `anomaly.4101` - Ship event, 1 option, triggered only
+- [The Rulers of the Water Plains](../anomaly.4102.md) - `anomaly.4102` - Ship event, 2 options, triggered only
+- [The Rulers of the Water Plains](../anomaly.4103.md) - `anomaly.4103` - Country event, 1 option, triggered only
+- [The Rulers of the Water Plains](../anomaly.4104.md) - `anomaly.4104` - Country event, 1 option, triggered only
+- [The Fumes Lie Thick](../anomaly.4105.md) - `anomaly.4105` - Ship event, 3 options, triggered only
+- [Special Project Completed](../anomaly.4106.md) - `anomaly.4106` - Ship event, 2 options, triggered only
+- [Shifting Sands](../anomaly.4110.md) - `anomaly.4110` - Ship event, 2 options, triggered only
+- [Lurking in the Dark](../anomaly.4115.md) - `anomaly.4115` - Ship event, 2 options, triggered only
+- [Lurking in the Dark](../anomaly.4116.md) - `anomaly.4116` - Ship event, 2 options, triggered only
+- [Lurking in the Dark](../anomaly.4117.md) - `anomaly.4117` - Ship event, 2 options, triggered only
+- [Explosions in the Sky](../anomaly.4120.md) - `anomaly.4120` - Ship event, 1 option, triggered only
+- [The Tree](../anomaly.4130.md) - `anomaly.4130` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.4131.md) - `anomaly.4131` - Ship event, 3 options, triggered only
+- [Teachings of Settlers](../anomaly.4135.md) - `anomaly.4135` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4136.md) - `anomaly.4136` - Country event, 1 option, triggered only
+- [Teachings of Explorers](../anomaly.4140.md) - `anomaly.4140` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4141.md) - `anomaly.4141` - Country event, 1 option, triggered only
+- [Teachings of Traders](../anomaly.4150.md) - `anomaly.4150` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4151.md) - `anomaly.4151` - Country event, 1 option, triggered only
+- [Beneath the Battlefield](../anomaly.4155.md) - `anomaly.4155` - Ship event, 2 options, triggered only
+- [Beneath the Battlefield](../anomaly.4156.md) - `anomaly.4156` - Ship event, 2 options, triggered only
+- [Cryopod Warrior](../anomaly.4157.md) - `anomaly.4157` - Country event, 3 options, triggered only
+- [Cryopod Warrior](../anomaly.4158.md) - `anomaly.4158` - Country event, 10 options, triggered only
+- [Cryopod Warrior](../anomaly.4159.md) - `anomaly.4159` - Country event, 10 options, triggered only
+- [Cryopod Warrior](../anomaly.4160.md) - `anomaly.4160` - Country event, 1 option, triggered only
+- [Cryopod Warrior](../anomaly.4161.md) - `anomaly.4161` - Country event, 2 options, triggered only
+- [Cryopod Warrior](../anomaly.4162.md) - `anomaly.4162` - Country event, 1 option, triggered only
+- [Cryopod Warrior](../anomaly.4163.md) - `anomaly.4163` - Country event, 2 options, triggered only
+- [Teachings of Warriors](../anomaly.4165.md) - `anomaly.4165` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.4166.md) - `anomaly.4166` - Country event, 2 options, triggered only
+- [Volatile Resources](../anomaly.4170.md) - `anomaly.4170` - Ship event, 1 option, triggered only
+- [Gas Giant Signal](../anomaly.5000.md) - `anomaly.5000` - Ship event, 2 options, triggered only
+- [Special Project Completed](../anomaly.5001.md) - `anomaly.5001` - Ship event, 1 option, triggered only
+- [Special Project Failed](../anomaly.5002.md) - `anomaly.5002` - Country event, 1 option, triggered only
+- [Gas Giant Transmission](../anomaly.5003.md) - `anomaly.5003` - Country event, 5 options, triggered only
+- [Special Project Completed](../anomaly.5004.md) - `anomaly.5004` - Ship event, 1 option, triggered only
+- [Special Project Failed](../anomaly.5005.md) - `anomaly.5005` - Country event, 1 option, triggered only
+- [Incoming Transmission](../anomaly.5006.md) - `anomaly.5006` - Country event, 3 options, triggered only
+- [Special Project Completed](../anomaly.5008.md) - `anomaly.5008` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.5010.md) - `anomaly.5010` - Ship event, 1 option, triggered only
+- [Special Project Completed](../anomaly.5012.md) - `anomaly.5012` - Ship event, 1 option, triggered only
+- [Revolutionary Front](../anomaly.5013.md) - `anomaly.5013` - Country event, 3 options, triggered only
+- [Baldarak Responds](../anomaly.5014.md) - `anomaly.5014` - Country event, 2 options, triggered only
+- [Special Project Completed](../anomaly.5015.md) - `anomaly.5015` - Ship event, 1 option, triggered only
+- [The Revolutionary Council](../anomaly.5016.md) - `anomaly.5016` - Country event, 1 option, triggered only
+- [Special Project Completed](../anomaly.5020.md) - `anomaly.5020` - Ship event, 1 option, triggered only
+- [Expeditionary Force Seizes Control](../anomaly.5021.md) - `anomaly.5021` - Country event, 1 option, triggered only
+- [New Baldarak Announcement](../anomaly.5022.md) - `anomaly.5022` - Country event, 2 options, triggered only
+- [New Baldarak Announcement](../anomaly.5023.md) - `anomaly.5023` - Country event, 2 options, triggered only, fires once
+- [Baldarak Public Announcement](../anomaly.5024.md) - `anomaly.5024` - Country event, 1 option, triggered only, fires once
+- [Baldarak Science Academy](../anomaly.5025.md) - `anomaly.5025` - Country event, 1 option, triggered only, fires once
+- [Spring Cleaning](../anomaly.5026.md) - `anomaly.5026` - Country event, 1 option, triggered only, fires once
+- [Abnormal Conditions](../anomaly.6660.md) - `anomaly.6660` - Ship event, 1 option, triggered only
+- [Abnormal Conditions](../anomaly.6661.md) - `anomaly.6661` - Ship event, 1 option, triggered only
+- [Express Mail](../anomaly.6865.md) - `anomaly.6865` - Ship event, 2 options, triggered only
+- [Closing the Loop](../anomaly.6870.md) - `anomaly.6870` - Country event, 1 option, triggered only

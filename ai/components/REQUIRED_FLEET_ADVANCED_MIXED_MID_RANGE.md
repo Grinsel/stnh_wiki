@@ -1,0 +1,46 @@
+# Mixed Tactics
+
+- **Type:** Ship component
+- **ID:** `REQUIRED_FLEET_ADVANCED_MIXED_MID_RANGE`
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_ADVANCED_MIXED_MID_RANGE](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_ADVANCED_MIXED_MID_RANGE)
+
+## Properties
+
+- **Type:** Utility (`utility`)
+- **Size:** Small (`small`)
+- **Component set:** `required_fleet_advanced`
+- **Hidden flag in the data:** No
+- **Icon:** `GFX_ship_part_required_fleet_mixed` (frame 1)
+- **File:** `STH_fleet_components.txt`
+
+## Description
+
+Advanced Cruiser Tactics
+
+## Component description
+
+The interactive page shows the component set's text above; this component's own text is:
+
+The ship will have a balanced approach between offense and defense.
+
+## Prerequisites
+
+None (no technology required).
+
+## Modifiers
+
+- **Ship Modifier:**
+  - +5% Armor
+
+## Same component set (3)
+
+Other components in set `required_fleet_advanced`:
+
+- [Bombard Tactics](REQUIRED_FLEET_ADVANCED_BOMBARDMENT_LONG_RANGE.md) (`REQUIRED_FLEET_ADVANCED_BOMBARDMENT_LONG_RANGE`) - Small
+- [Carrier Tactics](REQUIRED_FLEET_ADVANCED_CARRIER_LONG_RANGE.md) (`REQUIRED_FLEET_ADVANCED_CARRIER_LONG_RANGE`) - Small
+- [Flanking Tactics](REQUIRED_FLEET_ADVANCED_FLANK_MID_RANGE.md) (`REQUIRED_FLEET_ADVANCED_FLANK_MID_RANGE`) - Small
+
+---
+
+[Ship components index](index.md) | [All areas](../index.md)
